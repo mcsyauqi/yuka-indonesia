@@ -78,6 +78,16 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - `data/node_modules/` is dependency code for report/doc generation; do not treat it as project source.
 - Latest observed Git HEAD during scan: check `git rev-parse --short HEAD` before making release/deploy claims.
 
+## Foto real Dokumentasi YUKA: minimal 1 dari 3 artikel (WAJIB, directive Syauqi 2026-12-02)
+
+"Paling tidak satu dari tiga artikel menggunakan foto real milik kita sendiri dari folder foto real, yang relevan."
+
+- Berlaku untuk setiap artikel baru, artikel terjadwal, dan generator batch apa pun. Urutkan artikel menurut `datePublished` (termasuk yang terjadwal): setiap tiga artikel berurutan wajib memuat minimal satu artikel dengan foto dari `Dokumentasi/` (hero atau gambar isi).
+- Gate: `node scripts/check-foto-dokumentasi.js` (30 artikel terbaru, exit 1 bila ada jendela tiga tanpa foto; `--list` untuk status per artikel). Jalankan SEBELUM commit artikel baru. Kalau artikel yang kamu tulis jatuh di jendela tanpa foto, artikel itu yang wajib memakai foto Dokumentasi.
+- Cara pasang: LIHAT fotonya dulu (nama berkas sering bohong; sebagian berkas di `Dokumentasi/` bukan foto asli, mis. `jadwal-visual-anak-autis-*.webp` ilustrasi AI). Potong ulang ke berkas BARU `Dokumentasi/artikel/<slug>-foto-yuka-<mmdd>.webp` (1200x800), jangan menimpa berkas lama. Kredit di figcaption: `<span class="kredit">Foto: Dokumentasi YUKA (Yayasan Ukhuwah Kaffah Amanatullah).</span>`. Hero = ganti juga og:image, twitter:image, ImageObject JSON-LD (url, caption, creditText), dan kartu di `blog.html`.
+- Relevan: foto harus nyambung dengan bagian artikel (kelas/belajar untuk topik sekolah, kunjungan untuk social story, kelas memasak untuk kemandirian). Alt dan caption menggambarkan apa yang benar-benar tampak.
+- Martabat dan privasi: DILARANG pas foto, sertifikat/piagam bernama, data pribadi. Artikel diagnosis/kondisi medis: jangan potret dekat satu anak dan jangan menyiratkan orang di foto punya kondisi itu; pakai suasana kelompok sebagai gambar isi di bagian dukungan/sekolah, caption "suasana kegiatan di YUKA".
+
 ## Trello Reporting (Post-Task Workflow)
 
 Setiap kali menyelesaikan tugas terkait website yukaindonesia.com, **WAJIB** buat kartu di Trello SEO board dan generate laporan PDF.

@@ -156,7 +156,7 @@ Each article in `artikel/` follows this template:
 <body>
   - <nav> with logo, nav links (clean URLs: /, /tentang, /program, /galeri, /blog, /kontak, /donasi)
   - <header class="article-header"> with breadcrumb, category badge, h1, meta (date, read time, author)
-  - Featured image (from Dokumentasi/)
+  - Featured image (from Dokumentasi/; minimal 1 dari 3 artikel WAJIB memakai foto Dokumentasi YUKA, gate `node scripts/check-foto-dokumentasi.js`, detail di CLAUDE.md)
   - <article class="article-content"> with:
     - TOC (ordered list with anchor links)
     - Article body (h2/h3 sections, inline images with figcaption)
