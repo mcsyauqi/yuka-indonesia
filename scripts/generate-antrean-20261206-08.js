@@ -196,6 +196,144 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 5 Desember 2026 pada teks resmi di peraturan.go.id. Artikel ini informasi umum, bukan nasihat hukum.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 2: contoh life skills untuk anak ABK (7 Des 2026)
+// ---------------------------------------------------------------------------
+const s2 = [
+  ['pengertian', 'Pengertian life skills'],
+  ['sepuluh-who', 'Sepuluh life skills menurut WHO'],
+  ['mengapa-abk', 'Mengapa life skills penting untuk anak ABK'],
+  ['perawatan-diri', 'Contoh life skills perawatan diri'],
+  ['rumah-tangga', 'Contoh life skills rumah tangga'],
+  ['masyarakat', 'Contoh life skills di masyarakat'],
+  ['sosial-emosi', 'Contoh life skills sosial dan emosi'],
+  ['kerja', 'Contoh life skills menuju dunia kerja'],
+  ['cara-melatih', 'Cara melatih life skills secara bertahap'],
+  ['peran', 'Peran orang tua dan sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const f2 = [
+  { q: 'Apa saja contoh life skills untuk anak berkebutuhan khusus?', a: 'Contohnya mencakup perawatan diri (mandi, berpakaian, ke toilet), keterampilan rumah tangga (menyiapkan makanan, mencuci pakaian, merapikan kamar), keterampilan di masyarakat (naik transportasi umum, menyeberang jalan, berbelanja), keterampilan sosial dan emosi (menyapa, meminta tolong, menenangkan diri), serta keterampilan menuju kerja (mengikuti instruksi, bekerja dalam tim, menjaga waktu).' },
+  { q: 'Apa 10 life skills menurut WHO?', a: 'Menurut ringkasan yang merujuk pada dokumen WHO 1997, sepuluh life skills inti adalah pengambilan keputusan, pemecahan masalah, berpikir kreatif, berpikir kritis, komunikasi efektif, keterampilan hubungan antarpribadi, kesadaran diri, empati, mengatasi stres, dan mengatasi emosi. Para peneliti sering mengelompokkannya menjadi keterampilan kognitif, sosial, dan emosional.' },
+  { q: 'Dari usia berapa life skills mulai diajarkan?', a: 'Hampir sejak balita. Anak kecil bisa belajar memegang sendok, melepas sepatu, atau menaruh mainan pada tempatnya. Tingkat kesulitannya naik seiring usia dan kemampuan anak. Untuk anak ABK, patokannya bukan usia kalender tetapi kesiapan dan minat anak, sehingga langkah kecil yang diulang konsisten lebih penting daripada target usia.' },
+  { q: 'Apakah anak dengan disabilitas intelektual bisa belajar life skills?', a: 'Bisa. PP 13/2020 Pasal 12 huruf h bahkan menyebut penyediaan pengajaran untuk membangun keterampilan hidup sehari-hari, baik keterampilan domestik, keterampilan berinteraksi di masyarakat, maupun di tempat berkarya, sebagai salah satu bentuk akomodasi yang layak bagi peserta didik disabilitas intelektual. Kuncinya memecah tugas menjadi langkah-langkah kecil dan memberi pengulangan.' },
+  { q: 'Bagaimana cara melatih life skills di rumah?', a: 'Pilih satu keterampilan, pecah menjadi langkah, tunjukkan contohnya, bantu seperlunya, lalu kurangi bantuan sedikit demi sedikit. Libatkan anak dalam rutinitas nyata seperti membantu menyiapkan makan atau menyetrika pakaian ringan. Beri pujian pada usaha, bukan hanya hasil, dan ulangi di waktu yang sama setiap hari agar menjadi kebiasaan.' },
+  { q: 'Apa bedanya life skills dengan keterampilan vokasional?', a: 'Life skills adalah bekal hidup sehari-hari yang dipakai semua orang, seperti merawat diri dan berkomunikasi. Keterampilan vokasional adalah keterampilan kerja tertentu, misalnya mengolah makanan, menjahit, atau membatik. Life skills menjadi fondasinya: anak yang disiplin waktu, bisa mengikuti instruksi, dan bisa bekerja sama akan lebih siap belajar keterampilan vokasional.' },
+  { q: 'Apakah kemandirian harus sempurna sebelum anak dewasa?', a: 'Tidak harus. Tujuannya kemandirian sebanyak yang mungkin bagi tiap anak, dengan dukungan yang sesuai. Sebagian anak akan sepenuhnya mandiri, sebagian lain butuh pendampingan pada hal tertentu. UU 8/2016 Pasal 41 menyebut keterampilan dasar yang dibutuhkan untuk kemandirian dan partisipasi penuh sebagai bagian dari pendidikan inklusif dan khusus.' },
+  { q: 'Bagaimana jika anak menolak atau cepat menyerah saat berlatih?', a: 'Kecilkan langkahnya, pilih waktu saat anak tenang, dan hubungkan dengan hal yang ia sukai. Hindari memaksa saat anak lelah atau kewalahan. Sistem hadiah kecil bisa membantu, seperti dijelaskan dalam artikel kami tentang token economy. Bila penolakan terus berlanjut, bicarakan dengan guru atau terapis agar pendekatannya disesuaikan.' },
+];
+
+addDiagram(`${IMG}/contoh-life-skills-who.webp`, svg.cards('Sepuluh life skills inti menurut WHO', 'Pengelompokan umum: kognitif, sosial, dan emosional', [
+  { h: 'Kognitif', items: ['Pengambilan keputusan', 'Pemecahan masalah', 'Berpikir kreatif', 'Berpikir kritis'] },
+  { h: 'Sosial', items: ['Komunikasi efektif', 'Hubungan antarpribadi', 'Empati'] },
+  { h: 'Emosional', items: ['Kesadaran diri', 'Mengatasi stres', 'Mengatasi emosi'] },
+]));
+addDiagram(`${IMG}/contoh-life-skills-langkah.webp`, svg.flow('Cara melatih satu keterampilan', 'Pecah menjadi langkah kecil lalu kurangi bantuan perlahan', [
+  { h: 'Pilih satu', d: 'Mulai dari satu keterampilan yang paling berguna dan paling dekat dengan rutinitas anak.' },
+  { h: 'Pecah langkah', d: 'Tulis urutan langkahnya, misalnya mencuci tangan dari membuka keran sampai mengeringkan.' },
+  { h: 'Contohkan dan bantu', d: 'Tunjukkan lebih dulu, lalu bantu tangan anak seperlunya sambil menyebut tiap langkah.' },
+  { h: 'Kurangi bantuan', d: 'Mundur sedikit demi sedikit sampai anak melakukan sendiri, dan rayakan setiap kemajuan.' },
+]));
+
+const b2 = [
+  p('<strong>Contoh life skills</strong> untuk anak berkebutuhan khusus mencakup perawatan diri seperti makan, berpakaian, dan ke toilet, keterampilan rumah tangga seperti menyiapkan makanan dan mencuci pakaian, keterampilan di masyarakat seperti naik transportasi umum dan berbelanja, keterampilan sosial dan emosi seperti meminta tolong dan menenangkan diri, serta keterampilan dasar menuju kerja. Life skills adalah bekal sehari-hari yang membuat anak semakin mandiri dan ikut berperan di lingkungannya.'),
+  p('Orang tua sering bertanya mulai dari mana. Jawabannya: dari hal kecil yang terjadi setiap hari. Artikel ini membahas arti life skills, sepuluh life skills inti menurut WHO, contoh nyata per bidang, cara melatihnya bertahap, dan peran orang tua serta sekolah. Pembahasan ini melengkapi artikel tentang ' + a('bagaimana-cara-terbaik-untuk-mengajarkan-kemandirian-kepada-anak-berkebutuhan-khusus', 'cara mengajarkan kemandirian kepada anak berkebutuhan khusus') + '.'),
+  toc(s2),
+  h2('pengertian', 'Pengertian life skills'),
+  p('Life skills atau keterampilan hidup adalah kemampuan yang membantu seseorang menjalani kehidupan sehari-hari dengan efektif. Rumusan yang sering dikutip, yang dikaitkan dengan WHO, menyebut life skills sebagai kemampuan untuk perilaku adaptif dan positif yang memungkinkan orang menghadapi tuntutan dan tantangan hidup sehari-hari. Jadi life skills tidak sama dengan pelajaran akademik. Ia adalah kemampuan praktis untuk hidup.'),
+  p('Di sekolah luar biasa dan sekolah inklusi, istilah yang sering muncul adalah keterampilan hidup sehari-hari atau activities of daily living. Cakupannya mulai dari mengurus diri sampai berinteraksi dengan orang lain. Hukum Indonesia pun menyebutnya. UU 8/2016 Pasal 41 ayat (1) mewajibkan pemerintah memfasilitasi penyandang disabilitas untuk mempelajari keterampilan dasar yang dibutuhkan bagi kemandirian dan partisipasi penuh dalam menempuh pendidikan dan pengembangan sosial.'),
+  h2('sepuluh-who', 'Sepuluh life skills menurut WHO'),
+  p('Daftar yang paling banyak dipakai untuk pendidikan keterampilan hidup adalah sepuluh life skills inti yang dirangkum dari dokumen WHO. Ringkasan di Wikipedia yang merujuk dokumen WHO tahun 1997 menyebut sepuluh keterampilan berikut: pengambilan keputusan, pemecahan masalah, berpikir kreatif, berpikir kritis, komunikasi efektif, keterampilan hubungan antarpribadi, kesadaran diri, empati, mengatasi stres, dan mengatasi emosi. Pengelompokannya ke dalam kognitif, sosial, dan emosional berasal dari para peneliti, bukan dari WHO sendiri.'),
+  diag(`${IMG}/contoh-life-skills-who.webp`, 'Diagram tiga kartu pengelompokan sepuluh life skills menjadi keterampilan kognitif, sosial, dan emosional', 'Sepuluh life skills inti dan pengelompokannya. Pengelompokan berasal dari para peneliti yang merangkum daftar WHO.'),
+  p('Daftar ini ditulis untuk anak dan remaja secara umum. Untuk anak berkebutuhan khusus, daftarnya tetap berguna sebagai peta, tetapi contoh dan tingkat kesulitannya perlu diterjemahkan ke dalam kegiatan konkret. Misalnya, pengambilan keputusan untuk anak kecil bisa berupa memilih satu dari dua baju, sedangkan untuk remaja bisa berupa memilih menu belanja dengan uang saku terbatas.'),
+  table('Sepuluh life skills WHO dan contoh penerjemahannya untuk anak ABK', ['Life skill', 'Contoh kegiatan sehari-hari anak ABK'], [
+    ['Pengambilan keputusan', 'Memilih baju atau camilan dari dua pilihan, lalu belajar menerima hasilnya'],
+    ['Pemecahan masalah', 'Mencari cara bila sepatu tidak muat atau mainan tersangkut'],
+    ['Berpikir kreatif', 'Menyusun balok, menggambar, atau mengganti bahan masakan yang habis'],
+    ['Berpikir kritis', 'Membedakan orang yang boleh dan tidak boleh dipercaya, mengenali penipuan sederhana'],
+    ['Komunikasi efektif', 'Menyampaikan kebutuhan dengan kata, gambar, atau isyarat, serta meminta tolong'],
+    ['Hubungan antarpribadi', 'Bergiliran, menyapa teman, bermain bersama, dan menyelesaikan pertengkaran kecil'],
+    ['Kesadaran diri', 'Mengenali hal yang disukai, tidak disukai, dan kemampuan yang sedang dilatih'],
+    ['Empati', 'Mengenali ekspresi sedih atau marah pada orang lain dan menawarkan bantuan'],
+    ['Mengatasi stres', 'Menarik napas, mencari tempat tenang, atau memakai kartu istirahat'],
+    ['Mengatasi emosi', 'Menyebutkan perasaan dan memilih cara menyalurkannya dengan aman'],
+  ]),
+  h2('mengapa-abk', 'Mengapa life skills penting untuk anak ABK'),
+  p('Ada tiga alasan utama. Pertama, kemandirian menumbuhkan harga diri. Anak yang bisa memasang kancing sendiri atau membereskan piringnya merasakan dirinya mampu. Kedua, kemandirian meringankan beban keluarga dalam jangka panjang, karena orang tua tidak selamanya bisa mendampingi. Ketiga, life skills membuka jalan ke pendidikan lanjutan dan pekerjaan, seperti dibahas di ' + a('pendidikan-vokasional-untuk-anak-disabilitas', 'pendidikan vokasional untuk anak disabilitas') + ' dan ' + a('pekerjaan-untuk-penyandang-disabilitas', 'pekerjaan untuk penyandang disabilitas') + '.'),
+  p('Meski begitu, life skills tidak boleh dijadikan beban atau lomba. Setiap anak punya kecepatan berbeda. Rancangan kurikulum yang menempatkan keterampilan hidup sebagai inti, seperti ' + a('kurikulum-fungsional-untuk-anak-tunagrahita', 'kurikulum fungsional') + ', dibuat justru agar target belajar sesuai kemampuan anak. PP 13/2020 Pasal 12 juga meminta capaian belajar disesuaikan dengan kemampuan masing-masing peserta didik disabilitas intelektual.'),
+  h2('perawatan-diri', 'Contoh life skills perawatan diri'),
+  p('Perawatan diri adalah titik mulai yang paling alami karena terjadi setiap hari. Contohnya makan dengan sendok atau tangan secara rapi, minum dari gelas, mencuci tangan, menyikat gigi, mandi, berpakaian, memakai sepatu, menyisir rambut, dan menggunakan toilet. Beberapa di antaranya punya artikel khusus, seperti ' + a('cara-melatih-toilet-training-anak-abk', 'melatih toilet training anak ABK') + ' dan ' + a('gangguan-makan-anak-abk', 'gangguan makan pada anak ABK') + '.'),
+  p('Tip yang membantu: gunakan urutan gambar di dinding kamar mandi, beri pakaian dengan kancing besar atau karet pinggang untuk tahap awal, dan siapkan peralatan yang mudah dipegang. Kemampuan tangan yang halus turut berperan, sehingga latihan seperti pada ' + a('latihan-motorik-halus', 'latihan motorik halus') + ' ikut mendukung keterampilan memakai kancing, menyendok, dan menulis.'),
+  h2('rumah-tangga', 'Contoh life skills rumah tangga'),
+  p('Keterampilan rumah tangga mengajarkan anak ikut mengurus tempat tinggalnya: merapikan tempat tidur, menyapu, mencuci piring, melipat pakaian, mencuci pakaian, menyiapkan makanan sederhana, dan menyimpan barang pada tempatnya. Kegiatan ini bernilai ganda karena melatih urutan langkah, koordinasi tangan, dan rasa tanggung jawab. Panduan khususnya dibahas di ' + a('laundry-skills-anak-disabilitas-intelektual', 'keterampilan mencuci pakaian untuk anak disabilitas intelektual') + ' dan ' + a('belajar-memasak-untuk-anak-berkebutuhan-khusus', 'belajar memasak untuk anak berkebutuhan khusus') + '.'),
+  dok('16-feb-2026-siswa-abk-menyiapkan-makanan-dibawa-pulang-01', 1200, 900, 'Sekelompok siswa duduk di lantai rumah sambil menyiapkan makanan dengan mangkuk di tangan, beberapa mengenakan kaus merah muda', 'Siswa menyiapkan makanan bersama dalam kegiatan memasak di Sekolah Inklusi Taruna Imani. Memasak melatih urutan langkah, kerja sama, dan kemandirian.'),
+  p('Memasak adalah contoh yang kaya karena menggabungkan banyak life skills sekaligus. Anak belajar mengikuti langkah, mengambil keputusan kecil, bekerja dengan teman, dan merasakan hasil nyata dari usahanya. Di artikel ' + a('terapi-memasak-anak-berkebutuhan-khusus', 'terapi memasak anak berkebutuhan khusus') + ' dijelaskan cara memulainya dengan aman, termasuk aturan dapur dan pembagian tugas.'),
+  dok('16-feb-2026-siswa-abk-memotong-sayur-preparing', 960, 1280, 'Siswa duduk melingkar di lantai menyiapkan sayuran hijau dalam wadah, dua orang memotong dan satu orang membersihkan sayur', 'Menyiapkan sayuran bersama di lantai rumah. Tugas dibagi sesuai kemampuan: membersihkan, memotong, dan menata.'),
+  h2('masyarakat', 'Contoh life skills di masyarakat'),
+  p('Keterampilan di masyarakat membawa anak keluar rumah. Contohnya menyeberang jalan, naik angkutan umum, membeli sesuatu di warung, mengenali uang, menyebutkan alamat atau nama orang tua, meminta bantuan pada orang yang tepat, dan berperilaku sesuai tempat seperti di masjid, pasar, atau sekolah. Latihan bertahap untuk beberapa di antaranya ada di ' + a('mengajar-anak-abk-menyebrang-jalan', 'mengajar anak ABK menyeberang jalan') + ' dan ' + a('melatih-anak-abk-naik-transportasi-umum', 'melatih anak ABK naik transportasi umum') + '.'),
+  p('Mengelola uang termasuk keterampilan penting yang sering terlupa. Anak bisa mulai dari mengenali nominal, membandingkan harga dua barang, sampai menabung untuk membeli sesuatu. Remaja dan dewasa muda bisa melangkah lebih jauh seperti di ' + a('money-management-untuk-penyandang-disabilitas', 'manajemen uang untuk penyandang disabilitas') + '.'),
+  h2('sosial-emosi', 'Contoh life skills sosial dan emosi'),
+  p('Keterampilan sosial dan emosi sering menentukan seberapa nyaman anak berada di tengah orang lain. Contohnya menyapa, menunggu giliran, meminta izin, meminta maaf, mengatakan tidak dengan sopan, mengenali perasaan sendiri, dan menenangkan diri ketika kewalahan. Bagi anak yang sulit bicara, komunikasi bisa memakai kartu gambar atau isyarat, seperti dibahas di ' + a('bahasa-isyarat-tuna-rungu', 'bahasa isyarat') + '.'),
+  p('Keterampilan sosial tumbuh paling baik dalam interaksi nyata dengan teman sebaya. Sekolah inklusif memfasilitasi hal ini lewat ' + a('buddy-system-untuk-anak-abk-di-sekolah', 'buddy system') + ' dan ' + a('peer-tutoring-di-kelas-inklusi', 'peer tutoring') + '. Anak yang pernah mengalami perundungan memerlukan perlindungan tambahan, seperti dijelaskan di ' + a('anak-abk-dan-bullying-cara-mencegah', 'mencegah bullying pada anak ABK') + '.'),
+  dok('cocopandan-lemon-anak-mencuci-pakaian-teras-002', 936, 1248, 'Seorang remaja berkaus merah muda duduk di lantai teras mencuci pakaian dalam baskom', 'Remaja mencuci pakaian sendiri di teras. Mencuci pakaian adalah keterampilan rumah tangga yang melatih urutan langkah dan tanggung jawab.'),
+  h2('kerja', 'Contoh life skills menuju dunia kerja'),
+  p('Menjelang remaja, life skills bergeser ke arah kesiapan kerja: mengikuti instruksi lisan atau gambar, menyelesaikan tugas sampai tuntas, menjaga waktu, bekerja dalam tim, merawat peralatan kerja, dan berpakaian sesuai tempat. Keterampilan seperti ini menjadi fondasi pelatihan vokasional dan wirausaha, contohnya pada ' + a('kisah-mas-ilham-mandiri-telur-asin', 'kisah Mas Ilham yang mandiri lewat produksi telur asin') + ' dan ' + a('kewirausahaan-anak-muda-disabilitas', 'kewirausahaan anak muda disabilitas') + '.'),
+  p('Pendampingan kerja bagi penyandang disabilitas juga berkembang. Gambaran model dukungan yang bisa membantu transisi ada di ' + a('supported-employment-disabilitas-di-indonesia', 'supported employment di Indonesia') + ', sedangkan ' + a('kuota-pekerja-disabilitas-1-persen-perusahaan', 'kuota pekerja disabilitas') + ' menjelaskan kewajiban perusahaan membuka kesempatan.'),
+  h2('cara-melatih', 'Cara melatih life skills secara bertahap'),
+  p('Prinsip utamanya adalah memecah keterampilan menjadi langkah-langkah kecil, mengulangnya dalam rutinitas yang sama, dan mengurangi bantuan secara bertahap. Pendekatan ini disebut analisis tugas. Misalnya mencuci tangan terdiri dari menyalakan keran, membasahi tangan, memakai sabun, menggosok, membilas, mematikan keran, dan mengeringkan. Setiap langkah dilatih sampai anak lancar sebelum langkah berikutnya digabungkan.'),
+  diag(`${IMG}/contoh-life-skills-langkah.webp`, 'Diagram empat langkah melatih keterampilan: pilih satu, pecah langkah, contohkan dan bantu, kurangi bantuan', 'Empat langkah dasar melatih keterampilan hidup. Kecepatan tiap anak berbeda, jadi tidak perlu terburu-buru.'),
+  ol([
+    'Pilih satu keterampilan yang paling berguna bagi keluarga dan paling diminati anak.',
+    'Amati dulu apa yang sudah bisa dilakukan anak, lalu tentukan langkah pertama yang belum bisa.',
+    'Tunjukkan contoh dengan tenang, sebutkan tiap langkah dengan kalimat pendek.',
+    'Beri bantuan fisik atau isyarat seperlunya, lalu kurangi sedikit demi sedikit.',
+    'Gunakan pujian dan hadiah kecil yang disukai anak. Cara kerjanya dibahas di ' + a('token-economy-untuk-anak-abk', 'token economy untuk anak ABK') + '.',
+    'Ulangi di jam yang sama setiap hari dan catat kemajuannya, misalnya dengan ' + a('mengukur-kemajuan-belajar-anak-disabilitas-intelektual', 'cara mengukur kemajuan belajar') + '.',
+  ]),
+  h2('peran', 'Peran orang tua dan sekolah'),
+  p('Orang tua memegang peran terbesar karena rumah adalah tempat latihan yang paling alami. Memberi anak tugas kecil yang nyata, misalnya menyiapkan piring atau menyiram tanaman, lebih bermakna daripada latihan buatan. Dukungan keluarga dibahas di ' + a('dukungan-keluarga-anak-abk', 'dukungan keluarga untuk anak ABK') + ', dan peran ayah di ' + a('peran-ayah-dalam-pengasuhan-anak-abk', 'peran ayah dalam pengasuhan anak ABK') + '.'),
+  p('Sekolah berperan menyusun program yang terarah dan menghubungkannya dengan kurikulum. Di Sekolah Inklusi Taruna Imani, kegiatan seperti memasak bersama dan menyiapkan makanan menjadi sarana belajar yang menyenangkan. Informasi lengkapnya ada di halaman ' + '<a href="/program">program YUKA</a>' + ' dan ' + '<a href="/sekolah-inklusi-sleman">sekolah inklusi Sleman</a>' + '.'),
+  p('Pendampingan juga perlu memperhatikan kesehatan orang tua. Mengajarkan kemandirian memakan waktu, sehingga dukungan untuk pengasuh penting, seperti dibahas di ' + a('self-care-untuk-orang-tua-anak-disabilitas', 'self-care untuk orang tua anak disabilitas') + '. Bila ingin mendukung program pendidikan inklusif, kunjungi ' + '<a href="/donasi-pendidikan-abk">donasi pendidikan ABK</a>' + '.'),
+  p('Pada akhirnya, life skills bukan daftar yang harus dituntaskan, melainkan perjalanan yang dijalani bersama. Satu keterampilan kecil yang dikuasai anak, seperti mengancingkan baju sendiri, sering menjadi pintu bagi keterampilan berikutnya.'),
+  h2('faq', 'Pertanyaan yang sering diajukan'),
+  faqBlock(f2),
+];
+
+articles.push({
+  slug: 'apa-saja-contoh-life-skills-untuk-anak-abk',
+  titleTag: 'Contoh Life Skills untuk Anak ABK dan Cara Melatihnya | YUKA',
+  metaDesc: 'Apa saja contoh life skills untuk anak berkebutuhan khusus: sepuluh life skills menurut WHO, contoh perawatan diri, rumah tangga, masyarakat, sosial, dan kerja, serta cara melatihnya bertahap di rumah dan sekolah.',
+  keywords: 'apa saja contoh life skills, life skills anak abk, keterampilan hidup anak berkebutuhan khusus, 10 life skills who, melatih kemandirian anak',
+  ogTitle: 'Contoh Life Skills untuk Anak ABK',
+  ogDesc: 'Sepuluh life skills WHO, contoh keterampilan hidup per bidang, dan cara melatihnya bertahap untuk anak berkebutuhan khusus.',
+  h1: 'Apa Saja Contoh Life Skills untuk Anak ABK dan Cara Melatihnya',
+  crumb: 'Contoh Life Skills Anak ABK',
+  category: 'Pendidikan',
+  datePublished: '2026-12-07T08:00:00+07:00', dateModified: '2026-12-07T08:00:00+07:00',
+  dateDisplay: '7 Desember 2026', readTime: '14 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${DOK}/16-feb-2026-siswa-abk-menyiapkan-makanan-dibawa-pulang-02.webp`, w: 1280, h: 960,
+    alt: 'Siswa duduk di lantai rumah menyiapkan makanan bersama, sebagian mengenakan kaus merah muda',
+    caption: 'Siswa Sekolah Inklusi Taruna Imani menyiapkan makanan bersama. Kegiatan sehari-hari seperti ini melatih banyak life skills sekaligus.',
+    credit: KREDIT_DOK,
+  },
+  bodyHtml: b2.join('\n'), faq: f2,
+  related: [
+    { href: '/artikel/kurikulum-fungsional-untuk-anak-tunagrahita', title: 'Kurikulum Fungsional', desc: 'Kurikulum berbasis keterampilan hidup.' },
+    { href: '/artikel/terapi-memasak-anak-berkebutuhan-khusus', title: 'Terapi Memasak', desc: 'Memasak sebagai sarana belajar mandiri.' },
+    { href: '/artikel/token-economy-untuk-anak-abk', title: 'Token Economy', desc: 'Sistem hadiah kecil untuk membangun kebiasaan.' },
+  ],
+  tags: ['LifeSkills', 'Kemandirian', 'AnakABK'],
+  sources: [
+    { url: URL_WHO, label: 'Wikipedia: Life skills-based education (ringkasan definisi dan sepuluh life skills WHO 1994 dan 1997)' },
+    { url: URL_UU8, label: 'UU 8/2016 tentang Penyandang Disabilitas (Pasal 41)' },
+    { url: URL_PP13, label: 'PP 13/2020 tentang Akomodasi yang Layak (Pasal 12)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 5 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti penilaian terapis atau guru pendidikan khusus.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 function prepare() {
