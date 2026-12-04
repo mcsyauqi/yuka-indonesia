@@ -238,7 +238,7 @@ addDiagram(`${IMG}/contoh-life-skills-langkah.webp`, svg.flow('Cara melatih satu
 
 const b2 = [
   p('<strong>Contoh life skills</strong> untuk anak berkebutuhan khusus mencakup perawatan diri seperti makan, berpakaian, dan ke toilet, keterampilan rumah tangga seperti menyiapkan makanan dan mencuci pakaian, keterampilan di masyarakat seperti naik transportasi umum dan berbelanja, keterampilan sosial dan emosi seperti meminta tolong dan menenangkan diri, serta keterampilan dasar menuju kerja. Life skills adalah bekal sehari-hari yang membuat anak semakin mandiri dan ikut berperan di lingkungannya.'),
-  p('Orang tua sering bertanya mulai dari mana. Jawabannya: dari hal kecil yang terjadi setiap hari. Artikel ini membahas arti life skills, sepuluh life skills inti menurut WHO, contoh nyata per bidang, cara melatihnya bertahap, dan peran orang tua serta sekolah. Pembahasan ini melengkapi artikel tentang ' + a('bagaimana-cara-terbaik-untuk-mengajarkan-kemandirian-kepada-anak-berkebutuhan-khusus', 'cara mengajarkan kemandirian kepada anak berkebutuhan khusus') + '.'),
+  p('Orang tua sering bertanya mulai dari mana. Jawabannya: dari hal kecil yang terjadi setiap hari. Artikel ini membahas arti life skills, sepuluh life skills inti menurut WHO, contoh nyata per bidang, cara melatihnya bertahap, dan peran orang tua serta sekolah. Pembahasan ini melengkapi artikel tentang ' + a('bagaimana-cara-terbaik-untuk-mengajarkan-kemandirian-kepada-anak-berkebutuhan-kh', 'cara mengajarkan kemandirian kepada anak berkebutuhan khusus') + '.'),
   toc(s2),
   h2('pengertian', 'Pengertian life skills'),
   p('Life skills atau keterampilan hidup adalah kemampuan yang membantu seseorang menjalani kehidupan sehari-hari dengan efektif. Rumusan yang sering dikutip, yang dikaitkan dengan WHO, menyebut life skills sebagai kemampuan untuk perilaku adaptif dan positif yang memungkinkan orang menghadapi tuntutan dan tantangan hidup sehari-hari. Jadi life skills tidak sama dengan pelajaran akademik. Ia adalah kemampuan praktis untuk hidup.'),
@@ -332,6 +332,161 @@ articles.push({
     { url: URL_PP13, label: 'PP 13/2020 tentang Akomodasi yang Layak (Pasal 12)' },
   ],
   sourcesCheckedNote: 'Sumber diperiksa 5 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti penilaian terapis atau guru pendidikan khusus.',
+});
+
+// ---------------------------------------------------------------------------
+// Artikel 3: anggaran pendidikan khusus (8 Des 2026)
+// ---------------------------------------------------------------------------
+const URL_SETNEG = 'https://www.setneg.go.id/baca/index/alokasi_anggaran_pendidikan_2026_rp7578_triliun_naik_98_persen_dari_outlook_2025';
+const URL_UUD = 'https://id.wikisource.org/wiki/Undang-Undang_Dasar_Negara_Republik_Indonesia_Tahun_1945/Perubahan_IV';
+const s3 = [
+  ['pengertian', 'Pengertian anggaran pendidikan khusus'],
+  ['angka', 'Gambaran angka anggaran pendidikan nasional'],
+  ['dasar', 'Dasar hukum pendanaan'],
+  ['fasilitasi', 'Apa yang dibiayai: empat bentuk fasilitasi'],
+  ['bos', 'Dana BOS untuk SLB dan sekolah reguler'],
+  ['hak-biaya', 'Hak biaya pendidikan dan beasiswa'],
+  ['uld-dana', 'Dana untuk Unit Layanan Disabilitas'],
+  ['yayasan', 'Peran yayasan dan donasi masyarakat'],
+  ['orang-tua', 'Yang bisa dilakukan orang tua dan sekolah'],
+  ['catatan', 'Catatan tentang angka'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const f3 = [
+  { q: 'Apa yang dimaksud dengan anggaran pendidikan khusus?', a: 'Istilah ini dipakai orang untuk menyebut dana yang dialokasikan bagi pendidikan peserta didik penyandang disabilitas, baik di sekolah luar biasa maupun sekolah inklusif. Dalam hukum Indonesia tidak ada satu pos tunggal bernama itu. Dananya tersebar pada anggaran pendidikan di APBN dan APBD, fasilitasi akomodasi yang layak, bantuan operasional sekolah, beasiswa, dan unit layanan disabilitas.' },
+  { q: 'Berapa persen anggaran negara untuk pendidikan?', a: 'UUD 1945 Pasal 31 ayat (4) mewajibkan negara memprioritaskan anggaran pendidikan sekurang-kurangnya dua puluh persen dari APBN serta dari APBD untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional. Angka dua puluh persen ini untuk seluruh pendidikan nasional, tidak dipisah khusus untuk pendidikan disabilitas.' },
+  { q: 'Apakah pemerintah wajib mendanai akomodasi yang layak di sekolah?', a: 'PP 13/2020 Pasal 3 mewajibkan pemerintah pusat dan daerah memfasilitasi lembaga pendidikan dalam menyediakan akomodasi yang layak. Pasal 4 menyebut fasilitasi dilakukan paling sedikit melalui dukungan anggaran dan/atau bantuan pendanaan, sarana dan prasarana, pendidik dan tenaga kependidikan, serta kurikulum, secara bertahap dan sesuai kemampuan keuangan negara atau daerah.' },
+  { q: 'Apakah SLB mendapat dana BOS?', a: 'Ya. Permendikdasmen 8/2026 Pasal 8 menyebut satuan pendidikan penerima Dana BOS meliputi SD, SMP, SMA, SLB, dan SMK. Besaran BOS reguler dihitung dari satuan biaya per daerah dikalikan jumlah murid yang memiliki NISN, dan Pasal 26 menetapkan bahwa SLB dengan murid kurang dari 60 dihitung sebagai 60 murid untuk penghitungan alokasi.' },
+  { q: 'Apakah sekolah inklusi mendapat dana tambahan untuk murid disabilitas?', a: 'Dalam teks Permendikdasmen 8/2026 yang kami baca, kata disabilitas tidak muncul pada pasal-pasal penghitungan Dana BOS. Sekolah reguler penyelenggara inklusi menerima BOS sebagai SD, SMP, atau SMA menurut jumlah murid. Pendanaan akomodasi lain, bila ada, datang dari mekanisme fasilitasi PP 13/2020 dan kebijakan daerah, sehingga tiap daerah bisa berbeda.' },
+  { q: 'Siapa yang menanggung biaya pendidikan anak dari keluarga tidak mampu?', a: 'UU 8/2016 Pasal 40 ayat (6) mewajibkan pemerintah dan pemerintah daerah menyediakan beasiswa bagi peserta didik penyandang disabilitas berprestasi yang orang tuanya tidak mampu membiayai pendidikannya. Ayat (7) mewajibkan penyediaan biaya pendidikan untuk anak dari penyandang disabilitas yang tidak mampu membiayai pendidikannya.' },
+  { q: 'Apakah dana BOS boleh dipakai untuk membayar honor guru?', a: 'Boleh dengan batas. Permendikdasmen 8/2026 Pasal 42 ayat (4) menyebut pembayaran honor paling banyak 20 persen dari alokasi BOS reguler untuk sekolah negeri dan 40 persen untuk sekolah yang diselenggarakan masyarakat. Pasal 43 menetapkan syarat guru penerima honor, antara lain bukan aparatur sipil negara dan tercatat di Dapodik.' },
+  { q: 'Bagaimana orang tua bisa mencari bantuan biaya untuk anak ABK?', a: 'Mulailah dari sekolah dan dinas pendidikan atau dinas sosial setempat, lalu pelajari program pemerintah yang tersedia. Artikel kami tentang cara mengajukan bantuan pemerintah untuk anak disabilitas dan program pemerintah untuk penyandang disabilitas membahas langkahnya. Kartu penyandang disabilitas sering menjadi syarat awal.' },
+];
+
+addDiagram(`${IMG}/anggaran-pendidikan-khusus-fasilitasi.webp`, svg.flow('Empat bentuk fasilitasi pemerintah', 'Minimal fasilitasi menurut PP 13/2020 Pasal 4', [
+  { h: 'Anggaran dan pendanaan', d: 'Dialokasikan dalam APBN dan/atau APBD sesuai kemampuan keuangan negara atau daerah.' },
+  { h: 'Sarana dan prasarana', d: 'Pengadaan dan pemeliharaan yang memenuhi aspek aksesibilitas bangunan dan lingkungan.' },
+  { h: 'Pendidik dan tenaga kependidikan', d: 'Mata kuliah inklusi untuk calon guru, guru pendidikan khusus, dan pelatihan.' },
+  { h: 'Kurikulum', d: 'Standar lulusan, isi, proses, dan penilaian yang sesuai kebutuhan peserta didik disabilitas.' },
+]));
+addDiagram(`${IMG}/anggaran-pendidikan-khusus-bos.webp`, svg.cards('Aturan penggunaan Dana BOS Reguler', 'Permendikdasmen 8/2026 Pasal 42', [
+  { h: 'Wajib', items: ['Pengembangan perpustakaan', 'Paling sedikit 10 persen untuk penyediaan buku'] },
+  { h: 'Batas atas', items: ['Pemeliharaan sarana: paling banyak 20 persen', 'Honor sekolah negeri: paling banyak 20 persen', 'Honor sekolah swasta: paling banyak 40 persen'] },
+]));
+addDiagram(`${IMG}/anggaran-pendidikan-khusus-hak.webp`, svg.cards('Hak biaya dalam UU 8/2016 Pasal 40', 'Kewajiban pemerintah dan pemerintah daerah', [
+  { h: 'Ayat (6) Beasiswa', items: ['Untuk peserta didik penyandang disabilitas berprestasi', 'Orang tuanya tidak mampu membiayai pendidikan'] },
+  { h: 'Ayat (7) Biaya pendidikan', items: ['Untuk anak dari penyandang disabilitas', 'Yang tidak mampu membiayai pendidikannya'] },
+]));
+
+const b3 = [
+  p('<strong>Anggaran pendidikan khusus</strong> adalah sebutan sehari-hari untuk dana yang membiayai pendidikan peserta didik penyandang disabilitas, baik di sekolah luar biasa maupun sekolah inklusif. Di hukum Indonesia tidak ada satu pos bernama itu. Dananya tersebar pada anggaran pendidikan APBN dan APBD, fasilitasi akomodasi yang layak menurut PP 13/2020, Dana BOS menurut Permendikdasmen 8/2026, beasiswa dan biaya pendidikan menurut UU 8/2016, serta dukungan untuk Unit Layanan Disabilitas.'),
+  p('Orang tua dan pengelola sekolah sering bingung membedakan siapa membiayai apa. Artikel ini merapikan dasar hukumnya pasal demi pasal, menjelaskan cara kerja Dana BOS untuk SLB dan sekolah reguler, membahas hak biaya dan beasiswa, serta menunjukkan bagaimana yayasan dan donasi masyarakat melengkapi. Gambaran biaya yang ditanggung keluarga ada di artikel ' + a('berapa-biaya-terapi-anak-berkebutuhan-khusus', 'biaya terapi anak berkebutuhan khusus') + ' dan ' + a('biaya-shadow-teacher-per-bulan', 'biaya shadow teacher per bulan') + '.'),
+  toc(s3),
+  h2('pengertian', 'Pengertian anggaran pendidikan khusus'),
+  p('Pendidikan khusus dalam sistem pendidikan nasional adalah pendidikan bagi peserta didik yang memiliki kebutuhan khusus, yang bisa diselenggarakan di satuan pendidikan khusus seperti SLB atau di sekolah reguler melalui pendidikan inklusif. UU 8/2016 Pasal 40 ayat (2) menyebut keduanya sebagai jalur pendidikan untuk penyandang disabilitas. Jadi anggaran pendidikan khusus sesungguhnya mencakup dua jalur itu sekaligus.'),
+  p('Karena tidak ada pos tunggal, cara terbaik memahaminya adalah mengikuti alur uangnya. Negara menetapkan porsi anggaran pendidikan secara umum, pemerintah menyalurkan sebagian lewat belanja pusat dan transfer ke daerah, lalu satuan pendidikan menerimanya dalam bentuk dana operasional, bantuan sarana, atau layanan pendukung. Perbedaan jalur SLB dan inklusi dijelaskan di ' + a('apa-perbedaan-sekolah-inklusi-dan-slb', 'perbedaan sekolah inklusi dan SLB') + '.'),
+  h2('angka', 'Gambaran angka anggaran pendidikan nasional'),
+  p('Untuk memberi skala, berikut angka yang dirilis Sekretariat Negara pada 21 Agustus 2025 dari pemaparan Menteri Keuangan dalam rapat kerja Badan Anggaran DPR. Angka ini adalah rancangan anggaran (RAPBN) 2026, bukan realisasi. Pemerintah menyebut anggaran pendidikan 2026 sebesar Rp757,8 triliun, naik 9,8 persen dari outlook 2025 sebesar Rp690 triliun, dengan porsi 20 persen dari belanja negara. Angka final dalam undang-undang dan peraturan turunannya bisa berbeda, sehingga periksa dokumen APBN yang berlaku.'),
+  table('Sebagian rincian RAPBN 2026 bidang pendidikan (rilis Setneg, 21 Agustus 2025)', ['Pos', 'Nilai', 'Keterangan'], [
+    ['Anggaran pendidikan 2026', 'Rp757,8 triliun', 'Naik 9,8 persen dari outlook 2025 sebesar Rp690 triliun'],
+    ['Bantuan Operasional Sekolah (BOS)', 'Rp64,3 triliun', 'Untuk 53,6 juta siswa'],
+    ['Bantuan operasional PAUD', 'Rp5,1 triliun', 'Untuk 7,7 juta siswa'],
+    ['Program Indonesia Pintar (PIP)', 'Rp15,5 triliun', 'Untuk 21,1 juta siswa SD, SMP, dan SMA'],
+    ['Transfer ke daerah', 'Rp253,4 triliun', 'Antara lain tunjangan guru, BOS, PAUD, dan kesetaraan'],
+  ]),
+  p('Angka-angka itu menunjukkan bahwa dana pendidikan terutama mengalir lewat pos umum seperti BOS, tunjangan guru, dan transfer ke daerah. Rincian yang dirilis tidak memisahkan porsi khusus untuk pendidikan disabilitas, jadi kami tidak mengarang angka untuk itu. Pendidikan khusus menerima bagiannya melalui pos-pos umum tersebut serta fasilitasi yang diatur PP 13/2020.'),
+  h2('dasar', 'Dasar hukum pendanaan'),
+  p('Ada tiga lapis dasar hukum yang perlu diketahui. Lapis pertama adalah konstitusi: UUD 1945 Pasal 31 ayat (4) menyebut negara memprioritaskan anggaran pendidikan sekurang-kurangnya dua puluh persen dari APBN serta dari APBD untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional. Angka dua puluh persen ini berlaku untuk seluruh pendidikan nasional dan tidak dipisah untuk pendidikan disabilitas.'),
+  p('Lapis kedua adalah UU 8/2016 tentang Penyandang Disabilitas. Pasal 40 ayat (1) mewajibkan pemerintah dan pemerintah daerah menyelenggarakan dan/atau memfasilitasi pendidikan bagi penyandang disabilitas di setiap jalur, jenis, dan jenjang. Pasal 43 ayat (1) mewajibkan pemerintah memfasilitasi lembaga pendidikan menyediakan akomodasi yang layak. Lapis ketiga adalah aturan pelaksana: PP 13/2020 dan peraturan menteri tentang dana operasional satuan pendidikan.'),
+  table('Lapisan dasar hukum pendanaan pendidikan disabilitas', ['Lapisan', 'Aturan', 'Isi yang relevan dengan dana'], [
+    ['Konstitusi', 'UUD 1945 Pasal 31 ayat (4)', 'Anggaran pendidikan sekurang-kurangnya 20 persen dari APBN dan APBD'],
+    ['Undang-undang', 'UU 8/2016 Pasal 40 dan 43', 'Kewajiban menyelenggarakan atau memfasilitasi pendidikan, beasiswa, biaya pendidikan, dan fasilitasi akomodasi'],
+    ['Peraturan pemerintah', 'PP 13/2020 Pasal 3 sampai 5 dan 21', 'Fasilitasi anggaran, sarana, tenaga pendidik, kurikulum, dan pembentukan ULD'],
+    ['Peraturan menteri', 'Permendikdasmen 8/2026', 'Juknis Dana BOS: penerima, cara hitung, komponen penggunaan'],
+  ]),
+  dok('21-jan-2026-anak-anak-belajar-bersama-guru-013', 900, 1200, 'Anak-anak belajar bersama guru di ruang kelas dengan papan tulis putih di dinding', 'Kegiatan belajar bersama guru di Sekolah Inklusi Taruna Imani, sekolah inklusi yang dikelola yayasan. Biaya operasional sekolah semacam ini berasal dari beberapa sumber.'),
+  h2('fasilitasi', 'Apa yang dibiayai: empat bentuk fasilitasi'),
+  p('PP 13/2020 Pasal 4 ayat (1) menyebut fasilitasi penyediaan akomodasi yang layak dilakukan paling sedikit melalui empat hal: dukungan anggaran dan/atau bantuan pendanaan, sarana dan prasarana, penyiapan pendidik dan tenaga kependidikan, serta kurikulum. Pasal 4 ayat (2) menambahkan bahwa fasilitasi diberikan bertahap dengan memprioritaskan lembaga yang sudah menerima peserta didik penyandang disabilitas.'),
+  diag(`${IMG}/anggaran-pendidikan-khusus-fasilitasi.webp`, 'Diagram empat langkah bentuk fasilitasi pemerintah: anggaran, sarana prasarana, pendidik, dan kurikulum', 'Empat bentuk fasilitasi minimal menurut PP 13/2020 Pasal 4. Pendanaannya dialokasikan dalam APBN dan/atau APBD.'),
+  p('Pasal 5 ayat (1) menjelaskan bahwa dukungan anggaran dilakukan melalui pengalokasian dalam APBN dan/atau APBD sesuai dengan ketentuan peraturan perundang-undangan dan kemampuan keuangan negara atau daerah. Frasa terakhir itu penting. Karena bergantung pada kemampuan keuangan, wajar bila pelaksanaan antar daerah berbeda, dan fasilitasi diberikan bertahap.'),
+  p('Untuk pendidik, Pasal 5 ayat (3) memuat tiga cara: mata kuliah pendidikan inklusif dalam program calon guru, penyediaan guru pendidikan khusus pada lembaga yang menerima peserta didik disabilitas, dan pelatihan pendidik yang dilakukan melalui tahapan penentuan kebutuhan, sasaran, program, pelaksanaan, dan penilaian. Pelatihan guru dibahas di ' + a('pelatihan-guru-inklusi', 'pelatihan guru inklusi') + '. Untuk kurikulum, Pasal 5 ayat (4) menyebut pengembangan standar kompetensi lulusan, isi, proses, dan penilaian yang sesuai kebutuhan peserta didik disabilitas, seperti diulas di ' + a('kurikulum-fungsional-untuk-anak-tunagrahita', 'kurikulum fungsional') + '.'),
+  h2('bos', 'Dana BOS untuk SLB dan sekolah reguler'),
+  p('Dana Bantuan Operasional Satuan Pendidikan atau BOSP adalah sumber dana operasional yang paling dikenal sekolah. Petunjuk teknisnya diatur Permendikdasmen 8/2026 yang ditetapkan pada 5 Februari 2026. Pasal 8 menyebut penerima Dana BOS meliputi SD, SMP, SMA, SLB, dan SMK. SLB didefinisikan pada Pasal 1 angka 25 sebagai bentuk satuan pendidikan khusus yang terintegrasi pada jalur formal untuk jenjang pendidikan dasar sampai menengah dalam satu manajemen pengelolaan.'),
+  p('Menurut Pasal 25, besaran alokasi Dana BOS Reguler dihitung dari satuan biaya pada masing-masing daerah yang ditetapkan Menteri, dikalikan jumlah murid yang memiliki NISN berdasarkan data Dapodik tanggal 31 Agustus tahun anggaran sebelumnya. Artinya ketepatan data murid sangat menentukan. Pasal 26 memberi ketentuan khusus: SLB, sekolah terintegrasi, dan satuan pendidikan di daerah khusus dengan murid kurang dari 60 dihitung sebagai 60 murid.'),
+  p('Aturan 60 murid itu membantu SLB yang jumlah muridnya sedikit karena rombongan belajar di SLB biasanya kecil. Meski demikian, dalam teks yang kami baca, kata disabilitas tidak muncul pada pasal penghitungan alokasi. Sekolah reguler penyelenggara inklusi menerima BOS sebagai SD, SMP, atau SMA menurut jumlah murid. Kami sengaja tidak menyebut nominal per murid karena satuan biayanya ditetapkan Menteri per daerah dan bisa berubah.'),
+  diag(`${IMG}/anggaran-pendidikan-khusus-bos.webp`, 'Diagram dua kartu aturan penggunaan Dana BOS Reguler: komponen wajib perpustakaan dan batas atas pemeliharaan serta honor', 'Aturan penggunaan Dana BOS Reguler menurut Permendikdasmen 8/2026 Pasal 42.'),
+  p('Pasal 42 ayat (1) mendaftar komponen penggunaan BOS Reguler, antara lain penerimaan murid baru, perpustakaan, kegiatan pembelajaran dan ekstrakurikuler, asesmen, administrasi, pengembangan profesi guru, langganan daya dan jasa, pemeliharaan sarana, alat multimedia pembelajaran, dan honor. Pengembangan perpustakaan wajib dengan paling sedikit 10 persen dialokasikan untuk buku. Pemeliharaan sarana paling banyak 20 persen, dan honor paling banyak 20 persen untuk sekolah negeri serta 40 persen untuk sekolah yang diselenggarakan masyarakat.'),
+  table('Ringkasan aturan Dana BOS yang paling sering ditanyakan', ['Topik', 'Aturan', 'Pasal'], [
+    ['Penerima', 'SD, SMP, SMA, SLB, dan SMK', 'Pasal 8'],
+    ['Cara hitung BOS Reguler', 'Satuan biaya per daerah dikali jumlah murid ber-NISN (data Dapodik 31 Agustus tahun sebelumnya)', 'Pasal 25'],
+    ['Minimal murid SLB', 'Kurang dari 60 murid dihitung 60', 'Pasal 26'],
+    ['Perpustakaan', 'Komponen wajib, paling sedikit 10 persen untuk buku', 'Pasal 42 ayat (2)'],
+    ['Pemeliharaan sarana', 'Paling banyak 20 persen', 'Pasal 42 ayat (3)'],
+    ['Honor', 'Paling banyak 20 persen (negeri) dan 40 persen (diselenggarakan masyarakat)', 'Pasal 42 ayat (4)'],
+    ['BOS Afirmasi', 'Untuk penguatan akses dan mutu satuan pendidikan, besarannya ditetapkan Menteri', 'Pasal 46 dan 27'],
+  ]),
+  h2('hak-biaya', 'Hak biaya pendidikan dan beasiswa'),
+  p('Selain dana operasional sekolah, UU 8/2016 menjamin dukungan biaya langsung bagi peserta didik. Pasal 40 ayat (6) mewajibkan pemerintah dan pemerintah daerah menyediakan beasiswa bagi peserta didik penyandang disabilitas berprestasi yang orang tuanya tidak mampu membiayai pendidikannya. Pasal 40 ayat (7) mewajibkan penyediaan biaya pendidikan untuk anak dari penyandang disabilitas yang tidak mampu membiayai pendidikannya.'),
+  diag(`${IMG}/anggaran-pendidikan-khusus-hak.webp`, 'Diagram dua kartu hak biaya: beasiswa untuk peserta didik disabilitas berprestasi dan biaya pendidikan untuk anak dari penyandang disabilitas', 'Dua kewajiban pembiayaan langsung dalam UU 8/2016 Pasal 40.'),
+  p('Pasal 40 juga mewajibkan pemerintah mengikutsertakan anak penyandang disabilitas dalam program wajib belajar 12 tahun dan mengutamakan mereka bersekolah di lokasi yang dekat tempat tinggalnya. Bagi yang belum berpendidikan formal, pemerintah daerah memfasilitasi ijazah pendidikan dasar dan menengah melalui program kesetaraan. Panduan praktis mengajukan bantuan ada di ' + a('cara-mengajukan-bantuan-pemerintah-untuk-anak-disabilitas', 'cara mengajukan bantuan pemerintah untuk anak disabilitas') + ', ' + a('apa-saja-program-pemerintah-untuk-penyandang-disabilitas', 'program pemerintah untuk penyandang disabilitas') + ', dan ' + a('program-rehabilitasi-sosial-anak-disabilitas-kemensos', 'program rehabilitasi sosial Kemensos') + '.'),
+  p('Keluarga yang menjalani homeschooling punya skema tersendiri, dibahas di ' + a('bantuan-biaya-homeschooling', 'bantuan biaya homeschooling') + ' dan ' + a('biaya-homeschooling', 'biaya homeschooling') + '. Untuk beban kesehatan, lihat ' + a('asuransi-kesehatan-untuk-anak-disabilitas', 'asuransi kesehatan untuk anak disabilitas') + '. Kartu penyandang disabilitas biasanya diminta sebagai bukti, sehingga cara mengurusnya perlu diketahui lewat ' + a('kartu-disabilitas', 'kartu disabilitas') + '.'),
+  dok('21-jan-2026-anak-anak-belajar-di-rumah-002', 1209, 907, 'Siswa belajar di ruang kelas lapang dengan meja lipat rendah dan lukisan dinding di latar belakang', 'Ruang belajar di Sekolah Inklusi Taruna Imani. Sarana belajar yang sederhana tetap memerlukan biaya perawatan dan guru yang terlatih.'),
+  h2('uld-dana', 'Dana untuk Unit Layanan Disabilitas'),
+  p('Unit Layanan Disabilitas juga memerlukan dukungan dana. PP 13/2020 Pasal 21 menyebut fasilitasi pembentukan ULD pada pendidikan anak usia dini, dasar, dan menengah dilakukan paling sedikit dalam bentuk pembentukan unit, penyediaan dukungan anggaran dan/atau bantuan pendanaan melalui APBN dan/atau APBD, perekrutan sumber daya manusia, dan peningkatan kompetensi petugas. Untuk pendidikan tinggi, Pasal 21 ayat (2) menyebut kebijakan kemudahan pembentukan dan dukungan anggaran.'),
+  p('ULD pada tingkat dasar dan menengah dibentuk melalui penguatan fungsi perangkat daerah yang mengurus pendidikan (Pasal 22), sehingga biayanya melekat pada anggaran daerah. Fungsi ULD, dari pelatihan guru sampai penyediaan media dan alat bantu, dibahas di ' + a('apa-itu-aksesibilitas-pendidikan', 'apa itu aksesibilitas pendidikan') + '.'),
+  h2('yayasan', 'Peran yayasan dan donasi masyarakat'),
+  p('Di lapangan, banyak sekolah inklusif dan lembaga layanan disabilitas diselenggarakan oleh yayasan atau masyarakat. PP 13/2020 Pasal 1 angka 5 mengakui satuan pendidikan yang diselenggarakan masyarakat sebagai lembaga penyelenggara pendidikan, sehingga mereka juga termasuk yang difasilitasi secara bertahap. Namun fasilitasi pemerintah belum selalu cukup, dan di titik inilah donasi, zakat, dan program tanggung jawab sosial perusahaan melengkapi.'),
+  p('YUKA mengelola Sekolah Inklusi Taruna Imani di Sleman. Kami berusaha transparan tentang cara dana dipakai, dan informasi program tersedia di ' + '<a href="/program">halaman program</a>' + '. Bila Anda ingin berkontribusi, tersedia ' + '<a href="/donasi-pendidikan-abk">donasi pendidikan ABK</a>' + ', ' + '<a href="/zakat-pendidikan-abk">zakat pendidikan ABK</a>' + ', dan ' + '<a href="/csr-pendidikan-inklusi">CSR pendidikan inklusi</a>' + '. Pengertian lembaga seperti ini dijelaskan di ' + a('yayasan-sosial-anak-berkebutuhan-khusus', 'yayasan sosial anak berkebutuhan khusus') + '.'),
+  h2('orang-tua', 'Yang bisa dilakukan orang tua dan sekolah'),
+  ol([
+    'Pastikan data anak tercatat di Dapodik sekolah dengan benar. Karena BOS dihitung dari murid ber-NISN pada data 31 Agustus, ketelitian data berpengaruh pada alokasi tahun berikutnya.',
+    'Laporkan peserta didik disabilitas ke dinas pendidikan, karena PP 13/2020 Pasal 18 menjadikan laporan itu dasar penetapan sekolah penerima fasilitasi.',
+    'Catat kebutuhan akomodasi yang konkret beserta perkiraan biayanya, lalu ajukan ke dinas pendidikan atau ULD, bukan hanya meminta secara lisan.',
+    'Bagi keluarga kurang mampu, siapkan kartu disabilitas, surat keterangan tidak mampu, dan dokumen asesmen. Mulai dari ' + a('asesmen-abk', 'asesmen ABK') + '.',
+    'Bandingkan biaya sekolah, terapi, dan pendamping dari beberapa pilihan, misalnya lewat ' + a('anak-abk-harus-sekolah-dimana', 'panduan memilih sekolah') + ' dan ' + a('cara-memilih-shadow-teacher', 'cara memilih shadow teacher') + '.',
+  ]),
+  h2('catatan', 'Catatan tentang angka'),
+  p('Angka rupiah pada artikel ini berasal dari rilis resmi Setneg tentang RAPBN 2026 dan merupakan angka rancangan. Nilai BOS per murid sengaja tidak dimuat karena satuan biayanya ditetapkan Menteri per daerah dan berubah. Sumber paling tepat untuk nominal terbaru adalah undang-undang APBN tahun berjalan, keputusan menteri tentang satuan biaya BOS di daerah Anda, dan dinas pendidikan setempat. Yang relatif stabil adalah prinsip dan pasalnya, dan itulah yang kami rangkum di sini.'),
+  p('Kesimpulannya, pendanaan pendidikan disabilitas di Indonesia berlapis: konstitusi mewajibkan porsi minimal anggaran pendidikan, undang-undang menjamin beasiswa dan fasilitasi, peraturan pemerintah merinci bentuknya, dan peraturan menteri mengatur dana operasional sekolah. Memahami lapisan ini membantu orang tua dan sekolah tahu pintu mana yang diketuk lebih dulu.'),
+  h2('faq', 'Pertanyaan yang sering diajukan'),
+  faqBlock(f3),
+];
+
+articles.push({
+  slug: 'anggaran-pendidikan-khusus',
+  titleTag: 'Anggaran Pendidikan Khusus: Sumber Dana, BOS SLB, dan Hak Biaya | YUKA',
+  metaDesc: 'Anggaran pendidikan khusus di Indonesia: dasar hukum UUD 1945, UU 8/2016, PP 13/2020, Dana BOS untuk SLB dan sekolah reguler, hak beasiswa dan biaya pendidikan, dana Unit Layanan Disabilitas, serta peran yayasan.',
+  keywords: 'anggaran pendidikan khusus, dana bos slb, biaya pendidikan anak disabilitas, beasiswa disabilitas, pendanaan pendidikan inklusif',
+  ogTitle: 'Anggaran Pendidikan Khusus di Indonesia',
+  ogDesc: 'Dari mana dana pendidikan anak disabilitas berasal: dasar hukum, Dana BOS SLB, beasiswa, dan fasilitasi akomodasi.',
+  h1: 'Anggaran Pendidikan Khusus: Sumber Dana, BOS untuk SLB, dan Hak Biaya Pendidikan',
+  crumb: 'Anggaran Pendidikan Khusus',
+  category: 'Pendidikan',
+  datePublished: '2026-12-08T08:00:00+07:00', dateModified: '2026-12-08T08:00:00+07:00',
+  dateDisplay: '8 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${DOK}/21-jan-2026-siswa-belajar-ruang-kelas-tradisional-006.webp`, w: 1209, h: 907,
+    alt: 'Tiga siswa belajar dengan meja lipat di ruang berlantai terakota dengan papan nama Taruna Imani',
+    caption: 'Siswa belajar di Sekolah Inklusi Taruna Imani. Pendidikan anak disabilitas dibiayai dari beberapa sumber yang saling melengkapi.',
+    credit: KREDIT_DOK,
+  },
+  bodyHtml: b3.join('\n'), faq: f3,
+  related: [
+    { href: '/artikel/cara-mengajukan-bantuan-pemerintah-untuk-anak-disabilitas', title: 'Bantuan Pemerintah', desc: 'Cara mengajukan bantuan untuk anak disabilitas.' },
+    { href: '/artikel/apa-itu-aksesibilitas-pendidikan', title: 'Aksesibilitas Pendidikan', desc: 'Arti, dasar hukum, dan contoh akomodasi.' },
+    { href: '/artikel/kebijakan-pendidikan-inklusi-di-indonesia', title: 'Kebijakan Pendidikan Inklusi', desc: 'Ikhtisar kebijakan pendidikan inklusi.' },
+  ],
+  tags: ['AnggaranPendidikan', 'DanaBOS', 'PendidikanInklusif'],
+  sources: [
+    { url: URL_SETNEG, label: 'Setneg: Alokasi Anggaran Pendidikan 2026 Rp757,8 Triliun (RAPBN, 21 Agustus 2025)' },
+    { url: URL_UUD, label: 'UUD 1945 Perubahan IV, Pasal 31 ayat (4)' },
+    { url: URL_UU8, label: 'UU 8/2016 tentang Penyandang Disabilitas (Pasal 40 sampai 43)' },
+    { url: URL_PP13, label: 'PP 13/2020 tentang Akomodasi yang Layak (Pasal 3 sampai 5, 18, 21 sampai 24)' },
+    { url: URL_PERMEN8, label: 'Permendikdasmen 8/2026 tentang Petunjuk Teknis Pengelolaan Dana BOSP (Pasal 8, 25, 26, 42, 46)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 5 Desember 2026 pada teks resmi. Artikel ini informasi umum, bukan nasihat hukum atau keuangan. Angka rupiah adalah angka rancangan RAPBN 2026 dan dapat berbeda dari angka final.',
 });
 
 // [ARTIKEL_BERIKUTNYA]
