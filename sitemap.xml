@@ -115,6 +115,18 @@
       <priority>0.7</priority>
     </url>
     <url>
+      <loc>https://www.yukaindonesia.com/artikel/anggaran-pendidikan-khusus</loc>
+      <lastmod>2026-12-05</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+    <url>
+      <loc>https://www.yukaindonesia.com/artikel/apa-itu-aksesibilitas-pendidikan</loc>
+      <lastmod>2026-12-05</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+    <url>
       <loc>https://www.yukaindonesia.com/artikel/apa-itu-autisme-level-1-2-3</loc>
       <lastmod>2026-09-28</lastmod>
       <changefreq>monthly</changefreq>
@@ -123,6 +135,12 @@
     <url>
       <loc>https://www.yukaindonesia.com/artikel/apa-itu-homeschooling</loc>
       <lastmod>2026-09-23</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+    <url>
+      <loc>https://www.yukaindonesia.com/artikel/apa-itu-keterampilan-sosial-anak</loc>
+      <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -155,6 +173,18 @@
       <lastmod>2026-10-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
+    </url>
+    <url>
+      <loc>https://www.yukaindonesia.com/artikel/apa-saja-4-tahap-perkembangan-menurut-piaget</loc>
+      <lastmod>2026-12-05</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+    <url>
+      <loc>https://www.yukaindonesia.com/artikel/apa-saja-contoh-life-skills-untuk-anak-abk</loc>
+      <lastmod>2026-12-05</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
     </url>
     <url>
       <loc>https://www.yukaindonesia.com/artikel/apa-saja-hak-anak-berkebutuhan-khusus</loc>
@@ -734,7 +764,7 @@
     </url>
     <url>
       <loc>https://www.yukaindonesia.com/artikel/gagap-pada-anak</loc>
-      <lastmod>2026-12-04</lastmod>
+      <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -1879,6 +1909,12 @@
       <priority>0.7</priority>
     </url>
     <url>
+      <loc>https://www.yukaindonesia.com/artikel/teknologi-asistif-untuk-disabilitas</loc>
+      <lastmod>2026-12-05</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+    <url>
       <loc>https://www.yukaindonesia.com/artikel/tempat-terapi-anak-jogja</loc>
       <lastmod>2026-10-17</lastmod>
       <changefreq>monthly</changefreq>
@@ -2039,6 +2075,12 @@
       <lastmod>2026-11-15</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
+    </url>
+    <url>
+      <loc>https://www.yukaindonesia.com/artikel/tokoh-penyandang-disabilitas-berprestasi</loc>
+      <lastmod>2026-12-05</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
     </url>
     <url>
       <loc>https://www.yukaindonesia.com/artikel/transisi-anak-abk-dari-sd-ke-smp</loc>
@@ -2210,7 +2252,7 @@
     </url>
     <url>
       <loc>https://www.yukaindonesia.com/blog</loc>
-      <lastmod>2026-12-03</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
     </url>
