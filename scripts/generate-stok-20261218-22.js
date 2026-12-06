@@ -707,6 +707,168 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan audiolog atau dokter.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 5: attachment disorder pada anak (22 Des 2026)
+// Keyword: "attachment disorder pada anak" (tab Riset Keyword Batch 5, baris 53)
+// ---------------------------------------------------------------------------
+const URL_MP_RAD = 'https://medlineplus.gov/ency/article/001547.htm';
+const URL_CC_RAD = 'https://my.clevelandclinic.org/health/diseases/17904-reactive-attachment-disorder';
+const URL_AACAP_RAD = 'https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Attachment-Disorders-085.aspx';
+const R_HERO = 'https://commons.wikimedia.org/wiki/File:Mother_reads_an_open_picture_book_with_two_children_at_home.jpg';
+const R_FOTO1 = 'https://commons.wikimedia.org/wiki/File:A_single_mother_reading_a_book_to_her_two_children_(P055043-925678).jpg';
+
+const rSections = [
+  ['pengertian', 'Apa itu attachment disorder'],
+  ['jenis', 'Dua jenis: RAD dan DSED'],
+  ['tanda', 'Tanda attachment disorder pada bayi dan anak'],
+  ['penyebab', 'Penyebab dan faktor risiko'],
+  ['beda-autisme', 'Attachment disorder dan autisme'],
+  ['diagnosis', 'Cara diagnosis'],
+  ['penanganan', 'Penanganan dan terapi'],
+  ['membangun-ikatan', 'Membangun ikatan yang sehat di rumah'],
+  ['masa-depan', 'Komplikasi dan harapan ke depan'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const rFaq = [
+  { q: 'Apa itu attachment disorder pada anak?', a: 'Attachment disorder adalah gangguan psikiatri yang dapat berkembang pada anak kecil yang mengalami masalah dalam ikatan emosional dengan orang lain, menurut AACAP. Bentuk yang paling dikenal adalah reactive attachment disorder (RAD), yaitu kondisi ketika anak tidak membentuk ikatan emosional yang sehat dengan pengasuhnya, sering kali karena penelantaran atau kekerasan emosional di usia dini.' },
+  { q: 'Apa perbedaan RAD dan DSED?', a: 'AACAP menjelaskan anak dengan RAD cenderung tidak berinteraksi dengan orang lain, sulit tenang saat stres, dan tidak mencari kenyamanan dari pengasuhnya. Sebaliknya, anak dengan disinhibited social engagement disorder (DSED) tidak tampak takut pada orang yang baru dikenal, bisa terlalu ramah, mendekati bahkan memeluk orang asing, dan sering ikut pergi dengan orang yang tidak dikenal tanpa memeriksa ke orang tuanya.' },
+  { q: 'Apa penyebab attachment disorder?', a: 'MedlinePlus menyebut RAD disebabkan oleh kekerasan atau penelantaran kebutuhan bayi akan ikatan emosional dengan pengasuh, makanan, keamanan fisik, dan sentuhan. Pergantian pengasuh yang sering, misalnya di panti asuhan atau pengasuhan sementara, juga menjadi penyebab. AACAP menyebut penyebab pastinya belum diketahui, tetapi penelitian menunjukkan pengasuhan yang tidak memadai sebagai kemungkinan penyebab.' },
+  { q: 'Sejak usia berapa tanda attachment disorder terlihat?', a: 'Menurut AACAP, orang tua, pengasuh, atau dokter dapat melihat masalah ikatan emosional pada anak sejak ulang tahun pertamanya. Keluhan yang sering dibawa ke dokter antara lain kolik berat atau kesulitan makan, berat badan tidak naik, sikap acuh dan tidak responsif, sulit ditenangkan, serta ragu dalam interaksi sosial atau justru terlalu dekat dengan orang asing.' },
+  { q: 'Apakah attachment disorder sama dengan autisme?', a: 'Tidak. Cleveland Clinic menjelaskan bahwa gangguan spektrum autisme adalah kondisi perkembangan yang memengaruhi perilaku dan komunikasi, dan sekilas gejalanya bisa mirip RAD. Namun kekerasan atau penelantaran tidak menyebabkan autisme, sedangkan pengalaman itu bisa berperan pada RAD. Karena itu dokter akan menyingkirkan kemungkinan autisme sebelum mendiagnosis RAD.' },
+  { q: 'Bagaimana cara mengatasi attachment disorder?', a: 'MedlinePlus menyebut langkah pertama adalah memastikan anak berada di lingkungan yang aman dan kebutuhan emosional serta fisiknya terpenuhi. Setelah itu, hubungan antara pengasuh dan anak diperbaiki, misalnya lewat kelas pengasuhan. Cleveland Clinic menyebut pilihan terapi seperti psikoterapi atau konseling, terapi keluarga, latihan keterampilan sosial, pendidikan khusus bila perlu, dan kelas keterampilan pengasuhan.' },
+  { q: 'Apakah anak adopsi pasti mengalami attachment disorder?', a: 'Tidak. Cleveland Clinic menegaskan banyak anak yang diadopsi dari pengasuhan sementara tumbuh menjadi anak yang sangat sehat dan mampu menyesuaikan diri dengan baik, dan tidak semua anak adopsi mengalami RAD. MedlinePlus menyarankan orang tua yang baru mengadopsi anak dari situasi yang mungkin melibatkan penelantaran untuk menghubungi tenaga kesehatan bila anak menunjukkan gejala.' },
+  { q: 'Apakah terapi "rebirthing" boleh dilakukan?', a: 'Tidak dianjurkan. AACAP menyebut terapi seperti strategi "rebirthing" berpotensi berbahaya dan harus dihindari. AACAP menyarankan orang tua meminta evaluasi psikiatri menyeluruh dari tenaga kesehatan jiwa yang kompeten sebelum terapi apa pun dimulai, memahami risiko dan manfaat setiap intervensi, dan tidak ragu mencari pendapat kedua.' },
+];
+
+addDiagram(`${IMG}/attachment-disorder-jenis.webp`, svg.grid('Dua jenis attachment disorder', 'Rangkuman dari AACAP dan Cleveland Clinic', ['Aspek', 'RAD', 'DSED'], [
+  ['Sikap pada pengasuh', 'Menghindar, tidak mencari kenyamanan', 'Tidak memeriksa ke pengasuh'],
+  ['Sikap pada orang asing', 'Menarik diri dari situasi sosial', 'Terlalu ramah, mudah ikut orang asing'],
+  ['Emosi', 'Tampak datar, sedih, mudah marah, takut', 'Mencari perhatian dari siapa saja'],
+  ['Ciri lain', 'Sulit ditenangkan saat stres', 'Perilaku tidak sesuai usia'],
+], [280, 414, 414]));
+addDiagram(`${IMG}/attachment-disorder-faktor.webp`, svg.cards('Faktor yang berkaitan dengan attachment disorder', 'Rangkuman dari MedlinePlus, Cleveland Clinic, dan AACAP', [
+  { h: 'Kebutuhan dasar', items: ['Makanan tidak tercukupi', 'Kebersihan diabaikan', 'Rasa aman terancam'] },
+  { h: 'Ikatan emosional', items: ['Kekerasan atau penelantaran', 'Pengasuh tidak mendekat', 'Kebutuhan dipenuhi tak menentu'] },
+  { h: 'Pergantian pengasuh', items: ['Panti tanpa figur tetap', 'Pindah pengasuhan berulang', 'Dipisah setelah terikat'] },
+  { h: 'Kondisi pengasuh', items: ['Kurang keterampilan asuh', 'Terisolasi', 'Masalah jiwa tak tertangani'] },
+]));
+addDiagram(`${IMG}/attachment-disorder-langkah.webp`, svg.flow('Langkah penanganan attachment disorder', 'Disusun dari MedlinePlus, Cleveland Clinic, dan AACAP', [
+  { h: 'Lingkungan aman', d: 'Pastikan kebutuhan fisik dan emosional anak terpenuhi.' },
+  { h: 'Evaluasi menyeluruh', d: 'Evaluasi psikiatri oleh tenaga kesehatan jiwa yang kompeten.' },
+  { h: 'Rencana individual', d: 'Melibatkan anak dan keluarga sekaligus.' },
+  { h: 'Terapi relasi', d: 'Konseling, terapi keluarga, dan latihan keterampilan sosial.' },
+  { h: 'Kelas pengasuhan', d: 'Pengasuh belajar memenuhi kebutuhan dan mengelola perilaku anak.' },
+  { h: 'Dampingan jangka panjang', d: 'Pemantauan berkala oleh pekerja sosial atau tenaga kesehatan.' },
+]));
+
+const rBody = [
+  p('<strong>Attachment disorder pada anak</strong> adalah gangguan yang membuat anak kesulitan membentuk ikatan emosional yang sehat dengan pengasuhnya. ' + ext(URL_AACAP_RAD, 'AACAP') + ' (American Academy of Child and Adolescent Psychiatry, asosiasi psikiater anak dan remaja di Amerika Serikat) menggolongkannya sebagai gangguan psikiatri yang dapat berkembang pada anak kecil yang mengalami masalah dalam ikatan emosional dengan orang lain. Sebagian besar anak dengan kondisi ini pernah mengalami masalah berat dalam hubungan di awal hidupnya.'),
+  p('Topik ini dekat dengan banyak keluarga: orang tua angkat, keluarga yang mengasuh anak dari panti, kakek nenek yang membesarkan cucu, hingga pengasuh di lembaga. Artikel ini membahas pengertian attachment disorder, dua jenisnya (RAD dan DSED), tanda pada bayi dan anak, penyebab, bedanya dengan autisme, cara diagnosis, pilihan terapi, serta cara membangun ikatan yang sehat di rumah. Sumber utamanya MedlinePlus, Cleveland Clinic, dan AACAP.'),
+  toc(rSections),
+
+  '<h2 id="pengertian">Apa itu attachment disorder</h2>',
+  p('Attachment berarti kelekatan, yaitu ikatan emosional antara anak dan orang yang merawatnya. Ikatan ini terbentuk ketika kebutuhan anak dipenuhi secara konsisten. ' + ext(URL_CC_RAD, 'Cleveland Clinic') + ' (pusat medis akademik nirlaba di Amerika Serikat) menjelaskan bahwa anak kecil membentuk hubungan yang sehat ketika kebutuhan dasarnya diperhatikan secara konsisten, sehingga tumbuh rasa percaya antara anak dan pengasuhnya.'),
+  p('Bentuk attachment disorder yang paling sering dibahas adalah <em>reactive attachment disorder</em> (RAD). ' + ext(URL_MP_RAD, 'MedlinePlus') + ' (ensiklopedia medis Perpustakaan Kedokteran Nasional Amerika Serikat) mendefinisikan RAD sebagai masalah ketika anak tidak mudah membentuk hubungan yang normal atau penuh kasih dengan orang lain. Kondisi ini dianggap sebagai akibat tidak terbentuknya kelekatan dengan pengasuh tertentu saat anak masih sangat kecil.'),
+  p('Cleveland Clinic menambahkan bahwa anak dengan RAD kesulitan mengelola emosi dan membangun hubungan yang bermakna. Mereka jarang mencari atau menunjukkan tanda nyaman, dan bisa tampak takut atau cemas di dekat pengasuhnya, bahkan ketika pengasuh itu sangat penyayang. Hal ini sering membuat orang tua angkat merasa ditolak, padahal sikap anak berakar pada pengalaman masa lalunya.'),
+  p('Seberapa sering kondisi ini terjadi belum diketahui pasti karena banyak kasus tidak dilaporkan. Cleveland Clinic menyebut RAD dapat terjadi pada hingga 1 sampai 2 persen anak, dan anak yang dipindahkan dari rumahnya ke pengasuhan lain jauh lebih mungkin mengalaminya.'),
+
+  '<h2 id="jenis">Dua jenis: RAD dan DSED</h2>',
+  p('AACAP menjelaskan bahwa anak dengan masalah kelekatan dapat mengalami dua jenis gangguan: <em>reactive attachment disorder</em> (RAD) dan <em>disinhibited social engagement disorder</em> (DSED). Keduanya berakar pada pengalaman pengasuhan awal yang bermasalah, tetapi tampilannya bertolak belakang.'),
+  p('Anak dengan <strong>RAD</strong>, menurut AACAP, cenderung tidak berinteraksi dengan orang lain karena pengalaman buruk dengan orang dewasa di tahun-tahun awalnya. Mereka sulit tenang saat stres dan tidak mencari kenyamanan dari pengasuh ketika sedang kesal. Mereka bisa tampak hampir tanpa emosi saat berinteraksi, atau tampak tidak bahagia, mudah tersinggung, sedih, atau takut saat melakukan kegiatan biasa bersama pengasuhnya. Cleveland Clinic menyebut anak dengan RAD sadar akan apa yang terjadi di sekitarnya, tetapi tidak menanggapinya secara emosional.'),
+  diag(`${IMG}/attachment-disorder-jenis.webp`, 'Tabel visual perbandingan RAD dan DSED dari sisi sikap pada pengasuh, sikap pada orang asing, emosi, dan saat stres', 'Perbandingan dua jenis attachment disorder menurut AACAP dan Cleveland Clinic. Ini bukan alat diagnosis.'),
+  p('Anak dengan <strong>DSED</strong> justru tampak sebaliknya. AACAP menjelaskan mereka tidak tampak takut saat bertemu orang baru, bisa terlalu ramah, mendekati orang asing untuk mengobrol, bahkan memeluk mereka. Anak yang lebih kecil bisa membiarkan orang asing menggendong, menyuapi, atau memberinya mainan. Mereka tidak memeriksa ke orang tua atau pengasuh dan sering ikut pergi dengan orang yang tidak dikenal. Cleveland Clinic menambahkan bahwa anak dengan DSED sering bertingkah lebih muda dari usianya dan mencari kasih sayang dengan cara yang tidak aman.'),
+  p('Perbedaan ini penting bagi keamanan anak. Anak dengan DSED membutuhkan pengawasan ekstra di tempat umum dan latihan batasan sosial yang jelas, sementara anak dengan RAD membutuhkan kesabaran agar ia perlahan berani mencari kenyamanan dari pengasuhnya.'),
+
+  '<h2 id="tanda">Tanda attachment disorder pada bayi dan anak</h2>',
+  p('Menurut AACAP, orang tua, pengasuh, atau dokter dapat melihat masalah kelekatan sejak ulang tahun pertama anak. AACAP menyebut keluhan yang sering membuat orang tua membawa bayi atau anak kecilnya ke dokter: kolik berat atau kesulitan makan, berat badan tidak naik, sikap acuh dan tidak responsif, sulit ditenangkan, perilaku sibuk sendiri atau membangkang, ragu atau tertahan dalam interaksi sosial, dan terlalu dekat dengan orang asing.'),
+  p('MedlinePlus merinci gejala RAD pada anak: menghindari pengasuh, menghindari kontak fisik, sulit ditenangkan, tidak membedakan saat bergaul dengan orang asing, dan lebih suka menyendiri daripada berinteraksi. Cleveland Clinic menambahkan tanda yang umum pada bayi dan anak kecil dengan RAD: tidak menunjukkan emosi positif seperti nyaman, sayang, atau gembira saat berinteraksi; menghindari kontak mata dan sentuhan; mengekspresikan takut atau marah lewat tantrum atau sering tampak sedih; serta mencari hal di sekitarnya yang bisa ia kendalikan, sehingga mudah melanggar aturan.'),
+  p('Banyak tanda ini juga bisa muncul pada kondisi lain, misalnya autisme, gangguan kecemasan, atau gangguan emosi. Karena itu, tanda-tanda di atas bukan alat untuk mendiagnosis sendiri, melainkan alasan untuk berkonsultasi. AACAP juga menyebut diagnosis RAD ditegakkan bila gejalanya sudah menetap. Pembahasan tentang tantrum dan emosi anak ada di artikel ' + a('cara-mendukung-emosi-anak-berkebutuhan-khusus', 'cara mendukung emosi anak berkebutuhan khusus') + ' dan ' + a('gangguan-emosional-pada-anak-sekolah', 'gangguan emosional pada anak sekolah') + '.'),
+
+  '<h2 id="penyebab">Penyebab dan faktor risiko</h2>',
+  p('MedlinePlus menyebut RAD disebabkan oleh kekerasan atau penelantaran terhadap kebutuhan bayi akan ikatan emosional dengan pengasuh utama atau pendamping, makanan, keamanan fisik, dan sentuhan. MedlinePlus juga menyebut situasi ketika bayi atau anak bisa terlantar, misalnya pengasuh kurang memiliki keterampilan mengasuh, orang tua terisolasi, orang tua memiliki kondisi kesehatan jiwa yang tidak terkendali, atau orang tua masih remaja. Pergantian pengasuh yang sering, misalnya di panti asuhan atau pengasuhan sementara, menurut MedlinePlus juga menjadi penyebab RAD.'),
+  p('AACAP menjelaskan bahwa sebagian besar anak dengan gangguan kelekatan pernah mengalami masalah berat dalam hubungan awalnya. Mereka mungkin mengalami kekerasan fisik atau emosional, atau penelantaran. Sebagian mendapat pengasuhan yang tidak memadai di lembaga atau penempatan di luar rumah, dan sebagian lagi mengalami banyak kehilangan traumatis atau pergantian pengasuh utama. AACAP menyebut penyebab pastinya belum diketahui, tetapi penelitian menunjukkan pengasuhan yang tidak memadai sebagai kemungkinan penyebab.'),
+  diag(`${IMG}/attachment-disorder-faktor.webp`, 'Diagram empat kelompok faktor yang berkaitan dengan attachment disorder: kebutuhan dasar, ikatan emosional, pergantian pengasuh, dan kondisi pengasuh', 'Faktor yang berkaitan dengan attachment disorder menurut MedlinePlus, Cleveland Clinic, dan AACAP.'),
+  p('Cleveland Clinic merinci faktor yang meningkatkan kemungkinan RAD: memiliki banyak figur orang tua yang berganti-ganti, dipisahkan dari pengasuh utama setelah sempat terikat, mengalami beberapa kehilangan traumatis di awal hidup, memiliki figur orang tua yang tidak berusaha dekat secara emosional, atau tinggal di lembaga seperti panti asuhan tanpa figur pengasuh yang penuh kasih. Cleveland Clinic juga menyebut pengasuhan yang tidak konsisten, yaitu ketika kebutuhan anak hanya kadang-kadang terpenuhi, membuat anak tidak tahu kapan bisa berharap dihibur.'),
+  p('Bagi lembaga pengasuhan, pesan ini sangat penting: anak membutuhkan figur pengasuh yang tetap dan hangat, bukan hanya terpenuhinya makan dan tempat tinggal. Pembahasan tentang lembaga pengasuhan di Yogyakarta ada di artikel ' + a('panti-asuhan-yogyakarta', 'panti asuhan Yogyakarta') + '.'),
+
+  '<h2 id="beda-autisme">Attachment disorder dan autisme</h2>',
+  p('Orang tua sering bingung karena sebagian tanda RAD mirip dengan autisme, misalnya menghindari kontak mata, tampak menarik diri, atau sulit berinteraksi. Cleveland Clinic menjelaskan bahwa sebelum mendiagnosis RAD, dokter akan melakukan pemeriksaan untuk menyingkirkan penyebab lain, termasuk gangguan spektrum autisme.'),
+  p('Perbedaan mendasarnya ada pada asal kondisinya. Cleveland Clinic menyebut gangguan spektrum autisme adalah kondisi perkembangan yang memengaruhi perilaku dan komunikasi, dan sekilas gejalanya bisa mirip RAD. Namun kekerasan atau penelantaran tidak menyebabkan autisme, sedangkan pengalaman tersebut dapat berperan pada diagnosis RAD. Dengan kata lain, autisme bukan akibat pola asuh, sementara RAD berkaitan erat dengan pengalaman pengasuhan awal.'),
+  p('Perbedaan ini menentukan arah penanganan. Anak autis membutuhkan intervensi perkembangan dan komunikasi, sedangkan anak dengan RAD terutama membutuhkan hubungan pengasuhan yang aman dan konsisten. Pada sebagian anak, keduanya perlu dinilai dengan cermat oleh tim yang berpengalaman. Penjelasan tentang tanda autisme ada di artikel ' + a('autisme-adalah', 'autisme adalah') + '.'),
+
+  '<h2 id="diagnosis">Cara diagnosis</h2>',
+  p('MedlinePlus menyebut RAD didiagnosis melalui riwayat lengkap, pemeriksaan fisik, dan evaluasi psikiatri. Cleveland Clinic menjelaskan bahwa tenaga kesehatan akan menanyakan riwayat kesehatan anak dan gejala yang dialaminya, misalnya apakah anak pernah mengalami kekerasan atau penelantaran, kapan gejala pertama kali terlihat, apa yang pertama kali diperhatikan, bagaimana orang tua dan anak berinteraksi, bagaimana situasi tempat tinggal, dan siapa saja pengasuh lain yang berinteraksi dengan anak.'),
+  p('Bila RAD dicurigai, Cleveland Clinic menyebut keluarga kemungkinan akan dirujuk ke dokter spesialis anak, psikolog, dan psikiater. AACAP menegaskan anak yang menunjukkan tanda RAD atau DSED membutuhkan penilaian psikiatri yang menyeluruh dan rencana penanganan individual. AACAP juga menyarankan orang tua meminta evaluasi psikiatri menyeluruh oleh tenaga kesehatan jiwa yang kompeten sebelum terapi apa pun dimulai.'),
+  p('MedlinePlus menyebut kondisi ini biasanya teridentifikasi ketika orang tua atau calon orang tua berisiko tinggi menelantarkan anaknya, atau ketika orang tua angkat kesulitan menghadapi anak yang baru diadopsi. MedlinePlus menyarankan orang tua yang baru mengadopsi anak dari panti asuhan atau situasi lain yang mungkin melibatkan penelantaran untuk menghubungi tenaga kesehatan bila anak menunjukkan gejala. Di Indonesia, pemeriksaan dapat dimulai dari dokter anak atau psikolog di puskesmas dan rumah sakit, lalu dirujuk ke psikiater anak bila diperlukan.'),
+
+  '<h2 id="penanganan">Penanganan dan terapi</h2>',
+  p('MedlinePlus menyebut penanganan RAD terdiri dari dua bagian. Tujuan pertama adalah memastikan anak berada di lingkungan yang aman, tempat kebutuhan emosional dan fisiknya terpenuhi. Setelah itu, langkah berikutnya adalah mengubah hubungan antara pengasuh dan anak bila pengasuh menjadi bagian dari masalah. Kelas pengasuhan dapat membantu pengasuh memenuhi kebutuhan anak dan membangun ikatan dengannya.'),
+  diag(`${IMG}/attachment-disorder-langkah.webp`, 'Diagram alur enam langkah penanganan attachment disorder: lingkungan aman, evaluasi menyeluruh, rencana individual, terapi relasi, kelas pengasuhan, dan dampingan jangka panjang', 'Langkah penanganan attachment disorder yang disusun dari MedlinePlus, Cleveland Clinic, dan AACAP.'),
+  p('Cleveland Clinic menyebut penanganan RAD berfokus pada menciptakan ikatan emosional yang sehat atau memperbaiki hubungan yang menakutkan antara anak dan pengasuhnya. Pilihan terapinya meliputi psikoterapi atau konseling untuk anak dan orang tua, terapi keluarga, latihan keterampilan sosial dengan teman sebaya, program pendidikan khusus di sekolah bila dibutuhkan, dan kelas keterampilan pengasuhan untuk mengelola perilaku anak yang sulit. AACAP menambahkan bahwa terapis berfokus memahami dan memperkuat hubungan antara anak dan pengasuh utamanya, dan penanganan melibatkan anak serta keluarga sekaligus.'),
+  table('Pilihan penanganan attachment disorder', ['Penanganan', 'Tujuan', 'Sumber'], [
+    ['Lingkungan aman dan stabil', 'Memenuhi kebutuhan fisik dan emosional anak lebih dulu', 'MedlinePlus'],
+    ['Psikoterapi atau konseling', 'Membangun keterampilan emosi, mengurangi pola perilaku yang menghambat ikatan', 'Cleveland Clinic'],
+    ['Terapi keluarga', 'Pengasuh dan anak belajar cara berinteraksi yang sehat', 'Cleveland Clinic, AACAP'],
+    ['Latihan keterampilan sosial', 'Anak belajar berinteraksi dengan teman sebaya', 'Cleveland Clinic'],
+    ['Kelas pengasuhan', 'Pengasuh belajar memenuhi kebutuhan dan mengelola perilaku anak', 'MedlinePlus, Cleveland Clinic'],
+  ]),
+  p('Satu peringatan penting dari AACAP: terapi seperti strategi "rebirthing" berpotensi berbahaya dan harus dihindari. AACAP menyarankan orang tua memahami risiko dan manfaat setiap intervensi, dan tidak ragu mencari pendapat kedua bila ada keraguan tentang diagnosis atau rencana terapi. Penanganan RAD juga butuh waktu; Cleveland Clinic menyebut terapinya bersifat jangka panjang dan tidak ada jadwal pasti kapan anak akan memiliki hubungan yang sehat. MedlinePlus menyebut pekerja sosial perlu mendampingi keluarga untuk memastikan anak tetap berada di lingkungan yang aman dan stabil.'),
+
+  '<h2 id="membangun-ikatan">Membangun ikatan yang sehat di rumah</h2>',
+  p('Cleveland Clinic menyebut cara terbaik mencegah RAD adalah memastikan anak membentuk ikatan yang sehat dengan orang tua atau pengasuh utamanya. Ikatan yang sehat terbentuk ketika pengasuh membangun hubungan keluarga yang aman dan konsisten, membuat anak merasa disayangi, mendukung anak melewati setiap tahap perkembangannya, dan selalu memenuhi kebutuhan dasarnya. Cleveland Clinic juga memberi tiga saran bagi pengasuh:'),
+  ul([
+    '<strong>Tetapkan batasan.</strong> Semua anak terbantu oleh lingkungan dengan pola yang konsisten. Batasan yang wajar dan disiplin tanpa kekerasan fisik membuat anak tahu apa yang diharapkan dan apa akibatnya bila melanggar aturan, sehingga rasa takutnya berkurang.',
+    '<strong>Tetap tenang saat anak berulah.</strong> Jangan menanggapi saat sedang marah. Terapkan aturan yang sudah anak ketahui, lalu begitu anak tenang dan siap, tunjukkan kasih sayang. Ini mengajarkan bahwa pengasuh tetap ada walaupun di masa sulit.',
+    '<strong>Tunjukkan kasih sayang dan perhatian yang konsisten.</strong> Luangkan waktu berdua, ajak bicara, bernyanyi, dan bermain. Peluk atau gendong anak, sambil menyadari ada anak yang lebih terbuka pada sentuhan dibanding yang lain. Menahan kasih sayang tidak pernah boleh dijadikan hukuman.',
+  ]),
+  fig(`${IMG}/attachment-disorder-foto1.webp`, 1200, 817, 'Seorang ibu duduk di sofa membacakan buku bergambar untuk dua anak yang bersandar di kanan dan kirinya', 'Seorang ibu membacakan buku untuk dua anaknya di rumah. Waktu bersama yang hangat dan rutin adalah bagian dari membangun ikatan. Foto ini suasana keluarga umum, bukan gambaran anak dengan attachment disorder.', CM(R_FOTO1, 'Oscar del Pozo / European Commission Audiovisual Service', 'CC BY 4.0')),
+  p('Rutinitas yang dapat diprediksi membantu anak merasa aman: jam makan, mandi, dan tidur yang teratur, serta kebiasaan kecil seperti membacakan buku sebelum tidur. Keterlibatan kedua orang tua juga penting, seperti dibahas di artikel ' + a('peran-ayah-dalam-pengasuhan-anak-abk', 'peran ayah dalam pengasuhan anak') + '. Bagi anak yang pernah mengalami trauma, pendekatan kreatif seperti seni dapat menjadi jalan mengekspresikan perasaan, seperti dibahas di artikel ' + a('art-therapy-untuk-anak-trauma', 'art therapy untuk anak trauma') + '.'),
+  p('Merawat anak dengan masalah kelekatan sangat menguras emosi. Pengasuh perlu dukungan, waktu istirahat, dan tempat bercerita. Tips menjaga kesehatan mental pengasuh ada di artikel ' + a('mengelola-stres-orang-tua-anak-abk', 'mengelola stres orang tua anak ABK') + '.'),
+
+  '<h2 id="masa-depan">Komplikasi dan harapan ke depan</h2>',
+  p('Tanpa penanganan, MedlinePlus menyebut kondisi ini dapat memengaruhi kemampuan anak berinteraksi dengan orang lain secara permanen, dan dapat berkaitan dengan kecemasan, depresi, gangguan stres pascatrauma, serta masalah psikologis lain. Cleveland Clinic menambahkan risiko keterlambatan perkembangan dan pertumbuhan fisik, gangguan makan, penyalahgunaan zat, kesulitan di sekolah, masalah dalam hubungan dengan teman maupun orang dewasa, serta perilaku berisiko.'),
+  p('Namun ada banyak alasan untuk berharap. MedlinePlus menegaskan bahwa intervensi yang tepat dapat memperbaiki hasilnya. Cleveland Clinic menyebut banyak anak yang mendapat penanganan berhasil membentuk ikatan yang stabil dan sehat dengan pengasuh utamanya maupun orang lain, dan tidak pernah ada kata terlambat untuk mencari penanganan. AACAP juga menyebut kerja sama yang erat dan berkelanjutan antara keluarga dan tim terapi meningkatkan peluang keberhasilan.'),
+  p('Pencegahan tetap yang terbaik. MedlinePlus menekankan bahwa pengenalan dini sangat penting, orang tua yang berisiko tinggi menelantarkan anak perlu diajari keterampilan mengasuh, dan keluarga perlu didampingi pekerja sosial atau tenaga kesehatan untuk memastikan kebutuhan anak terpenuhi. Lingkungan yang hangat, konsisten, dan aman adalah fondasi bagi setiap anak untuk tumbuh percaya pada orang di sekitarnya. Pembahasan tentang keterampilan sosial anak ada di artikel ' + a('apa-itu-keterampilan-sosial-anak', 'apa itu keterampilan sosial anak') + '.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(rFaq),
+];
+
+articles.push({
+  slug: 'attachment-disorder-pada-anak',
+  titleTag: 'Attachment Disorder pada Anak: RAD, Tanda, Terapi | YUKA',
+  metaDesc: 'Attachment disorder pada anak: pengertian, jenis RAD dan DSED, tanda pada bayi dan anak, penyebab, bedanya dengan autisme, diagnosis, terapi, dan cara membangun ikatan yang sehat, berdasarkan MedlinePlus, Cleveland Clinic, dan AACAP.',
+  keywords: 'attachment disorder pada anak, reactive attachment disorder, gangguan kelekatan anak, RAD pada anak, DSED',
+  ogTitle: 'Attachment Disorder pada Anak: Tanda, Penyebab, dan Terapi',
+  ogDesc: 'Panduan untuk orang tua kandung, orang tua angkat, dan pengasuh: mengenali gangguan kelekatan dan cara membangun ikatan yang sehat.',
+  h1: 'Attachment Disorder pada Anak: Jenis, Tanda, Penyebab, dan Terapinya',
+  crumb: 'Attachment Disorder pada Anak',
+  category: 'Kesehatan',
+  datePublished: '2026-12-22T08:00:00+07:00', dateModified: '2026-12-22T08:00:00+07:00',
+  dateDisplay: '22 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/attachment-disorder-hero.webp`, w: 1200, h: 800,
+    alt: 'Seorang ibu memangku buku bergambar yang terbuka sementara dua anak kecil di kiri dan kanannya ikut melihat halamannya',
+    caption: 'Seorang ibu membaca buku bergambar bersama dua anaknya di rumah. Foto ini suasana keluarga umum, bukan gambaran anak dengan attachment disorder.',
+    credit: CM(R_HERO, 'Shixart1985', 'CC BY 2.0'),
+  },
+  bodyHtml: rBody.join('\n'), faq: rFaq,
+  related: [
+    { href: '/artikel/cara-mendukung-emosi-anak-berkebutuhan-khusus', title: 'Mendukung Emosi Anak', desc: 'Membantu anak mengelola perasaan.' },
+    { href: '/artikel/art-therapy-untuk-anak-trauma', title: 'Art Therapy untuk Anak Trauma', desc: 'Seni sebagai jalan ekspresi.' },
+    { href: '/artikel/peran-ayah-dalam-pengasuhan-anak-abk', title: 'Peran Ayah dalam Pengasuhan', desc: 'Keterlibatan ayah sehari-hari.' },
+  ],
+  tags: ['AttachmentDisorder', 'RAD', 'Pengasuhan'],
+  sources: [
+    { url: URL_MP_RAD, label: 'MedlinePlus: Reactive attachment disorder of infancy or early childhood (penyebab, gejala, diagnosis, penanganan, komplikasi)' },
+    { url: URL_CC_RAD, label: 'Cleveland Clinic: Reactive Attachment Disorder (RAD dan DSED, faktor risiko, beda dengan autisme, terapi, pencegahan)' },
+    { url: URL_AACAP_RAD, label: 'AACAP Facts for Families: Attachment Disorders (tanda awal, RAD dan DSED, penanganan, peringatan rebirthing)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan pengasuh, bukan pengganti pemeriksaan dokter, psikolog, atau psikiater.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
