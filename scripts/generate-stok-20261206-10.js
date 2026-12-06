@@ -765,6 +765,187 @@ articles.push({
 });
 
 
+// ---------------------------------------------------------------------------
+// Artikel 5: gangguan koordinasi perkembangan (DCD / dispraksia) (17 Des 2026)
+// Keyword: "gangguan koordinasi perkembangan" (tab Riset Keyword Batch 4, baris 140)
+// ---------------------------------------------------------------------------
+const URL_NHS_DCD = 'https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/';
+const URL_NHS_DCD_S = 'https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/symptoms/';
+const URL_NHS_DCD_D = 'https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/diagnosis/';
+const URL_NHS_DCD_T = 'https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/treatment/';
+const URL_MP_DCD = 'https://medlineplus.gov/ency/article/001533.htm';
+
+const eSections = [
+  ['pengertian', 'Apa itu gangguan koordinasi perkembangan'],
+  ['bayi', 'Tanda pada bayi dan balita'],
+  ['sekolah', 'Ciri pada anak usia sekolah'],
+  ['penyerta', 'Masalah lain dan kondisi yang sering menyertai'],
+  ['penyebab', 'Penyebab dan faktor risiko'],
+  ['diagnosis', 'Cara diagnosis DCD'],
+  ['terapi', 'Terapi dan penanganan'],
+  ['dukungan', 'Dukungan di rumah dan sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const eFaq = [
+  { q: 'Apa itu gangguan koordinasi perkembangan (DCD)?', a: 'Gangguan koordinasi perkembangan atau developmental coordination disorder (DCD), yang juga dikenal sebagai dispraksia, adalah kondisi yang memengaruhi koordinasi fisik. NHS menyebut kondisi ini membuat anak melakukan kegiatan sehari-hari kurang baik dibanding yang diharapkan untuk usianya dan tampak bergerak dengan canggung.' },
+  { q: 'Apa beda DCD dan dispraksia?', a: 'Di Inggris banyak orang memakai istilah dispraksia, tetapi NHS menyebut sebagian besar tenaga kesehatan lebih memilih istilah DCD. Alasannya, dispraksia bisa punya beberapa arti, misalnya juga dipakai untuk gangguan gerak yang muncul belakangan akibat kerusakan otak seperti stroke atau cedera kepala.' },
+  { q: 'Apa saja ciri anak dengan DCD?', a: 'NHS menyebut anak dengan DCD bisa kesulitan dalam kegiatan bermain seperti melompat, berlari, menangkap atau menendang bola, naik turun tangga, menulis, menggambar, memakai gunting, berpakaian, mengancingkan baju, mengikat tali sepatu, dan duduk diam. MedlinePlus menambahkan kecanggungan, keterlambatan duduk, merangkak, dan berjalan, serta kesulitan menyeimbangkan diri dengan satu kaki.' },
+  { q: 'Pada usia berapa DCD bisa didiagnosis?', a: 'NHS menyebut DCD bisa dicurigai di usia prasekolah, tetapi diagnosis pasti biasanya belum bisa ditegakkan sebelum anak berusia 5 tahun, karena kecepatan perkembangan anak sangat bervariasi.' },
+  { q: 'Apakah anak yang ceroboh pasti DCD?', a: 'Tidak. NHS menjelaskan bahwa banyak anak yang tampak ceroboh sebenarnya memiliki keterampilan gerak yang normal untuk usianya. Diagnosis DCD memerlukan penilaian keterampilan motorik dengan tes baku, dan kesulitan geraknya harus berpengaruh nyata pada kegiatan sehari-hari dan prestasi di sekolah.' },
+  { q: 'Apakah DCD memengaruhi kecerdasan anak?', a: 'NHS menegaskan DCD tidak memengaruhi tingkat kecerdasan anak. Namun kondisi ini bisa membuat anak lebih sulit belajar, misalnya karena kesulitan menulis, sehingga anak mungkin membutuhkan bantuan tambahan di sekolah.' },
+  { q: 'Terapi apa yang membantu anak dengan DCD?', a: 'NHS menyebut terapis okupasi anak dan fisioterapis anak sebagai tenaga utama. Pendekatan yang paling banyak dipakai adalah pendekatan berbasis aktivitas: mengenali kegiatan yang sulit, memecah gerakan menjadi langkah kecil, dan melatihnya rutin. MedlinePlus menyebut pendidikan jasmani dan latihan motorik perseptual sebagai cara terbaik menangani gangguan koordinasi.' },
+  { q: 'Apakah DCD bisa sembuh?', a: 'NHS menyebut DCD tidak bisa disembuhkan, tetapi ada cara membantu anak mengelola kesulitannya. Sebagian kecil anak dengan gejala ringan yang didiagnosis dini bisa mengatasi kesulitannya, tetapi sebagian besar membutuhkan bantuan jangka panjang. MedlinePlus menyebut gangguan ini tidak memburuk seiring waktu dan sering berlanjut hingga dewasa.' },
+];
+
+addDiagram(`${IMG}/dcd-ciri.webp`, svg.cards('Ciri gangguan koordinasi perkembangan', 'Rangkuman dari NHS dan MedlinePlus', [
+  { h: 'Motorik kasar', items: ['Sulit melompat dan berlari', 'Sulit menangkap bola', 'Ragu naik turun tangga'] },
+  { h: 'Motorik halus', items: ['Tulisan sulit dibaca', 'Sulit memakai gunting', 'Sulit memakai sendok garpu'] },
+  { h: 'Kegiatan harian', items: ['Lama berpakaian', 'Sulit mengancingkan baju', 'Sulit mengikat tali sepatu'] },
+  { h: 'Belajar dan sosial', items: ['Sulit fokus dan mengatur diri', 'Lebih baik belajar satu lawan satu', 'Menghindari permainan tim'] },
+]));
+addDiagram(`${IMG}/dcd-usia.webp`, svg.grid('Tanda DCD menurut usia', 'Rangkuman dari NHS dan MedlinePlus', ['Usia', 'Tanda yang mungkin terlihat', 'Catatan'], [
+  ['Bayi (tahun pertama)', 'Terlambat berguling, duduk, merangkak; postur tubuh tidak biasa', 'Tanda bisa datang dan pergi'],
+  ['Balita', 'Sulit menyusun balok, belajar makan dengan sendok', 'Belum bisa didiagnosis pasti'],
+  ['Usia sekolah', 'Sulit menulis, olahraga, berpakaian, naik tangga', 'Diagnosis pasti mulai usia 5 tahun'],
+  ['Remaja', 'Kesulitan tugas tertulis makin menonjol', 'Butuh dukungan sekolah'],
+], [260, 520, 328]));
+addDiagram(`${IMG}/dcd-langkah.webp`, svg.flow('Pendekatan berbasis aktivitas untuk DCD', 'Disusun dari NHS', [
+  { h: 'Kenali kegiatan', d: 'Pilih kegiatan harian yang paling menyulitkan, misalnya memakai baju.' },
+  { h: 'Pecah gerakan', d: 'Bagi gerakan menjadi langkah-langkah kecil yang jelas.' },
+  { h: 'Rencanakan', d: 'Ajari anak merencanakan tiap langkah sebelum bergerak.' },
+  { h: 'Latih rutin', d: 'Ulangi setiap hari dengan dorongan dan pujian.' },
+  { h: 'Sesuaikan alat', d: 'Pegangan pensil khusus, sepatu perekat pengganti tali.' },
+  { h: 'Aktif bergerak', d: 'Ajak berolahraga rutin sesuai kemampuan anak.' },
+]));
+
+const eBody = [
+  p('<strong>Gangguan koordinasi perkembangan</strong> atau developmental coordination disorder (DCD), yang juga dikenal sebagai dispraksia, adalah kondisi yang memengaruhi koordinasi fisik anak. ' + ext(URL_NHS_DCD, 'NHS') + ' (layanan kesehatan nasional Inggris) menyebut DCD membuat anak melakukan kegiatan sehari-hari kurang baik dibanding yang diharapkan untuk usianya dan tampak bergerak dengan canggung. ' + ext(URL_MP_DCD, 'MedlinePlus') + ' menggambarkannya sebagai gangguan masa kanak-kanak yang menyebabkan koordinasi buruk dan kecanggungan.'),
+  p('Banyak orang tua awalnya mengira anaknya hanya ceroboh, malas menulis rapi, atau tidak suka olahraga. Padahal sebagian anak benar-benar kesulitan mengatur gerak tubuhnya. Artikel ini membahas pengertian DCD, tanda pada bayi dan anak usia sekolah, masalah lain yang sering menyertai, penyebab, cara diagnosis, pilihan terapi, serta dukungan yang bisa diberikan di rumah dan sekolah.'),
+  toc(eSections),
+
+  '<h2 id="pengertian">Apa itu gangguan koordinasi perkembangan</h2>',
+  p('Melakukan gerakan yang terkoordinasi adalah proses rumit yang melibatkan banyak saraf dan bagian otak. NHS menjelaskan bahwa gangguan di bagian mana pun dalam proses itu dapat menyebabkan kesulitan gerak dan koordinasi. Pada anak dengan DCD, kemampuan koordinasi tidak berkembang sebaik kemampuan lainnya, dan biasanya tidak jelas mengapa.'),
+  p('MedlinePlus menyebut sejumlah kecil anak usia sekolah mengalami suatu bentuk gangguan koordinasi perkembangan. Anak dengan kondisi ini bisa kesulitan memegang benda, berjalan tidak stabil, menabrak anak lain, atau tersandung kakinya sendiri. DCD bisa terjadi sendiri, bisa juga bersama ADHD atau gangguan belajar lain seperti gangguan komunikasi atau gangguan menulis.'),
+  p('Soal istilah, NHS menjelaskan bahwa di Inggris banyak orang memakai kata dispraksia untuk kesulitan gerak dan koordinasi yang muncul sejak anak kecil. Namun sebagian besar tenaga kesehatan lebih memilih istilah DCD, karena dispraksia bisa punya beberapa arti. Misalnya, dispraksia juga dipakai untuk gangguan gerak yang muncul di kemudian hari akibat kerusakan otak, seperti setelah stroke atau cedera kepala. Sebagian tenaga kesehatan juga memakai istilah gangguan perkembangan spesifik fungsi motorik.'),
+  p('Penting dibedakan juga dari apraksia bicara, yaitu kesulitan merencanakan gerakan mulut untuk berbicara. Walaupun NHS menyebut sebagian anak dengan DCD juga kesulitan mengoordinasikan gerakan yang dibutuhkan untuk bicara yang jelas, keduanya kondisi yang berbeda. Penjelasan apraksia bicara ada di artikel ' + a('apraksia-bicara-pada-anak', 'apraksia bicara pada anak') + '.'),
+  p('NHS menegaskan DCD tidak memengaruhi tingkat kecerdasan anak. Meski begitu, kondisi ini bisa membuat anak lebih sulit belajar, misalnya karena menulis terasa berat dan lambat, sehingga anak mungkin membutuhkan bantuan tambahan agar bisa mengikuti pelajaran di sekolah.'),
+
+  '<h2 id="bayi">Tanda pada bayi dan balita</h2>',
+  p(ext(URL_NHS_DCD_S, 'NHS') + ' menyebut keterlambatan mencapai tonggak perkembangan bisa menjadi tanda awal DCD. Misalnya, bayi butuh waktu sedikit lebih lama dari perkiraan untuk berguling, duduk, merangkak, atau berjalan. NHS juga menyebut tanda lain: bayi menunjukkan posisi tubuh yang tidak biasa pada tahun pertama, balita kesulitan bermain mainan yang butuh koordinasi seperti menyusun balok, dan anak kesulitan belajar makan dengan sendok dan garpu. Menurut NHS, tanda-tanda ini bisa datang dan pergi.'),
+  p('MedlinePlus menyebut beberapa gejala yang juga bisa muncul sejak awal kehidupan, yaitu keterlambatan duduk, merangkak, dan berjalan, serta masalah mengisap dan menelan pada tahun pertama. Tahapan gerak bayi yang normal dibahas di artikel ' + a('milestone-motorik-kasar-anak-0-12-bulan', 'milestone motorik kasar anak 0 sampai 12 bulan') + '. Bila bayi lahir prematur, perhitungan tonggak perkembangan memakai usia koreksi, seperti dijelaskan di artikel ' + a('usia-koreksi-bayi-prematur', 'usia koreksi bayi prematur') + '.'),
+  diag(`${IMG}/dcd-usia.webp`, 'Tabel visual tanda DCD menurut usia: bayi, balita, usia sekolah, dan remaja', 'Tanda gangguan koordinasi perkembangan menurut usia, dirangkum dari NHS dan MedlinePlus. Ini bukan alat diagnosis.'),
+  p('NHS mengingatkan bahwa walaupun tanda DCD sudah ada sejak usia dini, kecepatan perkembangan anak sangat bervariasi. Karena itu diagnosis pasti DCD biasanya belum ditegakkan sampai anak berusia 5 tahun atau lebih. Bagi orang tua, artinya pemantauan perkembangan tetap penting walau diagnosis belum bisa dipastikan. Stimulasi dan terapi tidak perlu menunggu diagnosis resmi.'),
+
+  '<h2 id="sekolah">Ciri pada anak usia sekolah</h2>',
+  p('Seiring anak bertambah besar, NHS menyebut kesulitan fisiknya biasanya makin terlihat, disertai masalah di bidang lain. Masalah gerak dan koordinasi tetap menjadi gejala utama DCD.'),
+  diag(`${IMG}/dcd-ciri.webp`, 'Diagram empat kartu ciri DCD: motorik kasar, motorik halus, kegiatan harian, serta belajar dan sosial', 'Empat kelompok ciri gangguan koordinasi perkembangan pada anak usia sekolah menurut NHS dan MedlinePlus.'),
+  ul([
+    '<strong>Kegiatan bermain dan olahraga.</strong> NHS menyebut anak bisa kesulitan melompat dengan satu kaki, melompat, berlari, serta menangkap atau menendang bola. Mereka sering menghindari permainan karena kurang terkoordinasi dan merasa pelajaran olahraga sulit.',
+    '<strong>Naik dan turun tangga.</strong> Gerakan bergantian kaki sambil menjaga keseimbangan terasa menantang.',
+    '<strong>Menulis, menggambar, dan menggunting.</strong> NHS menyebut tulisan dan gambar anak bisa tampak seperti coretan dan kurang berkembang dibanding teman seusianya. MedlinePlus menambahkan kesulitan mengetukkan satu jari ke jari lain.',
+    '<strong>Berpakaian.</strong> Mengenakan baju, mengancingkan kancing, dan mengikat tali sepatu membutuhkan waktu lebih lama.',
+    '<strong>Duduk diam.</strong> NHS menyebut anak bisa banyak mengayunkan atau menggerakkan lengan dan kaki.',
+  ]),
+  p('Anak dengan DCD bisa tampak canggung, sering menabrak benda, menjatuhkan barang, dan sering jatuh. Namun NHS menegaskan bahwa hal ini sendiri belum tentu tanda DCD, karena banyak anak yang tampak ceroboh sebenarnya memiliki keterampilan gerak yang normal untuk usianya. Perbedaan motorik kasar dan halus dijelaskan di artikel ' + a('perbedaan-motorik-kasar-dan-halus', 'perbedaan motorik kasar dan halus') + ', dan tanda keterlambatannya dibahas di artikel ' + a('tanda-keterlambatan-motorik-halus', 'tanda keterlambatan motorik halus') + '.'),
+  p('Tabel berikut merangkum kegiatan sehari-hari yang sering sulit bagi anak dengan DCD dan contoh penyesuaian yang disebut NHS dan MedlinePlus.'),
+  table('Kesulitan sehari-hari anak dengan DCD dan contoh penyesuaiannya', ['Kegiatan', 'Kesulitan yang sering muncul', 'Contoh penyesuaian'], [
+    ['Menulis', 'Tulisan tampak seperti coretan, lambat, cepat lelah', 'Pegangan pensil khusus; komputer untuk mencatat (NHS, MedlinePlus)'],
+    ['Berpakaian', 'Sulit mengancingkan baju dan mengikat tali sepatu', 'Sepatu dengan perekat sebagai pengganti tali (NHS)'],
+    ['Olahraga', 'Sulit menangkap, menendang, melompat', 'Latihan gerak dipecah menjadi langkah kecil (NHS)'],
+    ['Ujian dan tugas sekolah', 'Tugas tertulis menjadi lebih berat saat remaja', 'Tambahan waktu ujian; akses komputer atau laptop (NHS)'],
+    ['Makan', 'Sulit memakai sendok, garpu, atau pisau', 'Dilatih bersama terapis okupasi (NHS)'],
+  ]),
+
+  '<h2 id="penyerta">Masalah lain dan kondisi yang sering menyertai</h2>',
+  p('Selain kesulitan gerak, NHS menyebut anak dengan DCD juga bisa mengalami masalah lain: sulit berkonsentrasi dan fokus pada satu hal lebih dari beberapa menit; sulit mengikuti instruksi dan menyalin informasi, sehingga sering lebih berhasil belajar satu lawan satu daripada dalam kelompok; kurang mampu mengatur diri dan menyelesaikan pekerjaan; lambat mempelajari keterampilan baru sehingga butuh dorongan dan pengulangan; sulit berteman; masalah perilaku yang sering berasal dari rasa frustrasi; serta rasa percaya diri yang rendah.'),
+  p('MedlinePlus mencatat komplikasi yang bisa terjadi: masalah belajar, rendahnya harga diri akibat kurang mampu berolahraga dan diejek anak lain, cedera berulang, serta kenaikan berat badan karena anak enggan ikut kegiatan fisik. NHS juga menyebut sebagian anak dengan DCD menjadi kurang bugar karena enggan berolahraga, dan dapat dirundung karena dianggap berbeda atau ceroboh.'),
+  p('Menurut NHS, anak dengan DCD juga bisa memiliki kondisi lain, seperti ADHD, disleksia, dan autisme. Kondisi-kondisi ini mungkin perlu ditangani secara terpisah. Penjelasan masing-masing ada di artikel ' + a('adhd-adalah', 'ADHD adalah') + ', ' + a('disleksia-adalah', 'disleksia adalah') + ', dan ' + a('autisme-adalah', 'autisme adalah') + '.'),
+
+  '<h2 id="penyebab">Penyebab dan faktor risiko</h2>',
+  p('NHS menyebut biasanya tidak jelas mengapa koordinasi pada anak dengan DCD tidak berkembang sebaik kemampuan lainnya. Namun sejumlah faktor risiko sudah dikenali, yaitu:'),
+  ul([
+    'Lahir prematur, sebelum minggu ke-37 kehamilan.',
+    'Lahir dengan berat badan rendah.',
+    'Riwayat DCD dalam keluarga, walaupun belum jelas gen mana yang berperan.',
+    'Ibu mengonsumsi alkohol atau obat terlarang selama kehamilan.',
+  ]),
+  p('Faktor risiko bukan penyebab pasti. Banyak anak dengan faktor risiko tersebut berkembang tanpa DCD, dan sebaliknya sebagian anak dengan DCD tidak memiliki faktor risiko yang jelas. Yang lebih penting bagi orang tua adalah mengenali tanda sejak awal dan mencari bantuan.'),
+
+  '<h2 id="diagnosis">Cara diagnosis DCD</h2>',
+  p(ext(URL_NHS_DCD_D, 'NHS') + ' menyebut diagnosis DCD biasanya ditegakkan oleh dokter anak, sering bekerja sama dengan terapis okupasi. Penilaian bisa melibatkan dokter anak, terapis okupasi anak yang menilai kemampuan kegiatan sehari-hari seperti memakai alat makan dan berpakaian, fisioterapis anak yang menilai keterampilan gerak, serta psikolog pendidikan. Kadang dokter spesialis saraf anak dilibatkan untuk menyingkirkan kondisi saraf lain.'),
+  p('Menurut NHS, diagnosis memerlukan penilaian keterampilan motorik dengan tes baku yang dibandingkan dengan anak seusianya. Salah satu metode yang biasa dipakai adalah Movement ABC, yang menguji keterampilan motorik kasar seperti bergerak, melompat, dan menjaga keseimbangan, serta keterampilan motorik halus.'),
+  p('NHS menyebut anak biasanya perlu memenuhi semua kriteria berikut untuk didiagnosis DCD: keterampilan motoriknya jauh di bawah yang diharapkan untuk usianya dan kesempatan belajar yang sudah ia dapat; kurangnya keterampilan motorik itu berpengaruh nyata dan terus-menerus pada kegiatan sehari-hari dan prestasi sekolah; gejalanya muncul sejak tahap awal perkembangan; dan kesulitan geraknya tidak lebih tepat dijelaskan oleh keterlambatan menyeluruh atau kondisi medis lain seperti cerebral palsy atau distrofi otot.'),
+  p('MedlinePlus juga menegaskan bahwa penyebab fisik dan jenis gangguan belajar lain harus disingkirkan sebelum diagnosis dipastikan. Kondisi yang perlu dibedakan dibahas di artikel ' + a('cerebral-palsy-adalah', 'cerebral palsy adalah') + ' dan ' + a('distrofi-otot-duchenne-pada-anak', 'distrofi otot Duchenne pada anak') + '. Di Indonesia, pemeriksaan bisa dimulai dari dokter anak atau puskesmas, lalu dirujuk ke klinik tumbuh kembang, dokter rehabilitasi medik, atau terapis okupasi.'),
+  p('NHS mencatat bahwa diagnosis yang tepat membantu orang tua memahami kesulitan anaknya dan membuka akses ke dukungan yang sesuai, sekaligus dapat mengurangi stres yang dialami orang tua dan anak.'),
+
+  '<h2 id="terapi">Terapi dan penanganan</h2>',
+  p(ext(URL_NHS_DCD_T, 'NHS') + ' menyebut DCD tidak bisa disembuhkan, tetapi ada cara membantu anak mengelola kesulitannya. Sebagian kecil anak, biasanya yang gejalanya ringan dan didiagnosis dini, dapat belajar mengatasi kesulitannya. Namun sebagian besar anak membutuhkan bantuan jangka panjang. Rencana terapi yang disesuaikan, ditambah bantuan di sekolah, dapat membantu anak mengelola banyak kesulitan fisiknya, meningkatkan rasa percaya diri, dan tumbuh menjadi orang dewasa yang mampu menyesuaikan diri.'),
+  p('<strong>Terapis okupasi anak.</strong> NHS menyebut terapis okupasi menilai kemampuan anak dalam kegiatan sehari-hari seperti memakai alat makan, berpakaian, ke toilet, bermain, dan kegiatan motorik halus seperti menulis, lalu bekerja bersama anak, pengasuh, dan guru untuk mencari cara mengatasinya. Gambaran terapi okupasi ada di artikel ' + a('terapi-okupasi', 'terapi okupasi') + '.'),
+  p('<strong>Fisioterapis anak.</strong> Menurut NHS, fisioterapis menilai kemampuan anak dan membuat rencana terapi khusus, yang bisa mencakup kegiatan untuk melatih berjalan, berlari, keseimbangan, dan koordinasi. Contoh latihan yang aman di rumah ada di artikel ' + a('latihan-fisioterapi-anak-di-rumah', 'latihan fisioterapi anak di rumah') + '.'),
+  diag(`${IMG}/dcd-langkah.webp`, 'Diagram alur enam langkah pendekatan berbasis aktivitas: kenali kegiatan, pecah gerakan, rencanakan, latih rutin, sesuaikan alat, dan aktif bergerak', 'Langkah pendekatan berbasis aktivitas untuk anak dengan DCD, disusun dari penjelasan NHS.'),
+  p('<strong>Pendekatan berbasis aktivitas.</strong> NHS menyebut ini sebagai salah satu intervensi utama. Terapis bersama orang tua dan anak mengenali kegiatan tertentu yang sulit, lalu mencari cara mengatasinya: memecah gerakan menjadi langkah kecil, mengajari anak merencanakan tiap gerakan, dan melatihnya secara rutin. Anak juga bisa dibantu dengan menyesuaikan tugas, misalnya memasang pegangan khusus pada pena atau memakai sepatu berperekat pengganti tali. NHS menyebut olahraga teratur umumnya bermanfaat bagi anak dengan DCD. Ada pula pendekatan berbasis fungsi tubuh yang melatih keterampilan gerak secara umum, tetapi NHS menyebut pendekatan ini dianggap tidak seefektif pendekatan berbasis aktivitas.'),
+  p('MedlinePlus menyebut pendidikan jasmani dan latihan motorik perseptual, yaitu menggabungkan gerakan dengan tugas berpikir seperti berhitung atau membaca, sebagai cara terbaik menangani gangguan koordinasi. Memakai komputer untuk mencatat dapat membantu anak yang kesulitan menulis. MedlinePlus juga mencatat anak dengan DCD lebih mungkin mengalami kelebihan berat badan, sehingga mendorong aktivitas fisik penting untuk mencegah obesitas.'),
+  p('Kondisi penyerta ditangani sesuai kebutuhannya. NHS menyebut anak yang juga memiliki ADHD dapat memperoleh manfaat dari obat sesuai arahan dokter, anak dengan disleksia dari intervensi pendidikan khusus untuk membaca dan menulis, anak autis dari program khusus untuk komunikasi dan interaksi sosial, dan anak dengan kesulitan bicara dari terapi wicara.'),
+  p('Bila anak juga kesulitan berbicara dengan jelas, NHS menyebut terapis wicara dapat menilai kemampuan bicaranya dan membantu anak berkomunikasi sebaik mungkin. Latihannya bisa berupa gerakan bibir atau lidah dengan cara tertentu, berlatih mengucapkan bunyi tertentu, dan belajar mengendalikan napas. NHS juga mencatat bahwa kebutuhan anak berubah seiring usia. Saat anak lebih besar, terapi okupasi khusus untuk masalah menulis bisa kembali bermanfaat, dan remaja dengan DCD sering tetap membutuhkan dukungan orang tua yang cukup besar di samping terapi yang mereka jalani. Karena itu, rencana terapi sebaiknya ditinjau ulang secara berkala bersama tim, misalnya saat anak naik kelas atau pindah jenjang sekolah.'),
+  p('NHS juga mengingatkan agar berhati-hati terhadap terapi alternatif yang menjanjikan kesembuhan. Menurut NHS, biasanya tidak ada bukti ilmiah yang mendukung terapi alternatif untuk DCD, dan terapi semacam itu bisa mahal serta menyita waktu. NHS juga mencatat bahwa masalah koordinasi kadang membaik dengan sendirinya seiring waktu.'),
+
+  '<h2 id="dukungan">Dukungan di rumah dan sekolah</h2>',
+  p('Kemampuan yang dilatih di ruang terapi perlu dipraktikkan setiap hari. Beberapa langkah yang bisa dilakukan orang tua, disusun dari anjuran NHS dan MedlinePlus:'),
+  ul([
+    '<strong>Latih satu keterampilan dalam langkah kecil.</strong> Misalnya memakai kaus: masukkan kepala, lalu tangan kanan, lalu tangan kiri. Ulangi setiap pagi sampai lancar, baru lanjut ke keterampilan berikutnya.',
+    '<strong>Pilih alat yang memudahkan.</strong> Pegangan pensil, gunting khusus anak, sepatu berperekat, atau baju tanpa kancing mengurangi frustrasi dan memberi anak kesempatan mandiri.',
+    '<strong>Ajak bergerak dengan cara menyenangkan.</strong> Bersepeda roda bantu, berenang, atau bermain lempar tangkap bola besar membantu koordinasi sekaligus kebugaran. Ide permainan ada di artikel ' + a('permainan-motorik-kasar', 'permainan motorik kasar') + ' dan ' + a('kegiatan-motorik-halus', 'kegiatan motorik halus') + '.',
+    '<strong>Rayakan usaha, bukan hanya hasil.</strong> MedlinePlus mencatat rendahnya harga diri sebagai komplikasi DCD. Pujian atas kemajuan kecil membantu anak tetap mau mencoba.',
+    '<strong>Beri waktu lebih.</strong> Bangunkan anak lebih awal agar tidak terburu-buru saat berpakaian dan bersiap ke sekolah.',
+  ]),
+  dok('Dokumentasi/artikel/gangguan-koordinasi-perkembangan-dcd-foto-yuka-1206-2.webp', 'Sekelompok anak dan remaja berkaus merah muda dan putih berpose merentangkan tangan di depan pintu candi batu', 'Kegiatan luar kelas bersama siswa YUKA di situs candi. Kegiatan fisik bersama memberi kesempatan anak bergerak dengan gembira. Foto ini dokumentasi kegiatan, bukan gambaran kondisi orang di foto.'),
+  p('Di sekolah, NHS menyebut guru dapat mengajukan tambahan waktu ujian bagi anak yang lebih besar, dan akses ke komputer membuat pekerjaan rumah lebih mudah. NHS juga mencatat kesulitan sekolah, terutama tugas tertulis, bisa makin menonjol saat remaja, sehingga terapi okupasi untuk masalah menulis bisa bermanfaat saat anak lebih besar. Anak dengan DCD juga sering lebih berhasil belajar dengan pendampingan satu lawan satu.'),
+  p('Untuk latihan menulis di rumah, mulai dari kegiatan yang menguatkan tangan dan jari sebelum menulis, seperti meremas plastisin, menjepit dengan penjepit jemuran, atau mewarnai bidang besar. Duduk dengan kaki menapak dan meja setinggi siku juga membantu anak lebih stabil saat menulis. Bila tulisan tetap sangat lambat, bicarakan dengan guru agar anak boleh menjawab sebagian tugas secara lisan atau mengetik, sesuai anjuran NHS dan MedlinePlus tentang pemakaian komputer.'),
+  p('Guru olahraga dapat membantu dengan memberi peran yang sesuai kemampuan, memecah gerakan menjadi tahap sederhana, dan mencegah ejekan dari teman. Kerja sama antara orang tua, guru, dan terapis membuat anak mendapat pesan yang sama di semua tempat. Panduan memahami kesulitan belajar ada di artikel ' + a('kesulitan-belajar', 'kesulitan belajar') + '.'),
+  p('Menurut NHS, walaupun koordinasi fisik anak dengan DCD cenderung tetap di bawah rata-rata, hal ini sering menjadi masalah yang lebih kecil seiring bertambahnya usia karena anak mengembangkan strategi untuk mengatasinya. Dengan diagnosis yang tepat, terapi yang terarah, dan dukungan yang sabar, anak dengan gangguan koordinasi perkembangan dapat tumbuh percaya diri dan mandiri.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(eFaq),
+];
+
+articles.push({
+  slug: 'gangguan-koordinasi-perkembangan-dcd',
+  titleTag: 'Gangguan Koordinasi Perkembangan (DCD/Dispraksia) pada Anak | YUKA',
+  metaDesc: 'Gangguan koordinasi perkembangan (DCD) atau dispraksia pada anak: pengertian, tanda pada bayi dan anak sekolah, kondisi penyerta, faktor risiko, diagnosis, terapi okupasi dan fisioterapi, serta dukungan di rumah dan sekolah, berdasarkan NHS dan MedlinePlus.',
+  keywords: 'gangguan koordinasi perkembangan, developmental coordination disorder, DCD, dispraksia pada anak, anak canggung',
+  ogTitle: 'Gangguan Koordinasi Perkembangan (DCD) pada Anak',
+  ogDesc: 'Panduan untuk orang tua dan guru: mengenali DCD atau dispraksia, cara diagnosis, terapi, dan dukungan sehari-hari.',
+  h1: 'Gangguan Koordinasi Perkembangan (DCD) pada Anak: Ciri, Diagnosis, dan Terapi',
+  crumb: 'Gangguan Koordinasi Perkembangan',
+  category: 'Kesehatan',
+  datePublished: '2026-12-17T08:00:00+07:00', dateModified: '2026-12-17T08:00:00+07:00',
+  dateDisplay: '17 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: 'Dokumentasi/artikel/gangguan-koordinasi-perkembangan-dcd-foto-yuka-1206.webp', w: 1200, h: 800,
+    alt: 'Rombongan siswa, guru, dan pendamping YUKA duduk dan berdiri di tangga batu sebuah candi',
+    caption: 'Kegiatan kunjungan bersama siswa YUKA ke situs candi. Foto ini dokumentasi kegiatan, bukan gambaran kondisi orang di foto.',
+    credit: DOK,
+  },
+  bodyHtml: eBody.join('\n'), faq: eFaq,
+  related: [
+    { href: '/artikel/terapi-okupasi', title: 'Terapi Okupasi', desc: 'Melatih kemandirian sehari-hari.' },
+    { href: '/artikel/perbedaan-motorik-kasar-dan-halus', title: 'Motorik Kasar dan Halus', desc: 'Perbedaan dan contohnya.' },
+    { href: '/artikel/latihan-fisioterapi-anak-di-rumah', title: 'Latihan Fisioterapi di Rumah', desc: 'Latihan gerak yang aman.' },
+  ],
+  tags: ['DCD', 'Dispraksia', 'Motorik'],
+  sources: [
+    { url: URL_NHS_DCD, label: 'NHS: Developmental co-ordination disorder (dyspraxia) in children (pengertian, istilah, faktor risiko)' },
+    { url: URL_NHS_DCD_S, label: 'NHS: DCD in children, Symptoms (tanda pada bayi dan anak, kondisi penyerta)' },
+    { url: URL_NHS_DCD_D, label: 'NHS: DCD in children, Diagnosis (tenaga penilai, Movement ABC, kriteria diagnosis)' },
+    { url: URL_NHS_DCD_T, label: 'NHS: DCD in children, Treatment (terapi okupasi, fisioterapi, pendekatan berbasis aktivitas)' },
+    { url: URL_MP_DCD, label: 'MedlinePlus: Developmental coordination disorder (gejala, penanganan, komplikasi, prognosis)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau terapis.',
+});
+
+
 // [ARTIKEL_BERIKUTNYA]
 
 function prepare() {
