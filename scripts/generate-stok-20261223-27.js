@@ -762,6 +762,175 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau psikolog.',
 });
 
+
+// ---------------------------------------------------------------------------
+// Artikel 5: milestone sosial emosional anak 0-3 tahun (27 Des 2026)
+// Keyword: "milestone sosial emosional anak 0-3 tahun" (tab Riset Keyword Batch 5)
+// Foto isi: frame video Dokumentasi YUKA (21 Jan 2026, 20260121_115836.mp4 detik 20,5,
+// papan "Kata Ajaib"), adegan berbeda dari foto artikel 24 Des (jendela foto asli 1 dari 3).
+// ---------------------------------------------------------------------------
+const MS = (m) => `https://www.cdc.gov/act-early/milestones/${m}.html`;
+const URL_CDC_AE = 'https://www.cdc.gov/act-early/about/index.html';
+const S_HERO = 'https://commons.wikimedia.org/wiki/File:Wali_bersama_siswa_kelas_VII_B_SMPN_Satap_Oebelo_TTS.jpg';
+
+const sSections = [
+  ['pengertian', 'Apa itu perkembangan sosial emosional'],
+  ['bayi', 'Usia 0 sampai 12 bulan'],
+  ['batita', 'Usia 1 sampai 2 tahun'],
+  ['dua-tiga', 'Usia 2 sampai 3 tahun'],
+  ['stimulasi', 'Cara menstimulasi sosial emosional anak'],
+  ['waspada', 'Kapan perlu waspada'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const sFaq = [
+  { q: 'Apa itu milestone sosial emosional anak?', a: 'Milestone sosial emosional adalah kemampuan yang berkaitan dengan cara anak berinteraksi, mengenali orang, menunjukkan perasaan, dan bermain bersama orang lain, yang dapat dilakukan sebagian besar anak pada usia tertentu. CDC menjelaskan milestone perkembangan sebagai hal yang dapat dilakukan sebagian besar anak (75 persen atau lebih) pada usia tertentu.' },
+  { q: 'Kapan bayi mulai tersenyum sosial?', a: 'Menurut daftar milestone CDC, pada usia 2 bulan bayi umumnya tersenyum saat diajak bicara atau saat orang tua tersenyum kepadanya. Pada usia 4 bulan, bayi tersenyum sendiri untuk menarik perhatian dan tertawa kecil saat diajak bercanda.' },
+  { q: 'Apakah wajar bayi takut pada orang asing?', a: 'Wajar. CDC mencantumkan malu, menempel, atau takut di dekat orang asing sebagai milestone sosial emosional usia 9 bulan. Pada usia yang sama, bayi juga bereaksi saat orang tua pergi, misalnya melihat, meraih, atau menangis.' },
+  { q: 'Apakah tantrum pada anak usia 1 sampai 2 tahun normal?', a: 'CDC menyebut tantrum normal pada usia sekitar 18 bulan, dan seharusnya makin singkat dan makin jarang seiring bertambah usia. Orang tua bisa mencoba mengalihkan perhatian, tetapi boleh juga mengabaikan tantrum dan memberi anak waktu untuk tenang.' },
+  { q: 'Kapan anak mulai bermain bersama teman?', a: 'Menurut CDC, pada usia 30 bulan anak bermain di samping anak lain dan kadang bermain bersama mereka. Pada usia 3 tahun, anak memperhatikan anak lain dan ikut bergabung bermain. CDC juga menyebut anak usia sekitar 2 tahun bermain berdampingan tetapi belum tahu cara berbagi dan menyelesaikan masalah.' },
+  { q: 'Apa milestone sosial emosional anak usia 2 tahun?', a: 'CDC menyebut anak usia 2 tahun umumnya menyadari ketika orang lain terluka atau sedih, misalnya berhenti atau tampak sedih saat ada yang menangis, dan melihat wajah orang tua untuk mengetahui cara bereaksi dalam situasi baru.' },
+  { q: 'Kapan orang tua perlu khawatir tentang perkembangan sosial emosional anak?', a: 'CDC menyarankan bertindak lebih awal bila anak belum mencapai satu atau lebih milestone, kehilangan kemampuan yang dulu sudah dimiliki, atau orang tua punya kekhawatiran lain. Bicarakan dengan dokter anak, sampaikan kekhawatiran, dan tanyakan tentang skrining perkembangan.' },
+  { q: 'Apakah daftar milestone CDC bisa dipakai untuk mendiagnosis?', a: 'Tidak. CDC menegaskan materi Learn the Signs. Act Early. bukan pengganti alat skrining perkembangan yang baku dan tervalidasi. Daftar milestone membantu orang tua memantau, sedangkan penilaian dilakukan oleh tenaga kesehatan.' },
+];
+
+addDiagram(`${IMG}/milestone-sosial-emosional-ringkasan.webp`, svg.cards('Milestone sosial emosional 0 sampai 3 tahun', 'Contoh dari daftar milestone CDC', [
+  { h: '0 sampai 12 bulan', items: ['2 bln: tersenyum saat diajak bicara', '6 bln: mengenali orang yang dikenal', '9 bln: malu pada orang asing', '1 thn: main tepuk-tepuk tangan bersama'] },
+  { h: '1 sampai 2 tahun', items: ['15 bln: menunjukkan kasih sayang', '18 bln: menjauh tapi memastikan orang tua dekat', '2 thn: sadar orang lain sedih'] },
+  { h: '2 sampai 3 tahun', items: ['30 bln: main di samping anak lain', '30 bln: ikut rutinitas sederhana', '3 thn: tenang dalam 10 menit setelah ditinggal', '3 thn: ikut bermain dengan anak lain'] },
+]));
+addDiagram(`${IMG}/milestone-sosial-emosional-stimulasi.webp`, svg.flow('Cara menstimulasi sosial emosional', 'Disusun dari tips CDC untuk tiap usia', [
+  { h: 'Tanggapi anak', d: 'Balas senyum, suara, dan isyarat anak sejak bayi.' },
+  { h: 'Main pura-pura', d: 'Bergantian menyuapi boneka atau bermain peran.' },
+  { h: 'Namai perasaan', d: 'Beri kata untuk perasaan anak dan perasaan orang lain.' },
+  { h: 'Latih bergiliran', d: 'Bantu anak berbagi, bergiliran, dan memakai kata-kata.' },
+  { h: 'Aturan sedikit', d: 'Aturan sederhana dan jelas, lalu puji saat anak mematuhinya.' },
+  { h: 'Batasi layar', d: 'Anak belajar lewat bicara, bermain, dan berinteraksi.' },
+]));
+addDiagram(`${IMG}/milestone-sosial-emosional-waspada.webp`, svg.cards('Kapan perlu bertindak lebih awal', 'Anjuran CDC Learn the Signs. Act Early.', [
+  { h: 'Tanda', items: ['Belum mencapai satu atau lebih milestone', 'Kehilangan kemampuan yang dulu sudah bisa', 'Orang tua punya kekhawatiran lain'] },
+  { h: 'Langkah', items: ['Bicarakan dengan dokter anak', 'Tanyakan skrining perkembangan', 'Minta rujukan ke ahli bila perlu'] },
+  { h: 'Ingat', items: ['Orang tua paling mengenal anaknya', 'Jangan menunggu', 'Daftar milestone bukan alat diagnosis'] },
+]));
+
+const sBody = [
+  p('<strong>Milestone sosial emosional anak 0-3 tahun</strong> adalah tahapan kemampuan anak dalam berinteraksi, mengenali orang, menunjukkan perasaan, dan bermain bersama orang lain yang umumnya dicapai pada usia tertentu, mulai dari senyum pertama sampai mau bergabung bermain dengan teman. ' + ext(MS('2-years'), 'CDC') + ' (Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat) menjelaskan bahwa milestone perkembangan adalah hal-hal yang dapat dilakukan sebagian besar anak, yaitu 75 persen atau lebih, pada usia tertentu.'),
+  p('Orang tua biasanya mudah memperhatikan kapan anak mulai berjalan atau berbicara. Perkembangan sosial emosional lebih sering terlewat, padahal kemampuan tersenyum, menunjukkan kasih sayang, atau ikut bermain dengan anak lain adalah dasar penting untuk belajar dan bergaul. Artikel ini merangkum milestone sosial emosional anak usia 0 sampai 3 tahun dari daftar resmi CDC, lalu membahas cara menstimulasinya dan kapan orang tua perlu bertindak lebih awal.'),
+  toc(sSections),
+
+  '<h2 id="pengertian">Apa itu perkembangan sosial emosional</h2>',
+  p('CDC menyebut cara anak bermain, belajar, berbicara, bertindak, dan bergerak memberi petunjuk penting tentang perkembangannya. Dalam program ' + ext(URL_CDC_AE, 'Learn the Signs. Act Early.') + ', CDC mengelompokkan milestone menjadi empat bidang: sosial emosional, bahasa dan komunikasi, kognitif (belajar, berpikir, memecahkan masalah), serta gerak dan perkembangan fisik. Artikel ini berfokus pada bidang pertama.'),
+  p('Bidang sosial emosional mencakup bagaimana anak menanggapi orang di sekitarnya, menunjukkan dan mengelola perasaannya, membangun ikatan dengan pengasuh, serta mulai bermain bersama anak lain. Kemampuan ini berkembang lewat hubungan sehari-hari: digendong saat menangis, diajak tersenyum, diajak bermain cilukba, sampai belajar bergiliran memakai mainan.'),
+  p('Satu hal yang perlu diingat sejak awal: angka usia dalam daftar milestone bukan batas kaku. Karena milestone adalah hal yang dicapai 75 persen atau lebih anak pada usia itu, sebagian anak lain mencapainya sedikit lebih lambat. CDC juga menegaskan bahwa materi Learn the Signs. Act Early. bukan pengganti alat skrining perkembangan yang baku dan tervalidasi. Daftar ini membantu orang tua memantau, sedangkan penilaian tetap dilakukan tenaga kesehatan. Gambaran umum tentang milestone ada di artikel ' + a('what-is-a-milestone-for-a-kid', 'what is a milestone for a kid') + '.'),
+  diag(`${IMG}/milestone-sosial-emosional-ringkasan.webp`, 'Diagram ringkasan milestone sosial emosional anak dalam tiga rentang usia: 0 sampai 12 bulan, 1 sampai 2 tahun, dan 2 sampai 3 tahun', 'Contoh milestone sosial emosional anak 0 sampai 3 tahun, dirangkum dari daftar milestone CDC.'),
+
+  '<h2 id="bayi">Usia 0 sampai 12 bulan</h2>',
+  p('Tahun pertama adalah masa bayi belajar bahwa orang di sekitarnya bisa dipercaya. Daftar milestone CDC untuk bidang sosial emosional pada usia ini berpusat pada wajah, senyum, dan ikatan dengan orang yang dikenal.'),
+  p('<strong>Usia 2 bulan.</strong> Menurut ' + ext(MS('2-months'), 'CDC') + ', bayi umumnya menjadi tenang saat diajak bicara atau digendong, memandang wajah orang tua, tampak senang saat orang tua mendekat, dan tersenyum saat diajak bicara atau saat orang tua tersenyum kepadanya. Senyum ini sering disebut senyum sosial, karena muncul sebagai balasan terhadap orang lain.'),
+  p('<strong>Usia 4 bulan.</strong> ' + ext(MS('4-months'), 'CDC') + ' menyebut bayi tersenyum sendiri untuk menarik perhatian, tertawa kecil (belum tertawa penuh) saat orang tua mencoba membuatnya tertawa, serta memandang, bergerak, atau mengeluarkan suara untuk mendapatkan atau mempertahankan perhatian orang tua. Pada tahap ini bayi mulai aktif memulai interaksi, bukan hanya menanggapi.'),
+  p('<strong>Usia 6 bulan.</strong> Menurut ' + ext(MS('6-months'), 'CDC') + ', bayi mengenali orang-orang yang dikenalnya dan senang melihat dirinya di cermin. Kemampuan membedakan orang yang dikenal dari orang lain menjadi dasar bagi tahap berikutnya.'),
+  p('<strong>Usia 9 bulan.</strong> ' + ext(MS('9-months'), 'CDC') + ' menyebut bayi menjadi malu, menempel, atau takut di dekat orang asing, menunjukkan beberapa ekspresi wajah seperti senang, sedih, marah, dan terkejut, menoleh saat namanya dipanggil, bereaksi saat orang tua pergi (melihat, meraih, atau menangis), dan tersenyum atau tertawa saat diajak bermain cilukba. Banyak orang tua cemas ketika bayinya tiba-tiba menangis bila digendong kerabat, padahal ini termasuk milestone yang wajar.'),
+  p('<strong>Usia 1 tahun.</strong> Menurut ' + ext(MS('1-year'), 'CDC') + ', anak bermain permainan bersama orang tua, seperti tepuk-tepuk tangan (pat-a-cake). Permainan bergantian seperti ini melatih anak menunggu, meniru, dan menikmati kebersamaan.'),
+  p('Bagi orang tua bayi yang lahir prematur, perhitungan milestone memakai usia koreksi, seperti dijelaskan di artikel ' + a('usia-koreksi-bayi-prematur', 'usia koreksi bayi prematur') + '. Perkembangan bahasa pada tahun pertama juga sangat terkait dengan interaksi sosial ini, seperti dibahas di artikel ' + a('babbling-dan-cooing-tahap-perkembangan-bahasa', 'babbling dan cooing') + '.'),
+  p('<strong>Yang bisa dilakukan orang tua di tahun pertama.</strong> Untuk bayi usia 2 dan 4 bulan, CDC menyarankan orang tua menanggapi bayi secara positif: tampak senang, tersenyum, dan berbicara kepadanya saat ia mengeluarkan suara, karena hal ini mengajarinya bergantian berbicara seperti dalam percakapan. CDC juga menyarankan banyak menggendong dan memeluk bayi agar ia merasa aman dan diperhatikan, dan menegaskan bahwa bayi tidak akan menjadi manja karena sering digendong atau ditanggapi. Pada usia 6 bulan, CDC menganjurkan permainan bolak-balik: ketika bayi tersenyum, orang tua ikut tersenyum, dan ketika bayi bersuara, orang tua menirukannya. Menurut CDC, cara ini membantu bayi belajar bersosialisasi.'),
+  p('Menjelang usia 9 bulan sampai 1 tahun, CDC menyarankan mengajari bayi melambaikan tangan untuk berpamitan, misalnya melambai sambil berkata "dadah" saat orang tua akan pergi, bermain cilukba dengan menutup kepala memakai kain, serta bermain bergiliran dengan saling mengoper mainan. Untuk usia 1 tahun, CDC menyarankan mengajarkan perilaku yang diharapkan dengan menunjukkan caranya, lalu memakai kata-kata positif atau pelukan saat bayi melakukannya. Bila bayi mendekati sesuatu yang tidak boleh, alihkan dengan cepat dan konsisten, simpan kata "jangan" untuk perilaku yang berbahaya, ucapkan dengan tegas, dan menurut CDC jangan memukul, membentak, atau memberi penjelasan panjang.'),
+
+  '<h2 id="batita">Usia 1 sampai 2 tahun</h2>',
+  p('Setelah bisa berjalan, anak mulai menjelajah, tetapi tetap membutuhkan rasa aman dari orang tuanya. Milestone pada usia ini menunjukkan keseimbangan antara rasa ingin mandiri dan kebutuhan akan kedekatan.'),
+  p('<strong>Usia 15 bulan.</strong> ' + ext(MS('15-months'), 'CDC') + ' menyebut anak meniru anak lain saat bermain, misalnya ikut mengeluarkan mainan dari wadah ketika anak lain melakukannya, menunjukkan benda yang disukainya kepada orang tua, bertepuk tangan saat senang, memeluk boneka atau mainan lain, dan menunjukkan kasih sayang dengan memeluk, bermanja, atau mencium orang tua.'),
+  p('<strong>Usia 18 bulan.</strong> Menurut ' + ext(MS('18-months'), 'CDC') + ', anak bergerak menjauh dari orang tua tetapi menoleh untuk memastikan orang tuanya masih dekat, menunjuk untuk memperlihatkan sesuatu yang menarik, mengulurkan tangan untuk dicuci, melihat beberapa halaman buku bersama orang tua, dan membantu saat dipakaikan baju dengan memasukkan lengan ke lengan baju atau mengangkat kaki.'),
+  p('Menunjuk untuk berbagi perhatian ini penting. Anak tidak menunjuk karena menginginkan benda itu, tetapi karena ingin orang tuanya ikut melihat. Kebiasaan kecil ini adalah tanda anak mulai menikmati berbagi pengalaman dengan orang lain, dan orang tua bisa menanggapinya dengan ikut melihat lalu menamai benda yang ditunjuk.'),
+  p('CDC juga membahas tantrum pada usia ini. Menurut CDC, tantrum normal pada usia sekitar 18 bulan, dan seharusnya makin singkat dan makin jarang seiring anak bertambah besar. Orang tua bisa mencoba mengalihkan perhatian anak, tetapi boleh juga mengabaikan tantrum dan memberi anak waktu untuk tenang lalu melanjutkan kegiatan.'),
+  p('<strong>Usia 2 tahun.</strong> ' + ext(MS('2-years'), 'CDC') + ' menyebut anak menyadari ketika orang lain terluka atau sedih, misalnya berhenti atau tampak sedih saat ada yang menangis, dan melihat wajah orang tua untuk mengetahui cara bereaksi dalam situasi baru. Dua kemampuan ini adalah awal dari empati dan dari kemampuan membaca isyarat sosial.'),
+  p('<strong>Yang bisa dilakukan orang tua di usia 1 sampai 2 tahun.</strong> Untuk usia 15 bulan, CDC menyarankan orang tua menyebutkan perasaan yang menurut mereka sedang dirasakan anak, misalnya sedih, marah, kesal, atau senang, dengan kata-kata, ekspresi wajah, dan nada suara. CDC memberi contoh kalimat: "Kamu kesal karena kita tidak bisa main di luar, tapi tidak boleh memukul. Yuk cari permainan di dalam rumah." Kalimat seperti ini sekaligus mengakui perasaan anak dan memberi batas yang jelas. CDC juga menyarankan rutinitas tidur yang tenang, misalnya memakaikan piyama, menyikat gigi, dan membacakan 1 atau 2 buku, dan menyebut anak usia 1 sampai 2 tahun membutuhkan 11 sampai 14 jam tidur sehari termasuk tidur siang. Anak yang cukup tidur biasanya lebih mudah mengelola emosinya.'),
+
+  '<h2 id="dua-tiga">Usia 2 sampai 3 tahun</h2>',
+  p('Usia dua sampai tiga tahun adalah masa anak mulai keluar dari lingkaran keluarga inti dan belajar bermain dengan anak lain. CDC menjelaskan bahwa anak sekitar usia 2 tahun bermain berdampingan tetapi belum tahu cara berbagi dan menyelesaikan masalah, sehingga orang tua perlu menunjukkan caranya.'),
+  p('<strong>Usia 30 bulan.</strong> Menurut ' + ext(MS('30-months'), 'CDC') + ', anak bermain di samping anak lain dan kadang bermain bersama mereka, menunjukkan apa yang bisa ia lakukan dengan berkata "Lihat aku!", dan mengikuti rutinitas sederhana bila diminta, misalnya ikut membereskan mainan saat orang tua berkata "Waktunya beres-beres".'),
+  p('<strong>Usia 3 tahun.</strong> ' + ext(MS('3-years'), 'CDC') + ' menyebut anak menjadi tenang dalam 10 menit setelah ditinggal orang tua, misalnya saat diantar ke tempat penitipan anak, serta memperhatikan anak lain dan ikut bergabung bermain dengan mereka. Kemampuan berpisah sebentar dari orang tua ini menjadi bekal penting sebelum anak masuk kelompok bermain atau PAUD.'),
+  p('<strong>Yang bisa dilakukan orang tua di usia 2 sampai 3 tahun.</strong> CDC menyarankan orang tua mengawasi anak dengan saksama saat bermain bersama teman, karena anak usia ini bermain berdampingan tetapi belum tahu cara berbagi dan menyelesaikan masalah. Tunjukkan cara menghadapi konflik dengan membantu anak berbagi, bergiliran, dan memakai kata-kata bila memungkinkan. Untuk usia 30 bulan, CDC juga menganjurkan bermain bebas, yaitu memberi anak kesempatan mengikuti minatnya, mencoba hal baru, dan memakai benda dengan cara baru. CDC menyarankan pula agar anak sering bermain dengan anak lain, misalnya di taman, serta mencari tahu kelompok bermain dan program prasekolah di sekitar rumah, karena bermain bersama anak lain membantunya belajar nilai berbagi dan persahabatan.'),
+  table('Milestone sosial emosional anak 0 sampai 3 tahun menurut CDC', ['Usia', 'Contoh milestone sosial emosional'], [
+    ['2 bulan', 'Tenang saat diajak bicara atau digendong; memandang wajah; tersenyum saat diajak bicara'],
+    ['4 bulan', 'Tersenyum sendiri untuk menarik perhatian; tertawa kecil saat diajak bercanda'],
+    ['6 bulan', 'Mengenali orang yang dikenal; senang melihat diri di cermin'],
+    ['9 bulan', 'Malu atau takut pada orang asing; beberapa ekspresi wajah; menoleh saat dipanggil; tertawa saat cilukba'],
+    ['1 tahun', 'Bermain permainan bersama, seperti tepuk-tepuk tangan'],
+    ['15 bulan', 'Meniru anak lain saat bermain; menunjukkan kasih sayang; bertepuk tangan saat senang'],
+    ['18 bulan', 'Menjauh tetapi memastikan orang tua dekat; menunjuk untuk memperlihatkan sesuatu'],
+    ['2 tahun', 'Menyadari orang lain sedih atau terluka; melihat wajah orang tua di situasi baru'],
+    ['30 bulan', 'Bermain di samping dan kadang bersama anak lain; mengikuti rutinitas sederhana'],
+    ['3 tahun', 'Tenang dalam 10 menit setelah ditinggal; ikut bergabung bermain dengan anak lain'],
+  ]),
+
+  '<h2 id="stimulasi">Cara menstimulasi sosial emosional anak</h2>',
+  p('Di setiap halaman milestone, CDC menyertakan tips sederhana yang bisa dilakukan orang tua sebagai guru pertama anak. Berikut rangkuman tips yang berkaitan dengan perkembangan sosial emosional.'),
+  diag(`${IMG}/milestone-sosial-emosional-stimulasi.webp`, 'Diagram alur enam cara menstimulasi sosial emosional anak: tanggapi anak, main pura-pura, namai perasaan, latih bergiliran, aturan sedikit, dan batasi layar', 'Cara menstimulasi perkembangan sosial emosional anak, disusun dari tips CDC untuk tiap usia.'),
+  ul([
+    '<strong>Ajak main pura-pura.</strong> Untuk usia 18 bulan, CDC menyarankan memberi anak sendok agar ia bisa pura-pura menyuapi boneka, lalu bergantian bermain pura-pura.',
+    '<strong>Kenalkan perasaan orang lain.</strong> CDC memberi contoh: saat anak melihat anak lain sedih, katakan "Dia kelihatan sedih. Yuk kita bawakan bonekanya."',
+    '<strong>Rutinitas yang tetap.</strong> CDC menyarankan rutinitas tidur dan makan yang tetap, misalnya duduk di meja bersama anak saat makan, agar terbentuk kebiasaan makan bersama keluarga.',
+    '<strong>Batasi layar.</strong> Untuk anak di bawah 2 tahun, CDC tidak menganjurkan waktu layar selain panggilan video dengan orang tersayang, dan untuk usia 3 tahun paling lama 1 jam sehari tayangan anak dengan pendampingan orang dewasa. Alasannya, anak belajar lewat berbicara, bermain, dan berinteraksi dengan orang lain.',
+    '<strong>Ajari berbagi dan bergiliran.</strong> Untuk usia 30 bulan, CDC menyarankan membantu anak belajar bermain dengan anak lain dengan menunjukkan cara berbagi, bergiliran, dan memakai kata-kata, serta memberi kesempatan bermain dengan anak lain di taman atau perpustakaan.',
+    '<strong>Beri kata untuk perasaan.</strong> Untuk usia 3 tahun, CDC menyarankan membicarakan emosi anak dan memberinya kata-kata untuk menjelaskan perasaannya, serta mengajari cara meredakan perasaan tertekan dengan menarik napas dalam, memeluk mainan kesayangan, atau pergi ke tempat yang tenang dan aman.',
+    '<strong>Aturan sedikit dan jelas.</strong> CDC menyarankan menetapkan beberapa aturan sederhana, misalnya "tangan lembut saat bermain". Bila anak melanggar, tunjukkan apa yang seharusnya dilakukan, dan bila anak mematuhinya, akui dan puji dia.',
+  ]),
+  p('Kebiasaan sopan santun juga bisa dikenalkan sejak dini lewat contoh sehari-hari. CDC, misalnya, menyarankan orang tua mengucapkan terima kasih ketika anak usia 2 tahun membantu menyiapkan meja makan, dan memakai kata-kata positif saat anak menjadi penolong yang baik. Di sekolah, pembiasaan seperti ini sering dibantu dengan pengingat visual.'),
+  dok('Dokumentasi/artikel/milestone-sosial-emosional-anak-0-3-tahun-foto-yuka-1206.webp', 'Papan warna-warni bertuliskan Kata Ajaib yang digantung di tiang bata, berisi kata Tolong, Permisi, Maaf, Silahkan, dan Terima Kasih, di samping gantungan jaket dan tas', 'Papan "Kata Ajaib" di salah satu sudut YUKA: tolong, permisi, maaf, silakan, dan terima kasih. Pengingat visual seperti ini membantu anak membiasakan kata-kata sopan dalam bergaul.'),
+  p('Untuk anak berkebutuhan khusus, prinsip yang sama tetap berlaku, hanya mungkin perlu lebih banyak pengulangan, contoh visual, dan kesabaran. Pembahasan lebih lanjut tentang keterampilan sosial ada di artikel ' + a('apa-itu-keterampilan-sosial-anak', 'apa itu keterampilan sosial anak') + ', dan dukungan emosi anak dibahas di artikel ' + a('cara-mendukung-emosi-anak-berkebutuhan-khusus', 'mendukung emosi anak berkebutuhan khusus') + '.'),
+
+  '<h2 id="waspada">Kapan perlu waspada</h2>',
+  p('CDC menegaskan bahwa orang tua adalah orang yang paling mengenal anaknya, dan pesannya jelas: jangan menunggu. Bila anak belum mencapai satu atau lebih milestone, kehilangan kemampuan yang dulu sudah dimilikinya, atau orang tua punya kekhawatiran lain, CDC menyarankan untuk bertindak lebih awal.'),
+  diag(`${IMG}/milestone-sosial-emosional-waspada.webp`, 'Diagram tiga kelompok: tanda kapan perlu bertindak, langkah yang diambil, dan hal yang perlu diingat menurut CDC', 'Kapan orang tua perlu bertindak lebih awal, berdasarkan anjuran CDC Learn the Signs. Act Early.'),
+  p('Langkah yang disarankan CDC adalah berbicara dengan dokter anak, menyampaikan kekhawatiran, dan menanyakan skrining perkembangan. Bila perlu, minta rujukan ke dokter spesialis yang dapat menilai anak lebih lanjut, dan cari tahu layanan intervensi dini yang tersedia. Di Indonesia, pemantauan perkembangan bisa dimulai di posyandu, puskesmas, atau dokter anak, lalu dilanjutkan ke klinik tumbuh kembang bila diperlukan. Panduan langkahnya ada di artikel ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah deteksi dini tumbuh kembang anak') + ' dan ' + a('intervensi-dini', 'intervensi dini') + '.'),
+  p('Perhatian khusus layak diberikan pada kemampuan yang hilang. Anak yang dulu sudah tersenyum, menoleh saat dipanggil, atau menunjuk untuk berbagi perhatian, lalu berhenti melakukannya, sebaiknya segera diperiksakan. Kehilangan kemampuan yang sudah dimiliki termasuk tanda yang secara tegas disebut CDC sebagai alasan untuk bertindak lebih awal.'),
+  p('Perkembangan sosial emosional yang terlambat bisa berkaitan dengan berbagai hal, mulai dari gangguan pendengaran, keterlambatan bahasa, sampai kondisi perkembangan seperti autisme. Karena itu, penilaian sebaiknya dilakukan tenaga kesehatan, bukan disimpulkan sendiri dari daftar di internet. Bila ada kekhawatiran tentang autisme, informasi awal tersedia di artikel ' + a('autisme-adalah', 'autisme adalah') + '. Yang terpenting, makin cepat kebutuhan anak dikenali, makin cepat pula dukungan yang tepat bisa diberikan.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(sFaq),
+];
+
+articles.push({
+  slug: 'milestone-sosial-emosional-anak-0-3-tahun',
+  titleTag: 'Milestone Sosial Emosional Anak 0-3 Tahun Menurut CDC | YUKA',
+  metaDesc: 'Milestone sosial emosional anak 0-3 tahun berdasarkan daftar CDC: dari senyum sosial usia 2 bulan, takut orang asing usia 9 bulan, empati usia 2 tahun, sampai ikut bermain usia 3 tahun, plus cara menstimulasi dan kapan perlu waspada.',
+  keywords: 'milestone sosial emosional anak 0-3 tahun, perkembangan sosial emosional anak, milestone anak, perkembangan sosial bayi, tahapan emosi anak',
+  ogTitle: 'Milestone Sosial Emosional Anak 0-3 Tahun Menurut CDC',
+  ogDesc: 'Panduan untuk orang tua: tahapan sosial emosional anak dari bayi sampai 3 tahun, cara menstimulasi, dan kapan perlu bertindak lebih awal.',
+  h1: 'Milestone Sosial Emosional Anak 0-3 Tahun: Tahapan, Stimulasi, dan Tanda Waspada',
+  crumb: 'Milestone Sosial Emosional Anak 0-3 Tahun',
+  category: 'Parenting',
+  datePublished: '2026-12-27T08:00:00+07:00', dateModified: '2026-12-27T08:00:00+07:00',
+  dateDisplay: '27 Desember 2026', readTime: '14 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/milestone-sosial-emosional-hero.webp`, w: 1200, h: 800,
+    alt: 'Seorang guru berswafoto bersama sekelompok siswa yang tersenyum dan mengacungkan jari di ruang kelas berdinding biru',
+    caption: 'Wali kelas bersama siswa kelas VII B SMPN Satap Oebelo, Timor Tengah Selatan, dalam kegiatan mengecat tembok kelas bersama. Kemampuan bergaul seperti ini berakar dari perkembangan sosial emosional sejak usia dini.',
+    credit: CM(S_HERO, 'Cilvan Fanggidae', 'CC BY-SA 4.0'),
+  },
+  bodyHtml: sBody.join('\n'), faq: sFaq,
+  related: [
+    { href: '/artikel/apa-itu-keterampilan-sosial-anak', title: 'Apa Itu Keterampilan Sosial Anak', desc: 'Keterampilan bergaul dan cara melatihnya.' },
+    { href: '/artikel/langkah-langkah-deteksi-dini-tumbuh-kembang-anak', title: 'Deteksi Dini Tumbuh Kembang', desc: 'Langkah memantau perkembangan anak.' },
+    { href: '/artikel/intervensi-dini', title: 'Intervensi Dini', desc: 'Dukungan sejak usia awal.' },
+  ],
+  tags: ['MilestoneAnak', 'SosialEmosional', 'TumbuhKembang'],
+  sources: [
+    { url: MS('2-months'), label: 'CDC: Milestones by 2 Months' },
+    { url: MS('4-months'), label: 'CDC: Milestones by 4 Months' },
+    { url: MS('6-months'), label: 'CDC: Milestones by 6 Months' },
+    { url: MS('9-months'), label: 'CDC: Milestones by 9 Months' },
+    { url: MS('1-year'), label: 'CDC: Milestones by 1 Year' },
+    { url: MS('15-months'), label: 'CDC: Milestones by 15 Months' },
+    { url: MS('18-months'), label: 'CDC: Milestones by 18 Months (termasuk tips tantrum dan bermain pura-pura)' },
+    { url: MS('2-years'), label: 'CDC: Milestones by 2 Years (definisi milestone 75 persen, tips, kapan bertindak)' },
+    { url: MS('30-months'), label: 'CDC: Milestones by 30 Months' },
+    { url: MS('3-years'), label: 'CDC: Milestones by 3 Years (tips emosi dan aturan)' },
+    { url: URL_CDC_AE, label: 'CDC: About Learn the Signs. Act Early.' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti skrining perkembangan oleh tenaga kesehatan.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
