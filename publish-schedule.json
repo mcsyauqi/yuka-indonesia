@@ -178,5 +178,15 @@
     "category": "Terapi",
     "readTime": "15 menit baca",
     "date": "2026-12-24"
+  },
+  {
+    "slug": "sindrom-down-mosaik",
+    "file": "artikel/sindrom-down-mosaik.html",
+    "title": "Sindrom Down Mosaik Adalah: Penyebab, Ciri, Diagnosis, dan Dukungannya",
+    "description": "Sindrom Down mosaik adalah jenis sindrom Down ketika hanya sebagian sel memiliki kromosom 21 tambahan. Pelajari bedanya dengan trisomi 21 dan translokasi, cara terjadinya, ciri, faktor risiko, diagnosis kariotipe, dan dukungan tumbuh kembang, berdasarkan NDSS, NICHD, CDC, dan MedlinePlus.",
+    "image": "assets/images/artikel/sindrom-down-mosaik-hero.webp",
+    "category": "Kesehatan",
+    "readTime": "14 menit baca",
+    "date": "2026-12-25"
   }
 ]

@@ -416,6 +416,175 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau terapis wicara.',
 });
 
+
+// ---------------------------------------------------------------------------
+// Artikel 3: sindrom Down mosaik (25 Des 2026)
+// Keyword: "sindrom down mosaik adalah" (tab Riset Keyword Batch 5, baris 34)
+// ---------------------------------------------------------------------------
+const URL_NDSS = 'https://ndss.org/about';
+const URL_MPG_DS = 'https://medlineplus.gov/genetics/condition/down-syndrome/';
+const URL_NICHD_DS = 'https://www.nichd.nih.gov/health/topics/down/conditioninfo/causes';
+const URL_CDC_DS = 'https://www.cdc.gov/birth-defects/about/down-syndrome.html';
+const URL_GG_MOS = 'https://www.genome.gov/genetics-glossary/Mosaicism';
+const M_HERO = 'https://commons.wikimedia.org/wiki/File:World_Down_Syndrome_Day_(47435738941).jpg';
+
+const mSections = [
+  ['pengertian', 'Apa itu sindrom Down mosaik'],
+  ['jenis', 'Tiga jenis sindrom Down'],
+  ['terjadi', 'Bagaimana mosaik terjadi'],
+  ['ciri', 'Ciri dan kondisi kesehatan'],
+  ['risiko', 'Faktor risiko dan apakah diturunkan'],
+  ['diagnosis', 'Cara diagnosis sindrom Down mosaik'],
+  ['dukungan', 'Tumbuh kembang dan dukungan'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const mFaq = [
+  { q: 'Apa itu sindrom Down mosaik?', a: 'Sindrom Down mosaik adalah jenis sindrom Down ketika hanya sebagian sel tubuh yang memiliki kromosom 21 tambahan, sedangkan sel lainnya memiliki jumlah kromosom yang biasa. NDSS menjelaskan bahwa pada mosaik terdapat campuran dua jenis sel: sebagian berisi 46 kromosom dan sebagian berisi 47 kromosom.' },
+  { q: 'Seberapa sering sindrom Down mosaik terjadi?', a: 'Mosaik adalah jenis sindrom Down yang paling jarang. NDSS menyebut mosaik hanya sekitar 2 persen dari seluruh kasus sindrom Down, sedangkan NICHD menyebut persentasenya kecil, kurang dari 5 persen kasus.' },
+  { q: 'Apakah gejala sindrom Down mosaik lebih ringan?', a: 'Bisa, tetapi tidak selalu. CDC menyebut orang dengan sindrom Down mosaik mungkin memiliki lebih sedikit ciri sindrom Down, dan NDSS menyebut penelitian menunjukkan hal serupa. Namun NDSS menegaskan generalisasi tidak mungkin dibuat karena kemampuan orang dengan sindrom Down sangat beragam.' },
+  { q: 'Apakah sindrom Down mosaik diturunkan dari orang tua?', a: 'Tidak. MedlinePlus Genetics menyebut sindrom Down mosaik, seperti trisomi 21, tidak diturunkan. Kondisi ini terjadi sebagai peristiwa acak saat pembelahan sel di awal perkembangan janin. NDSS juga menyebut faktor keturunan tidak berperan pada trisomi 21 dan mosaik.' },
+  { q: 'Bagaimana sindrom Down mosaik bisa terjadi?', a: 'NICHD menjelaskan dua kemungkinan. Pertama, kesalahan pembelahan sel terjadi di awal perkembangan setelah sel telur dan sperma yang normal bersatu. Kedua, sejak pembuahan sudah ada kromosom 21 tambahan, lalu di awal perkembangan sebagian sel kehilangan kromosom tambahan itu.' },
+  { q: 'Bagaimana cara memastikan sindrom Down mosaik?', a: 'Diagnosis dipastikan dengan pemeriksaan kromosom. NDSS menjelaskan bahwa setelah lahir, dokter mengambil sampel darah untuk membuat kariotipe, yaitu foto kromosom yang dikelompokkan menurut ukuran, jumlah, dan bentuk. Mosaik didiagnosis bila ditemukan campuran sel dengan 46 dan 47 kromosom.' },
+  { q: 'Apakah usia ibu berpengaruh pada sindrom Down mosaik?', a: 'Menurut NDSS, usia adalah satu-satunya faktor yang dikaitkan dengan meningkatnya peluang memiliki bayi dengan sindrom Down jenis nondisjungsi atau mosaik. Namun karena angka kelahiran lebih tinggi pada perempuan muda, 51 persen anak dengan sindrom Down lahir dari perempuan berusia di bawah 35 tahun.' },
+  { q: 'Apakah anak dengan sindrom Down mosaik membutuhkan terapi?', a: 'Kebutuhannya bergantung pada kondisi masing-masing anak. MedlinePlus Genetics menyebut anak dengan sindrom Down sering mengalami keterlambatan perkembangan, termasuk bicara dan bahasa yang berkembang lebih lambat. Pemantauan tumbuh kembang dan intervensi dini sesuai kebutuhan anak tetap disarankan, walaupun gejalanya tampak ringan.' },
+];
+
+addDiagram(`${IMG}/sindrom-down-mosaik-tiga-jenis.webp`, svg.cards('Tiga jenis sindrom Down', 'Persentase kasus menurut NDSS', [
+  { h: 'Trisomi 21 (sekitar 95%)', items: ['Kromosom 21 tambahan di setiap sel', 'Akibat nondisjungsi', 'Tidak diturunkan'] },
+  { h: 'Translokasi (sekitar 3%)', items: ['Jumlah kromosom tetap 46', 'Bagian kromosom 21 menempel ke kromosom lain', 'Sepertiga kasus ada faktor keturunan'] },
+  { h: 'Mosaik (sekitar 2%)', items: ['Campuran sel 46 dan 47 kromosom', 'Terjadi di awal perkembangan janin', 'Tidak diturunkan'] },
+]));
+addDiagram(`${IMG}/sindrom-down-mosaik-cara-terjadi.webp`, svg.cards('Dua jalan terjadinya mosaik', 'Rangkuman dari NICHD dan MedlinePlus Genetics', [
+  { h: 'Jalan pertama', items: ['Sel telur dan sperma normal bersatu', 'Kesalahan pembelahan sel terjadi di awal perkembangan', 'Sebagian sel mendapat kromosom 21 tambahan'] },
+  { h: 'Jalan kedua', items: ['Sejak pembuahan sudah ada kromosom 21 tambahan', 'Di awal perkembangan sebagian sel kehilangan kromosom itu', 'Hasilnya campuran dua jenis sel'] },
+]));
+addDiagram(`${IMG}/sindrom-down-mosaik-perbandingan.webp`, svg.grid('Perbandingan jenis sindrom Down', 'Dari NDSS, NICHD, dan MedlinePlus Genetics', ['Aspek', 'Trisomi 21', 'Translokasi', 'Mosaik'], [
+  ['Kromosom 21 tambahan', 'Di semua sel', 'Sebagian, menempel', 'Di sebagian sel'],
+  ['Jumlah kromosom', '47', '46', 'Campuran 46 dan 47'],
+  ['Diturunkan?', 'Tidak', 'Sepertiga kasus', 'Tidak'],
+  ['Kaitan usia ibu', 'Ada', 'Tidak tampak', 'Ada'],
+], [280, 276, 276, 276]));
+addDiagram(`${IMG}/sindrom-down-mosaik-langkah.webp`, svg.flow('Langkah setelah diagnosis', 'Disusun dari CDC, NDSS, dan MedlinePlus Genetics', [
+  { h: 'Pastikan diagnosis', d: 'Pemeriksaan kromosom (kariotipe) dan penjelasan dari dokter.' },
+  { h: 'Konseling genetik', d: 'Memahami jenis sindrom Down dan peluang kehamilan berikutnya.' },
+  { h: 'Cek kesehatan', d: 'Jantung, tiroid, pendengaran, dan penglihatan dipantau rutin.' },
+  { h: 'Pantau tumbuh kembang', d: 'Motorik, bicara, dan bahasa dicatat sesuai usia.' },
+  { h: 'Intervensi dini', d: 'Terapi wicara, fisik, atau okupasi sesuai kebutuhan anak.' },
+  { h: 'Sekolah dan komunitas', d: 'Pendidikan yang sesuai dan dukungan sesama keluarga.' },
+]));
+
+const mBody = [
+  p('<strong>Sindrom Down mosaik</strong> adalah jenis sindrom Down ketika kromosom 21 tambahan hanya ada di sebagian sel tubuh, sedangkan sel lainnya memiliki jumlah kromosom yang biasa. ' + ext(URL_CDC_DS, 'CDC') + ' (Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat) menjelaskan bahwa kata mosaik berarti campuran atau kombinasi: sebagian sel memiliki tiga salinan kromosom 21, sementara sel lain memiliki dua salinan seperti biasa.'),
+  p('Banyak orang tua baru mendengar istilah ini saat menerima hasil pemeriksaan kromosom anaknya, lalu bertanya-tanya apa bedanya dengan sindrom Down pada umumnya dan apa artinya bagi masa depan anak. Artikel ini membahas pengertian sindrom Down mosaik, bedanya dengan jenis lain, bagaimana kondisi ini terjadi, ciri dan kondisi kesehatan yang perlu dipantau, faktor risiko, cara diagnosis, serta dukungan tumbuh kembang. Sumber utamanya NDSS (Masyarakat Sindrom Down Nasional Amerika), MedlinePlus Genetics, NICHD, dan CDC. Gambaran umum sindrom Down ada di artikel ' + a('down-syndrome-adalah', 'down syndrome adalah') + '.'),
+  toc(mSections),
+
+  '<h2 id="pengertian">Apa itu sindrom Down mosaik</h2>',
+  p('Tubuh manusia biasanya memiliki 46 kromosom di setiap sel, tersusun dalam 23 pasang. Sindrom Down terjadi bila ada salinan tambahan dari kromosom nomor 21, baik utuh maupun sebagian. ' + ext(URL_NDSS, 'NDSS') + ' menjelaskan bahwa sindrom Down mosaik didiagnosis bila ada campuran dua jenis sel, yaitu sebagian berisi 46 kromosom seperti biasa dan sebagian berisi 47 kromosom. Sel yang berisi 47 kromosom itulah yang memiliki kromosom 21 tambahan.'),
+  p('Istilah mosaik sendiri tidak hanya dipakai untuk sindrom Down. ' + ext(URL_GG_MOS, 'National Human Genome Research Institute') + ' (lembaga riset genom Amerika Serikat) menjelaskan mosaikisme sebagai keadaan ketika seseorang memiliki sel dengan susunan genetik yang berbeda dari sel tubuh lainnya, misalnya karena penambahan atau kehilangan satu kromosom. Kondisi ini bisa berasal dari kesalahan genetik setelah pembuahan, pada masa sangat awal perkembangan embrio, atau lebih belakangan, dan dapat mengenai jenis sel apa pun.'),
+  p(ext(URL_MPG_DS, 'MedlinePlus Genetics') + ' menyebut hanya sebagian sangat kecil orang dengan sindrom Down yang memiliki salinan tambahan kromosom 21 di sebagian sel tubuhnya saja, dan pada mereka kondisi ini disebut sindrom Down mosaik. Karena jumlah sel yang membawa kromosom tambahan berbeda pada setiap orang, gambaran kondisi ini juga bisa sangat beragam dari satu anak ke anak lain.'),
+  p('Hal yang penting dipahami sejak awal: sindrom Down mosaik tetaplah sindrom Down. Anak tetap membutuhkan pemantauan kesehatan dan dukungan tumbuh kembang seperti anak dengan jenis sindrom Down lainnya. Yang berbeda adalah cara terjadinya, dan pada sebagian anak, jumlah ciri yang tampak.'),
+
+  '<h2 id="jenis">Tiga jenis sindrom Down</h2>',
+  p('NDSS membagi sindrom Down menjadi tiga jenis. Memahami ketiganya membantu orang tua membaca hasil pemeriksaan kromosom dan memahami penjelasan dokter.'),
+  diag(`${IMG}/sindrom-down-mosaik-tiga-jenis.webp`, 'Diagram tiga jenis sindrom Down: trisomi 21 sekitar 95 persen, translokasi sekitar 3 persen, dan mosaik sekitar 2 persen kasus, beserta ciri masing-masing', 'Tiga jenis sindrom Down dan perkiraan persentase kasusnya menurut NDSS.'),
+  p('<strong>Trisomi 21.</strong> Ini jenis yang paling umum. NDSS menyebut jenis ini mencakup 95 persen kasus. Sindrom Down biasanya disebabkan oleh kesalahan pembelahan sel yang disebut nondisjungsi: sebelum atau saat pembuahan, sepasang kromosom 21 di sel sperma atau sel telur gagal berpisah, sehingga embrio memiliki tiga salinan kromosom 21. Saat embrio berkembang, kromosom tambahan itu ikut tersalin ke setiap sel tubuh.'),
+  p('<strong>Translokasi.</strong> NDSS menyebut jenis ini mencakup sekitar 3 persen kasus. Jumlah kromosom di dalam sel tetap 46, tetapi salinan tambahan kromosom 21, utuh atau sebagian, menempel ke kromosom lain, biasanya kromosom 14. NICHD (Institut Nasional Kesehatan Anak dan Perkembangan Manusia, Amerika Serikat) menyebut tidak ada perbedaan kognitif atau medis yang khas antara orang dengan translokasi dan orang dengan trisomi 21 lengkap.'),
+  p('<strong>Mosaik.</strong> NDSS menyebut mosaik sebagai jenis sindrom Down yang paling jarang, hanya sekitar 2 persen dari seluruh kasus. ' + ext(URL_NICHD_DS, 'NICHD') + ' menyebut persentasenya kecil, kurang dari 5 persen kasus, dan menjelaskan bahwa pada mosaik sebagian besar sel tubuh memiliki kromosom tambahan tetapi sebagian lainnya tidak. Perbedaan angka antarsumber ini wajar karena perbedaan data yang dipakai, dan keduanya sepakat bahwa mosaik jarang ditemukan.'),
+  diag(`${IMG}/sindrom-down-mosaik-perbandingan.webp`, 'Tabel visual perbandingan trisomi 21, translokasi, dan mosaik: letak kromosom tambahan, jumlah kromosom, faktor keturunan, dan kaitan dengan usia ibu', 'Perbandingan tiga jenis sindrom Down, dirangkum dari NDSS, NICHD, dan MedlinePlus Genetics.'),
+
+  '<h2 id="terjadi">Bagaimana mosaik terjadi</h2>',
+  p('Berbeda dengan trisomi 21 yang kesalahannya sudah terjadi di sel telur atau sperma, mosaik terjadi setelah pembuahan. MedlinePlus Genetics menjelaskan bahwa sindrom Down mosaik terjadi sebagai peristiwa acak saat pembelahan sel pada awal perkembangan janin. Akibatnya, sebagian sel tubuh memiliki dua salinan kromosom 21 seperti biasa, sedangkan sel lainnya memiliki tiga salinan.'),
+  p('NICHD menjelaskan dua jalan yang bisa menghasilkan mosaik. Jalan pertama, kesalahan pembelahan sel terjadi di awal perkembangan setelah sel telur dan sperma yang normal bersatu. Jalan kedua, sejak pembuahan sudah ada kromosom 21 tambahan, lalu pada awal perkembangan sebagian sel kehilangan kromosom tambahan tersebut. Kedua jalan ini sama-sama berujung pada campuran dua jenis sel di dalam tubuh.'),
+  diag(`${IMG}/sindrom-down-mosaik-cara-terjadi.webp`, 'Diagram dua jalan terjadinya sindrom Down mosaik: kesalahan pembelahan sel setelah pembuahan normal, atau sebagian sel kehilangan kromosom 21 tambahan', 'Dua jalan terjadinya sindrom Down mosaik menurut NICHD dan MedlinePlus Genetics. Keduanya peristiwa acak, bukan akibat perbuatan orang tua.'),
+  p('Untuk memahami istilah nondisjungsi, NICHD memberi penjelasan sederhana. Biasanya ketika satu sel membelah menjadi dua, pasangan kromosom terpisah sehingga satu kromosom dari pasangan itu masuk ke satu sel dan pasangannya masuk ke sel lain. Pada nondisjungsi terjadi kesalahan: kedua kromosom dari satu pasangan masuk ke satu sel, sedangkan sel lainnya tidak mendapat kromosom dari pasangan itu sama sekali.'),
+  p('Karena terjadi secara acak saat sel membelah, orang tua tidak perlu menyalahkan diri sendiri. Tidak ada makanan, kegiatan, atau perbuatan selama kehamilan yang disebut sumber-sumber di atas sebagai penyebab sindrom Down mosaik. MedlinePlus Genetics menyebut para peneliti meyakini bahwa salinan tambahan gen pada kromosom 21 mengganggu jalannya perkembangan, sehingga muncul ciri khas sindrom Down dan meningkatnya risiko masalah kesehatan.'),
+
+  '<h2 id="ciri">Ciri dan kondisi kesehatan</h2>',
+  p('Pertanyaan yang paling sering diajukan orang tua adalah apakah sindrom Down mosaik lebih ringan. CDC menyebut orang dengan sindrom Down mosaik mungkin memiliki lebih sedikit ciri sindrom Down. NDSS juga menyebut penelitian menunjukkan orang dengan sindrom Down mosaik mungkin memiliki lebih sedikit ciri dibanding jenis lain. Namun NDSS menegaskan bahwa generalisasi tidak mungkin dibuat karena kemampuan orang dengan sindrom Down sangat beragam. NICHD juga menyebut gejala seseorang dengan mosaik bisa berbeda dari gejala orang dengan trisomi 21 lengkap atau translokasi.'),
+  p('Artinya, label mosaik tidak bisa dipakai untuk menebak kemampuan anak. Ada anak dengan mosaik yang cirinya hampir tidak terlihat, ada pula yang kebutuhannya mirip anak dengan trisomi 21. Yang paling bisa dipercaya adalah pengamatan langsung terhadap perkembangan anak dari waktu ke waktu bersama dokter dan terapis.'),
+  p('Karena itu, kondisi kesehatan yang dikaitkan dengan sindrom Down secara umum tetap perlu dipantau pada anak dengan mosaik. MedlinePlus Genetics menyebut sindrom Down berkaitan dengan disabilitas intelektual yang biasanya ringan sampai sedang, wajah yang khas, dan tonus otot lemah (hipotonia) pada masa bayi. Sekitar separuh anak dengan sindrom Down lahir dengan kelainan jantung. Kelainan saluran cerna, seperti sumbatan usus, lebih jarang ditemukan.'),
+  ul([
+    '<strong>Tiroid.</strong> MedlinePlus Genetics menyebut sekitar 15 persen orang dengan sindrom Down memiliki kelenjar tiroid yang kurang aktif (hipotiroidisme). Pembahasan lengkapnya ada di artikel ' + a('hipotiroid-pada-anak-down-syndrome', 'hipotiroid pada anak down syndrome') + '.',
+    '<strong>Pendengaran dan penglihatan.</strong> Risiko masalah pendengaran dan penglihatan meningkat menurut MedlinePlus Genetics. Lihat artikel ' + a('masalah-penglihatan-pada-anak-down-syndrome', 'masalah penglihatan pada anak down syndrome') + '.',
+    '<strong>Pencernaan.</strong> MedlinePlus Genetics menyebut risiko refluks asam lambung dan penyakit seliaka (tidak tahan protein gandum bernama gluten) meningkat.',
+    '<strong>Darah.</strong> Sebagian kecil anak dengan sindrom Down mengalami leukemia, yaitu kanker sel pembentuk darah, menurut MedlinePlus Genetics.',
+    '<strong>Otot.</strong> Tonus otot yang lemah pada masa bayi memengaruhi perkembangan motorik. Latihan yang membantu dibahas di artikel ' + a('terapi-fisik-untuk-anak-hipotonia', 'terapi fisik untuk anak hipotonia') + '.',
+  ]),
+  p('Daftar di atas adalah angka untuk sindrom Down secara umum, bukan khusus mosaik. Sumber yang kami pakai tidak memuat angka terpisah untuk jenis mosaik, jadi pemeriksaan kesehatan anak sebaiknya mengikuti jadwal pemantauan yang dianjurkan dokter anak untuk sindrom Down. Kabar baiknya, NDSS mencatat kemajuan perawatan, terutama operasi jantung, membuat sebanyak 80 persen orang dewasa dengan sindrom Down mencapai usia 60 tahun, dan banyak yang hidup lebih lama. Topik ini dibahas juga di artikel ' + a('penuaan-pada-penyandang-down-syndrome', 'penuaan pada penyandang down syndrome') + '.'),
+
+  '<h2 id="risiko">Faktor risiko dan apakah diturunkan</h2>',
+  p('MedlinePlus Genetics menyebut sindrom Down mosaik, sama seperti trisomi 21, tidak diturunkan. NDSS juga menegaskan bahwa ketiga jenis sindrom Down adalah kondisi genetik (berkaitan dengan gen), tetapi hanya 1 persen dari seluruh kasus yang memiliki komponen keturunan. Faktor keturunan tidak berperan pada trisomi 21 dan mosaik. Komponen keturunan hanya ditemukan pada sepertiga kasus translokasi, yaitu bila salah satu orang tua membawa kromosom translokasi yang seimbang.'),
+  p('Penyebab adanya kromosom tambahan masih belum diketahui. Menurut NDSS, usia adalah satu-satunya faktor yang dikaitkan dengan meningkatnya peluang memiliki bayi dengan sindrom Down jenis nondisjungsi atau mosaik. NDSS memberi gambaran peluang menurut usia ibu untuk sindrom Down secara umum, seperti pada tabel berikut.'),
+  table('Peluang mengandung bayi dengan sindrom Down menurut usia ibu', ['Usia ibu', 'Perkiraan peluang', 'Sumber'], [
+    ['35 tahun', 'Sekitar 1 dari 350', 'NDSS'],
+    ['40 tahun', 'Sekitar 1 dari 100', 'NDSS'],
+    ['45 tahun', 'Sekitar 1 dari 30', 'NDSS'],
+    ['Semua usia', 'Peluang ada, meningkat seiring usia', 'MedlinePlus Genetics'],
+  ]),
+  p('Angka itu perlu dibaca dengan hati-hati. NDSS mencatat bahwa karena angka kelahiran lebih tinggi pada perempuan yang lebih muda, 51 persen anak dengan sindrom Down justru lahir dari perempuan berusia di bawah 35 tahun. NDSS juga menyebut tambahan kromosom 21 bisa berasal dari ayah maupun ibu, dan sekitar 5 persen kasus ditelusuri berasal dari ayah. MedlinePlus Genetics menambahkan bahwa sindrom Down terjadi pada sekitar 1 dari 700 bayi baru lahir.'),
+  p('Bagi keluarga yang merencanakan kehamilan berikutnya, NDSS menyebut konseling genetik makin penting. Konselor genetik dapat menjelaskan jenis sindrom Down yang dialami anak dan apa artinya bagi kehamilan selanjutnya, terutama bila hasil pemeriksaan menunjukkan translokasi. NICHD juga menyebut pemeriksaan kromosom orang tua dapat memperlihatkan apakah translokasi menjadi penyebabnya.'),
+  p('NDSS memberi gambaran peluang berulang yang sering ditanyakan keluarga. Setelah orang tua memiliki bayi dengan trisomi 21 (nondisjungsi) atau translokasi, peluang memiliki bayi lain dengan trisomi 21 diperkirakan 1 dari 100 sampai usia 40 tahun. Pada translokasi, peluang berulang sekitar 3 persen bila ayah pembawa dan 10 sampai 15 persen bila ibu pembawa. NDSS tidak menyebut angka berulang khusus untuk mosaik, sehingga pertanyaan tentang kehamilan berikutnya paling tepat dibicarakan langsung dengan konselor genetik atau dokter kandungan, dengan membawa hasil pemeriksaan kromosom anak.'),
+
+  '<h2 id="diagnosis">Cara diagnosis sindrom Down mosaik</h2>',
+  p('Pemeriksaan bisa dilakukan sebelum atau sesudah bayi lahir. NDSS dan CDC membedakan dua kelompok pemeriksaan kehamilan. <strong>Tes skrining</strong> hanya memperkirakan peluang janin memiliki sindrom Down dan tidak memberi kepastian. Sebagian besar tes skrining berupa tes darah dan USG. <strong>Tes diagnostik</strong> dapat memberi diagnosis pasti dengan ketepatan hampir 100 persen menurut NDSS, tetapi membawa risiko lebih besar. CDC juga mengingatkan bahwa baik tes skrining maupun tes diagnostik tidak bisa meramalkan seberapa besar dampak sindrom Down pada bayi.'),
+  p('NDSS menyebut dua tes diagnostik yang tersedia selama kehamilan: CVS (pengambilan sampel jaringan plasenta) pada trimester pertama, antara minggu ke-11 dan ke-14, dan amniosentesis (pengambilan sampel air ketuban) pada trimester kedua, antara minggu ke-15 dan ke-20. Kedua prosedur ini membawa risiko keguguran sampai 1 persen. Keputusan menjalani tes ini sebaiknya dibicarakan dengan dokter kandungan.'),
+  p('Setelah lahir, NDSS menjelaskan bahwa sindrom Down biasanya dikenali dari ciri fisik tertentu, seperti tonus otot rendah, satu garis dalam di telapak tangan, profil wajah yang sedikit datar, dan mata yang miring ke atas. Karena ciri-ciri ini bisa juga ada pada bayi tanpa sindrom Down, dokter memastikannya dengan analisis kromosom yang disebut kariotipe. Dokter mengambil sampel darah, memotret kromosom di dalam sel, lalu mengelompokkannya menurut ukuran, jumlah, dan bentuk.'),
+  p('Pada anak dengan mosaik, ciri fisik bisa lebih sedikit, sehingga kariotipe menjadi kunci. Mosaik didiagnosis bila pemeriksaan menemukan campuran sel dengan 46 kromosom dan sel dengan 47 kromosom, seperti dijelaskan NDSS. Bila hasil pemeriksaan menyebut kata mosaik, jangan ragu meminta dokter atau konselor genetik menjelaskan arti hasil itu dengan bahasa yang mudah dipahami.'),
+
+  '<h2 id="dukungan">Tumbuh kembang dan dukungan</h2>',
+  p('MedlinePlus Genetics menyebut keterlambatan perkembangan sering dilaporkan pada anak dengan sindrom Down. Anak bisa mengalami masalah pertumbuhan, dan kemampuan bicara serta bahasanya berkembang lebih lambat dibanding anak lain. Ucapan anak juga bisa sulit dipahami. Sebagian anak menunjukkan masalah perhatian, perilaku obsesif kompulsif, atau sifat keras kepala dan tantrum, dan sebagian kecil juga didiagnosis gangguan spektrum autisme.'),
+  diag(`${IMG}/sindrom-down-mosaik-langkah.webp`, 'Diagram alur enam langkah setelah diagnosis sindrom Down mosaik: pastikan diagnosis, konseling genetik, cek kesehatan, pantau tumbuh kembang, intervensi dini, serta sekolah dan komunitas', 'Langkah umum yang dapat ditempuh keluarga setelah diagnosis, disusun dari CDC, NDSS, dan MedlinePlus Genetics. Rencana rinci disusun bersama dokter anak.'),
+  p('Walaupun gejala anak dengan mosaik bisa lebih ringan, pemantauan tetap penting agar kebutuhan anak tidak terlewat. CDC menegaskan bahwa orang yang didiagnosis sindrom Down dapat menjalani hidup yang sehat dengan perawatan yang mendukung, dan banyak di antaranya hidup bahagia dan sehat. Langkah yang umumnya ditempuh keluarga meliputi pemeriksaan kesehatan berkala, pemantauan tumbuh kembang, dan intervensi dini sesuai kebutuhan. Panduan intervensi dini ada di artikel ' + a('intervensi-dini', 'intervensi dini') + ' dan ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah deteksi dini tumbuh kembang anak') + '.'),
+  ul([
+    '<strong>Terapi wicara.</strong> Karena bicara dan bahasa berkembang lebih lambat, terapi wicara sering dibutuhkan. Penjelasannya ada di artikel ' + a('terapi-wicara', 'terapi wicara') + '.',
+    '<strong>Terapi fisik dan okupasi.</strong> Membantu kekuatan otot, keseimbangan, dan kemandirian sehari-hari seperti makan dan berpakaian.',
+    '<strong>Pendidikan yang sesuai.</strong> Banyak anak dengan sindrom Down belajar bersama teman sebaya di sekolah inklusi, dengan penyesuaian sesuai kebutuhan. Lihat artikel ' + a('program-pembelajaran-individual', 'program pembelajaran individual') + '.',
+    '<strong>Dukungan keluarga.</strong> Bergabung dengan komunitas orang tua anak dengan sindrom Down membantu keluarga berbagi pengalaman dan informasi.',
+  ]),
+  p('Bahasa juga ikut membentuk cara pandang. NDSS menyediakan panduan bahasa yang dianjurkan (Preferred Language Guide). Di YUKA kami memakai sebutan yang mengutamakan orang, misalnya "anak dengan sindrom Down". Cara menyebut ini mengingatkan kita bahwa setiap anak adalah pribadi yang utuh, dengan minat, kemampuan, dan cita-citanya sendiri, bukan sekadar hasil pemeriksaan kromosom.'),
+  p('Di YUKA, kami percaya setiap anak berkebutuhan khusus berhak mendapat kesempatan belajar yang setara. Orang tua yang baru menerima diagnosis sindrom Down mosaik untuk anaknya tidak sendirian. Mulailah dari langkah kecil: pahami hasil pemeriksaan, susun jadwal pemantauan kesehatan bersama dokter anak, dan kenali kekuatan anak sejak dini.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(mFaq),
+];
+
+articles.push({
+  slug: 'sindrom-down-mosaik',
+  titleTag: 'Sindrom Down Mosaik Adalah: Penyebab, Ciri, Diagnosis | YUKA',
+  metaDesc: 'Sindrom Down mosaik adalah jenis sindrom Down ketika hanya sebagian sel memiliki kromosom 21 tambahan. Pelajari bedanya dengan trisomi 21 dan translokasi, cara terjadinya, ciri, faktor risiko, diagnosis kariotipe, dan dukungan tumbuh kembang, berdasarkan NDSS, NICHD, CDC, dan MedlinePlus.',
+  keywords: 'sindrom down mosaik adalah, sindrom down mosaik, down syndrome mosaik, mosaicism down syndrome, jenis sindrom down',
+  ogTitle: 'Sindrom Down Mosaik Adalah: Penyebab, Ciri, dan Diagnosis',
+  ogDesc: 'Panduan untuk orang tua: memahami sindrom Down mosaik, bedanya dengan jenis lain, dan langkah setelah diagnosis.',
+  h1: 'Sindrom Down Mosaik Adalah: Penyebab, Ciri, Diagnosis, dan Dukungannya',
+  crumb: 'Sindrom Down Mosaik',
+  category: 'Kesehatan',
+  datePublished: '2026-12-25T08:00:00+07:00', dateModified: '2026-12-25T08:00:00+07:00',
+  dateDisplay: '25 Desember 2026', readTime: '14 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/sindrom-down-mosaik-hero.webp`, w: 1200, h: 800,
+    alt: 'Beberapa perempuan berbincang dan tersenyum di sebuah ruangan resmi dengan bendera di latar belakang saat acara peringatan Hari Down Syndrome Sedunia',
+    caption: 'Peserta acara proklamasi Hari Down Syndrome Sedunia di Annapolis, Maryland, Amerika Serikat. Hari Down Syndrome Sedunia diperingati setiap 21 Maret.',
+    credit: CM(M_HERO, 'Maryland GovPics', 'CC BY 2.0'),
+  },
+  bodyHtml: mBody.join('\n'), faq: mFaq,
+  related: [
+    { href: '/artikel/down-syndrome-adalah', title: 'Down Syndrome Adalah', desc: 'Gambaran umum sindrom Down.' },
+    { href: '/artikel/hipotiroid-pada-anak-down-syndrome', title: 'Hipotiroid pada Anak Down Syndrome', desc: 'Pemantauan fungsi tiroid.' },
+    { href: '/artikel/intervensi-dini', title: 'Intervensi Dini', desc: 'Dukungan sejak usia awal.' },
+  ],
+  tags: ['SindromDown', 'Mosaik', 'Genetika'],
+  sources: [
+    { url: URL_NDSS, label: 'NDSS: About Down Syndrome (jenis, persentase, usia ibu, keturunan, diagnosis, harapan hidup)' },
+    { url: URL_MPG_DS, label: 'MedlinePlus Genetics: Down syndrome (ciri, kondisi kesehatan, frekuensi, penyebab, pewarisan)' },
+    { url: URL_NICHD_DS, label: 'NICHD: What causes Down syndrome? (nondisjungsi, mosaik, translokasi)' },
+    { url: URL_CDC_DS, label: 'CDC: About Down Syndrome (jenis mosaik, skrining dan tes diagnostik)' },
+    { url: URL_GG_MOS, label: 'National Human Genome Research Institute: Mosaicism (pengertian mosaikisme)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau konseling genetik.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
