@@ -168,5 +168,15 @@
     "category": "Kesehatan",
     "readTime": "16 menit baca",
     "date": "2026-12-23"
+  },
+  {
+    "slug": "gangguan-artikulasi-pada-anak",
+    "file": "artikel/gangguan-artikulasi-pada-anak.html",
+    "title": "Gangguan Artikulasi pada Anak: Tanda, Patokan Usia, Penyebab, dan Terapinya",
+    "description": "Gangguan artikulasi pada anak: pengertian, bedanya dengan gangguan fonologis, jenis kesalahan bunyi, patokan usia salah ucap yang wajar, penyebab, pemeriksaan terapis wicara, dan terapinya, berdasarkan ASHA, MedlinePlus, dan CHOP.",
+    "image": "assets/images/artikel/gangguan-artikulasi-hero.webp",
+    "category": "Terapi",
+    "readTime": "15 menit baca",
+    "date": "2026-12-24"
   }
 ]

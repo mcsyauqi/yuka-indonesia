@@ -243,6 +243,179 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter, psikolog, atau psikiater.',
 });
 
+
+// ---------------------------------------------------------------------------
+// Artikel 2: gangguan artikulasi pada anak (24 Des 2026)
+// Keyword: "gangguan artikulasi pada anak" (tab Riset Keyword Batch 5, baris 47)
+// Foto isi: frame video Dokumentasi YUKA (21 Jan 2026, 20260121_115836.mp4 detik 15),
+// video ini belum pernah dipakai artikel lain (jendela foto asli 1 dari 3).
+// ---------------------------------------------------------------------------
+const URL_ASHA_SSD = 'https://www.asha.org/public/speech/disorders/speech-sound-disorders/';
+const URL_ASHA_PP = 'https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/';
+const URL_MP_PD = 'https://medlineplus.gov/ency/article/001541.htm';
+const URL_CHOP_SSD = 'https://www.chop.edu/conditions-diseases/speech-sound-disorders';
+const AR_HERO = 'https://commons.wikimedia.org/wiki/File:Education_and_Developmental_Intervention_Services_(8174548).jpg';
+
+const arSections = [
+  ['pengertian', 'Apa itu gangguan artikulasi'],
+  ['jenis', 'Artikulasi dan fonologis: apa bedanya'],
+  ['tanda', 'Tanda gangguan artikulasi pada anak'],
+  ['wajar', 'Kapan salah ucap masih wajar'],
+  ['penyebab', 'Penyebab dan faktor risiko'],
+  ['diagnosis', 'Pemeriksaan oleh terapis wicara'],
+  ['terapi', 'Terapi gangguan artikulasi'],
+  ['rumah-sekolah', 'Dukungan di rumah dan sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const arFaq = [
+  { q: 'Apa itu gangguan artikulasi pada anak?', a: 'Gangguan artikulasi adalah kesulitan mengucapkan bunyi bicara tertentu dengan benar, sehingga anak mengganti, menghilangkan, menambah, atau mengubah bunyi dalam kata. Menurut ASHA, gangguan artikulasi termasuk kelompok gangguan bunyi bicara (speech sound disorder), bersama gangguan fonologis.' },
+  { q: 'Apa beda gangguan artikulasi dan gangguan fonologis?', a: 'CHOP menjelaskan gangguan artikulasi adalah kesulitan mengucapkan bunyi tertentu, misalnya bunyi dihilangkan, ditambah, didistorsi, atau diganti. Gangguan fonologis adalah pola kesalahan yang wajar pada anak kecil tetapi tetap bertahan melewati usia tertentu. Sebagian anak memiliki gabungan keduanya.' },
+  { q: 'Pada usia berapa anak seharusnya sudah jelas bicaranya?', a: 'MedlinePlus menyebut pada usia 3 tahun, minimal separuh ucapan anak seharusnya bisa dipahami orang yang baru dikenal. Sebagian besar bunyi seharusnya sudah benar pada usia 4 atau 5 tahun, kecuali beberapa bunyi seperti l, s, r, v, z, ch, sh, dan th, dan bunyi yang lebih sulit mungkin baru benar sepenuhnya pada usia 7 atau 8 tahun. Patokan ini disusun untuk anak berbahasa Inggris.' },
+  { q: 'Apakah anak cadel termasuk gangguan artikulasi?', a: 'Belum tentu. Salah ucap wajar terjadi selama anak belajar bicara, dan bunyi yang sulit memang dikuasai belakangan. Menurut MedlinePlus, kesalahan menjadi masalah bila tetap bertahan melewati usia ketika seharusnya sudah hilang. Bila anak masih belum bisa mengucapkan bunyi tertentu di usia 6 tahun, MedlinePlus menyarankan konsultasi.' },
+  { q: 'Apakah logat daerah termasuk gangguan artikulasi?', a: 'Tidak. ASHA menegaskan cara seseorang mengucapkan bunyi dipengaruhi tempat tinggal, komunitas, teman, serta bahasa dan dialek yang dipakai, dan perbedaan ini bukan gangguan bunyi bicara. CHOP juga menyebut sebagian perubahan bunyi bisa merupakan aksen atau dialek keluarga.' },
+  { q: 'Apakah gangguan artikulasi bisa sembuh sendiri?', a: 'Sebagian bisa. MedlinePlus menyebut bentuk ringan gangguan fonologis bisa hilang sendiri sekitar usia 6 tahun, dan banyak anak akhirnya berbicara hampir normal. Gejala yang lebih berat atau yang tidak membaik memerlukan terapi wicara.' },
+  { q: 'Apa yang dilakukan terapis wicara saat terapi artikulasi?', a: 'ASHA menyebut terapi dapat membantu anak mempelajari cara yang benar membuat bunyi, mengenali bunyi yang benar dan salah, serta melatih bunyi dalam kata, kalimat, dan cerita. MedlinePlus memberi contoh terapis menunjukkan posisi lidah atau bentuk bibir saat membuat bunyi.' },
+  { q: 'Apakah gangguan artikulasi memengaruhi kemampuan membaca?', a: 'Bisa. ASHA mencatat kemampuan mengucapkan bunyi yang lemah pada anak TK dikaitkan dengan hasil literasi yang lebih rendah, terutama bila disertai kesulitan bahasa atau kesadaran fonologis. MedlinePlus juga menyebut masalah sosial dan akademik, termasuk kesulitan membaca atau menulis, dapat terjadi sebagai akibatnya.' },
+];
+
+addDiagram(`${IMG}/gangguan-artikulasi-jenis-kesalahan.webp`, svg.cards('Empat jenis kesalahan bunyi', 'Kategori dari ASHA dan CHOP, contoh kata ilustrasi', [
+  { h: 'Substitusi', items: ['Bunyi diganti bunyi lain', 'Contoh: "lari" jadi "lali"'] },
+  { h: 'Omisi', items: ['Bunyi dihilangkan', 'Contoh: "sapu" jadi "apu"'] },
+  { h: 'Distorsi', items: ['Bunyi diucapkan tidak tepat', 'Contoh: "s" terdengar seperti desis samping'] },
+  { h: 'Adisi', items: ['Bunyi tambahan disisipkan', 'Contoh: "biru" jadi "bebiru"'] },
+]));
+addDiagram(`${IMG}/gangguan-artikulasi-vs-fonologis.webp`, svg.grid('Artikulasi dan fonologis', 'Rangkuman dari CHOP, ASHA, dan MedlinePlus', ['Aspek', 'Gangguan artikulasi', 'Gangguan fonologis'], [
+  ['Inti masalah', 'Gerak membentuk bunyi tertentu', 'Pola aturan bunyi dalam bahasa'],
+  ['Bentuk kesalahan', 'Bunyi tertentu salah di banyak kata', 'Pola, misalnya bunyi akhir selalu hilang'],
+  ['Bunyi bisa diucapkan?', 'Sulit diucapkan dalam banyak kata', 'Bisa diucapkan di kata lain'],
+  ['Fokus terapi', 'Posisi lidah, bibir, dan rahang', 'Kontras bunyi dan pola kata'],
+], [230, 430, 448]));
+addDiagram(`${IMG}/gangguan-artikulasi-kapan-periksa.webp`, svg.flow('Kapan perlu konsultasi', 'Tanda dari MedlinePlus dan ASHA', [
+  { h: 'Usia 3 tahun', d: 'Kurang dari separuh ucapan bisa dipahami orang yang baru dikenal.' },
+  { h: 'Usia 4 tahun', d: 'Ucapan anak masih sulit dipahami.' },
+  { h: 'Usia 6 tahun', d: 'Masih belum bisa mengucapkan bunyi tertentu.' },
+  { h: 'Usia 7 tahun', d: 'Masih menghilangkan, mengubah, atau mengganti bunyi.' },
+  { h: 'Kapan saja', d: 'Anak malu, diejek, atau enggan bicara karena ucapannya.' },
+  { h: 'Langkah awal', d: 'Cek pendengaran, lalu evaluasi oleh terapis wicara.' },
+]));
+
+const arBody = [
+  p('<strong>Gangguan artikulasi pada anak</strong> adalah kesulitan mengucapkan bunyi bicara tertentu dengan benar, sehingga anak mengganti, menghilangkan, menambah, atau mengubah bunyi dalam kata dan ucapannya sulit dipahami. Banyak orang tua mengenalnya dengan sebutan cadel, misalnya anak yang mengucapkan "r" menjadi "l". ' + ext(URL_ASHA_SSD, 'ASHA') + ' (Asosiasi Wicara, Bahasa, dan Pendengaran Amerika) menyebut gangguan ini sebagai bagian dari gangguan bunyi bicara atau <em>speech sound disorder</em>.'),
+  p('Salah ucap pada anak balita sebenarnya wajar. Yang perlu diperhatikan adalah kapan salah ucap itu seharusnya sudah hilang dan kapan perlu diperiksa. Artikel ini membahas pengertian gangguan artikulasi, bedanya dengan gangguan fonologis, tanda-tandanya, patokan usia, penyebab, pemeriksaan oleh terapis wicara, jenis terapi, dan cara mendukung anak di rumah dan sekolah. Sumber utamanya ASHA, MedlinePlus, dan CHOP (Rumah Sakit Anak Philadelphia).'),
+  toc(arSections),
+
+  '<h2 id="pengertian">Apa itu gangguan artikulasi</h2>',
+  p('ASHA menjelaskan bahwa anak dengan gangguan bunyi bicara mengalami kesulitan mengucapkan bunyi atau ucapannya sulit dipahami. Gangguan bunyi bicara bisa disebut juga gangguan artikulasi atau gangguan fonologis. Dalam halaman pedoman praktik untuk terapis, ' + ext(URL_ASHA_PP, 'ASHA') + ' mendefinisikan gangguan bunyi bicara sebagai kesulitan atau gabungan kesulitan dalam menangkap, menghasilkan gerakan, atau menyimpan gambaran bunyi bicara di dalam pikiran, termasuk aturan urutan bunyi yang boleh muncul dalam suatu bahasa.'),
+  p(ext(URL_MP_PD, 'MedlinePlus') + ' (perpustakaan kedokteran nasional Amerika Serikat) menyebut gangguan bunyi bicara sebagai ketidakmampuan membentuk bunyi kata dengan benar. Kelompok ini mencakup gangguan artikulasi, gangguan fonologis, gangguan kelancaran (seperti gagap), dan gangguan suara. Artikel ini berfokus pada gangguan artikulasi, sedangkan gagap dibahas di artikel ' + a('gagap-pada-anak', 'gagap pada anak') + '.'),
+  p('Seberapa sering terjadi? ASHA mencatat angka kejadiannya sangat bervariasi antarpenelitian karena perbedaan klasifikasi dan usia anak yang diteliti. Secara keseluruhan, 2,1 sampai 23 persen anak usia 4 sampai 6 tahun diperkirakan mengalami gangguan bunyi bicara. ASHA juga menyebut gangguan ini lebih sering pada anak laki-laki, dengan perbandingan sekitar 2 banding 1 pada anak usia sekolah dasar. MedlinePlus juga menyebut gangguan fonologis lebih sering dialami anak laki-laki.'),
+  p('Gangguan artikulasi berbeda dari keterlambatan bicara dan gangguan bahasa. Anak dengan gangguan artikulasi bisa saja punya kosakata yang banyak dan kalimat yang lengkap, tetapi bunyinya salah. Sebaliknya, anak dengan gangguan bahasa kesulitan memahami atau menyusun kata dan kalimat. Keduanya bisa terjadi bersamaan. Perbedaan ini dijelaskan lebih jauh di artikel ' + a('speech-delay-adalah', 'speech delay adalah') + ' dan ' + a('gangguan-bahasa-reseptif-dan-ekspresif', 'gangguan bahasa reseptif dan ekspresif') + '.'),
+
+  '<h2 id="jenis">Artikulasi dan fonologis: apa bedanya</h2>',
+  p(ext(URL_CHOP_SSD, 'CHOP') + ' membagi gangguan bunyi bicara menjadi tiga jenis. Pertama, <strong>gangguan artikulasi</strong>, yaitu kesulitan mengucapkan bunyi bicara tertentu, sehingga anak menghilangkan, menambah, mendistorsi, atau mengganti bunyi dalam kata. Kedua, <strong>gangguan proses fonologis</strong>, yaitu anak memakai pola kesalahan tertentu. Kesalahan ini wajar pada anak kecil yang sedang belajar bicara, tetapi menjadi gangguan bila terus bertahan melewati usia tertentu. Ketiga, gabungan keduanya.'),
+  p('ASHA menjelaskan bahwa gangguan artikulasi berkaitan dengan gerakan untuk menghasilkan bunyi bicara, sedangkan gangguan fonologis berkaitan dengan aspek bahasa dari bunyi bicara. Contoh dari MedlinePlus memperjelas bedanya: anak dengan gangguan fonologis bisa menghilangkan bunyi di satu kata, padahal bunyi yang sama bisa ia ucapkan di kata lain. Anak yang biasa menghilangkan konsonan akhir, misalnya, mengucapkan "boo" untuk "book" tetapi tidak kesulitan mengucapkan "key" atau "go". Artinya, masalahnya ada pada pola aturan bunyi, bukan pada kemampuan gerak mulut.'),
+  diag(`${IMG}/gangguan-artikulasi-vs-fonologis.webp`, 'Tabel visual perbandingan gangguan artikulasi dan gangguan fonologis: inti masalah, bentuk kesalahan, kemampuan mengucapkan bunyi, dan fokus terapi', 'Perbandingan gangguan artikulasi dan gangguan fonologis, dirangkum dari CHOP, ASHA, dan MedlinePlus. Terapis wicara yang menentukan jenisnya.'),
+  p('Perbedaan ini penting karena memengaruhi cara terapi. Anak dengan masalah gerak bunyi biasanya dilatih posisi lidah, bibir, dan rahang, sedangkan anak dengan pola fonologis dilatih membedakan bunyi yang mengubah arti kata. Orang tua tidak perlu menentukan sendiri jenisnya, karena pemeriksaan terapis wicara yang akan menilainya.'),
+  p('ASHA juga membedakan gangguan bunyi bicara yang penyebabnya tidak diketahui (disebut idiopatik) dengan yang penyebabnya jelas, seperti gangguan gerak atau saraf (misalnya apraksia bicara pada anak dan disartria), kelainan struktur (misalnya bibir dan langit-langit sumbing), atau gangguan pendengaran. Apraksia bicara dibahas tersendiri di artikel ' + a('apraksia-bicara-pada-anak', 'apraksia bicara pada anak') + '.'),
+
+  '<h2 id="tanda">Tanda gangguan artikulasi pada anak</h2>',
+  p('ASHA dan CHOP menggambarkan beberapa jenis kesalahan yang paling sering ditemukan. Contoh dalam sumber berbahasa Inggris, sehingga pada diagram di bawah kami memakai contoh kata bahasa Indonesia sebagai ilustrasi.'),
+  diag(`${IMG}/gangguan-artikulasi-jenis-kesalahan.webp`, 'Diagram empat jenis kesalahan bunyi bicara: substitusi, omisi, distorsi, dan adisi, masing-masing dengan contoh kata', 'Empat jenis kesalahan bunyi menurut ASHA dan CHOP. Contoh kata bahasa Indonesia adalah ilustrasi, bukan kutipan dari sumber.'),
+  ul([
+    '<strong>Substitusi (mengganti bunyi).</strong> ASHA memberi contoh "wabbit" untuk "rabbit". Dalam bahasa Indonesia, pola yang sering dikenali orang tua adalah "r" diucapkan seperti "l".',
+    '<strong>Omisi (menghilangkan bunyi).</strong> ASHA memberi contoh "nana" untuk "banana". CHOP menyebut contoh menghilangkan konsonan, seperti "at" untuk "bat" atau "tar" untuk "star".',
+    '<strong>Distorsi (bunyi tidak tepat).</strong> CHOP memberi contoh "thoap" untuk "soap", yaitu bunyi "s" yang terdengar menyimpang.',
+    '<strong>Adisi (menambah bunyi).</strong> ASHA memberi contoh "buh-lue" untuk "blue", yaitu bunyi tambahan yang disisipkan di antara konsonan.',
+    '<strong>Penyederhanaan kata.</strong> CHOP juga menyebut anak yang hanya mengucapkan satu suku kata ("bay" untuk "baby") atau mengulang suku kata ("baba" untuk "bottle").',
+    '<strong>Ucapan berubah-ubah.</strong> Menurut CHOP, sebagian anak mengucapkan kata yang sama dengan cara berbeda setiap kali.',
+  ]),
+  p('Dampak yang paling terasa adalah ucapan anak sulit dipahami. MedlinePlus menyebut pada kasus berat, anak bisa sulit dipahami bahkan oleh keluarganya sendiri. Pada bentuk yang lebih ringan, anak sulit dipahami oleh orang di luar keluarga. ASHA menambahkan bahwa sebagian anak mengganti banyak bunyi dengan satu bunyi favorit, sehingga beberapa kata berbeda terdengar sama.'),
+
+  '<h2 id="wajar">Kapan salah ucap masih wajar</h2>',
+  p('Anak belajar bunyi secara bertahap. ASHA menjelaskan bahwa pada anak berbahasa Inggris di Amerika Serikat, sebagian bunyi dipelajari lebih awal, seperti p, m, atau w, sementara bunyi lain butuh waktu lebih lama, seperti z, v, atau th. Sebagian besar anak dapat mengucapkan hampir semua bunyi dengan benar pada usia 4 tahun. CHOP menambahkan bahwa saat belajar bicara, anak membuat kata lebih mudah diucapkan dengan menghilangkan atau mengubah bunyi, dan makin besar, makin banyak bunyi yang ia kuasai.'),
+  table('Patokan perkembangan bunyi bicara', ['Usia', 'Yang umumnya sudah bisa', 'Sumber'], [
+    ['6 bulan', 'Mengoceh mirip bunyi bicara seperti "puh", "ba", "mi", "da"', 'ASHA'],
+    ['1 tahun', 'Mengoceh rangkaian bunyi lebih panjang, seperti "mimi" dan "bababa"', 'ASHA'],
+    ['3 tahun', 'Minimal separuh ucapan dipahami orang yang baru dikenal; bunyi m, n, h, w, p, b, t, d, k, g, f dalam kata', 'MedlinePlus, ASHA'],
+    ['4 tahun', 'Hampir semua bunyi benar; bunyi y dan v dalam kata', 'ASHA'],
+    ['4 sampai 5 tahun', 'Sebagian besar bunyi benar, kecuali beberapa bunyi sulit seperti l, s, r', 'MedlinePlus'],
+    ['7 sampai 8 tahun', 'Bunyi yang paling sulit akhirnya benar sepenuhnya', 'MedlinePlus'],
+  ]),
+  p('Patokan di atas disusun untuk anak berbahasa Inggris. ASHA mengingatkan bahwa tidak semua bahasa memiliki bunyi yang sama, dan anak yang belajar lebih dari satu bahasa bisa menguasai sebagian bunyi lebih cepat atau lebih lambat. Patokan baku untuk bahasa Indonesia belum tersedia dari sumber resmi yang bisa kami kutip, jadi tabel ini sebaiknya dipakai sebagai gambaran umum, bukan alat diagnosis. Anak yang tumbuh dengan dua bahasa dibahas di artikel ' + a('kapan-anak-bilingual-mulai-bicara', 'kapan anak bilingual mulai bicara') + '.'),
+  p('Logat juga bukan gangguan. ASHA menegaskan cara seseorang mengucapkan bunyi dipengaruhi tempat tinggal, komunitas dan teman, serta bahasa dan dialek yang dipakai, dan perbedaan ini tidak dianggap gangguan bunyi bicara. CHOP juga menyebut sebagian perubahan bunyi mungkin merupakan aksen atau dialek keluarga. Jadi anak yang mengucapkan kata dengan logat Jawa, Sunda, atau Batak seperti orang di sekitarnya tidak otomatis mengalami gangguan artikulasi.'),
+  diag(`${IMG}/gangguan-artikulasi-kapan-periksa.webp`, 'Diagram enam tanda kapan perlu konsultasi: usia 3, 4, 6, dan 7 tahun, anak malu karena ucapannya, dan langkah awal pemeriksaan', 'Tanda kapan anak perlu diperiksa, dirangkum dari MedlinePlus dan ASHA. Bila ragu, konsultasi lebih awal tidak merugikan.'),
+  p('Kapan perlu konsultasi? MedlinePlus menyarankan menghubungi tenaga kesehatan bila anak masih sulit dipahami pada usia 4 tahun, masih belum bisa mengucapkan bunyi tertentu pada usia 6 tahun, masih menghilangkan, mengubah, atau mengganti bunyi tertentu pada usia 7 tahun, atau mengalami masalah bicara yang membuatnya malu. ASHA juga menyebut salah ucap menjadi masalah bila terus terjadi saat anak makin besar.'),
+
+  '<h2 id="penyebab">Penyebab dan faktor risiko</h2>',
+  p('Pada banyak anak, penyebabnya tidak diketahui. MedlinePlus menyebut penyebab gangguan fonologis pada anak sering tidak diketahui, dan kerabat dekat anak mungkin pernah mengalami masalah bicara dan bahasa. ASHA menyebut gangguan seperti ini sebagai idiopatik.'),
+  p('Pada sebagian anak lain, ada kondisi yang mendasari. ASHA menyebut beberapa faktor yang dapat berperan: apraksia bicara (otak kesulitan mengirim perintah ke otot bicara tentang bagaimana dan kapan bergerak), kerusakan otak akibat cedera kepala atau cerebral palsy, disartria (otot yang lemah sehingga tidak mampu membuat bunyi bicara), sindrom genetik seperti sindrom Down, dan gangguan pendengaran akibat infeksi telinga atau penyebab lain. CHOP mengelompokkan penyebab menjadi perkembangan (anak lahir dengan gangguan ini), gerak atau saraf, struktur seperti bibir dan langit-langit sumbing, serta gangguan sensorik seperti gangguan pendengaran.'),
+  p('Dalam pedoman praktiknya, ASHA juga mencatat faktor risiko berikut: jenis kelamin laki-laki, masalah sebelum dan saat kelahiran (stres atau infeksi ibu saat hamil, komplikasi persalinan, kelahiran prematur, dan berat lahir rendah), riwayat keluarga dengan kesulitan bicara atau bahasa, serta otitis media dengan efusi yang menetap (cairan di telinga tengah yang sering disertai gangguan pendengaran). ASHA juga menyebut faktor pelindung seperti akses ke intervensi dini, lingkungan yang kaya bahasa, akses layanan kesehatan, serta pendidikan dan keterlibatan orang tua.'),
+  p('Karena pendengaran sangat memengaruhi bicara, pemeriksaan pendengaran hampir selalu menjadi langkah awal. Penjelasan jenis gangguan pendengaran ada di artikel ' + a('gangguan-pendengaran-konduktif-vs-sensorineural', 'gangguan pendengaran konduktif dan sensorineural') + '.'),
+
+  '<h2 id="diagnosis">Pemeriksaan oleh terapis wicara</h2>',
+  p('Gangguan artikulasi diperiksa oleh terapis wicara (di Amerika disebut <em>speech-language pathologist</em>). ASHA menjelaskan beberapa hal yang biasanya dilakukan: pendengaran anak diperiksa untuk menyingkirkan gangguan pendengaran, terapis mendengarkan cara anak mengucapkan bunyi sambil memperhatikan gerakan bibir, rahang, dan lidah, dan terapis juga bisa menguji kemampuan bahasa, karena anak dengan gangguan bunyi bicara juga bisa mengalami keterlambatan bahasa.'),
+  p('CHOP menyebut penilaian bisa berupa tes formal, sampel bahasa, aktivitas berbasis bermain, dan pengamatan struktur serta gerakan mulut. Terapis kemudian menentukan apakah kesalahan bunyi anak masih sesuai usianya. Bila tidak, anak mungkin mengalami gangguan bunyi bicara. MedlinePlus menyebut terapis bisa meminta anak mengucapkan kata-kata tertentu lalu memakai tes baku pengucapan dan fonologi.'),
+  p('Pemeriksaan juga mencari kondisi lain. MedlinePlus menyebut anak perlu diperiksa untuk masalah yang bukan bagian dari gangguan fonologis, seperti gangguan kognitif (misalnya disabilitas intelektual), kondisi saraf (misalnya cerebral palsy), dan masalah fisik (misalnya celah langit-langit). Tenaga kesehatan juga sebaiknya menanyakan apakah di rumah dipakai lebih dari satu bahasa atau dialek tertentu. ASHA menambahkan pemeriksaan wajah dan mulut untuk melihat kemungkinan penyebab struktural, misalnya celah langit-langit tersembunyi, gigitan yang tidak pas, atau tali lidah pendek.'),
+  p('Di Indonesia, layanan terapi wicara tersedia di rumah sakit, klinik tumbuh kembang, dan sebagian puskesmas. Gambaran biaya dan frekuensi sesi dibahas di artikel ' + a('berapa-biaya-terapi-bicara-anak', 'berapa biaya terapi bicara anak') + ' dan ' + a('frekuensi-terapi-wicara-yang-ideal', 'frekuensi terapi wicara yang ideal') + '.'),
+
+  '<h2 id="terapi">Terapi gangguan artikulasi</h2>',
+  p('MedlinePlus menyebut bentuk ringan gangguan fonologis bisa hilang sendiri sekitar usia 6 tahun, sedangkan terapi wicara dapat membantu gejala yang lebih berat atau masalah bicara yang tidak membaik. Terapi membantu anak menghasilkan bunyi, misalnya terapis menunjukkan di mana lidah harus diletakkan atau bagaimana membentuk bibir saat membuat suatu bunyi.'),
+  p('ASHA merangkum tujuan terapi menjadi tiga: mempelajari cara yang benar membuat bunyi, mengenali kapan bunyi diucapkan benar atau salah, dan melatih bunyi dalam kata, kalimat, dan cerita. CHOP menambahkan bahwa setelah anak bisa mengucapkan sebuah bunyi sendiri di sesi terapi, ia masih butuh waktu sampai bisa mengucapkannya secara konsisten. Sesi terapi melibatkan anak, orang tua atau pengasuh, dan terapis, bisa berbasis bermain atau berupa aktivitas terstruktur di meja, dan sebaiknya memasukkan minat anak serta budaya keluarga.'),
+  p('Dalam pedoman praktiknya, ASHA menguraikan beberapa pendekatan yang dipakai terapis. Salah satunya terapi pasangan minimal (<em>minimal pairs</em>), yang memakai pasangan kata yang hanya berbeda satu bunyi tetapi artinya berubah, untuk membangun perbedaan bunyi yang belum dimiliki anak. Contoh dalam bahasa Indonesia adalah pasangan "kopi" dan "topi". ASHA menyebut anak dengan sedikit kesalahan bicara mungkin paling mendapat manfaat dari pendekatan ini. Ada pula pendekatan naturalistik, yaitu bunyi sasaran dilatih dalam kegiatan sehari-hari seperti membaca buku favorit atau melihat tulisan di toko, tanpa latihan meniru yang kaku.'),
+  p('Bagaimana dengan latihan otot mulut tanpa bicara, seperti meniup atau menjulurkan lidah? ASHA menyebut terapis perlu mempertimbangkan dengan cermat apa yang kira-kira dicapai oleh suatu latihan otot mulut dan apakah latihan itu memang menyasar kesalahan bunyi anak. Pembahasan lebih lengkap ada di artikel ' + a('terapi-wicara-oral-motor-exercises', 'terapi wicara oral motor exercises') + ' dan ' + a('metode-prompt-dalam-terapi-wicara', 'metode PROMPT dalam terapi wicara') + '.'),
+  p('Hasilnya umumnya baik. MedlinePlus menyebut hasil bergantung pada usia saat gangguan mulai dan seberapa berat gangguannya, dan banyak anak akhirnya bisa berbicara hampir normal. CHOP juga menegaskan bahwa pengenalan dan diagnosis dini membantu anak mengatasi masalah bicaranya, dan dengan penanganan serta dukungan yang tepat, anak dapat belajar berkomunikasi dengan jelas.'),
+
+  '<h2 id="rumah-sekolah">Dukungan di rumah dan sekolah</h2>',
+  p('Gangguan artikulasi bukan sekadar soal bunyi. ASHA mencatat kemampuan mengucapkan bunyi yang lemah pada anak TK dikaitkan dengan hasil literasi yang lebih rendah, terutama bila anak juga kesulitan bahasa atau kesadaran fonologis, dan sekitar 25 persen anak yang menerima layanan bicara di sekolah juga memenuhi syarat untuk layanan membaca. MedlinePlus juga menyebut masalah sosial dan akademik, termasuk kesulitan membaca atau menulis, dapat terjadi sebagai akibatnya. Karena itu guru dan orang tua perlu bekerja sama.'),
+  dok('Dokumentasi/artikel/gangguan-artikulasi-pada-anak-foto-yuka-1206.webp', 'Dua siswa duduk di lantai berkarpet di depan lemari kaca berisi buku, masing-masing menulis dan merangkai kerajinan di atas meja lipat kecil, sementara seorang pendamping berdiri di sisi kiri', 'Suasana kegiatan di YUKA: siswa belajar dan berkarya di meja lipat masing-masing dengan pendampingan. Foto ini dokumentasi kegiatan, bukan gambaran anak dengan gangguan artikulasi.'),
+  ul([
+    '<strong>Beri contoh, jangan menyuruh mengulang.</strong> Bila anak salah ucap, ulangi kata itu dengan benar dalam kalimat yang wajar. Cara mengulang tanpa meniru-niru ini sejalan dengan pendekatan naturalistik yang dijelaskan ASHA.',
+    '<strong>Jangan menertawakan atau menirukan.</strong> MedlinePlus menyebut masalah bicara yang membuat anak malu sebagai salah satu tanda untuk berkonsultasi. Ejekan membuat anak enggan bicara.',
+    '<strong>Latihan pendek tetapi rutin.</strong> Lanjutkan latihan yang diberikan terapis di rumah, misalnya bermain kartu bergambar atau membaca buku bersama. Ide stimulasi ada di artikel ' + a('cara-melatih-anak-speech-delay-bicara', 'cara melatih anak bicara') + '.',
+    '<strong>Fokus pada pesan anak.</strong> Dengarkan apa yang ingin disampaikan anak, bukan hanya cara ia mengucapkannya, agar ia tetap percaya diri berbicara.',
+    '<strong>Libatkan sekolah.</strong> Guru dapat memberi waktu lebih saat anak berbicara di depan kelas dan memperhatikan kesulitan membaca permulaan. Anak yang membutuhkan dapat dibuatkan ' + a('program-pembelajaran-individual', 'program pembelajaran individual') + '.',
+  ]),
+  p('ASHA menegaskan dukungan sejak dini dapat meningkatkan kemampuan komunikasi anak dan menumbuhkan rasa percaya dirinya. Bila orang tua ragu apakah salah ucap anak masih wajar, berkonsultasi lebih awal dengan terapis wicara jauh lebih baik daripada menunggu. Informasi umum tentang terapi wicara ada di artikel ' + a('terapi-wicara', 'terapi wicara') + '.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(arFaq),
+];
+
+articles.push({
+  slug: 'gangguan-artikulasi-pada-anak',
+  titleTag: 'Gangguan Artikulasi pada Anak: Tanda, Usia, Terapi | YUKA',
+  metaDesc: 'Gangguan artikulasi pada anak: pengertian, bedanya dengan gangguan fonologis, jenis kesalahan bunyi, patokan usia salah ucap yang wajar, penyebab, pemeriksaan terapis wicara, dan terapinya, berdasarkan ASHA, MedlinePlus, dan CHOP.',
+  keywords: 'gangguan artikulasi pada anak, gangguan artikulasi, anak cadel, speech sound disorder, gangguan fonologis anak',
+  ogTitle: 'Gangguan Artikulasi pada Anak: Tanda, Patokan Usia, dan Terapi',
+  ogDesc: 'Panduan untuk orang tua dan guru: kapan salah ucap anak masih wajar, kapan perlu diperiksa, dan bagaimana terapinya.',
+  h1: 'Gangguan Artikulasi pada Anak: Tanda, Patokan Usia, Penyebab, dan Terapinya',
+  crumb: 'Gangguan Artikulasi pada Anak',
+  category: 'Terapi',
+  datePublished: '2026-12-24T08:00:00+07:00', dateModified: '2026-12-24T08:00:00+07:00',
+  dateDisplay: '24 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/gangguan-artikulasi-hero.webp`, w: 1200, h: 800,
+    alt: 'Balok kayu berhuruf, balok biru, dan silinder kuning di atas meja, mainan yang disiapkan untuk pemeriksaan bicara anak',
+    caption: 'Mainan yang disiapkan seorang terapis wicara untuk menguji kemampuan bicara anak di sebuah layanan intervensi dini.',
+    credit: CM(AR_HERO, 'U.S. Air Force, Airman 1st Class Hannah Stubblefield', 'PD'),
+  },
+  bodyHtml: arBody.join('\n'), faq: arFaq,
+  related: [
+    { href: '/artikel/apraksia-bicara-pada-anak', title: 'Apraksia Bicara pada Anak', desc: 'Gangguan perencanaan gerak bicara.' },
+    { href: '/artikel/terapi-wicara', title: 'Terapi Wicara', desc: 'Gambaran umum terapi wicara anak.' },
+    { href: '/artikel/speech-delay-adalah', title: 'Speech Delay Adalah', desc: 'Keterlambatan bicara dan tandanya.' },
+  ],
+  tags: ['GangguanArtikulasi', 'TerapiWicara', 'Cadel'],
+  sources: [
+    { url: URL_ASHA_SSD, label: 'ASHA: Speech Sound Disorders (tanda, patokan usia, penyebab, pemeriksaan, terapi)' },
+    { url: URL_ASHA_PP, label: 'ASHA Practice Portal: Speech Sound Disorders, Articulation and Phonology (definisi, prevalensi, faktor risiko, pendekatan terapi)' },
+    { url: URL_MP_PD, label: 'MedlinePlus: Phonological disorder (patokan usia, diagnosis, terapi, kapan konsultasi)' },
+    { url: URL_CHOP_SSD, label: 'CHOP: Speech Sound Disorders (jenis, penyebab, tanda, pemeriksaan, terapi)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau terapis wicara.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
