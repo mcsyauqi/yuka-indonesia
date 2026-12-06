@@ -412,6 +412,174 @@ articles.push({
 });
 
 
+// ---------------------------------------------------------------------------
+// Artikel 3: echolalia anak autis (15 Des 2026)
+// Keyword: "echolalia anak autis" (tab Riset Keyword Batch 4, baris 136)
+// ---------------------------------------------------------------------------
+const URL_CC_ECHO = 'https://my.clevelandclinic.org/health/symptoms/echolalia';
+const URL_NIDCD_ASD = 'https://www.nidcd.nih.gov/health/autism-spectrum-disorder-communication-problems-children';
+const URL_CDC_ASD = 'https://www.cdc.gov/autism/signs-symptoms/index.html';
+
+const cSections = [
+  ['pengertian', 'Apa itu echolalia'],
+  ['jenis', 'Jenis-jenis echolalia'],
+  ['normal', 'Echolalia pada balita: kapan masih normal'],
+  ['autis', 'Echolalia pada anak autis'],
+  ['fungsi', 'Mengapa anak mengulang kata: fungsi echolalia'],
+  ['periksa', 'Kapan perlu ke dokter atau terapis'],
+  ['terapi', 'Terapi dan penanganan echolalia'],
+  ['respons', 'Cara merespons echolalia di rumah dan sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const cFaq = [
+  { q: 'Apa itu echolalia pada anak autis?', a: 'Echolalia adalah kebiasaan mengulang kata atau frasa yang diucapkan orang lain. CDC mencantumkan mengulang kata atau frasa berulang kali sebagai salah satu tanda autisme, dan Cleveland Clinic menyebut sekitar 75 persen orang yang didiagnosis autisme mengalami echolalia.' },
+  { q: 'Apakah echolalia selalu berarti anak autis?', a: 'Tidak. Cleveland Clinic menjelaskan bahwa mengulang ucapan adalah bagian normal perkembangan bahasa dan biasanya membaik atau hilang pada usia 3 tahun. Echolalia juga bisa muncul pada kondisi lain seperti ADHD, keterlambatan perkembangan, sindrom Tourette, atau stres dan kecemasan. Diagnosis autisme memerlukan pemeriksaan menyeluruh oleh tenaga profesional.' },
+  { q: 'Apa beda echolalia langsung dan tertunda?', a: 'Menurut NIDCD dan Cleveland Clinic, echolalia langsung terjadi ketika anak segera mengulang kata yang baru diucapkan orang lain, misalnya menjawab pertanyaan dengan mengulang pertanyaan yang sama. Echolalia tertunda terjadi ketika anak mengulang kata yang didengarnya beberapa waktu sebelumnya, misalnya kalimat dari televisi atau ucapan orang tua kemarin.' },
+  { q: 'Kapan echolalia perlu diperiksakan?', a: 'Cleveland Clinic menganjurkan menghubungi tenaga kesehatan bila echolalia masih berlanjut setelah anak berusia 3 tahun, atau bila anak sudah bisa berkomunikasi dengan baik lalu kembali ke echolalia. Echolalia yang disertai tanda lain seperti kurang kontak mata, tidak merespons nama, atau keterlambatan bicara juga perlu diperiksa.' },
+  { q: 'Apakah echolalia harus dihentikan?', a: 'Tujuan penanganan bukan sekadar menghentikan pengulangan. Cleveland Clinic menyebut tujuan terapi adalah mencari tahu alasan pengulangan, memahami maknanya, dan merespons dengan cara yang membantu komunikasi yang jelas. Bagi banyak anak, echolalia adalah cara mereka berkomunikasi, sehingga orang dewasa perlu memahaminya lebih dulu.' },
+  { q: 'Terapi apa yang membantu anak dengan echolalia?', a: 'Cleveland Clinic menyebut terapi wicara, terapi musik, dan terapi perilaku kognitif sebagai pilihan, dengan tim yang bisa meliputi spesialis tumbuh kembang, terapis wicara, psikolog, dan guru pendidikan khusus. NIDCD menyebut terapis wicara akan mengevaluasi kemampuan komunikasi anak secara menyeluruh lalu menyusun program yang sesuai.' },
+  { q: 'Bagaimana cara merespons anak yang mengulang pertanyaan?', a: 'Cleveland Clinic menyarankan mengamati perilaku dan bahasa tubuh anak, mendengarkan kata dan nada yang diulang, menunggu giliran tanpa memotong, lalu merespons dengan positif. Contohnya, bila anak menjawab tawaran mainan dengan "mainan, mainan" sambil menunjuk, orang tua bisa mencontohkan kalimat yang tepat seperti "Iya, aku mau mainan" lalu memberikan mainannya.' },
+  { q: 'Apakah echolalia bisa hilang?', a: 'Pada balita, Cleveland Clinic menyebut echolalia biasanya membaik atau hilang pada usia 3 tahun, walaupun sebagian anak butuh waktu lebih lama. Pada anak autis, perkembangannya berbeda-beda. NIDCD menyebut program yang dimulai sejak dini, terstruktur, dan melibatkan keluarga membantu anak mengembangkan kemampuan komunikasi.' },
+];
+
+addDiagram(`${IMG}/echolalia-jenis.webp`, svg.cards('Jenis-jenis echolalia', 'Pengelompokan menurut Cleveland Clinic dan NIDCD', [
+  { h: 'Langsung', items: ['Mengulang segera', 'Contoh: ditanya "mau minum?"', 'menjawab "mau minum?"'] },
+  { h: 'Tertunda', items: ['Mengulang kalimat lama', 'Dari TV, lagu, atau orang tua', 'Bisa jam atau hari kemudian'] },
+  { h: 'Komunikatif', items: ['Ada maksud dalam percakapan', 'Misalnya meminta sesuatu', 'Lawan: semi-komunikatif'] },
+  { h: 'Persis atau diubah', items: ['Persis sama dengan aslinya', 'Atau nada diubah sedikit', 'Tanda anak mulai mengolah'] },
+]));
+addDiagram(`${IMG}/echolalia-respons.webp`, svg.flow('Cara merespons echolalia', 'Disusun dari saran Cleveland Clinic', [
+  { h: 'Amati', d: 'Lihat bahasa tubuh anak: menunjuk, memegang, atau melihat sesuatu.' },
+  { h: 'Dengarkan', d: 'Perhatikan kata yang diulang dan nadanya, senang, kesal, atau bertanya.' },
+  { h: 'Tunggu', d: 'Beri waktu, jangan memotong saat anak sedang berbicara.' },
+  { h: 'Tafsirkan', d: 'Perkirakan maksud anak dari kata, nada, dan situasi.' },
+  { h: 'Contohkan', d: 'Ucapkan kalimat yang tepat dari sudut pandang anak, misalnya "Aku mau minum".' },
+  { h: 'Tanggapi', d: 'Penuhi permintaan dan beri respons positif tanpa menyalahkan.' },
+]));
+addDiagram(`${IMG}/echolalia-periksa.webp`, svg.grid('Echolalia: normal atau perlu diperiksa?', 'Rangkuman dari Cleveland Clinic, CDC, dan NIDCD', ['Situasi', 'Artinya', 'Langkah'], [
+  ['Balita mengulang kata baru', 'Bagian normal belajar bicara', 'Ajak bicara dan beri contoh'],
+  ['Masih berlanjut setelah 3 tahun', 'Perlu dicari penyebabnya', 'Konsultasi tenaga kesehatan'],
+  ['Kemampuan bicara mundur', 'Tanda yang perlu perhatian', 'Segera periksakan'],
+  ['Disertai tanda autisme lain', 'Perlu evaluasi perkembangan', 'Rujuk dokter tumbuh kembang'],
+], [340, 400, 368]));
+
+const cBody = [
+  p('<strong>Echolalia pada anak autis</strong> adalah kebiasaan mengulang kata, frasa, atau kalimat yang diucapkan orang lain, baik segera setelah mendengarnya maupun beberapa waktu kemudian. ' + ext(URL_CDC_ASD, 'CDC') + ' (Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat) mencantumkan perilaku mengulang kata atau frasa berulang kali, yang disebut echolalia, sebagai salah satu tanda autisme. ' + ext(URL_CC_ECHO, 'Cleveland Clinic') + ' menyebut sekitar 75 persen orang yang didiagnosis gangguan spektrum autisme mengalami echolalia.'),
+  p('Banyak orang tua bingung saat anaknya menjawab pertanyaan "Mau makan?" dengan "Mau makan?" juga, atau tiba-tiba menirukan iklan televisi kata per kata. Apakah itu tanda bahaya, atau justru tanda anak sedang belajar bicara? Artikel ini membahas pengertian echolalia, jenis-jenisnya, kapan masih normal pada balita, kaitannya dengan autisme, fungsi echolalia bagi anak, kapan perlu diperiksa, pilihan terapi, dan cara meresponsnya di rumah dan sekolah.'),
+  toc(cSections),
+
+  '<h2 id="pengertian">Apa itu echolalia</h2>',
+  p('Cleveland Clinic mendefinisikan echolalia, yang juga disebut echophrasia, sebagai tindakan mengulang apa yang diucapkan orang lain. Yang diulang bisa berupa kata atau frasa. Menurut Cleveland Clinic, perilaku ini terjadi secara otomatis dan tidak disengaja. Echolalia umum ditemukan pada balita yang sedang belajar berbicara dan pada orang yang didiagnosis gangguan spektrum autisme.'),
+  p(ext(URL_NIDCD_ASD, 'NIDCD') + ' (Institut Nasional Ketulian dan Gangguan Komunikasi lainnya, Amerika Serikat) memasukkan echolalia ke dalam pola bahasa yang berulang atau kaku yang sering ditemukan pada anak autis. NIDCD menjelaskan bahwa anak autis yang bisa berbicara terkadang mengucapkan hal yang tidak berhubungan dengan percakapan, atau terus mengulang kata yang pernah didengarnya. Sebagian anak juga mengulang apa yang mereka dengar dari acara televisi atau iklan.'),
+  p('Istilah echolalia berasal dari kata Yunani yang berarti gema. Gambarannya memang mirip gema: kata yang masuk ke telinga anak keluar lagi dari mulutnya. Bedanya, pada banyak anak, gema itu bukan sekadar bunyi kosong. Seperti dibahas di bawah, echolalia sering membawa maksud tertentu yang bisa dipahami bila orang dewasa memperhatikan konteksnya.'),
+  p('Para peneliti belum mengetahui dengan pasti mengapa echolalia terjadi. Cleveland Clinic menyebut beberapa teori yang berkaitan dengan fungsi lobus frontal otak, bagian otak yang mengatur pikiran, gerakan, dan memori. Teori-teori ini masih terus diteliti, sehingga orang tua tidak perlu mencari satu penyebab tunggal untuk anaknya.'),
+
+  '<h2 id="jenis">Jenis-jenis echolalia</h2>',
+  p('Tenaga kesehatan mengelompokkan echolalia dengan beberapa cara. Memahami jenisnya membantu orang tua dan guru menebak apa yang sedang coba disampaikan anak.'),
+  diag(`${IMG}/echolalia-jenis.webp`, 'Diagram empat kartu jenis echolalia: langsung, tertunda, komunikatif, dan persis atau diubah', 'Empat cara mengelompokkan echolalia menurut Cleveland Clinic dan NIDCD. Satu anak bisa menunjukkan beberapa jenis sekaligus.'),
+  ul([
+    '<strong>Langsung atau tertunda.</strong> Cleveland Clinic menyebut echolalia langsung terjadi bila kata atau frasa diulang segera setelah orang lain mengucapkannya. Bila ada jeda waktu, disebut tertunda. NIDCD memberi contoh echolalia tertunda: anak mengucapkan "Kamu mau minum?" setiap kali ia sendiri ingin minum, karena kalimat itu yang biasa ia dengar saat diberi minum.',
+    '<strong>Komunikatif atau semi-komunikatif.</strong> Echolalia disebut komunikatif bila kata yang diulang punya makna dalam percakapan, misalnya untuk menjawab pertanyaan. Disebut semi-komunikatif bila alasan pengulangannya tidak jelas.',
+    '<strong>Persis atau diubah.</strong> Cleveland Clinic membedakan pengulangan yang persis sama dengan aslinya dan pengulangan dengan perubahan intonasi, yaitu nada atau tinggi rendahnya suara.',
+    '<strong>Dari lingkungan atau persetujuan.</strong> Pengulangan dari lingkungan sekitar, misalnya dari televisi, disebut ambient. Cleveland Clinic juga menyebut jenis yang mengulang kata dengan nada positif atau negatif sebagai respons terhadap pertanyaan.',
+  ]),
+  p('Tabel berikut merangkum contoh sehari-hari untuk tiap jenis, sehingga lebih mudah dikenali di rumah.'),
+  table('Contoh echolalia dalam kehidupan sehari-hari', ['Jenis', 'Contoh situasi', 'Kemungkinan maksud anak'], [
+    ['Langsung', 'Ditanya "Mau mainan?" anak menjawab "Mau mainan?"', 'Bisa berarti "ya, aku mau" (contoh Cleveland Clinic)'],
+    ['Tertunda', 'Anak berkata "Kamu mau minum?" saat haus', 'Meminta minum memakai kalimat yang biasa ia dengar (contoh NIDCD)'],
+    ['Dari lingkungan', 'Anak menirukan iklan atau lagu dari televisi', 'Bisa untuk menenangkan diri atau karena senang bunyinya'],
+    ['Diubah', 'Anak mengulang kalimat dengan sedikit perubahan kata atau nada', 'Tanda anak mulai mengolah bahasa sendiri'],
+  ]),
+  p('Kolom maksud di tabel di atas adalah kemungkinan, bukan kepastian. Setiap anak berbeda, sehingga cara terbaik memahami maksudnya adalah mengamati pola yang berulang pada anak itu sendiri.'),
+
+  '<h2 id="normal">Echolalia pada balita: kapan masih normal</h2>',
+  p('Mengulang ucapan orang lain adalah bagian normal dari belajar bicara. Cleveland Clinic menjelaskan bahwa anak suka menggemakan kata atau frasa yang mereka dengar karena hal itu membantu mereka belajar berkomunikasi. Pengulangan ini biasanya membaik atau hilang pada usia 3 tahun, walaupun sebagian anak butuh waktu lebih lama untuk mengembangkan kemampuan bahasanya.'),
+  p('Cleveland Clinic memberi contoh: saat anak ditawari mainan dan ditanya "Kamu mau mainan ini?", anak yang sedang belajar bicara mungkin menjawab "Mainan, mainan" alih-alih "Ya". Ini termasuk echolalia langsung, dan pada balita hal ini wajar.'),
+  p('Cleveland Clinic menyebut tidak ada cara pasti untuk mencegah echolalia sepenuhnya. Saat anak belajar bicara, memaparkan anak pada bahasa adalah cara terbaik untuk mendorong komunikasi yang jelas. Anak berlatih dengan mengulang apa yang ia dengar sampai bisa merespons dengan cara yang dipahami orang lain. Membacakan buku, bernyanyi, dan mengajak anak bercakap tentang kegiatan sehari-hari adalah cara sederhana memperkaya paparan bahasa.'),
+  p('Tanda yang membedakan echolalia wajar dengan yang perlu perhatian adalah usia dan perkembangan anak secara keseluruhan. Cleveland Clinic menyebut echolalia yang terjadi setelah usia 3 tahun bisa menjadi tanda adanya kondisi yang mendasarinya. Panduan perkembangan bicara anak ada di artikel ' + a('cara-melatih-anak-speech-delay-bicara', 'cara melatih anak speech delay bicara') + ' dan ' + a('kapan-anak-bilingual-mulai-bicara', 'kapan anak bilingual mulai bicara') + '.'),
+
+  '<h2 id="autis">Echolalia pada anak autis</h2>',
+  p('Cleveland Clinic menyebut gangguan spektrum autisme sebagai kondisi paling umum yang menyebabkan echolalia, dengan sekitar 75 persen orang yang didiagnosis autisme mengalaminya. CDC memasukkan mengulang kata atau frasa berulang kali sebagai salah satu tanda autisme dalam kelompok perilaku dan minat yang terbatas atau berulang.'),
+  p('NIDCD menjelaskan bahwa kemampuan anak autis berkomunikasi dan menggunakan bahasa bergantung pada perkembangan intelektual dan sosialnya. Sebagian anak autis tidak dapat berbicara, sebagian hanya punya kemampuan bicara terbatas, dan sebagian lain punya kosakata kaya serta mampu membahas topik tertentu dengan sangat rinci. Banyak yang kesulitan memahami makna dan irama kalimat, bahasa tubuh, serta arti nada suara yang berbeda.'),
+  p('NIDCD juga mencatat pola bahasa lain yang sering menyertai echolalia pada anak autis: berbicara dengan nada tinggi seperti bernyanyi atau seperti robot, memakai kalimat hafalan untuk memulai percakapan, misalnya selalu berkata "Namaku Tom" bahkan kepada keluarga sendiri, serta perkembangan bahasa yang tidak merata. Sebagian anak bisa membaca kata sebelum usia lima tahun tetapi belum memahami isinya.'),
+  p('Echolalia saja tidak cukup untuk menyimpulkan seorang anak autis. Cleveland Clinic menyebut kondisi lain yang juga bisa menyebabkan echolalia, antara lain ADHD, afasia, cedera kepala, keterlambatan perkembangan, ensefalitis, sindrom Tourette, stres dan kecemasan, serta stroke. Diagnosis autisme memerlukan evaluasi menyeluruh. Gambaran ciri autisme yang lebih lengkap ada di artikel ' + a('autisme-adalah', 'autisme adalah') + ' dan ' + a('apa-itu-autisme-level-1-2-3', 'apa itu autisme level 1, 2, 3') + '.'),
+
+  '<h2 id="fungsi">Mengapa anak mengulang kata: fungsi echolalia</h2>',
+  p('Contoh dari NIDCD menunjukkan bahwa echolalia tertunda bisa dipakai anak untuk meminta sesuatu, seperti anak yang berkata "Kamu mau minum?" saat ia ingin minum. Cleveland Clinic juga membedakan echolalia komunikatif, yang punya makna dalam percakapan, dan semi-komunikatif, yang alasannya tidak jelas. Dengan kata lain, sebagian pengulangan adalah upaya anak untuk berkomunikasi dengan bahan bahasa yang ia punya.'),
+  p('Coba bayangkan belajar bahasa asing. Kita sering memakai kalimat utuh yang sudah dihafal, misalnya "Excuse me, where is the toilet?", sebelum mampu menyusun kalimat sendiri. Banyak anak autis tampaknya belajar dengan cara serupa: mereka menyimpan potongan kalimat utuh dan memakainya pada situasi yang mirip. Karena itu, tugas orang dewasa adalah mencari tahu potongan kalimat itu sedang dipakai untuk apa.'),
+  p('Beberapa kemungkinan fungsi yang bisa diamati orang tua: meminta sesuatu, menjawab "ya", menandai bahwa anak sedang memproses pertanyaan, menenangkan diri saat cemas, atau sekadar menikmati bunyi kata. Mencatat kapan dan di mana pengulangan muncul akan membantu terapis memahami polanya. Pengulangan kata untuk menenangkan diri kadang mirip dengan perilaku berulang lain, yang dibahas di artikel ' + a('cara-mendukung-emosi-anak-berkebutuhan-khusus', 'cara mendukung emosi anak berkebutuhan khusus') + '.'),
+  p('Cleveland Clinic juga mengingatkan risiko bila kesulitan komunikasi tidak ditangani: anak bisa marah, frustrasi, dan stres, mengalami hambatan belajar, terisolasi secara sosial, sulit menjalin hubungan, hingga cemas dan depresi. NIDCD menyebut banyak anak autis menjadi frustrasi saat berusaha menyampaikan perasaan, pikiran, dan kebutuhannya tanpa isyarat atau kemampuan nonverbal yang memadai. Karena itu, tujuan utamanya adalah membantu anak berkomunikasi lebih efektif, bukan sekadar membuatnya diam.'),
+
+  '<h2 id="periksa">Kapan perlu ke dokter atau terapis</h2>',
+  p('Cleveland Clinic menganjurkan orang tua menghubungi tenaga kesehatan bila echolalia anak masih berlanjut setelah usia 3 tahun, atau bila anak sudah belajar dan mempraktikkan komunikasi yang baik lalu kembali ke echolalia. Kemunduran kemampuan bicara selalu perlu diperiksa.'),
+  diag(`${IMG}/echolalia-periksa.webp`, 'Tabel visual empat situasi echolalia beserta artinya dan langkah yang dianjurkan', 'Panduan singkat kapan echolalia masih wajar dan kapan perlu diperiksa. Ini bukan alat diagnosis.'),
+  p('Perhatikan juga tanda lain yang menyertai. CDC mencantumkan tanda sosial dan komunikasi autisme, antara lain menghindari atau tidak mempertahankan kontak mata, tidak merespons saat dipanggil namanya pada usia 9 bulan, dan tidak menunjuk untuk memperlihatkan sesuatu yang menarik pada usia 18 bulan. Bila echolalia muncul bersama tanda-tanda seperti ini, evaluasi perkembangan sangat dianjurkan.'),
+  p('NIDCD menyebut terapis wicara dapat merujuk anak untuk tes pendengaran guna memastikan pendengarannya normal. Langkah ini penting karena NIDCD mencatat anak autis yang tidak merespons ucapan orang lain kadang keliru dikira memiliki gangguan pendengaran. Di Indonesia, langkah awal bisa dimulai dari dokter anak atau puskesmas, yang dapat merujuk ke dokter tumbuh kembang, psikolog, atau terapis wicara. Panduan deteksi dini ada di artikel ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah-langkah deteksi dini tumbuh kembang anak') + '.'),
+
+  '<h2 id="terapi">Terapi dan penanganan echolalia</h2>',
+  p('Cleveland Clinic menjelaskan bahwa penanganan echolalia bergantung pada penyebabnya. Tujuan penanganan adalah mengenali alasan pengulangan, memahami maknanya, dan merespons dengan cara yang membantu komunikasi yang jelas. Pilihan terapi yang disebut Cleveland Clinic meliputi terapi wicara, terapi musik, dan terapi perilaku kognitif, serta obat bila diperlukan untuk kondisi yang mendasarinya.'),
+  p('Tim yang menangani echolalia menurut Cleveland Clinic bisa terdiri dari spesialis tumbuh kembang saraf, terapis, terapis wicara, psikolog, dan guru pendidikan khusus. NIDCD menyebut terapis wicara akan melakukan evaluasi menyeluruh terhadap kemampuan komunikasi anak lalu merancang program terapi yang sesuai. Gambaran terapi wicara ada di artikel ' + a('terapi-wicara', 'terapi wicara') + '.'),
+  p('NIDCD menekankan bahwa program terbaik dimulai sejak dini, pada usia prasekolah, disesuaikan dengan usia dan minat anak, menangani perilaku sekaligus kemampuan komunikasi, dan memberikan penguatan rutin untuk perilaku positif. Menurut NIDCD, sebagian besar anak autis merespons baik program yang sangat terstruktur dan khusus. Orang tua dan anggota keluarga sebaiknya terlibat agar latihan menjadi bagian kehidupan sehari-hari anak. Pendekatan berbasis perilaku dibahas di artikel ' + a('terapi-aba', 'terapi ABA') + '.'),
+  p('NIDCD juga menjelaskan urutan perkembangan yang menjadi sasaran terapi. Seperti balita yang belajar merangkak sebelum berjalan, anak lebih dulu mengembangkan keterampilan pra-bahasa sebelum memakai kata. Keterampilan ini meliputi kontak mata, gerak isyarat, gerakan tubuh, meniru, serta mengoceh dan bunyi suara lain untuk berkomunikasi. Menurut NIDCD, anak yang belum memiliki keterampilan ini dapat dievaluasi dan ditangani terapis wicara untuk mencegah keterlambatan lebih lanjut. Bagi anak yang sedikit lebih besar, pelatihan komunikasi mengajarkan kata tunggal dan frasa dasar, lalu pelatihan lanjutan menekankan fungsi bahasa, misalnya cara bercakap dengan orang lain, tetap pada topik, dan bergiliran berbicara. Bagi anak dengan echolalia, tahap ini penting karena anak belajar mengganti kalimat hafalan dengan kalimat yang sesuai situasi.'),
+  p('Untuk anak yang belum atau tidak mengembangkan bicara, NIDCD menyebut tujuan terapi bisa berupa belajar berkomunikasi dengan isyarat, bahasa isyarat, atau sistem simbol bergambar, mulai dari papan gambar hingga perangkat elektronik yang menghasilkan suara. Salah satu sistem gambar yang banyak dipakai dibahas di artikel ' + a('pecs-komunikasi-autis', 'PECS komunikasi autis') + '. Manfaat musik untuk anak autis dibahas di artikel ' + a('manfaat-terapi-musik-untuk-anak-autis', 'manfaat terapi musik untuk anak autis') + '.'),
+  p('Cleveland Clinic menekankan bahwa keluarga dan teman dapat membantu, terutama pada anak. Keterampilan yang dipelajari di ruang terapi perlu dilatih di rumah agar perilaku baru menjadi kuat. Tanyakan kepada terapis latihan apa yang bisa dilakukan di rumah setiap hari.'),
+
+  '<h2 id="respons">Cara merespons echolalia di rumah dan sekolah</h2>',
+  p('Cleveland Clinic memberi panduan praktis untuk berkomunikasi dengan orang yang mengalami echolalia. Prinsipnya: pahami dulu, baru tanggapi.'),
+  diag(`${IMG}/echolalia-respons.webp`, 'Diagram alur enam langkah merespons echolalia: amati, dengarkan, tunggu, tafsirkan, contohkan, dan tanggapi', 'Enam langkah merespons echolalia yang disusun dari saran Cleveland Clinic.'),
+  ul([
+    '<strong>Amati perilaku dan bahasa tubuh.</strong> Cleveland Clinic menyarankan memperhatikan apakah anak menunjuk sesuatu yang diinginkan atau memegang benda tertentu.',
+    '<strong>Dengarkan kata dan nadanya.</strong> Apakah nadanya senang, kesal, atau naik di akhir seperti bertanya? Nada sering memberi petunjuk maksud anak.',
+    '<strong>Tunggu giliran.</strong> Jangan memotong saat anak sedang berbicara. Beri waktu anak menyelesaikan ucapannya.',
+    '<strong>Tanggapi dengan positif.</strong> Cleveland Clinic menyarankan merespons tanpa membuat anak merasa salah karena belum bisa berkomunikasi dengan cara yang kita pahami.',
+    '<strong>Contohkan kalimat yang tepat.</strong> Dalam contoh Cleveland Clinic, anak yang berkata "Mainan, mainan!" dengan nada senang sambil menunjuk mainan dapat ditanggapi dengan "Iya, aku mau mainan ini" sebelum mainan diberikan. Dengan begitu anak mendengar kalimat yang bisa ia tiru di lain waktu.',
+  ]),
+  p('Rutinitas harian memberi banyak kesempatan berlatih. Saat makan, mandi, atau berpakaian, ucapkan kalimat pendek yang sama setiap kali, misalnya "Aku mau minum" saat menuang air. Karena anak dengan echolalia mudah menyimpan kalimat utuh, kalimat yang konsisten dan diucapkan dari sudut pandang anak lebih mudah ia pakai kembali dengan tepat. Bila anak berhasil memakai kalimat itu sendiri, tanggapi segera dengan memenuhi permintaannya. Respons yang cepat membantu anak memahami bahwa kata-katanya punya kekuatan untuk mendapatkan apa yang ia butuhkan. Catat kalimat baru yang muncul, lalu bagikan kepada terapis wicara agar latihan di ruang terapi dan di rumah saling menguatkan.'),
+  p('Tips tambahan di rumah: gunakan kalimat pendek dan jelas, hindari pertanyaan yang mudah digemakan seperti "Mau susu?" dan coba beri pilihan dengan benda nyata, misalnya memperlihatkan susu dan air sambil menyebut namanya. Kurangi kebiasaan bertanya beruntun. Bila anak menirukan iklan atau lagu, perhatikan apakah itu muncul saat ia senang, bosan, atau cemas.'),
+  dok('Dokumentasi/artikel/echolalia-anak-autis-foto-yuka-1206-2.webp', 'Beberapa siswa duduk di lantai ruang kelas dengan meja lipat kecil, buku, dan lembar kerja, didampingi pendamping', 'Suasana kegiatan belajar di YUKA. Foto ini dokumentasi kegiatan kelas, bukan gambaran kondisi orang di foto.'),
+  p('Di sekolah, guru dapat membantu dengan memberi waktu tunggu lebih lama setelah bertanya, memakai gambar atau jadwal visual, dan menerima echolalia sebagai upaya berkomunikasi. Strategi mengajar anak autis di kelas dibahas di artikel ' + a('strategi-mengajar-anak-autis-di-kelas', 'strategi mengajar anak autis di kelas') + ', dan alat bantu visual dibahas di artikel ' + a('cara-membuat-jadwal-visual-untuk-anak-autis', 'cara membuat jadwal visual untuk anak autis') + '.'),
+  p('Echolalia bukan tanda anak tidak mau berkomunikasi. Sering kali justru sebaliknya: anak sedang berusaha memakai bahasa yang ia punya. Dengan kesabaran, pengamatan yang teliti, dan dukungan terapis, orang tua dan guru dapat membantu anak berpindah dari mengulang kalimat orang lain menuju kalimat miliknya sendiri.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(cFaq),
+];
+
+articles.push({
+  slug: 'echolalia-anak-autis',
+  titleTag: 'Echolalia pada Anak Autis: Jenis, Penyebab, Terapi | YUKA',
+  metaDesc: 'Echolalia pada anak autis: pengertian, jenis langsung dan tertunda, kapan normal pada balita, fungsi pengulangan kata, kapan perlu diperiksa, terapi, dan cara meresponsnya, berdasarkan Cleveland Clinic, NIDCD, dan CDC.',
+  keywords: 'echolalia anak autis, echolalia adalah, ekolalia, anak mengulang kata, echolalia tertunda',
+  ogTitle: 'Echolalia pada Anak Autis: Jenis dan Cara Meresponsnya',
+  ogDesc: 'Panduan untuk orang tua dan guru: memahami mengapa anak mengulang kata, kapan perlu diperiksa, dan cara meresponsnya.',
+  h1: 'Echolalia pada Anak Autis: Jenis, Penyebab, dan Cara Meresponsnya',
+  crumb: 'Echolalia pada Anak Autis',
+  category: 'Autisme',
+  datePublished: '2026-12-15T08:00:00+07:00', dateModified: '2026-12-15T08:00:00+07:00',
+  dateDisplay: '15 Desember 2026', readTime: '14 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: 'Dokumentasi/artikel/echolalia-anak-autis-foto-yuka-1206.webp', w: 1200, h: 800,
+    alt: 'Seorang guru dan tiga siswa duduk di lantai dengan meja lipat kecil di ruang belajar berhias papan bertuliskan Taruna Imani',
+    caption: 'Suasana kegiatan belajar di Sekolah Inklusi Taruna Imani, YUKA. Foto ini dokumentasi kegiatan, bukan gambaran kondisi orang di foto.',
+    credit: DOK,
+  },
+  bodyHtml: cBody.join('\n'), faq: cFaq,
+  related: [
+    { href: '/artikel/autisme-adalah', title: 'Autisme', desc: 'Ciri, penyebab, dan penanganan autisme.' },
+    { href: '/artikel/terapi-wicara', title: 'Terapi Wicara', desc: 'Peran terapis wicara bagi anak.' },
+    { href: '/artikel/pecs-komunikasi-autis', title: 'PECS untuk Anak Autis', desc: 'Komunikasi dengan gambar.' },
+  ],
+  tags: ['Echolalia', 'Autisme', 'TerapiWicara'],
+  sources: [
+    { url: URL_CC_ECHO, label: 'Cleveland Clinic: Echolalia (definisi, jenis, penyebab, terapi, cara merespons)' },
+    { url: URL_NIDCD_ASD, label: 'NIDCD: Autism Spectrum Disorder, Communication Problems in Children (echolalia langsung dan tertunda, terapi komunikasi)' },
+    { url: URL_CDC_ASD, label: 'CDC: Signs and Symptoms of Autism Spectrum Disorder (tanda sosial, komunikasi, dan perilaku berulang)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau terapis.',
+});
+
+
 // [ARTIKEL_BERIKUTNYA]
 
 function prepare() {
