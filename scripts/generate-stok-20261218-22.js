@@ -221,6 +221,170 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 2: sindrom Angelman (19 Des 2026)
+// Keyword: "sindrom angelman adalah" (tab Riset Keyword Batch 5, baris 37)
+// ---------------------------------------------------------------------------
+const URL_MP_AS = 'https://medlineplus.gov/genetics/condition/angelman-syndrome/';
+const URL_NHS_AS = 'https://www.nhs.uk/conditions/angelman-syndrome/';
+const AN_HERO = 'https://commons.wikimedia.org/wiki/File:Programa_de_Educaci%C3%B3n.jpg';
+const AN_FOTO1 = 'https://commons.wikimedia.org/wiki/File:Child_undergoing_an_EEG_test_with_electrodes_on_the_head_while_lying_on_a_bed_in_a_clinic_setting_(cropped).jpg';
+
+const anSections = [
+  ['pengertian', 'Sindrom Angelman adalah'],
+  ['tanda', 'Tanda awal sindrom Angelman pada bayi dan balita'],
+  ['ciri', 'Ciri gerak, bicara, dan perilaku'],
+  ['kesehatan', 'Kejang, tidur, dan masalah kesehatan lain'],
+  ['penyebab', 'Penyebab sindrom Angelman'],
+  ['diagnosis', 'Cara diagnosis sindrom Angelman'],
+  ['penanganan', 'Penanganan dan terapi'],
+  ['komunikasi', 'Membangun komunikasi tanpa kata'],
+  ['dewasa', 'Perjalanan kondisi sampai dewasa'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const anFaq = [
+  { q: 'Sindrom Angelman adalah kondisi apa?', a: 'Sindrom Angelman adalah kelainan genetik langka yang terutama memengaruhi sistem saraf. MedlinePlus menyebut ciri khasnya keterlambatan perkembangan, disabilitas intelektual, gangguan bicara berat, serta masalah gerak dan keseimbangan (ataksia). Sebagian besar anak juga mengalami kejang berulang (epilepsi) dan ukuran kepala kecil (mikrosefali).' },
+  { q: 'Pada usia berapa tanda sindrom Angelman mulai terlihat?', a: 'Menurut MedlinePlus dan NHS, keterlambatan perkembangan mulai terlihat sekitar usia 6 sampai 12 bulan, misalnya bayi belum bisa duduk tanpa bantuan atau belum mengoceh. NHS menyebut kepala kecil dan kejang dapat mulai tampak sekitar usia 2 tahun, dan sebagian besar anak terdiagnosis antara usia 9 bulan sampai 6 tahun.' },
+  { q: 'Mengapa anak dengan sindrom Angelman sering tertawa?', a: 'Sering tersenyum dan tertawa, sering kali tanpa pemicu yang jelas, adalah salah satu perilaku khas yang disebut NHS. MedlinePlus menggambarkan anak dengan sindrom Angelman biasanya tampak gembira dan mudah bersemangat, disertai gerakan mengepakkan tangan. Perilaku ini bagian dari kondisinya, bukan berarti anak tidak pernah merasa sedih, sakit, atau tidak nyaman.' },
+  { q: 'Apa penyebab sindrom Angelman?', a: 'Sindrom Angelman terjadi karena gen UBE3A dari ibu hilang atau tidak bekerja. MedlinePlus menjelaskan bahwa di sel saraf otak hanya salinan gen UBE3A dari ibu yang aktif. Sekitar 70 persen kasus terjadi karena hilangnya sebagian kromosom 15 dari ibu, dan sekitar 10 sampai 20 persen karena varian pada gen UBE3A dari ibu.' },
+  { q: 'Apakah sindrom Angelman menurun?', a: 'Sebagian besar kasus tidak diwariskan. MedlinePlus menyebut perubahan genetik yang paling sering terjadi secara acak saat pembentukan sel telur atau sperma atau di awal perkembangan janin, sehingga keluarga biasanya tidak punya riwayat sindrom ini. NHS menyarankan keluarga mengetahui perubahan genetik penyebabnya, karena hal itu menentukan peluang memiliki anak lain dengan sindrom Angelman.' },
+  { q: 'Bagaimana sindrom Angelman didiagnosis?', a: 'NHS menjelaskan bahwa sindrom Angelman dicurigai bila perkembangan anak terlambat dan ada ciri khasnya, lalu dipastikan lewat tes darah. Sampel darah dipakai untuk beberapa tes genetik yang mencari bagian kromosom yang hilang, perubahan gen UBE3A pada anak, dan perubahan gen UBE3A pada ayah atau ibu yang mungkin diturunkan.' },
+  { q: 'Apakah anak dengan sindrom Angelman bisa berkomunikasi?', a: 'Bisa, walaupun sebagian besar tidak berbicara atau hanya mengucapkan sedikit kata. NHS menyebut kebanyakan anak dengan sindrom Angelman dapat berkomunikasi lewat gerakan tubuh, isyarat, atau sistem lain. Terapi komunikasi membantu mengembangkan bahasa nonverbal seperti bahasa isyarat, alat bantu visual, Makaton, PECS, dan aplikasi di tablet.' },
+  { q: 'Berapa harapan hidup orang dengan sindrom Angelman?', a: 'NHS menyebut orang dengan sindrom Angelman memiliki harapan hidup mendekati normal, tetapi membutuhkan dukungan sepanjang hidupnya. MedlinePlus juga menyebut harapan hidupnya tampak hampir normal. NHS menambahkan bahwa orang dengan sindrom ini biasanya memiliki kesehatan umum yang baik dan sering mampu meningkatkan komunikasi serta mempelajari keterampilan baru.' },
+];
+
+addDiagram(`${IMG}/sindrom-angelman-ciri.webp`, svg.cards('Ciri utama sindrom Angelman', 'Rangkuman dari MedlinePlus dan NHS', [
+  { h: 'Perkembangan', items: ['Terlambat sejak 6 sampai 12 bulan', 'Disabilitas intelektual', 'Bicara sangat terbatas'] },
+  { h: 'Gerak', items: ['Keseimbangan terganggu (ataksia)', 'Gerakan lengan tersentak', 'Kaki bisa kaku'] },
+  { h: 'Perilaku', items: ['Sering tersenyum dan tertawa', 'Mudah bersemangat', 'Mengepakkan tangan'] },
+  { h: 'Kesehatan', items: ['Kejang (epilepsi)', 'Kepala kecil', 'Sulit tidur'] },
+]));
+addDiagram(`${IMG}/sindrom-angelman-penyebab.webp`, svg.grid('Mekanisme genetik sindrom Angelman', 'Perkiraan proporsi dari MedlinePlus Genetics', ['Mekanisme', 'Yang terjadi', 'Perkiraan kasus'], [
+  ['Delesi kromosom 15 ibu', 'Bagian kromosom 15 dari ibu yang memuat UBE3A hilang', 'Sekitar 70 persen'],
+  ['Varian gen UBE3A ibu', 'Salinan UBE3A dari ibu tidak bekerja', 'Sekitar 10 sampai 20 persen'],
+  ['Disomi uniparental ayah', 'Kedua kromosom 15 berasal dari ayah', 'Persentase kecil'],
+  ['Penyebab tidak diketahui', 'Kemungkinan melibatkan gen atau kromosom lain', '10 sampai 15 persen'],
+], [330, 500, 278]));
+addDiagram(`${IMG}/sindrom-angelman-terapi.webp`, svg.flow('Dukungan untuk anak dengan sindrom Angelman', 'Disusun dari pilihan penanganan menurut NHS', [
+  { h: 'Tes genetik', d: 'Pastikan diagnosis dan cari perubahan genetik penyebabnya.' },
+  { h: 'Atasi kejang', d: 'Obat antiepilepsi sesuai arahan dokter saraf anak.' },
+  { h: 'Fisioterapi', d: 'Melatih postur, keseimbangan, berjalan, dan mencegah sendi kaku.' },
+  { h: 'Terapi komunikasi', d: 'Isyarat, gambar, Makaton, PECS, atau aplikasi tablet.' },
+  { h: 'Terapi perilaku', d: 'Membantu hiperaktivitas dan rentang perhatian pendek.' },
+  { h: 'Dukungan keluarga', d: 'Konseling genetik dan jejaring sesama orang tua.' },
+]));
+
+const anBody = [
+  p('<strong>Sindrom Angelman adalah</strong> kelainan genetik langka yang terutama memengaruhi sistem saraf. ' + ext(URL_MP_AS, 'MedlinePlus Genetics') + ' (layanan informasi genetika Perpustakaan Kedokteran Nasional Amerika Serikat) menyebut ciri khasnya keterlambatan perkembangan, disabilitas intelektual, gangguan bicara berat, serta masalah gerak dan keseimbangan. Sebagian besar anak dengan sindrom Angelman juga mengalami kejang berulang dan ukuran kepala yang kecil.'),
+  p('Sindrom ini sering dikenali dari perpaduan yang unik: anak tampak sangat ceria, sering tertawa dan mengepakkan tangan, tetapi perkembangan gerak dan bicaranya sangat terlambat. Artikel ini membahas pengertian sindrom Angelman, tanda awal pada bayi, ciri gerak dan perilaku, masalah kesehatan yang menyertai, penyebab genetiknya, cara diagnosis, pilihan terapi, cara membangun komunikasi tanpa kata, dan perjalanan kondisi hingga dewasa. Sumber utamanya MedlinePlus dan NHS.'),
+  toc(anSections),
+
+  '<h2 id="pengertian">Sindrom Angelman adalah</h2>',
+  p(ext(URL_NHS_AS, 'NHS') + ' (layanan kesehatan nasional Inggris) mendefinisikan sindrom Angelman sebagai kondisi genetik langka yang memengaruhi sistem saraf dan menyebabkan disabilitas fisik dan belajar yang berat. MedlinePlus menggolongkannya sebagai kelainan genetik kompleks. Kata kompleks di sini berarti banyak bagian perkembangan yang terdampak sekaligus: gerak, bicara, belajar, tidur, dan aktivitas listrik otak.'),
+  p('Sindrom Angelman tergolong langka. MedlinePlus memperkirakan kondisi ini dialami sekitar 1 dari 12.000 sampai 20.000 orang. Karena jarang, banyak keluarga baru mendengar nama sindrom ini setelah anaknya menjalani pemeriksaan genetik karena keterlambatan perkembangan atau kejang yang belum jelas penyebabnya.'),
+  p('Penting dipahami sejak awal bahwa sindrom Angelman adalah kondisi seumur hidup. NHS menyebut orang dengan sindrom Angelman memiliki harapan hidup mendekati normal, tetapi membutuhkan dukungan sepanjang hidupnya. Kabar yang menguatkan, NHS juga menyebut mereka biasanya memiliki kesehatan umum yang baik dan sering mampu meningkatkan kemampuan komunikasi serta mempelajari keterampilan baru. Gambaran umum tentang disabilitas belajar dan intelektual bisa dibaca di artikel ' + a('disabilitas-intelektual-adalah', 'disabilitas intelektual adalah') + '.'),
+
+  '<h2 id="tanda">Tanda awal sindrom Angelman pada bayi dan balita</h2>',
+  p('Bayi dengan sindrom Angelman biasanya lahir tampak seperti bayi lain. Menurut MedlinePlus dan NHS, keterlambatan perkembangan mulai terlihat sekitar usia 6 sampai 12 bulan. NHS memberi contoh tanda yang perlu diperhatikan: bayi belum bisa duduk tanpa bantuan atau belum mengeluarkan suara ocehan.'),
+  p('Masalah makan bisa muncul lebih awal. NHS menjelaskan bahwa sebagian bayi muda dengan sindrom Angelman kesulitan menyusu karena belum bisa mengoordinasikan gerakan mengisap dan menelan. Pada kasus seperti ini bayi mungkin membutuhkan selang makan, dan sebagian bayi juga perlu diobati karena refluks asam lambung.'),
+  p('Tanda lain menyusul pada usia balita. NHS menyebut sekitar usia 2 tahun, sebagian anak tampak memiliki kepala yang kecil dan bisa juga datar di bagian belakang (mikrobrakisefali). Kejang juga dapat mulai muncul sekitar usia ini. Kombinasi tanda inilah yang sering membuat dokter mulai memikirkan sindrom Angelman.'),
+  p('Karena tanda awalnya mirip dengan keterlambatan perkembangan karena sebab lain, pemantauan perkembangan rutin sangat membantu. Panduan memantau pencapaian anak ada di artikel ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah-langkah deteksi dini tumbuh kembang anak') + ' dan ' + a('milestone-motorik-kasar-anak-0-12-bulan', 'milestone motorik kasar anak 0 sampai 12 bulan') + '. Bila bayi belum duduk atau mengoceh sesuai usianya, konsultasikan ke dokter anak tanpa menunggu terlalu lama.'),
+
+  '<h2 id="ciri">Ciri gerak, bicara, dan perilaku</h2>',
+  p('<strong>Gerak dan keseimbangan.</strong> NHS menyebut gerak anak dengan sindrom Angelman ikut terdampak. Anak bisa kesulitan berjalan karena masalah keseimbangan dan koordinasi (ataksia), lengannya bisa gemetar atau bergerak tersentak-sentak, dan kakinya bisa kaku. Banyak anak berjalan dengan langkah yang tampak goyah dan kaku.'),
+  p('<strong>Bicara.</strong> Gangguan bicara pada sindrom Angelman tergolong berat. NHS menjelaskan bahwa kelak anak mungkin tidak berbicara sama sekali atau hanya mampu mengucapkan beberapa kata. Namun pemahaman anak sering lebih baik daripada kemampuannya berbicara, dan NHS menegaskan kebanyakan anak bisa berkomunikasi lewat gerakan tubuh, isyarat, atau sistem lain.'),
+  diag(`${IMG}/sindrom-angelman-ciri.webp`, 'Diagram empat kelompok ciri utama sindrom Angelman: perkembangan, gerak, perilaku, dan kesehatan', 'Ciri utama sindrom Angelman menurut MedlinePlus dan NHS. Tidak semua anak memiliki semua ciri ini.'),
+  p('<strong>Perilaku khas.</strong> NHS menyebut beberapa perilaku khas yang sering ditemukan, walaupun tidak semua anak memilikinya: sering tertawa dan tersenyum, sering kali tanpa pemicu yang jelas; mudah bersemangat, sering sambil mengepakkan tangan; serta sulit tidur dan butuh tidur lebih sedikit dibanding anak lain. MedlinePlus menambahkan bahwa hiperaktivitas dan rentang perhatian yang pendek juga umum.'),
+  p('Sikap ceria ini kadang membuat orang sekitar salah paham, misalnya mengira anak selalu bahagia atau tidak bisa merasakan sakit. Orang tua dan guru tetap perlu memperhatikan tanda lain seperti perubahan nafsu makan, rewel, atau menarik diri, karena anak belum tentu bisa menyampaikan keluhannya. Pembahasan tentang hiperaktivitas pada anak ada di artikel ' + a('hiperaktif-adalah', 'hiperaktif adalah') + '.'),
+
+  '<h2 id="kesehatan">Kejang, tidur, dan masalah kesehatan lain</h2>',
+  p('<strong>Kejang.</strong> MedlinePlus menyebut sebagian besar anak dengan sindrom Angelman mengalami kejang berulang (epilepsi). NHS menyebut kejang dapat mulai sekitar usia 2 tahun. Kejang biasanya membaik pada masa kanak-kanak akhir, walaupun menurut NHS dapat muncul kembali di usia dewasa. Pemeriksaan aktivitas listrik otak (EEG) sering dipakai dokter untuk menilai kejang.'),
+  fig(`${IMG}/sindrom-angelman-foto1.webp`, 1200, 950, 'Seorang anak berbaring tenang di tempat tidur klinik dengan topi elektroda EEG berwarna hijau di kepalanya', 'Pemeriksaan EEG pada anak di klinik. Elektroda di kepala merekam aktivitas listrik otak untuk membantu dokter menilai kejang. Foto ini contoh pemeriksaan EEG, bukan gambaran anak dengan sindrom Angelman.', CM(AN_FOTO1, 'Shixart1985', 'CC BY 2.0')),
+  p('<strong>Tidur.</strong> MedlinePlus menyebut sebagian besar anak dengan sindrom Angelman sulit tidur dan membutuhkan tidur lebih sedikit dari biasanya. Bagi keluarga, ini berarti malam yang panjang dan orang tua yang kelelahan. Rutinitas tidur yang konsisten dan lingkungan kamar yang aman dapat membantu. Kabar baiknya, menurut MedlinePlus masalah tidur cenderung membaik seiring bertambahnya usia. Tips mengatur pola tidur anak ada di artikel ' + a('cara-mengatur-waktu-tidur-anak-autis', 'cara mengatur waktu tidur anak') + '.'),
+  p('<strong>Ciri fisik lain.</strong> MedlinePlus dan NHS menyebut kulit, rambut, dan mata yang lebih terang dibanding anggota keluarga lain, serta lengkungan tulang belakang ke samping (skoliosis). MedlinePlus menjelaskan bahwa warna kulit dan rambut yang terang pada sebagian orang berkaitan dengan hilangnya gen OCA2 yang letaknya berdekatan pada kromosom 15. MedlinePlus juga mencatat bahwa orang dewasa dengan sindrom Angelman memiliki ciri wajah yang khas. Pemantauan tulang belakang penting karena skoliosis dapat bertambah berat, seperti dibahas di artikel ' + a('skoliosis-pada-anak-cerebral-palsy', 'skoliosis pada anak') + '.'),
+  p('<strong>Makan dan pencernaan.</strong> Seperti dijelaskan NHS, kesulitan mengisap dan menelan serta refluks bisa terjadi pada bayi. Pemantauan berat badan dan konsultasi dengan dokter anak membantu memastikan asupan gizi tetap cukup.'),
+
+  '<h2 id="penyebab">Penyebab sindrom Angelman</h2>',
+  p('MedlinePlus menjelaskan bahwa banyak ciri sindrom Angelman berasal dari hilangnya fungsi gen bernama <em>UBE3A</em>. Setiap orang biasanya mewarisi satu salinan gen ini dari ayah dan satu dari ibu. Di sebagian besar jaringan tubuh kedua salinan aktif, tetapi di sel saraf otak dan sumsum tulang belakang hanya salinan dari ibu yang aktif. Fenomena ini disebut <em>genomic imprinting</em>. Bila salinan dari ibu hilang atau rusak, sebagian besar otak tidak memiliki salinan <em>UBE3A</em> yang aktif.'),
+  p('Ada beberapa mekanisme yang dapat menyebabkan hal itu. Menurut MedlinePlus, sekitar 70 persen kasus terjadi karena hilangnya sebagian kromosom 15 dari ibu yang memuat gen ini. Sekitar 10 sampai 20 persen kasus disebabkan varian pada salinan <em>UBE3A</em> dari ibu. Sebagian kecil terjadi karena anak mewarisi dua kromosom 15 dari ayah dan tidak ada dari ibu, yang disebut disomi uniparental paternal. Penyebabnya tidak diketahui pada 10 sampai 15 persen orang dengan sindrom Angelman.'),
+  diag(`${IMG}/sindrom-angelman-penyebab.webp`, 'Tabel visual empat mekanisme genetik sindrom Angelman beserta perkiraan proporsi kasusnya', 'Mekanisme genetik sindrom Angelman dan perkiraan proporsinya menurut MedlinePlus Genetics.'),
+  p('Apakah orang tua bersalah? Tidak. MedlinePlus menyebut sebagian besar kasus tidak diwariskan, terutama yang disebabkan hilangnya bagian kromosom 15 dari ibu atau disomi uniparental paternal. Perubahan genetik ini terjadi secara acak saat pembentukan sel telur atau sperma, atau pada awal perkembangan janin, sehingga keluarga biasanya tidak memiliki riwayat sindrom ini. NHS juga menyebut pada sebagian besar kasus orang tua tidak memiliki kondisi ini dan perubahan genetiknya terjadi secara kebetulan sekitar waktu pembuahan.'),
+  p('Meski jarang, perubahan genetik tertentu bisa diturunkan. MedlinePlus memberi contoh varian pada gen <em>UBE3A</em> atau pada bagian DNA di dekatnya yang mengatur aktivasi gen tersebut. Itulah sebabnya NHS menekankan pentingnya mengetahui perubahan genetik penyebab pada setiap anak, karena hal ini menentukan peluang keluarga memiliki anak lain dengan sindrom Angelman. Sindrom Angelman melibatkan wilayah kromosom yang sama dengan kondisi yang dibahas di artikel ' + a('sindrom-prader-willi', 'sindrom Prader-Willi') + ', tetapi mekanismenya berbeda.'),
+
+  '<h2 id="diagnosis">Cara diagnosis sindrom Angelman</h2>',
+  p('NHS menjelaskan bahwa sindrom Angelman dapat dicurigai bila perkembangan anak terlambat dan anak memiliki ciri khas sindrom ini. Kecurigaan kemudian dipastikan dengan tes darah. Sampel darah anak dipakai untuk beberapa tes genetik yang mencari bagian kromosom yang hilang, perubahan pada gen <em>UBE3A</em> anak yang membuat gen itu tidak bekerja, serta perubahan pada gen <em>UBE3A</em> ayah atau ibu yang mungkin diturunkan.'),
+  p('Menurut NHS, sebagian besar anak dengan sindrom Angelman didiagnosis antara usia 9 bulan sampai 6 tahun, ketika gejala fisik dan perilaku mulai jelas. Rentang yang panjang ini menunjukkan bahwa tanda awal sering tidak spesifik. Anak yang awalnya diperiksa karena keterlambatan bicara, kejang, atau dugaan autisme bisa baru diketahui mengalami sindrom Angelman setelah tes genetik.'),
+  p('Setelah diagnosis, NHS menyebut keluarga dapat berdiskusi dengan dokter genetik tentang dukungan yang mungkin dibutuhkan anak. Dokter saraf anak biasanya menangani kejang, sementara dokter rehabilitasi medik, fisioterapis, terapis okupasi, dan terapis wicara membantu perkembangan sehari-hari. Di Indonesia, pemeriksaan genetik umumnya tersedia di rumah sakit pendidikan atau laboratorium rujukan, sehingga langkah pertama adalah meminta rujukan dari dokter anak. Informasi layanan tumbuh kembang di sekitar Yogyakarta ada di artikel ' + a('klinik-tumbuh-kembang-anak-yogyakarta', 'klinik tumbuh kembang anak Yogyakarta') + '.'),
+  p('Saat berkonsultasi, siapkan catatan perkembangan anak, video singkat perilaku atau kejang yang terjadi di rumah, serta riwayat kesehatan keluarga. Video sering sangat membantu dokter menilai jenis kejang dan pola gerak anak.'),
+
+  '<h2 id="penanganan">Penanganan dan terapi</h2>',
+  p('NHS menyebut saat ini belum ada obat yang menyembuhkan sindrom Angelman, walaupun penelitian pengobatan sedang berjalan di berbagai negara, termasuk uji klinis untuk sebagian gejalanya seperti kejang. Penanganan saat ini berfokus pada gejala dan pada upaya membantu anak berkembang seoptimal mungkin. NHS menyebut beberapa pilihan penanganan dan alat bantu berikut.'),
+  diag(`${IMG}/sindrom-angelman-terapi.webp`, 'Diagram alur enam bentuk dukungan untuk anak dengan sindrom Angelman: tes genetik, atasi kejang, fisioterapi, terapi komunikasi, terapi perilaku, dan dukungan keluarga', 'Bentuk dukungan untuk anak dengan sindrom Angelman, disusun dari pilihan penanganan menurut NHS.'),
+  table('Pilihan penanganan sindrom Angelman menurut NHS', ['Penanganan', 'Tujuan', 'Catatan'], [
+    ['Obat antiepilepsi', 'Mengendalikan kejang', 'Diresepkan dan dipantau dokter'],
+    ['Fisioterapi', 'Memperbaiki postur, keseimbangan, dan kemampuan berjalan', 'Juga mencegah sendi menjadi kaku permanen saat anak bertambah usia'],
+    ['Terapi komunikasi', 'Mengembangkan bahasa nonverbal', 'Bahasa isyarat, alat bantu visual, Makaton, PECS, aplikasi tablet'],
+    ['Terapi perilaku', 'Membantu perilaku yang sulit dikelola', 'Misalnya hiperaktivitas dan rentang perhatian pendek'],
+  ]),
+  p('Fisioterapi perlu dijalankan berkelanjutan. NHS menyebut fisioterapi dapat memperbaiki postur, keseimbangan, dan kemampuan berjalan, serta penting untuk mencegah sendi menjadi kaku permanen seiring bertambahnya usia. Latihan sederhana yang aman di rumah dibahas di artikel ' + a('latihan-fisioterapi-anak-di-rumah', 'latihan fisioterapi anak di rumah') + '.'),
+  p('Terapi perilaku membantu keluarga menghadapi hiperaktivitas dan rentang perhatian yang pendek. Prinsipnya mengajarkan perilaku pengganti dan memberi penguatan secara konsisten, seperti dijelaskan di artikel ' + a('terapi-aba', 'terapi ABA') + '. Semua pengasuh perlu memakai cara yang sama agar anak tidak bingung.'),
+  p('Sekolah juga bagian dari penanganan. Anak dengan sindrom Angelman umumnya membutuhkan program yang disesuaikan, pendamping yang memahami cara komunikasinya, dan lingkungan kelas yang aman untuk anak dengan keseimbangan terganggu. Target belajar sebaiknya fungsional dan konkret, misalnya memilih makanan dengan menunjuk gambar, mengikuti rutinitas kelas, atau memakai isyarat untuk meminta bantuan. Guru perlu mengetahui rencana penanganan kejang dari dokter, termasuk apa yang harus dilakukan bila kejang terjadi di sekolah. Contoh penyusunan target individual ada di artikel ' + a('program-pembelajaran-individual', 'program pembelajaran individual') + ', dan pertimbangan memilih jenis sekolah ada di artikel ' + a('apa-perbedaan-sekolah-inklusi-dan-slb', 'perbedaan sekolah inklusi dan SLB') + '.'),
+
+  '<h2 id="komunikasi">Membangun komunikasi tanpa kata</h2>',
+  p('Walaupun sebagian besar anak dengan sindrom Angelman tidak berbicara atau hanya mengucapkan sedikit kata, NHS menegaskan bahwa kebanyakan dari mereka dapat berkomunikasi dengan gerakan tubuh, isyarat, atau sistem lain. Karena itu, terapi komunikasi sebaiknya dimulai sedini mungkin tanpa menunggu anak bisa berbicara.'),
+  p('NHS menyebut beberapa cara yang dapat membantu: bahasa isyarat, alat bantu visual, sistem seperti Signalong dan Makaton (isyarat yang dipadukan dengan ucapan), PECS (pertukaran kartu bergambar), serta aplikasi di iPad atau tablet serupa. Di Indonesia, keluarga dapat memadukan isyarat sederhana dengan kartu bergambar benda dan kegiatan sehari-hari. Penjelasan lebih lengkap ada di artikel ' + a('pecs-komunikasi-autis', 'PECS untuk komunikasi') + ', ' + a('aplikasi-komunikasi-aac-terbaik-untuk-anak', 'aplikasi komunikasi AAC untuk anak') + ', dan ' + a('bahasa-isyarat', 'bahasa isyarat') + '.'),
+  ul([
+    '<strong>Mulai dari kebutuhan sehari-hari.</strong> Ajarkan isyarat atau gambar untuk makan, minum, toilet, sakit, dan tidur lebih dulu.',
+    '<strong>Tunggu dan beri kesempatan.</strong> Beri jeda beberapa detik agar anak sempat menunjuk, memberi isyarat, atau mengambil kartu.',
+    '<strong>Pakai cara yang sama di semua tempat.</strong> Isyarat di rumah, sekolah, dan tempat terapi sebaiknya seragam.',
+    '<strong>Rayakan setiap usaha.</strong> Tanggapi setiap upaya komunikasi anak, sekecil apa pun, agar ia terdorong mencoba lagi.',
+  ]),
+  p('Komunikasi yang berhasil juga mengurangi frustrasi. Anak yang bisa menunjukkan bahwa ia lapar, lelah, atau sakit tidak perlu mengekspresikannya lewat perilaku yang sulit dipahami.'),
+
+  '<h2 id="dewasa">Perjalanan kondisi sampai dewasa</h2>',
+  p('Gambaran sindrom Angelman berubah seiring usia. MedlinePlus menyebut seiring bertambahnya usia orang dengan sindrom Angelman menjadi tidak terlalu mudah bersemangat, dan masalah tidurnya cenderung membaik. NHS menambahkan bahwa hiperaktivitas juga berkurang dan kejang biasanya membaik pada masa kanak-kanak akhir, walaupun bisa kembali muncul saat dewasa.'),
+  p('Beberapa hal tetap menetap. MedlinePlus menyebut disabilitas intelektual, gangguan bicara berat, dan kejang tetap ada sepanjang hidup. NHS menyebut sebagian besar orang dengan sindrom ini mengalami disabilitas belajar dan kemampuan bicara terbatas seumur hidup, dan pada orang dewasa sebagian kemampuan bergerak bisa berkurang serta sendi dapat menjadi kaku. Inilah sebabnya fisioterapi dan aktivitas fisik perlu terus berjalan.'),
+  p('Meski begitu, sindrom Angelman tidak menghentikan proses belajar. NHS menyebut orang dengan sindrom Angelman biasanya memiliki kesehatan umum yang baik dan sering mampu meningkatkan komunikasi serta mempelajari keterampilan baru. Latihan kemandirian sederhana seperti makan sendiri, memakai baju, dan membantu pekerjaan rumah tetap layak diajarkan sesuai kemampuan.'),
+  p('Merawat anak dengan sindrom Angelman membutuhkan tenaga besar, terutama karena masalah tidur pada tahun-tahun awal. Orang tua juga perlu menjaga kesehatan diri dan mencari dukungan dari keluarga serta sesama orang tua. Pembahasan tentang dukungan emosional keluarga ada di artikel ' + a('cara-mendukung-emosi-anak-berkebutuhan-khusus', 'cara mendukung emosi anak berkebutuhan khusus') + '.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(anFaq),
+];
+
+articles.push({
+  slug: 'sindrom-angelman',
+  titleTag: 'Sindrom Angelman Adalah: Ciri, Penyebab, Terapi | YUKA',
+  metaDesc: 'Sindrom Angelman adalah kelainan genetik langka pada sistem saraf. Kenali tanda awal pada bayi, ciri gerak dan perilaku, kejang, penyebab gen UBE3A, diagnosis, terapi, dan komunikasi tanpa kata, berdasarkan MedlinePlus dan NHS.',
+  keywords: 'sindrom angelman adalah, sindrom angelman, angelman syndrome, ciri sindrom angelman, penyebab sindrom angelman',
+  ogTitle: 'Sindrom Angelman Adalah: Ciri, Penyebab, dan Terapi',
+  ogDesc: 'Panduan untuk orang tua dan guru: mengenali sindrom Angelman, penyebab genetiknya, dan cara mendukung anak berkomunikasi.',
+  h1: 'Sindrom Angelman Adalah: Ciri, Penyebab, Diagnosis, dan Terapinya',
+  crumb: 'Sindrom Angelman',
+  category: 'Kesehatan',
+  datePublished: '2026-12-19T08:00:00+07:00', dateModified: '2026-12-19T08:00:00+07:00',
+  dateDisplay: '19 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/sindrom-angelman-hero.webp`, w: 1200, h: 800,
+    alt: 'Sekelompok remaja dan pendamping berdiri dan duduk di sekitar meja putih di halaman rumput depan rumah bergaya lama sambil seorang pria memainkan gitar',
+    caption: 'Kegiatan sosialisasi dan inklusi di halaman Casa Angelman, Tigre, Provinsi Buenos Aires, Argentina. Foto ini dokumentasi kegiatan kelompok, bukan gambaran seorang anak tertentu.',
+    credit: CM(AN_HERO, 'Casaangelman', 'CC BY-SA 4.0'),
+  },
+  bodyHtml: anBody.join('\n'), faq: anFaq,
+  related: [
+    { href: '/artikel/sindrom-prader-willi', title: 'Sindrom Prader-Willi', desc: 'Kondisi genetik pada kromosom 15.' },
+    { href: '/artikel/pecs-komunikasi-autis', title: 'PECS untuk Komunikasi', desc: 'Berkomunikasi dengan kartu gambar.' },
+    { href: '/artikel/sindrom-rett', title: 'Sindrom Rett', desc: 'Kondisi genetik langka lain pada anak.' },
+  ],
+  tags: ['SindromAngelman', 'KelainanGenetik', 'KomunikasiNonverbal'],
+  sources: [
+    { url: URL_MP_AS, label: 'MedlinePlus Genetics: Angelman syndrome (ciri, frekuensi, gen UBE3A, mekanisme, pewarisan)' },
+    { url: URL_NHS_AS, label: 'NHS: Angelman syndrome (gejala, penyebab, diagnosis, penanganan, prognosis)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
