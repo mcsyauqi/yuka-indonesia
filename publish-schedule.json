@@ -58,5 +58,15 @@
     "category": "Pendidikan",
     "readTime": "14 menit baca",
     "date": "2026-12-12"
+  },
+  {
+    "slug": "cerebral-palsy-ataksik",
+    "file": "artikel/cerebral-palsy-ataksik.html",
+    "title": "Cerebral Palsy Ataksik: Ciri-Ciri, Penyebab, dan Terapinya",
+    "description": "Cerebral palsy ataksik: pengertian, ciri-ciri gangguan keseimbangan dan koordinasi, tanda sejak bayi, beda dengan jenis CP lain, penyebab, diagnosis, dan terapi, berdasarkan CDC, NINDS, NHS, dan MedlinePlus.",
+    "image": "assets/images/artikel/cp-ataksik-hero.webp",
+    "category": "Kesehatan",
+    "readTime": "14 menit baca",
+    "date": "2026-12-13"
   }
 ]
