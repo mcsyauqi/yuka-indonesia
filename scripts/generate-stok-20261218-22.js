@@ -385,6 +385,170 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 3: tourette syndrome pada anak (20 Des 2026)
+// Keyword: "tourette syndrome pada anak" (tab Riset Keyword Batch 5, baris 59)
+// Hero: frame video Dokumentasi YUKA (21 Jan 2026, IMG_8419.MOV), belum pernah dipakai artikel lain.
+// ---------------------------------------------------------------------------
+const URL_CDC_TS = 'https://www.cdc.gov/tourette-syndrome/about/index.html';
+const URL_CDC_TS_TX = 'https://www.cdc.gov/tourette-syndrome/treatment/index.html';
+const URL_NINDS_TS = 'https://www.ninds.nih.gov/health-information/disorders/tourette-syndrome';
+const URL_NHS_TS = 'https://www.nhs.uk/conditions/tourette-syndrome/';
+const T_FOTO1 = 'https://commons.wikimedia.org/wiki/File:Anak-anak_sedang_bermain_sepak_bola_di_lapangan_Taman_Gajah_Mada.jpg';
+
+const tSections = [
+  ['pengertian', 'Apa itu Tourette syndrome'],
+  ['jenis-tic', 'Jenis tic: motorik, vokal, sederhana, dan kompleks'],
+  ['gejala', 'Kapan gejala muncul dan bagaimana perjalanannya'],
+  ['penyerta', 'Kondisi yang sering menyertai'],
+  ['penyebab', 'Penyebab Tourette syndrome'],
+  ['diagnosis', 'Cara diagnosis Tourette syndrome'],
+  ['penanganan', 'Penanganan: terapi perilaku dan obat'],
+  ['sekolah', 'Dukungan di rumah dan sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const tFaq = [
+  { q: 'Apa itu Tourette syndrome pada anak?', a: 'Tourette syndrome (TS) adalah kondisi sistem saraf yang membuat anak melakukan gerakan atau mengeluarkan suara yang tiba-tiba dan berulang, disebut tic. CDC menjelaskan bahwa orang dengan tic tidak bisa menghentikan tubuhnya melakukan hal itu, mirip seperti cegukan. Diagnosis TS ditegakkan bila ada tic motorik dan tic vokal yang berlangsung minimal 1 tahun.' },
+  { q: 'Pada usia berapa gejala Tourette biasanya muncul?', a: 'CDC dan NINDS menyebut gejala Tourette biasanya mulai pada usia 5 sampai 10 tahun, sering diawali tic motorik di area kepala dan leher. NHS menyebut gejala biasanya mulai sekitar usia 6 tahun dan bisa makin terlihat sekitar usia 10 tahun. Tourette lebih sering dialami anak laki-laki daripada perempuan.' },
+  { q: 'Apakah semua anak yang punya tic mengalami Tourette?', a: 'Tidak. NHS menegaskan banyak anak mengalami tic pada suatu waktu, dan hal itu tidak selalu berarti Tourette syndrome. Menurut CDC, jenis gangguan tic dibedakan dari jenis tic (motorik, vokal, atau keduanya) dan berapa lama gejalanya berlangsung. TS baru didiagnosis bila ada tic motorik dan vokal selama minimal 1 tahun.' },
+  { q: 'Apakah anak dengan Tourette selalu mengucapkan kata kasar?', a: 'Tidak. CDC menjelaskan bahwa media sering menggambarkan orang dengan TS meneriakkan kata-kata kasar tanpa sengaja (koprolalia), tetapi gejala ini tidak diperlukan untuk diagnosis. Sebagian besar orang dengan TS tidak mengalami tic berupa kata kasar atau tic lain yang tidak pantas secara sosial.' },
+  { q: 'Apakah Tourette syndrome bisa sembuh?', a: 'Belum ada obat yang menyembuhkan TS, tetapi penanganan dapat membantu mengendalikan tic. NINDS menyebut sebagian besar orang mengalami gejala terberat di awal masa remaja, lalu tic biasanya berkurang dan lebih terkendali pada akhir masa remaja sampai awal usia 20-an. Pada sebagian orang gejalanya berlanjut sampai dewasa.' },
+  { q: 'Apakah anak dengan tic harus minum obat?', a: 'Tidak selalu. CDC menyebut banyak orang dengan TS memiliki tic yang tidak mengganggu kehidupan sehari-hari sehingga tidak memerlukan penanganan. Obat dan terapi perilaku tersedia bila tic menimbulkan rasa sakit atau cedera, mengganggu sekolah atau kehidupan sosial, atau menimbulkan stres. NHS menyebut obat biasanya ditawarkan bila terapi perilaku belum membantu.' },
+  { q: 'Apa itu terapi CBIT untuk Tourette?', a: 'CBIT (Comprehensive Behavioral Intervention for Tics) adalah terapi perilaku berbasis bukti untuk TS dan gangguan tic kronis. Menurut CDC, CBIT mencakup habit reversal (latihan menyadari tic dan melakukan gerakan pengganti yang tidak bisa dilakukan bersamaan dengan tic), edukasi tentang tic, dan teknik relaksasi. CDC menyebut CBIT terbukti mengurangi gejala tic pada anak dan orang dewasa.' },
+  { q: 'Bagaimana guru sebaiknya menyikapi siswa dengan Tourette?', a: 'CDC menegaskan bahwa orang dengan TS tidak bisa menahan tic dan tidak sengaja mengganggu. Guru dapat membantu lewat penyesuaian tempat duduk, tambahan waktu ujian, atau bantuan komputer bagi anak yang kesulitan menulis. NINDS juga menyebut pilihan seperti ruang belajar terpisah dan ujian di luar kelas. Edukasi kepada teman sekelas membantu mencegah ejekan dan perundungan.' },
+];
+
+addDiagram(`${IMG}/tourette-syndrome-jenis-tic.webp`, svg.grid('Jenis tic dan contohnya', 'Contoh dari CDC dan NINDS', ['Jenis', 'Penjelasan', 'Contoh'], [
+  ['Tic motorik', 'Gerakan tubuh', 'Berkedip, mengangkat bahu, menyentak lengan'],
+  ['Tic vokal', 'Suara dari mulut atau tenggorokan', 'Bergumam, berdeham, meneriakkan kata'],
+  ['Tic sederhana', 'Melibatkan sedikit bagian tubuh', 'Menyipitkan mata, mengendus'],
+  ['Tic kompleks', 'Beberapa bagian tubuh, bisa berpola', 'Menggeleng sambil menyentak lengan lalu melompat'],
+], [260, 400, 448]));
+addDiagram(`${IMG}/tourette-syndrome-penyerta.webp`, svg.cards('Kondisi yang sering menyertai Tourette', 'Rangkuman dari CDC dan NINDS', [
+  { h: 'Perhatian', items: ['ADHD', 'Sulit fokus', 'Impulsif'] },
+  { h: 'Emosi', items: ['Kecemasan', 'OCD atau perilaku kompulsif', 'Sulit mengelola marah'] },
+  { h: 'Belajar', items: ['Kesulitan membaca', 'Kesulitan menulis', 'Kesulitan berhitung'] },
+  { h: 'Sehari-hari', items: ['Gangguan tidur', 'Kesulitan sosial', 'Pemrosesan sensorik'] },
+]));
+addDiagram(`${IMG}/tourette-syndrome-langkah.webp`, svg.flow('Langkah bila anak mengalami tic', 'Disusun dari CDC, NHS, dan NINDS', [
+  { h: 'Amati dan catat', d: 'Kapan tic mulai, jenisnya, seberapa sering, dan pemicunya.' },
+  { h: 'Periksa ke dokter', d: 'Dokter umum atau dokter anak, lalu rujukan ke dokter saraf bila perlu.' },
+  { h: 'Cek kondisi penyerta', d: 'ADHD, kecemasan, OCD, dan kesulitan belajar ikut dinilai.' },
+  { h: 'Putuskan perlu terapi', d: 'Tic ringan yang tidak mengganggu sering tidak perlu diobati.' },
+  { h: 'Terapi perilaku', d: 'Habit reversal atau CBIT bersama terapis terlatih.' },
+  { h: 'Kerja sama sekolah', d: 'Edukasi guru dan teman, penyesuaian kelas dan ujian.' },
+]));
+
+const tBody = [
+  p('<strong>Tourette syndrome pada anak</strong> adalah kondisi sistem saraf yang membuat anak melakukan gerakan atau mengeluarkan suara secara tiba-tiba dan berulang. Gerakan dan suara ini disebut tic. ' + ext(URL_CDC_TS, 'CDC') + ' (Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat) menjelaskan bahwa orang dengan tic tidak bisa menghentikan tubuhnya melakukan hal tersebut, misalnya terus berkedip atau mengeluarkan suara mendengus tanpa disengaja.'),
+  p('Tic sering disalahpahami sebagai kebiasaan buruk, kenakalan, atau cari perhatian. Akibatnya anak bisa dimarahi, ditegur di depan kelas, bahkan diejek teman. Artikel ini membahas pengertian Tourette syndrome (TS), jenis-jenis tic, kapan gejala muncul, kondisi yang sering menyertai, penyebab, cara diagnosis, pilihan terapi, serta cara orang tua dan guru mendukung anak. Sumber utamanya CDC, NINDS, dan NHS.'),
+  toc(tSections),
+
+  '<h2 id="pengertian">Apa itu Tourette syndrome</h2>',
+  p(ext(URL_NINDS_TS, 'NINDS') + ' (Institut Nasional Gangguan Neurologis dan Stroke, Amerika Serikat) mendefinisikan TS sebagai gangguan neurologis yang dapat menyebabkan gerakan atau suara yang cepat, berulang, tidak diinginkan, dan tidak terkendali. TS termasuk dalam kelompok gangguan perkembangan sistem saraf yang disebut gangguan tic.'),
+  p('CDC memberi perumpamaan yang mudah dipahami: memiliki tic sedikit mirip dengan cegukan. Walaupun kita tidak ingin cegukan, tubuh tetap melakukannya. Kadang orang dengan TS bisa menahan tic tertentu untuk sementara, tetapi itu sulit, dan pada akhirnya tic tetap harus keluar. NINDS menambahkan bahwa orang dengan TS sering merasakan ketegangan yang menumpuk saat menahan tic, sampai mereka merasa tic itu harus dikeluarkan.'),
+  p('Banyak orang dengan TS merasakan dorongan atau sensasi di bagian tubuh tertentu sebelum tic muncul. NINDS menyebutnya <em>premonitory urge</em>. Melakukan tic dengan cara tertentu terasa meredakan dorongan itu. Pemahaman ini penting bagi orang tua dan guru: meminta anak berhenti melakukan tic sama seperti meminta seseorang berhenti bersin.'),
+  p('Menurut ' + ext(URL_NHS_TS, 'NHS') + ' (layanan kesehatan nasional Inggris), TS lebih sering dialami anak laki-laki daripada perempuan. NINDS menegaskan bahwa TS bukan kondisi degeneratif yang terus memburuk, dan orang dengan TS memiliki harapan hidup yang normal. Sebagian besar kasus juga tergolong ringan.'),
+
+  '<h2 id="jenis-tic">Jenis tic: motorik, vokal, sederhana, dan kompleks</h2>',
+  p('CDC membagi tic menjadi dua jenis utama. <strong>Tic motorik</strong> adalah gerakan tubuh, misalnya berkedip, mengangkat bahu, atau menyentakkan lengan. <strong>Tic vokal</strong> adalah suara yang dikeluarkan seseorang, misalnya bergumam, berdeham, atau meneriakkan kata atau frasa. NINDS menyebut tic motorik umumnya muncul lebih dulu sebelum tic vokal.'),
+  p('Tic juga dibedakan menurut kerumitannya. CDC menjelaskan bahwa <strong>tic sederhana</strong> hanya melibatkan sedikit bagian tubuh, misalnya menyipitkan mata atau mengendus. <strong>Tic kompleks</strong> biasanya melibatkan beberapa bagian tubuh dan bisa memiliki pola, misalnya menggelengkan kepala sambil menyentakkan lengan lalu melompat. NINDS menyebut tic sederhana lebih sering ditemukan dan sering mendahului tic kompleks.'),
+  diag(`${IMG}/tourette-syndrome-jenis-tic.webp`, 'Tabel visual empat jenis tic beserta penjelasan dan contohnya: motorik, vokal, sederhana, dan kompleks', 'Jenis tic dan contohnya menurut CDC dan NINDS. Satu anak bisa memiliki beberapa jenis tic sekaligus.'),
+  p('Tic dipengaruhi suasana dan kondisi tubuh. NINDS menjelaskan tic bisa memburuk saat anak bersemangat atau cemas, dan membaik saat anak melakukan kegiatan yang tenang dan fokus. Hal fisik tertentu juga bisa memicu tic, misalnya kerah baju yang ketat dapat memicu tic di leher, dan mendengar orang lain mengendus atau berdeham dapat memicu suara serupa. NHS menyebut stres, kegembiraan, atau kelelahan sebagai pemicu yang umum.'),
+  p('Satu hal yang sering salah dipahami adalah koprolalia, yaitu mengucapkan kata-kata kasar tanpa sengaja. CDC menegaskan bahwa walaupun media sering menggambarkan orang dengan TS seperti itu, gejala ini tidak diperlukan untuk diagnosis, dan sebagian besar orang dengan TS tidak mengalami tic berupa kata kasar atau tic lain yang tidak pantas secara sosial.'),
+
+  '<h2 id="gejala">Kapan gejala muncul dan bagaimana perjalanannya</h2>',
+  p('CDC dan NINDS menyebut gejala TS biasanya mulai saat anak berusia 5 sampai 10 tahun. Gejala pertama sering berupa tic motorik di area kepala dan leher, lalu menurut NINDS dapat meluas ke otot badan, lengan, dan kaki. NHS menyebut gejala biasanya mulai sekitar usia 6 tahun dan bisa makin terlihat sekitar usia 10 tahun.'),
+  p('Tic bersifat naik turun. CDC menjelaskan bahwa jenis tic dan seberapa sering tic muncul banyak berubah dari waktu ke waktu. Gejala bisa muncul, menghilang, lalu muncul kembali, tetapi kondisinya tetap dianggap kronis. Karena itu orang tua tidak perlu panik bila tic tampak memburuk pada minggu tertentu, misalnya saat ujian atau setelah liburan yang melelahkan.'),
+  p('Kabar baiknya, sebagian besar anak membaik seiring bertambah usia. NINDS menyebut sebagian besar orang dengan TS mengalami gejala terberat di awal masa remaja, lalu tic biasanya berkurang dan lebih terkendali pada akhir masa remaja sampai awal usia 20-an. CDC menyebut pada banyak kasus tic berkurang selama masa remaja dan awal dewasa, bahkan kadang hilang sama sekali. Namun banyak orang tetap mengalami tic sampai dewasa, dan pada sebagian kasus tic bisa memburuk saat dewasa.'),
+  p('Tidak semua tic berujung pada diagnosis TS. CDC menjelaskan bahwa gejala tic bisa berkisar dari tic sederhana yang sementara dan hanya berlangsung beberapa minggu atau bulan, sampai banyak tic kompleks yang berlangsung lama. NHS juga mengingatkan bahwa banyak anak mengalami tic pada suatu waktu, dan hal itu tidak selalu berarti TS. Bergantung pada jenis tic dan lamanya, CDC menyebut seseorang bisa didiagnosis TS atau jenis gangguan tic lain. Karena itu, tic yang baru muncul beberapa minggu sebaiknya diamati dan dicatat dulu dengan tenang, sambil tetap berkonsultasi bila tic mengganggu atau membuat anak tertekan.'),
+  p('NINDS juga mencatat bahwa tic tidak hilang saat tidur ringan tetapi sering jauh berkurang, dan hilang sepenuhnya saat tidur nyenyak. Informasi ini kadang membantu orang tua membedakan tic dari jenis gerakan lain ketika menjelaskan kepada dokter.'),
+
+  '<h2 id="penyerta">Kondisi yang sering menyertai</h2>',
+  p('Tic sering bukan satu-satunya tantangan. CDC menyebut sebagian besar anak yang didiagnosis TS juga memiliki minimal satu gangguan mental, perilaku, atau perkembangan lain, seperti ADHD, kecemasan, atau gangguan obsesif kompulsif (OCD). NINDS bahkan menyebut kondisi penyerta ini sering menimbulkan hambatan lebih besar daripada tic itu sendiri, dan dapat berlanjut sampai dewasa walaupun tic sudah berkurang.'),
+  diag(`${IMG}/tourette-syndrome-penyerta.webp`, 'Diagram empat kelompok kondisi penyerta Tourette: perhatian, emosi, belajar, dan kehidupan sehari-hari', 'Kondisi yang sering menyertai Tourette syndrome menurut CDC dan NINDS. Setiap anak perlu dinilai sendiri.'),
+  p('NINDS merinci kondisi penyerta yang umum: ADHD dengan masalah konsentrasi, hiperaktivitas, dan impulsivitas; OCD atau perilaku kompulsif seperti mencuci tangan, memeriksa, dan membersihkan berulang kali; kecemasan; kesulitan belajar membaca, menulis, dan berhitung yang tidak berkaitan dengan kecerdasan; masalah perilaku seperti agresi dan sulit mengelola marah; gangguan tidur; kesulitan keterampilan sosial; serta masalah pemrosesan sensorik.'),
+  p('CDC menekankan pentingnya mencari tahu apakah anak dengan TS memiliki kondisi lain lalu menanganinya dengan tepat. Penjelasan lebih lanjut tentang kondisi penyerta ada di artikel ' + a('adhd-adalah', 'ADHD adalah') + ', ' + a('gangguan-kecemasan-anak', 'gangguan kecemasan anak') + ', dan ' + a('gangguan-pemrosesan-sensorik', 'gangguan pemrosesan sensorik') + '. CDC juga menyebut menangani kondisi lain ini kadang ikut membantu mengurangi tic.'),
+
+  '<h2 id="penyebab">Penyebab Tourette syndrome</h2>',
+  p('Penyebab pasti TS belum diketahui. CDC menyebut penelitian menunjukkan TS merupakan kondisi genetik yang diwariskan, artinya dapat diturunkan dari orang tua ke anak melalui gen. NHS juga menyebut seseorang lebih mungkin mengalami TS bila ayah atau ibunya memilikinya.'),
+  p('NINDS menjelaskan bahwa sebagian besar kasus TS melibatkan interaksi berbagai variasi gen dan faktor lingkungan. Penelitian mengarah pada kelainan pada zat kimia penghantar sinyal di otak (neurotransmiter) seperti dopamin, serotonin, dan norepinefrin. Sejumlah kecil orang dengan TS memiliki perubahan pada gen <em>SLITRK1</em>, yang memengaruhi cara sel saraf tumbuh dan terhubung, dan para ilmuwan terus mencari gen lain yang terlibat.'),
+  p('Faktor keturunan tidak selalu muncul dalam bentuk yang sama. NINDS menyebut kecenderungan genetik bisa muncul sebagai gangguan tic yang lebih ringan atau sebagai perilaku obsesif kompulsif, dan anak yang mewarisi kelainan gen bisa saja tidak pernah mengalami gejala TS. Menurut NINDS, laki-laki yang berisiko lebih mungkin mengalami tic, sedangkan perempuan yang berisiko lebih mungkin mengalami gejala obsesif kompulsif.'),
+  p('Hal yang perlu ditegaskan kepada keluarga: tic bukan akibat pola asuh yang salah dan bukan karena anak kurang disiplin. Rasa bersalah orang tua atau teguran keras kepada anak tidak menyelesaikan apa pun, justru bisa menambah stres yang memperburuk tic.'),
+
+  '<h2 id="diagnosis">Cara diagnosis Tourette syndrome</h2>',
+  p('CDC menegaskan tidak ada satu tes tunggal, seperti tes darah, untuk mendiagnosis TS. Tenaga kesehatan menilai gejala yang dialami. Menurut CDC, TS dapat didiagnosis bila seseorang memiliki tic motorik dan tic vokal, dan gejala tic sudah berlangsung minimal 1 tahun. NINDS menambahkan bahwa tic tersebut muncul beberapa kali sehari, setiap hari atau hilang timbul, selama minimal 1 tahun.'),
+  p('NHS menyebut dokter umum dapat mencurigai TS bila tic mulai sebelum usia 18 tahun, sudah berlangsung 1 tahun atau lebih, dan melibatkan suara serta gerakan. Dokter juga akan bertanya apakah ada anggota keluarga yang didiagnosis TS dan apakah anak memiliki kondisi lain seperti OCD atau ADHD. Setelah itu anak dapat dirujuk ke dokter saraf atau dokter anak.'),
+  p('Pemeriksaan penunjang tidak diperlukan untuk diagnosis, tetapi kadang dipakai untuk menyingkirkan kondisi lain. NINDS dan NHS menyebut contoh pemeriksaan seperti EEG, MRI, atau tes darah. NINDS juga mencatat diagnosis bisa terlambat, karena keluarga dan dokter yang belum mengenal TS bisa mengira tic ringan tidak penting, bagian dari fase perkembangan, atau akibat kondisi lain. Contohnya, kedipan mata dikira masalah penglihatan, atau mengendus dikira alergi.'),
+  p('Sebelum ke dokter, catat kapan tic pertama kali muncul, jenis tic, seberapa sering, dan situasi yang memicunya. CDC menyebut informasi tentang kapan tic mulai dan berapa lama gejalanya berlangsung membantu tenaga kesehatan menegakkan diagnosis yang akurat. Video singkat tic di rumah juga sangat membantu.'),
+
+  '<h2 id="penanganan">Penanganan: terapi perilaku dan obat</h2>',
+  p('Belum ada obat yang menyembuhkan TS, tetapi penanganan dapat membantu mengendalikan tic. ' + ext(URL_CDC_TS_TX, 'CDC') + ' menyebut banyak orang dengan TS memiliki tic yang tidak mengganggu kehidupan sehari-hari sehingga tidak memerlukan penanganan. Obat dan terapi perilaku tersedia bila tic menyebabkan rasa sakit atau cedera, mengganggu sekolah, pekerjaan, atau kehidupan sosial, atau menimbulkan stres.'),
+  diag(`${IMG}/tourette-syndrome-langkah.webp`, 'Diagram alur enam langkah bila anak mengalami tic: amati dan catat, periksa ke dokter, cek kondisi penyerta, putuskan perlu terapi, terapi perilaku, dan kerja sama sekolah', 'Langkah umum bila anak mengalami tic, disusun dari CDC, NHS, dan NINDS. Keputusan terapi diambil bersama dokter.'),
+  p('<strong>Terapi perilaku.</strong> CDC menjelaskan bahwa terapi perilaku mengajarkan cara mengelola tic. Terapi ini bukan penyembuh, tetapi dapat mengurangi jumlah, keparahan, dan dampak tic. Salah satu intervensi yang paling banyak diteliti adalah <em>habit reversal</em>, yang terdiri dari latihan kesadaran (menyebutkan setiap tic) dan latihan respons tandingan, yaitu melakukan gerakan baru yang tidak bisa dilakukan bersamaan dengan tic. CBIT (Comprehensive Behavioral Intervention for Tics) memadukan habit reversal dengan edukasi tentang tic dan teknik relaksasi. CDC menyebut CBIT terbukti mengurangi gejala tic pada anak dan orang dewasa.'),
+  p('CDC juga mengingatkan bahwa keberhasilan terapi perilaku tidak berarti tic hanya masalah psikologis atau bahwa setiap orang dengan tic seharusnya bisa mengendalikannya. Selain itu, pelatihan orang tua terbukti membantu anak dengan TS yang juga memiliki perilaku sulit. Pembahasan terapi perilaku pada anak ada di artikel ' + a('terapi-perilaku-kognitif-anak', 'terapi perilaku kognitif anak') + '.'),
+  p('<strong>Obat.</strong> NHS menyebut obat biasanya ditawarkan bila terapi perilaku belum membantu, dan jenisnya bergantung pada ada tidaknya ADHD atau OCD. CDC menyebut obat tidak menghilangkan tic sepenuhnya dan dapat menimbulkan efek samping seperti kenaikan berat badan, otot kaku, lelah, gelisah, dan menarik diri dari pergaulan. Dokter biasanya memulai dari dosis kecil lalu menaikkannya perlahan bila perlu. Keputusan pemberian obat sepenuhnya ada di tangan dokter.'),
+  table('Pilihan penanganan Tourette syndrome', ['Pilihan', 'Kapan dipertimbangkan', 'Catatan dari sumber'], [
+    ['Tanpa terapi khusus, cukup dipantau', 'Tic ringan dan tidak mengganggu', 'CDC: banyak orang dengan TS tidak memerlukan penanganan'],
+    ['Terapi perilaku (habit reversal, CBIT)', 'Tic mengganggu sekolah, sosial, atau menimbulkan stres', 'CDC: CBIT terbukti mengurangi gejala tic'],
+    ['Obat', 'Bila terapi perilaku belum membantu', 'NHS dan CDC: ada efek samping, tidak menghilangkan tic sepenuhnya'],
+    ['Penanganan kondisi penyerta', 'Bila ada ADHD, kecemasan, atau OCD', 'CDC: kadang ikut membantu mengurangi tic'],
+  ]),
+
+  '<h2 id="sekolah">Dukungan di rumah dan sekolah</h2>',
+  p('NHS menyarankan beberapa langkah di rumah: rutinitas harian yang konsisten dengan banyak aktivitas fisik, rutinitas tidur yang tenang dan teratur tanpa ponsel atau perangkat elektronik menjelang tidur, menghindari situasi yang menimbulkan stres sebisa mungkin karena stres dapat memperburuk tic, dan memberi tahu sekolah bila anak didiagnosis TS. NHS juga mencatat bahwa bukti manfaat ramuan herbal dan suplemen untuk gejala TS masih sangat sedikit.'),
+  fig(`${IMG}/tourette-syndrome-foto1.webp`, 1200, 675, 'Beberapa anak bermain sepak bola dengan bola bergaris merah putih di lapangan olahraga taman kota yang dikelilingi pepohonan', 'Anak-anak bermain sepak bola di lapangan Taman Gajah Mada. NHS menyarankan rutinitas harian dengan banyak aktivitas fisik bagi anak dengan Tourette. Foto ini suasana bermain umum, bukan gambaran anak dengan Tourette.', CM(T_FOTO1, 'Najla Khairani Siregar', 'CC BY 4.0')),
+  p('Sekolah sering menjadi tempat yang paling menantang. CDC menjelaskan bahwa tic tertentu dapat menyulitkan anak membaca atau menulis, anak bisa terganggu konsentrasinya oleh tic atau oleh usaha menahan tic, dan karena banyak orang belum memahami TS, anak kadang diejek, dirundung, atau dikucilkan. Namun dengan perencanaan, anak dengan TS bisa memiliki pengalaman sekolah yang positif. CDC juga menyebut anak dengan TS umumnya memiliki rentang kecerdasan yang sama dengan anak lain.'),
+  ul([
+    '<strong>Penyesuaian tempat duduk.</strong> CDC memberi contoh memindahkan tempat duduk agar tic tidak terlalu terlihat di pelajaran tertentu.',
+    '<strong>Tambahan waktu ujian.</strong> CDC menyebut tambahan waktu tes sebagai salah satu bentuk bantuan. NINDS juga menyebut ujian di luar kelas reguler dan ruang belajar tersendiri.',
+    '<strong>Bantuan menulis.</strong> CDC menyebut bantuan komputer bagi anak yang kesulitan menulis.',
+    '<strong>Rencana belajar individual.</strong> CDC menyebut rencana pendidikan individual bagi anak yang membutuhkan layanan khusus. Di Indonesia, contohnya program pembelajaran individual yang dibahas di artikel ' + a('program-pembelajaran-individual', 'program pembelajaran individual') + '.',
+    '<strong>Edukasi teman dan guru.</strong> CDC menegaskan orang dengan TS tidak bisa menahan tic dan tidak sengaja mengganggu. Penjelasan sederhana kepada teman sekelas membantu mencegah ejekan.',
+  ]),
+  p('Di rumah, cara keluarga menanggapi tic sangat berpengaruh. Karena CDC menegaskan tic bukan perilaku yang disengaja, menegur, menghukum, atau terus mengingatkan anak untuk berhenti tidak membantu dan bisa menambah stres. Lebih baik bersikap wajar, tetap melanjutkan percakapan, dan memberi anak kesempatan menceritakan apa yang ia rasakan. Ajak saudara kandung memahami bahwa tic bukan bahan candaan. CDC menyebut pelatihan orang tua membantu orang tua memahami perilaku anak dan belajar memakai penguatan positif serta disiplin yang efektif untuk anaknya.'),
+  p('Perundungan perlu dicegah sejak awal, karena stres akibat diejek justru dapat memperburuk tic. Langkah pencegahannya dibahas di artikel ' + a('anak-abk-dan-bullying-cara-mencegah', 'anak ABK dan bullying') + '. Guru yang ingin memperdalam pengelolaan kelas yang beragam dapat membaca artikel ' + a('classroom-management-kelas-inklusi', 'classroom management kelas inklusi') + '. Orang tua juga perlu menjaga kesehatan mentalnya sendiri, seperti dibahas di artikel ' + a('mengelola-stres-orang-tua-anak-abk', 'mengelola stres orang tua anak ABK') + '.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(tFaq),
+];
+
+articles.push({
+  slug: 'tourette-syndrome-pada-anak',
+  titleTag: 'Tourette Syndrome pada Anak: Ciri Tic dan Terapi | YUKA',
+  metaDesc: 'Tourette syndrome pada anak: pengertian, jenis tic motorik dan vokal, usia munculnya gejala, kondisi penyerta seperti ADHD dan OCD, penyebab, diagnosis, terapi perilaku CBIT, obat, dan dukungan di sekolah, berdasarkan CDC, NINDS, dan NHS.',
+  keywords: 'tourette syndrome pada anak, sindrom tourette, tic pada anak, gangguan tic, tourette adalah',
+  ogTitle: 'Tourette Syndrome pada Anak: Ciri Tic, Penyebab, dan Terapi',
+  ogDesc: 'Panduan untuk orang tua dan guru: mengenali tic, memahami Tourette, pilihan terapi, dan cara mendukung anak di sekolah.',
+  h1: 'Tourette Syndrome pada Anak: Ciri Tic, Penyebab, Diagnosis, dan Terapinya',
+  crumb: 'Tourette Syndrome pada Anak',
+  category: 'Kesehatan',
+  datePublished: '2026-12-20T08:00:00+07:00', dateModified: '2026-12-20T08:00:00+07:00',
+  dateDisplay: '20 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: 'Dokumentasi/artikel/tourette-syndrome-pada-anak-foto-yuka-1206.webp', w: 1200, h: 800,
+    alt: 'Beberapa siswa laki-laki duduk di lantai ruang kelas dengan meja lipat kecil di depan papan tulis, sebagian menoleh dan tersenyum',
+    caption: 'Suasana kegiatan belajar bersama di YUKA. Foto ini dokumentasi kegiatan, bukan gambaran anak dengan Tourette syndrome.',
+    credit: DOK,
+  },
+  bodyHtml: tBody.join('\n'), faq: tFaq,
+  related: [
+    { href: '/artikel/adhd-adalah', title: 'ADHD Adalah', desc: 'Kondisi yang sering menyertai Tourette.' },
+    { href: '/artikel/gangguan-kecemasan-anak', title: 'Gangguan Kecemasan Anak', desc: 'Tanda dan cara membantu anak.' },
+    { href: '/artikel/terapi-perilaku-kognitif-anak', title: 'Terapi Perilaku Kognitif Anak', desc: 'Prinsip terapi perilaku.' },
+  ],
+  tags: ['Tourette', 'GangguanTic', 'ADHD'],
+  sources: [
+    { url: URL_CDC_TS, label: 'CDC: About Tourette Syndrome (tic, usia awal, diagnosis, kondisi penyerta, penyebab)' },
+    { url: URL_CDC_TS_TX, label: 'CDC: Treatment of Tourette Syndrome (terapi perilaku, CBIT, obat, dukungan sekolah)' },
+    { url: URL_NINDS_TS, label: 'NINDS: Tourette Syndrome (jenis tic, perjalanan, kondisi penyerta, genetik, diagnosis, obat)' },
+    { url: URL_NHS_TS, label: 'NHS: Tourette syndrome (gejala, diagnosis, penanganan, langkah di rumah)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
