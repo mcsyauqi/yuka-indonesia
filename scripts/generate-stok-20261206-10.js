@@ -580,6 +580,191 @@ articles.push({
 });
 
 
+// ---------------------------------------------------------------------------
+// Artikel 4: oppositional defiant disorder pada anak (16 Des 2026)
+// Keyword: "oppositional defiant disorder" (tab Riset Keyword Batch 4, baris 189)
+// ---------------------------------------------------------------------------
+const URL_MP_ODD = 'https://medlineplus.gov/ency/article/001537.htm';
+const URL_CC_ODD = 'https://my.clevelandclinic.org/health/diseases/9905-oppositional-defiant-disorder';
+const URL_AACAP_ODD = 'https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-With-Oppositional-Defiant-Disorder-072.aspx';
+const URL_CDC_BEH = 'https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html';
+
+const dSections = [
+  ['pengertian', 'Apa itu oppositional defiant disorder'],
+  ['gejala', 'Gejala ODD pada anak'],
+  ['beda', 'Beda ODD dengan kenakalan biasa'],
+  ['penyebab', 'Penyebab dan faktor risiko'],
+  ['penyerta', 'Kondisi yang sering menyertai ODD'],
+  ['diagnosis', 'Cara dokter mendiagnosis ODD'],
+  ['terapi', 'Terapi dan penanganan ODD'],
+  ['ortu', 'Tips orang tua menghadapi anak dengan ODD'],
+  ['sekolah', 'Dukungan di sekolah dan kapan mencari bantuan segera'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const dFaq = [
+  { q: 'Apa itu oppositional defiant disorder (ODD)?', a: 'Oppositional defiant disorder atau gangguan menentang adalah pola perilaku tidak patuh, bermusuhan, dan menentang terhadap figur otoritas seperti orang tua dan guru. MedlinePlus menyebut pola ini harus berlangsung minimal 6 bulan dan melebihi kenakalan anak yang wajar untuk bisa didiagnosis.' },
+  { q: 'Apa saja gejala ODD pada anak?', a: 'Cleveland Clinic membagi gejala ODD ke tiga kelompok: suasana hati (mudah kesal, sering marah, sering meledak), perilaku (sering berdebat dengan orang dewasa, menolak aturan, sengaja mengganggu orang lain, menyalahkan orang lain), dan sikap dendam (bersikap dengki atau membalas dendam). Anak perlu menunjukkan beberapa, tidak harus semua, gejala tersebut.' },
+  { q: 'Pada usia berapa ODD biasanya muncul?', a: 'CDC menyebut ODD biasanya mulai sebelum usia 8 tahun dan tidak lebih lambat dari sekitar usia 12 tahun. MedlinePlus menyebut perilaku ini biasanya mulai pada usia 8 tahun tetapi bisa muncul sejak usia prasekolah, dan Cleveland Clinic menyebut gejalanya biasanya mulai di usia prasekolah.' },
+  { q: 'Apa beda ODD dengan anak yang sekadar nakal?', a: 'CDC menjelaskan semua anak sesekali menguji batas, dan itu bagian perkembangan yang sehat. Anak dengan ODD menunjukkan perilaku menentang lebih sering dibanding anak seusianya, berlangsung lama, dan berdampak buruk pada kehidupan sehari-hari atau hubungannya dengan orang dewasa dan teman.' },
+  { q: 'Apakah ODD sama dengan conduct disorder?', a: 'Tidak sama. CDC menyebut conduct disorder ditandai pola agresi terhadap orang lain dan pelanggaran serius terhadap aturan dan norma sosial, seperti berkelahi, kejam pada hewan, merusak barang dengan sengaja, atau mencuri. Sebagian anak dengan ODD berkembang menjadi conduct disorder, tetapi Cleveland Clinic menyebut sebagian besar tidak.' },
+  { q: 'Apa terapi utama untuk ODD?', a: 'Cleveland Clinic menyebut parent management training (pelatihan manajemen perilaku untuk orang tua) sebagai penanganan utama ODD, yang berfokus pada pujian dan penghargaan untuk perilaku positif, konsekuensi yang jelas dan tenang, serta komunikasi yang lebih baik. AACAP juga menyebut terapi individu, terapi keluarga, pelatihan keterampilan memecahkan masalah, dan pelatihan keterampilan sosial.' },
+  { q: 'Apakah anak dengan ODD perlu obat?', a: 'Cleveland Clinic menyebut obat biasanya bukan penanganan pertama untuk ODD. Obat dapat dipertimbangkan bila perilakunya berat atau bila anak memiliki kondisi lain seperti ADHD, kecemasan, atau gangguan suasana hati. Keputusan pemberian obat sepenuhnya ada di tangan dokter.' },
+  { q: 'Apakah ODD bisa membaik?', a: 'Bisa. Cleveland Clinic menyebut gejala dapat berkurang seiring usia, terutama dengan dukungan, dan banyak keluarga melihat kemajuan dalam beberapa bulan pertama parent management training. AACAP menyebut banyak anak dengan ODD merespons baik teknik pengasuhan positif. MedlinePlus mencatat sebagian anak merespons baik terapi, sementara sebagian lain tidak.' },
+];
+
+addDiagram(`${IMG}/odd-gejala.webp`, svg.cards('Tiga kelompok gejala ODD', 'Pengelompokan menurut Cleveland Clinic', [
+  { h: 'Suasana hati', items: ['Mudah kesal dan sensitif', 'Sering marah atau dongkol', 'Sering meledak marah'] },
+  { h: 'Perilaku', items: ['Sering berdebat dengan orang dewasa', 'Menolak aturan dan perintah', 'Sengaja mengganggu orang lain'] },
+  { h: 'Sikap dendam', items: ['Bersikap dengki', 'Ingin membalas', 'Berkata kasar saat marah'] },
+]));
+addDiagram(`${IMG}/odd-beda.webp`, svg.grid('ODD, kenakalan biasa, dan conduct disorder', 'Rangkuman dari CDC dan Cleveland Clinic', ['Ciri', 'Penjelasan', 'Contoh'], [
+  ['Menguji batas', 'Wajar, bagian perkembangan sehat', 'Sesekali menolak mandi'],
+  ['ODD', 'Menentang sering, lama, mengganggu fungsi', 'Berdebat dan marah hampir tiap hari'],
+  ['Conduct disorder', 'Agresi dan pelanggaran aturan serius', 'Berkelahi, mencuri, merusak barang'],
+], [300, 450, 358]));
+addDiagram(`${IMG}/odd-langkah.webp`, svg.flow('Langkah pengasuhan untuk anak dengan ODD', 'Disusun dari AACAP dan Cleveland Clinic', [
+  { h: 'Tangkap yang baik', d: 'Puji dan beri penghargaan saat anak kooperatif atau fleksibel.' },
+  { h: 'Batas yang jelas', d: 'Aturan wajar sesuai usia dengan konsekuensi yang bisa dijalankan konsisten.' },
+  { h: 'Pilih prioritas', d: 'Tentukan hal yang paling penting, hindari perebutan kekuasaan.' },
+  { h: 'Ambil jeda', d: 'Tenangkan diri sebelum konflik membesar, sekaligus memberi contoh.' },
+  { h: 'Kompak bersama', d: 'Bekerja sama dengan pasangan, guru, dan orang dewasa lain.' },
+  { h: 'Jaga diri', d: 'Kelola stres orang tua dan cari waktu istirahat.' },
+]));
+
+const dBody = [
+  p('<strong>Oppositional defiant disorder (ODD)</strong>, yang dalam bahasa Indonesia sering disebut gangguan menentang, adalah pola perilaku tidak patuh, bermusuhan, dan menentang terhadap figur otoritas seperti orang tua dan guru. ' + ext(URL_MP_ODD, 'MedlinePlus') + ' (ensiklopedia medis Perpustakaan Kedokteran Nasional Amerika Serikat) menyebut pola ini harus berlangsung minimal 6 bulan dan melebihi kenakalan anak yang wajar agar bisa didiagnosis sebagai ODD.'),
+  p('Setiap orang tua pernah menghadapi anak yang membantah, ngambek, atau menolak perintah. Lalu kapan perilaku seperti itu dianggap gangguan? Artikel ini membahas pengertian ODD, gejalanya, perbedaannya dengan kenakalan biasa dan conduct disorder, penyebab dan faktor risiko, kondisi yang sering menyertai seperti ADHD, cara diagnosis, terapi, serta tips praktis bagi orang tua dan guru.'),
+  toc(dSections),
+
+  '<h2 id="pengertian">Apa itu oppositional defiant disorder</h2>',
+  p(ext(URL_CC_ODD, 'Cleveland Clinic') + ' menjelaskan ODD sebagai pola kemarahan, mudah tersinggung, dan perlawanan terhadap aturan atau otoritas yang berlangsung terus-menerus. ODD adalah kondisi kesehatan mental yang sering dimulai sejak masa kanak-kanak. Anak dengan ODD bisa sering tantrum, banyak berdebat, menolak mengikuti arahan, atau sengaja mengganggu orang lain, sehingga menimbulkan masalah di rumah, di sekolah, dan dalam pertemanan.'),
+  p(ext(URL_CDC_BEH, 'CDC') + ' (Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat) memasukkan ODD ke dalam kelompok gangguan perilaku disruptif, bersama conduct disorder. Karena melibatkan perilaku yang diarahkan keluar kepada orang lain, gangguan ini kadang disebut gangguan eksternalisasi. CDC menyebut ODD biasanya mulai sebelum usia 8 tahun dan tidak lebih lambat dari sekitar usia 12 tahun.'),
+  p('MedlinePlus menyebut ODD lebih sering terjadi pada anak laki-laki dibanding perempuan. Perilakunya biasanya mulai pada usia 8 tahun, tetapi bisa muncul sejak usia prasekolah. ' + ext(URL_AACAP_ODD, 'AACAP') + ' (Akademi Psikiatri Anak dan Remaja Amerika) menyebut ODD dialami oleh 1 sampai 16 persen anak usia sekolah dan remaja. Rentang angka yang lebar ini menunjukkan bahwa perkiraan kejadiannya berbeda-beda antar penelitian.'),
+  p('CDC mencatat anak dengan ODD lebih mungkin bersikap menentang kepada orang yang mereka kenal baik, seperti anggota keluarga, pengasuh tetap, atau guru. Hal ini menjelaskan mengapa orang tua kadang merasa anaknya "hanya melawan di rumah" sementara di tempat lain anak tampak baik-baik saja. AACAP juga menyebut gejala ODD biasanya terlihat di berbagai situasi, tetapi bisa lebih menonjol di rumah atau di sekolah.'),
+
+  '<h2 id="gejala">Gejala ODD pada anak</h2>',
+  p('Cleveland Clinic membagi gejala ODD ke dalam tiga kelompok. Untuk didiagnosis, anak perlu menunjukkan beberapa, tidak harus semua, gejala berikut.'),
+  diag(`${IMG}/odd-gejala.webp`, 'Diagram tiga kartu kelompok gejala ODD: suasana hati, perilaku, dan sikap dendam', 'Tiga kelompok gejala ODD menurut Cleveland Clinic. Gejala harus sering muncul dan berlangsung lama, bukan sesekali.'),
+  ul([
+    '<strong>Gejala suasana hati.</strong> Mudah kesal atau terlalu sensitif, merasa marah atau dongkol hampir sepanjang waktu, dan sering kehilangan kendali emosi.',
+    '<strong>Gejala perilaku.</strong> Sering berdebat dengan orang dewasa atau figur otoritas, menyalahkan orang lain atas kesalahan sendiri, sengaja mengganggu atau membuat orang lain kesal, serta menolak mengikuti aturan atau perintah.',
+    '<strong>Gejala dendam.</strong> Bersikap dengki atau ingin membalas dendam, dan mengucapkan kata-kata kasar saat marah.',
+  ]),
+  p('AACAP menambahkan beberapa gejala yang sering dilihat orang tua, antara lain sering tantrum, sering mempertanyakan aturan, dan menolak secara aktif permintaan orang dewasa. MedlinePlus menyebut anak dengan ODD juga bisa memiliki sedikit teman atau kehilangan teman, dan sering bermasalah di sekolah.'),
+  p('Cleveland Clinic menjelaskan kriteria waktu yang dipakai dokter berdasarkan DSM-5, buku panduan standar diagnosis gangguan kesehatan mental. Pada anak di bawah 5 tahun, perilaku biasanya harus terjadi hampir setiap hari selama minimal enam bulan. Pada anak usia 5 tahun ke atas, perilaku biasanya harus terjadi minimal sekali seminggu selama enam bulan. Perilaku itu juga harus muncul kepada orang selain saudara kandung, dan harus menimbulkan stres atau masalah nyata dalam kehidupan sehari-hari.'),
+  p('Tantrum sendiri bukan tanda pasti ODD. Banyak anak, termasuk anak berkebutuhan khusus, mengalami tantrum karena kesulitan mengelola emosi atau berkomunikasi. Pembahasan tantrum ada di artikel ' + a('cara-mengatasi-tantrum-anak-autis', 'cara mengatasi tantrum anak autis') + '.'),
+
+  '<h2 id="beda">Beda ODD dengan kenakalan biasa</h2>',
+  p('CDC menegaskan bahwa semua anak sesekali menguji batas, dan hal itu bagian dari perkembangan yang sehat, bukan berarti anak mengalami ODD. Yang membedakan adalah frekuensi, lamanya, dan dampaknya. Menurut CDC, anak dengan ODD menunjukkan perilaku menentang lebih sering dibanding anak seusianya, dan perilakunya berdampak buruk pada fungsi sehari-hari atau hubungannya dengan orang dewasa dan teman sebaya.'),
+  p('MedlinePlus menekankan bahwa pola perilaku harus berbeda dari anak lain dengan usia dan tingkat perkembangan yang sama, dan harus menimbulkan masalah yang berarti di sekolah atau dalam kegiatan sosial. Jadi balita 2 tahun yang sering berkata "tidak" sedang berada di fase yang umum, sementara anak 9 tahun yang hampir setiap hari bertengkar hebat dengan guru dan orang tua selama berbulan-bulan perlu dievaluasi.'),
+  diag(`${IMG}/odd-beda.webp`, 'Tabel visual perbandingan menguji batas yang wajar, ODD, dan conduct disorder beserta contohnya', 'Perbandingan perilaku menguji batas yang wajar, ODD, dan conduct disorder menurut CDC dan Cleveland Clinic.'),
+  p('ODD juga perlu dibedakan dari conduct disorder. CDC menjelaskan conduct disorder didiagnosis bila anak menunjukkan pola agresi terhadap orang lain dan pelanggaran serius terhadap aturan dan norma sosial di rumah, sekolah, dan pergaulan. Tabel berikut merangkum perbedaannya.'),
+  table('Perbedaan oppositional defiant disorder dan conduct disorder', ['Aspek', 'Oppositional defiant disorder', 'Conduct disorder'], [
+    ['Inti masalah', 'Marah, membantah, menentang figur otoritas', 'Agresi dan pelanggaran aturan serius'],
+    ['Contoh perilaku', 'Berdebat, menolak perintah, sengaja mengganggu, menyalahkan orang lain', 'Berkelahi, merundung, kejam pada hewan, merusak barang, mencuri, kabur dari rumah'],
+    ['Usia mulai', 'Biasanya sebelum 8 tahun, paling lambat sekitar 12 tahun (CDC)', 'Umumnya berkembang di masa remaja walau bisa lebih awal (CDC)'],
+    ['Hubungan keduanya', 'Sebagian anak berkembang menjadi conduct disorder, sebagian besar tidak (Cleveland Clinic)', 'Bisa didahului ODD'],
+  ]),
+
+  '<h2 id="penyebab">Penyebab dan faktor risiko</h2>',
+  p('MedlinePlus menyebut ODD diduga disebabkan kombinasi faktor biologis, psikologis, dan sosial. Cleveland Clinic menjelaskan ketiga faktor itu lebih rinci. Faktor genetik: kondisi ini bisa menurun dalam keluarga, terutama bila ada anggota keluarga dekat dengan gangguan kesehatan mental seperti gangguan suasana hati atau kecemasan. Faktor biologis: perbedaan pada area otak yang mengatur emosi dan perilaku dapat memengaruhi cara anak merespons stres. Faktor lingkungan: stres atau konflik yang berkepanjangan, trauma, pengabaian, penolakan teman sebaya, atau pengasuhan yang tidak konsisten.'),
+  p('Cleveland Clinic menyebut sejumlah faktor yang membuat anak lebih berisiko mengalami ODD:'),
+  ul([
+    'Riwayat kekerasan atau pengabaian.',
+    'Riwayat keluarga dengan masalah tumbuh kembang saraf atau perilaku.',
+    'Orang tua atau pengasuh dengan gangguan suasana hati atau penyalahgunaan zat.',
+    'Paparan kekerasan di rumah atau lingkungan.',
+    'Keluarga yang tidak stabil, misalnya sering pindah rumah, perceraian, atau sering berganti sekolah.',
+    'Disiplin yang tidak konsisten atau pengawasan orang dewasa yang kurang.',
+    'Tekanan keuangan keluarga yang berkepanjangan.',
+    'Pengaruh teman sebaya yang melanggar aturan.',
+    'Ibu merokok selama kehamilan.',
+  ]),
+  p('Cleveland Clinic menegaskan bahwa memiliki satu faktor risiko tidak berarti anak pasti mengalami ODD. AACAP mencatat banyak orang tua melaporkan anaknya dengan ODD sudah tampak lebih kaku dan banyak menuntut dibanding saudara-saudaranya sejak kecil. Artinya, temperamen anak dan lingkungannya saling memengaruhi.'),
+  p('Ada pula sudut pandang lain yang patut diketahui. Cleveland Clinic menulis bahwa tidak semua ahli sepakat tentang diagnosis ODD. Sebagian profesional berpendapat perilaku yang dikaitkan dengan ODD lebih tepat dijelaskan sebagai ketidakcocokan antara anak dan lingkungannya, misalnya rumah, sekolah, atau pergaulan yang penuh tekanan. Pandangan ini mengingatkan orang tua dan guru untuk ikut memperbaiki lingkungan, bukan hanya menyalahkan anak.'),
+
+  '<h2 id="penyerta">Kondisi yang sering menyertai ODD</h2>',
+  p('Cleveland Clinic menyebut sebagian anak dengan ODD juga memiliki kondisi kesehatan mental lain, antara lain ADHD, gangguan kecemasan, gangguan kontrol impuls, perbedaan belajar, gangguan suasana hati seperti depresi, dan gangguan obsesif kompulsif. AACAP menekankan bahwa bila ada gangguan penyerta, gejala ODD sulit membaik tanpa menangani gangguan penyerta tersebut.'),
+  p('Hubungan dengan ADHD paling sering dibahas. Anak dengan ADHD bisa tampak tidak patuh karena sulit memusatkan perhatian dan mengendalikan impuls, bukan karena sengaja menentang. Karena itu MedlinePlus menyebut ADHD, gangguan kecemasan, gangguan bipolar, depresi, gangguan belajar, dan penyalahgunaan zat sebagai kondisi yang bisa menimbulkan masalah perilaku serupa dan perlu dipertimbangkan saat evaluasi. Penjelasan tentang ADHD ada di artikel ' + a('adhd-adalah', 'ADHD adalah') + ' dan ' + a('diagnosis-banding-adhd', 'diagnosis banding ADHD') + '.'),
+  p('CDC juga mengingatkan bahwa sebagian tanda masalah perilaku, seperti tidak mengikuti aturan di sekolah, bisa berkaitan dengan masalah belajar yang membutuhkan intervensi tersendiri. Anak yang terus gagal memahami pelajaran bisa frustrasi lalu menolak mengerjakan tugas. Pembahasan kesulitan emosi di sekolah ada di artikel ' + a('gangguan-emosional-pada-anak-sekolah', 'gangguan emosional pada anak sekolah') + '.'),
+  p('MedlinePlus mencatat bahwa pada banyak kasus, anak dengan ODD tumbuh menjadi remaja atau dewasa dengan conduct disorder, dan pada sebagian kasus berkembang menjadi gangguan kepribadian antisosial. Cleveland Clinic menyebut sebagian besar anak dengan ODD tidak berkembang menjadi conduct disorder, tetapi tetap berisiko lebih tinggi mengalami kecemasan atau depresi. Keduanya sepakat bahwa ODD perlu ditangani, bukan dibiarkan.'),
+
+  '<h2 id="diagnosis">Cara dokter mendiagnosis ODD</h2>',
+  p('MedlinePlus menyebut anak dengan gejala ODD sebaiknya dievaluasi oleh psikiater atau psikolog. Cleveland Clinic menjelaskan bahwa tenaga kesehatan mencari pola perilaku yang terjadi sering dan dalam jangka waktu lama, bukan sekadar hari-hari buruk sesekali, dengan memakai panduan DSM-5.'),
+  p('Menurut Cleveland Clinic, psikolog atau psikiater anak akan memakai wawancara dan alat asesmen untuk memahami perilaku anak. Mereka juga mengumpulkan informasi dari orang tua, pengasuh, guru, dan orang dewasa lain yang mengenal anak dengan baik, agar gambaran perilaku anak di berbagai situasi lengkap. AACAP menyarankan evaluasi menyeluruh yang juga mencari gangguan lain yang mungkin ada.'),
+  p('Persiapan sebelum konsultasi akan membuat evaluasi lebih efektif. Catat contoh perilaku yang mengkhawatirkan, sejak kapan muncul, seberapa sering, di mana terjadi, dan apa yang biasanya memicu. Mintalah catatan dari guru tentang perilaku anak di sekolah. Di Indonesia, orang tua bisa memulai dari dokter anak atau puskesmas, lalu dirujuk ke psikolog klinis anak atau psikiater anak. Gambaran biaya pemeriksaan psikologi ada di artikel ' + a('tes-psikolog-anak-bayar-berapa', 'tes psikolog anak bayar berapa') + '.'),
+
+  '<h2 id="terapi">Terapi dan penanganan ODD</h2>',
+  p('Cleveland Clinic menegaskan bahwa penanganan ODD berfokus pada dukungan perilaku dan keterlibatan keluarga. Tujuannya bukan menghukum, melainkan membangun keterampilan dan mendukung perilaku yang lebih baik dari waktu ke waktu. Penanganan disesuaikan dengan usia anak, beratnya gejala, kemampuan anak mengikuti terapi tertentu, dan ada tidaknya kondisi lain seperti ADHD.'),
+  p('<strong>Parent management training (PMT).</strong> Cleveland Clinic menyebut pelatihan manajemen perilaku untuk orang tua sebagai penanganan utama ODD. Orang tua belajar cara baru merespons perilaku anak: mendorong perilaku positif dengan pujian dan penghargaan, memakai konsekuensi yang jelas dan tenang alih-alih hukuman keras, dan memperbaiki komunikasi dengan anak. Menurut Cleveland Clinic, banyak keluarga melihat kemajuan dalam beberapa bulan pertama.'),
+  p('<strong>Terapi individu.</strong> Cleveland Clinic menyebut terapi individu membantu anak belajar mengendalikan amarah, memecahkan masalah, dan memahami dampak tindakannya terhadap orang lain. AACAP menyebut psikoterapi individu untuk manajemen amarah dan pelatihan keterampilan memecahkan masalah secara kognitif untuk mengurangi sikap negatif. Pendekatan kognitif perilaku dibahas di artikel ' + a('terapi-perilaku-kognitif-anak', 'terapi perilaku kognitif anak') + '.'),
+  p('<strong>Terapi keluarga.</strong> Cleveland Clinic menjelaskan terapi keluarga melihat bagaimana pola dalam keluarga memengaruhi perilaku anak, membantu menyusun aturan dan harapan yang konsisten, memperbaiki komunikasi, dan mengurangi konflik di rumah. Terapi ini sering dipakai bersama pelatihan orang tua dan terapi individu.'),
+  p('<strong>Pelatihan keterampilan sosial.</strong> AACAP menyebut pelatihan keterampilan sosial untuk meningkatkan fleksibilitas, keterampilan bergaul, dan toleransi terhadap frustrasi saat bersama teman sebaya. Contoh latihan keterampilan sosial ada di artikel ' + a('social-skills-training-anak-autis', 'social skills training') + '.'),
+  p('<strong>Obat.</strong> Cleveland Clinic menyebut obat biasanya bukan penanganan pertama untuk ODD. Obat dapat dipertimbangkan bila perilakunya berat atau bila ada kondisi lain, misalnya untuk ADHD, kecemasan, atau gejala suasana hati, dengan pemantauan ketat oleh dokter. MedlinePlus juga menyebut obat bisa membantu terutama bila perilaku terjadi sebagai bagian dari kondisi lain.'),
+  p('CDC menekankan bahwa memulai penanganan sejak dini itu penting, dan penanganan paling efektif bila sesuai dengan kebutuhan anak dan keluarganya. Langkah pertama adalah berbicara dengan tenaga kesehatan.'),
+
+  '<h2 id="ortu">Tips orang tua menghadapi anak dengan ODD</h2>',
+  p('AACAP mengakui bahwa anak dengan ODD bisa sangat menantang bagi orang tua, dan orang tua juga membutuhkan dukungan dan pengertian. AACAP memberikan beberapa saran yang bisa langsung dipraktikkan di rumah.'),
+  diag(`${IMG}/odd-langkah.webp`, 'Diagram alur enam langkah pengasuhan untuk anak dengan ODD: tangkap yang baik, batas yang jelas, pilih prioritas, ambil jeda, kompak bersama, dan jaga diri', 'Enam prinsip pengasuhan untuk anak dengan ODD yang disusun dari saran AACAP dan Cleveland Clinic.'),
+  ul([
+    '<strong>Bangun dari hal positif.</strong> Beri pujian dan penguatan positif saat anak menunjukkan sikap fleksibel atau mau bekerja sama. Sistem penghargaan terstruktur dibahas di artikel ' + a('token-economy-untuk-anak-abk', 'token economy untuk anak ABK') + '.',
+    '<strong>Ambil jeda.</strong> AACAP menyarankan orang tua mengambil waktu jeda bila merasa akan memperburuk konflik. Ini sekaligus menjadi contoh baik bagi anak. Dukung juga anak bila ia memilih menenangkan diri.',
+    '<strong>Pilih pertarungan.</strong> Anak dengan ODD sulit menghindari perebutan kekuasaan, jadi tentukan prioritas hal yang paling penting. AACAP memberi contoh: bila anak diberi waktu menenangkan diri di kamar, jangan tambah waktunya karena ia membantah, cukup katakan bahwa waktunya dimulai saat ia masuk kamar.',
+    '<strong>Tetapkan batas yang wajar.</strong> Buat aturan sesuai usia dengan konsekuensi yang bisa dijalankan secara konsisten. MedlinePlus juga menganjurkan konsistensi aturan dan konsekuensi, serta menghindari hukuman yang terlalu keras atau berubah-ubah.',
+    '<strong>Beri contoh.</strong> MedlinePlus menganjurkan orang tua mencontohkan perilaku yang benar. Anak belajar mengelola marah dari cara orang dewasa di sekitarnya mengelola marah.',
+    '<strong>Jaga diri sendiri.</strong> AACAP menyarankan orang tua tetap punya minat lain, bekerja sama dengan orang dewasa lain seperti guru dan pasangan, mengelola stres dengan olahraga dan relaksasi, serta mengambil waktu istirahat bila perlu.',
+  ]),
+  p('Hindari kekerasan fisik dan kata-kata yang merendahkan. MedlinePlus menyebut kekerasan dan pengabaian meningkatkan kemungkinan terjadinya kondisi ini. Disiplin yang efektif adalah disiplin yang tenang, jelas, dan konsisten. Pembahasan mendukung emosi anak ada di artikel ' + a('cara-mendukung-emosi-anak-berkebutuhan-khusus', 'cara mendukung emosi anak berkebutuhan khusus') + '.'),
+
+  '<h2 id="sekolah">Dukungan di sekolah dan kapan mencari bantuan segera</h2>',
+  p('Cleveland Clinic menyebut dukungan di sekolah dapat membantu perilaku dan proses belajar anak, antara lain melalui rencana perilaku yang jelas, bimbingan dan pelatihan untuk guru, serta program yang mendukung perilaku positif dan hubungan dengan teman sebaya. Menurut Cleveland Clinic, berbagai terapi bekerja paling baik bila keluarga, sekolah, dan tenaga kesehatan bekerja sama.'),
+  dok('Dokumentasi/artikel/oppositional-defiant-disorder-pada-anak-foto-yuka-1206-2.webp', 'Sekelompok siswa berseragam kaus merah muda dan putih duduk dan berdiri di tangga batu sebuah candi', 'Kegiatan kunjungan bersama siswa YUKA ke situs candi. Kegiatan kelompok yang positif memberi anak kesempatan berlatih bergaul. Foto ini dokumentasi kegiatan, bukan gambaran kondisi orang di foto.'),
+  p('Guru dapat membantu dengan memberi instruksi singkat dan jelas, menawarkan pilihan terbatas alih-alih perintah yang memancing perlawanan, memuji perilaku positif secara spesifik, dan berkomunikasi rutin dengan orang tua agar aturan di rumah dan sekolah selaras. Strategi kelas untuk anak yang sulit fokus dibahas di artikel ' + a('strategi-mengajar-anak-adhd-di-sekolah', 'strategi mengajar anak ADHD di sekolah') + '.'),
+  p('Cleveland Clinic menyarankan berbicara dengan tenaga kesehatan sejak dini bila perilaku sering terjadi dan tidak membaik, menimbulkan masalah di rumah, sekolah, atau pertemanan, muncul di lebih dari satu tempat, ada tanda masalah lain seperti kecemasan, ADHD, atau kesulitan belajar, atau perilaku di usia dini terasa lebih berat dari yang diperkirakan.'),
+  p('Cari bantuan segera, menurut Cleveland Clinic, bila anak menunjukkan agresi berat atau merusak barang, memiliki pikiran bunuh diri, mengancam menyakiti orang lain, atau mencoba kabur dari rumah. Dalam situasi darurat, hubungi fasilitas kesehatan terdekat.'),
+  p('ODD bukan tanda anak jahat atau orang tua gagal. Dengan evaluasi yang tepat, pengasuhan yang konsisten dan hangat, serta kerja sama dengan sekolah dan tenaga profesional, banyak anak dengan ODD dapat belajar mengelola emosinya dan membangun hubungan yang lebih baik.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(dFaq),
+];
+
+articles.push({
+  slug: 'oppositional-defiant-disorder-pada-anak',
+  titleTag: 'Oppositional Defiant Disorder (ODD) pada Anak: Gejala, Terapi | YUKA',
+  metaDesc: 'Oppositional defiant disorder (ODD) pada anak: pengertian, gejala, beda dengan kenakalan biasa dan conduct disorder, penyebab, kaitan dengan ADHD, diagnosis, terapi, dan tips orang tua, berdasarkan MedlinePlus, Cleveland Clinic, CDC, dan AACAP.',
+  keywords: 'oppositional defiant disorder, ODD pada anak, gangguan menentang, oppositional defiant disorder adalah, anak suka membantah',
+  ogTitle: 'Oppositional Defiant Disorder (ODD) pada Anak',
+  ogDesc: 'Panduan untuk orang tua dan guru: mengenali ODD, membedakannya dari kenakalan biasa, dan cara menanganinya.',
+  h1: 'Oppositional Defiant Disorder (ODD) pada Anak: Gejala, Penyebab, dan Penanganannya',
+  crumb: 'Oppositional Defiant Disorder',
+  category: 'Kesehatan',
+  datePublished: '2026-12-16T08:00:00+07:00', dateModified: '2026-12-16T08:00:00+07:00',
+  dateDisplay: '16 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: 'Dokumentasi/artikel/oppositional-defiant-disorder-pada-anak-foto-yuka-1206.webp', w: 1200, h: 800,
+    alt: 'Beberapa siswa belajar di lantai ruang kelas dengan meja lipat, didampingi seorang pendamping, dengan mural kupu-kupu di dinding',
+    caption: 'Suasana kegiatan belajar di YUKA. Foto ini dokumentasi kegiatan kelas, bukan gambaran kondisi orang di foto.',
+    credit: DOK,
+  },
+  bodyHtml: dBody.join('\n'), faq: dFaq,
+  related: [
+    { href: '/artikel/adhd-adalah', title: 'ADHD', desc: 'Ciri, penyebab, dan penanganan ADHD.' },
+    { href: '/artikel/terapi-perilaku-kognitif-anak', title: 'Terapi Perilaku Kognitif Anak', desc: 'Mengelola pikiran dan emosi.' },
+    { href: '/artikel/gangguan-emosional-pada-anak-sekolah', title: 'Gangguan Emosional pada Anak Sekolah', desc: 'Tanda dan dukungan di sekolah.' },
+  ],
+  tags: ['ODD', 'PerilakuAnak', 'Parenting'],
+  sources: [
+    { url: URL_MP_ODD, label: 'MedlinePlus: Oppositional defiant disorder (definisi, gejala, kriteria 6 bulan, pemeriksaan, penanganan)' },
+    { url: URL_CC_ODD, label: 'Cleveland Clinic: Oppositional Defiant Disorder (kelompok gejala, faktor risiko, kriteria DSM-5, parent management training)' },
+    { url: URL_CDC_BEH, label: 'CDC: About Behavior or Conduct Problems in Children (ODD, conduct disorder, penanganan dini)' },
+    { url: URL_AACAP_ODD, label: 'AACAP: Children With Oppositional Defiant Disorder (gejala, angka kejadian, terapi, tips orang tua)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan psikolog atau dokter.',
+});
+
+
 // [ARTIKEL_BERIKUTNYA]
 
 function prepare() {
