@@ -222,6 +222,196 @@ articles.push({
 });
 
 
+// ---------------------------------------------------------------------------
+// Artikel 2: gangguan pica pada anak (14 Des 2026)
+// Keyword: "gangguan pica pada anak" (tab Riset Keyword Batch 4, baris 144)
+// ---------------------------------------------------------------------------
+const URL_MP_PICA = 'https://medlineplus.gov/ency/article/001538.htm';
+const URL_CC_PICA = 'https://my.clevelandclinic.org/health/diseases/22944-pica';
+const URL_CDC_LEAD = 'https://www.cdc.gov/lead-prevention/about/index.html';
+const DOK = 'Foto: Dokumentasi YUKA (Yayasan Ukhuwah Kaffah Amanatullah).';
+const dok = (file, alt, caption) => `<figure><img src="/${file}" alt="${alt}" width="1200" height="800" loading="lazy"><figcaption>${caption}<span class="kredit">${DOK}</span></figcaption></figure>`;
+
+const bSections = [
+  ['pengertian', 'Apa itu gangguan pica'],
+  ['benda', 'Benda yang sering dimakan anak dengan pica'],
+  ['wajar', 'Kapan memasukkan benda ke mulut masih wajar'],
+  ['penyebab', 'Penyebab dan faktor risiko pica'],
+  ['abk', 'Pica pada anak autis dan disabilitas intelektual'],
+  ['bahaya', 'Bahaya dan komplikasi pica'],
+  ['diagnosis', 'Cara dokter memeriksa anak dengan pica'],
+  ['penanganan', 'Penanganan pica pada anak'],
+  ['rumah', 'Langkah orang tua di rumah dan sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const bFaq = [
+  { q: 'Apa itu gangguan pica pada anak?', a: 'Pica adalah pola makan benda yang bukan makanan dan tidak bernilai gizi, seperti tanah, kertas, kapur, atau rambut. MedlinePlus menyebut pola ini harus berlangsung minimal 1 bulan untuk bisa didiagnosis sebagai pica. Cleveland Clinic menggolongkannya sebagai gangguan makan yang bersifat kompulsif, sehingga anak sulit menahan dorongannya sendiri.' },
+  { q: 'Apakah anak balita yang suka memasukkan benda ke mulut pasti mengalami pica?', a: 'Tidak. Cleveland Clinic menjelaskan bahwa bayi dan anak kecil memang sering memasukkan benda ke mulut sebagai bagian perkembangan normal, dan kebiasaan ini biasanya hilang sendiri dengan cepat. Pica baru dipertimbangkan bila anak terus memakan benda bukan makanan selama minimal 1 bulan dan sudah melewati usia perkembangan ketika ia seharusnya bisa membedakan makanan dan bukan makanan.' },
+  { q: 'Apa penyebab pica pada anak?', a: 'Penyebab pastinya belum diketahui. Cleveland Clinic menyebut beberapa faktor yang meningkatkan risiko, antara lain kekurangan zat besi, kalsium, atau seng, stres dan kecemasan, kondisi kesehatan mental tertentu seperti autisme dan disabilitas intelektual, serta kondisi masa kecil yang kurang mendukung. MedlinePlus juga menyebut kekurangan zat besi dan seng bisa memicu keinginan makan yang tidak biasa.' },
+  { q: 'Apakah pica berbahaya?', a: 'Bisa berbahaya, tergantung benda yang dimakan. MedlinePlus menyebut komplikasinya meliputi bezoar (gumpalan benda tak tercerna di lambung), infeksi, dan keracunan timbal. Cleveland Clinic menambahkan sumbatan usus, infeksi cacing gelang dari tanah, anemia, sembelit, gangguan elektrolit, dan kerusakan gigi.' },
+  { q: 'Apakah pica sering terjadi pada anak autis?', a: 'Cleveland Clinic menyebut pica cenderung terjadi pada tiga kelompok, salah satunya orang dengan kondisi tertentu seperti gangguan spektrum autisme dan disabilitas intelektual. MedlinePlus juga menyebut pica bisa berlanjut sampai remaja atau dewasa, terutama bila terjadi bersama gangguan perkembangan.' },
+  { q: 'Pemeriksaan apa yang dilakukan bila anak dicurigai pica?', a: 'Tidak ada satu tes khusus untuk pica. MedlinePlus menyebut dokter dapat memeriksa kadar zat besi dan seng, tes darah untuk anemia, kadar timbal pada anak yang mungkin memakan cat atau debu cat, serta tes infeksi bila anak memakan tanah atau kotoran hewan. Cleveland Clinic menyebut pemeriksaan pencitraan seperti rontgen dapat dipakai untuk mencari sumbatan.' },
+  { q: 'Bagaimana cara mengatasi pica pada anak?', a: 'MedlinePlus menyebut penanganan dimulai dengan mengatasi kekurangan gizi atau masalah medis lain seperti keracunan timbal, lalu dilanjutkan dengan pendekatan perilaku, pengaturan lingkungan, dan edukasi keluarga. Cleveland Clinic menyebut terapi perilaku dan differential reinforcement sebagai pilihan, serta pentingnya pengawasan dan menyingkirkan benda berbahaya untuk anak dengan disabilitas intelektual.' },
+  { q: 'Apakah pica bisa sembuh?', a: 'Banyak kasus membaik. MedlinePlus menyebut pada banyak kasus gangguan ini berlangsung beberapa bulan lalu hilang sendiri, dan Cleveland Clinic menyebut anak biasanya tumbuh melewati pica, terutama bila diajari membedakan benda yang bisa dan tidak bisa dimakan. Pada sebagian anak, terutama yang memiliki gangguan perkembangan, pica bisa bertahan lebih lama sehingga butuh penanganan berkelanjutan.' },
+];
+
+addDiagram(`${IMG}/pica-benda.webp`, svg.cards('Benda yang sering dimakan pada pica', 'Contoh dari MedlinePlus dan Cleveland Clinic', [
+  { h: 'Dari tanah', items: ['Tanah, lempung, pasir', 'Kerikil kecil', 'Abu dan arang'] },
+  { h: 'Dari rumah', items: ['Kertas dan kapur', 'Sabun, bedak bayi', 'Serpihan cat dinding'] },
+  { h: 'Dari tubuh dan kain', items: ['Rambut, benang, tali', 'Kain dan wol', 'Kotoran hewan'] },
+  { h: 'Lainnya', items: ['Es batu', 'Cangkang telur', 'Ampas kopi, makanan hewan'] },
+]));
+addDiagram(`${IMG}/pica-wajar.webp`, svg.grid('Wajar atau perlu diperiksa?', 'Rangkuman dari MedlinePlus dan Cleveland Clinic', ['Situasi', 'Penjelasan', 'Langkah'], [
+  ['Bayi mengeksplorasi', 'Memasukkan benda ke mulut bagian perkembangan normal', 'Awasi, singkirkan benda kecil'],
+  ['Berulang minimal 1 bulan', 'Syarat waktu diagnosis pica', 'Konsultasi ke dokter anak'],
+  ['Makan cat atau debu cat', 'Risiko keracunan timbal', 'Minta tes kadar timbal'],
+  ['Sakit perut, kembung, mual', 'Bisa tanda sumbatan saluran cerna', 'Segera periksa ke dokter'],
+], [300, 470, 338]));
+addDiagram(`${IMG}/pica-langkah.webp`, svg.flow('Langkah penanganan pica', 'Disusun dari MedlinePlus dan Cleveland Clinic', [
+  { h: 'Periksa medis', d: 'Cek anemia, zat besi, seng, timbal, dan infeksi sesuai benda yang dimakan.' },
+  { h: 'Perbaiki gizi', d: 'Atasi kekurangan zat gizi sesuai arahan dokter sebelum terapi lain.' },
+  { h: 'Atur lingkungan', d: 'Singkirkan benda yang sering dimakan dan awasi anak lebih dekat.' },
+  { h: 'Terapi perilaku', d: 'Ajarkan perilaku pengganti dan beri pujian saat anak makan makanan biasa.' },
+  { h: 'Edukasi keluarga', d: 'Semua pengasuh memakai cara yang sama setiap hari.' },
+  { h: 'Pantau berkala', d: 'Catat frekuensi perilaku dan kontrol ke tim kesehatan.' },
+]));
+
+const bBody = [
+  p('<strong>Gangguan pica pada anak</strong> adalah kebiasaan memakan benda yang bukan makanan dan tidak memiliki nilai gizi, misalnya tanah, kertas, kapur, sabun, atau rambut. ' + ext(URL_MP_PICA, 'MedlinePlus') + ' (ensiklopedia medis Perpustakaan Kedokteran Nasional Amerika Serikat) menyebut pola makan seperti ini harus berlangsung minimal 1 bulan untuk bisa disebut pica. Bergantung pada benda yang dimakan, pica bisa tidak berbahaya, tetapi bisa juga menyebabkan keracunan, infeksi, atau sumbatan saluran cerna.'),
+  p('Banyak orang tua bingung membedakan pica dengan kebiasaan bayi yang suka mengemut apa saja. Orang tua anak berkebutuhan khusus juga sering bertanya apakah kebiasaan anaknya mengunyah kain atau menjilat tembok termasuk pica. Artikel ini membahas pengertian pica, benda yang sering dimakan, kapan perilaku memasukkan benda ke mulut masih wajar, penyebab, kaitannya dengan autisme dan disabilitas intelektual, bahayanya, cara dokter memeriksa, serta langkah penanganan di rumah dan sekolah.'),
+  toc(bSections),
+
+  '<h2 id="pengertian">Apa itu gangguan pica</h2>',
+  p(ext(URL_CC_PICA, 'Cleveland Clinic') + ' (pusat medis akademik nirlaba di Amerika Serikat) menjelaskan pica sebagai gangguan makan ketika seseorang secara kompulsif memakan benda yang bukan makanan dan tidak memiliki nilai gizi atau manfaat. Kata kompulsif penting dipahami: anak dengan pica bukan sekadar iseng atau nakal, melainkan sulit sekali menahan dorongan itu dengan kemampuannya sendiri.'),
+  p('Nama pica berasal dari nama Latin burung murai Eurasia, <em>Pica pica</em>, yang dikenal suka memakan benda-benda aneh. Cleveland Clinic mencatat bahwa sebagian besar orang dengan pica memiliki satu jenis benda favorit yang terus dimakan, misalnya selalu kertas atau selalu tanah, bukan berganti-ganti benda setiap hari.'),
+  p('MedlinePlus menyebut pica lebih sering terlihat pada anak kecil dibanding orang dewasa. Menurut MedlinePlus, hingga sepertiga anak usia 1 sampai 6 tahun menunjukkan perilaku makan seperti ini. Pica juga dapat muncul selama kehamilan dan pada orang dewasa yang menyukai tekstur tertentu di mulut. Cleveland Clinic menyebut tiga kelompok yang paling sering mengalaminya: anak kecil, terutama di bawah 6 tahun; perempuan hamil; dan orang dengan kondisi tertentu seperti gangguan spektrum autisme, disabilitas intelektual, atau skizofrenia.'),
+  p('Seberapa banyak anak yang benar-benar mengalami pica belum diketahui dengan pasti. Cleveland Clinic menjelaskan beberapa alasannya: penelitian tidak selalu memakai definisi yang sama, banyak keluarga tidak menceritakan perilaku ini kepada dokter, dan tenaga kesehatan juga sering melewatkannya. Karena itu, orang tua memegang peran besar untuk mengenali dan melaporkan kebiasaan anak sejak awal.'),
+
+  '<h2 id="benda">Benda yang sering dimakan anak dengan pica</h2>',
+  p('Benda yang dimakan pada pica sangat beragam. MedlinePlus memberi contoh kotoran hewan, lempung, tanah, gumpalan rambut, es, cat, dan pasir. Cleveland Clinic memberikan daftar yang lebih panjang: abu, bedak bayi, kapur, arang, lempung dan tanah, ampas kopi, cangkang telur, kotoran hewan, rambut, benang dan tali, es, kanji cucian, serpihan cat, kertas, kerikil, makanan hewan peliharaan, sabun, serta wol atau kain.'),
+  diag(`${IMG}/pica-benda.webp`, 'Diagram empat kelompok benda yang sering dimakan pada pica: dari tanah, dari rumah, dari tubuh dan kain, dan lainnya', 'Contoh benda yang sering dimakan anak dengan pica menurut MedlinePlus dan Cleveland Clinic. Risiko kesehatannya berbeda untuk tiap jenis benda.'),
+  p('Beberapa jenis pica punya nama khusus. Memakan tanah atau lempung disebut geofagia. MedlinePlus mencatat belum jelas berapa banyak anak dengan pica yang sengaja memakan tanah. Memakan rambut disebut trikofagia, dan Cleveland Clinic menjelaskan bahwa rambut yang tertelan bisa tersangkut di saluran cerna lalu menyebabkan sumbatan, robekan, atau kerusakan lain walaupun rambut sendiri tidak beracun.'),
+  p('Setiap jenis benda membawa risiko yang berbeda. Tabel berikut merangkum contoh benda dan risiko yang disebut sumber resmi, sehingga orang tua bisa memperkirakan seberapa mendesak anak perlu diperiksa.'),
+  table('Contoh benda pada pica dan risikonya', ['Benda yang dimakan', 'Risiko utama', 'Sumber'], [
+    ['Serpihan cat atau debu cat lama', 'Keracunan timbal yang dapat mengganggu perkembangan dan belajar', 'MedlinePlus, CDC'],
+    ['Tanah, lempung, pasir', 'Infeksi parasit dari tanah, misalnya cacing gelang', 'Cleveland Clinic'],
+    ['Kotoran hewan', 'Infeksi kuman dan parasit', 'Cleveland Clinic, MedlinePlus'],
+    ['Rambut, benang, kain', 'Gumpalan di lambung (bezoar) dan sumbatan usus', 'Cleveland Clinic, MedlinePlus'],
+    ['Benda keras seperti kerikil', 'Kerusakan gigi dan sumbatan saluran cerna', 'Cleveland Clinic'],
+    ['Es batu', 'Umumnya tidak berbahaya, tetapi bisa menandakan kekurangan gizi', 'Cleveland Clinic'],
+  ]),
+  p('Perlu dicatat, kebiasaan mengunyah es pada perempuan hamil disebut Cleveland Clinic sebagai bentuk pica yang umum dan tidak berbahaya. Namun bila keinginan itu sangat kuat, dokter biasanya tetap memeriksa kemungkinan kekurangan zat gizi.'),
+
+  '<h2 id="wajar">Kapan memasukkan benda ke mulut masih wajar</h2>',
+  p('Bayi dan balita memang belajar mengenal dunia lewat mulut. Cleveland Clinic menjelaskan bahwa bayi dan anak kecil sering memasukkan benda ke mulut sebagai bagian dari perkembangan normal, dan kebiasaan ini biasanya hilang sendiri dengan cepat. Karena itu, bayi 9 bulan yang mengemut mainan atau mencicipi pasir di taman belum tentu mengalami pica.'),
+  p('Cleveland Clinic merinci empat kriteria yang dipakai untuk mendiagnosis pica. Pertama, perilaku memakan benda bukan makanan berlangsung terus-menerus selama minimal 1 bulan. Kedua, perkembangan mental orang tersebut sudah melewati tahap ketika ia seharusnya tahu bahwa benda itu bukan makanan. Ketiga, tidak ada latar belakang budaya atau sosial yang menjelaskan perilaku itu. Keempat, perilaku itu bukan semata akibat kondisi medis atau kesehatan mental lain.'),
+  p('Kriteria keempat punya pengecualian penting. Cleveland Clinic menyebut bahwa bila pica terjadi bersama kondisi lain, misalnya disabilitas intelektual, diagnosis pica tetap ditegakkan bila perilakunya cukup berat sehingga menimbulkan masalah kesehatan atau memerlukan penanganan khusus. Inilah sebabnya pica sering dibahas pada anak berkebutuhan khusus.'),
+  diag(`${IMG}/pica-wajar.webp`, 'Tabel visual empat situasi: bayi mengeksplorasi, perilaku berulang minimal satu bulan, makan cat, dan sakit perut, beserta langkah yang dianjurkan', 'Panduan singkat membedakan perilaku wajar dan tanda yang perlu diperiksa. Ini bukan alat diagnosis.'),
+  p('Tanda yang membuat orang tua sebaiknya berkonsultasi ke dokter antara lain anak yang sudah lebih besar terus mencari benda tertentu untuk dimakan, anak menyembunyikan kebiasaan itu, anak tetap melakukannya walaupun sudah dilarang berkali-kali, atau muncul keluhan seperti sakit perut, kembung, mual, sembelit, dan lemas. MedlinePlus menganjurkan orang tua menghubungi tenaga kesehatan bila melihat anak memakan benda yang bukan makanan.'),
+  p('Pemantauan tumbuh kembang membantu dokter menilai apakah perilaku anak sesuai usianya. Panduan pemantauan ada di artikel ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah-langkah deteksi dini tumbuh kembang anak') + '. Bila ada keterlambatan lain, pemeriksaan sebaiknya dilakukan menyeluruh, tidak hanya fokus pada perilaku makan.'),
+
+  '<h2 id="penyebab">Penyebab dan faktor risiko pica</h2>',
+  p('Cleveland Clinic menyatakan para ahli belum mengetahui secara pasti mengapa pica terjadi. Yang sudah diketahui adalah sejumlah faktor yang meningkatkan risikonya. Memahami faktor ini membantu orang tua dan dokter mencari pemicu yang bisa diperbaiki.'),
+  ul([
+    '<strong>Kekurangan zat gizi.</strong> Cleveland Clinic menyebut kekurangan zat besi (anemia), kalsium, dan seng sebagai alasan yang paling sering. MedlinePlus juga menyebut kekurangan zat besi dan seng dapat memicu keinginan makan yang tidak biasa.',
+    '<strong>Stres atau kecemasan.</strong> Menurut Cleveland Clinic, pica bisa menjadi pelampiasan atau cara seseorang menghadapi stres dan kecemasan.',
+    '<strong>Kondisi masa kecil yang kurang mendukung.</strong> Cleveland Clinic mencatat pica lebih sering pada anak yang hidup dalam kondisi sosial ekonomi rendah, walaupun alasannya belum diketahui. Kemungkinan penjelasannya antara lain cara anak menghadapi pengabaian atau perilaku mencari perhatian.',
+    '<strong>Kondisi kesehatan mental dan perkembangan.</strong> Termasuk kondisi bawaan sejak lahir dan kelainan genetik. Autisme dan disabilitas intelektual dibahas khusus di bagian berikutnya.',
+    '<strong>Kondisi medis lain.</strong> Cleveland Clinic menyebut kehamilan dan anemia sel sabit sebagai kondisi yang berkaitan dengan pica.',
+    '<strong>Kebiasaan budaya.</strong> Di beberapa tempat, memakan tanah atau lempung adalah praktik yang diterima secara budaya. Cleveland Clinic menegaskan perilaku yang dilakukan karena alasan budaya tidak didiagnosis sebagai pica karena orang tersebut tetap bisa mengendalikannya.',
+  ]),
+  p('Hubungan antara gizi dan pica berjalan dua arah. Kekurangan zat besi dapat memicu keinginan memakan benda tertentu, sementara pica juga dapat menyebabkan anemia, misalnya bila anak terinfeksi cacing dari tanah yang dimakannya. Karena itu dokter biasanya memeriksa darah sebelum menyimpulkan penyebabnya.'),
+  p('Gizi seimbang sejak dini membantu mencegah sebagian pemicu. MedlinePlus menyebut tidak ada cara pencegahan khusus untuk pica, tetapi mendapatkan gizi yang cukup dapat membantu. Melibatkan anak dalam menyiapkan makanan sehari-hari juga bisa menjadi cara mengenalkan mana benda yang boleh dimakan dan mana yang tidak.'),
+  dok('Dokumentasi/artikel/gangguan-pica-pada-anak-foto-yuka-1206-2.webp', 'Beberapa siswa duduk di lantai sambil memotong sayuran hijau ke dalam baskom dan piring', 'Suasana kegiatan memasak di YUKA: siswa memotong sayuran bersama. Kegiatan seperti ini mengenalkan anak pada bahan makanan yang aman dimakan.'),
+
+  '<h2 id="abk">Pica pada anak autis dan disabilitas intelektual</h2>',
+  p('Cleveland Clinic menyebut orang dengan gangguan spektrum autisme dan disabilitas intelektual sebagai salah satu kelompok yang paling sering mengalami pica. MedlinePlus menambahkan bahwa pica pada sebagian orang dapat berlanjut hingga remaja atau dewasa, terutama bila terjadi bersama gangguan perkembangan. Artinya, pada anak berkebutuhan khusus, orang tua tidak bisa hanya menunggu anak tumbuh melewati kebiasaan ini.'),
+  p('Pada anak autis, perilaku memasukkan benda ke mulut kadang berkaitan dengan kebutuhan sensorik, misalnya mencari tekstur atau sensasi tertentu di mulut. MedlinePlus menyebut pica bisa terjadi pada orang yang menyukai tekstur tertentu di mulut. Penjelasan tentang kebutuhan sensorik anak ada di artikel ' + a('gangguan-pemrosesan-sensorik', 'gangguan pemrosesan sensorik') + ' dan ' + a('sensori-integrasi', 'sensori integrasi') + '. Terapis okupasi dapat membantu mencari alternatif yang aman, misalnya mainan kunyah yang memang dirancang untuk digigit.'),
+  p('Pada anak dengan disabilitas intelektual, kemampuan membedakan makanan dan bukan makanan bisa berkembang lebih lambat. Cleveland Clinic menekankan bahwa untuk anak dengan disabilitas intelektual atau masalah lain yang menghambat proses belajar, menyingkirkan benda bermasalah dan pengawasan sama-sama sangat penting. Pengertian dan ciri disabilitas intelektual dibahas di artikel ' + a('disabilitas-intelektual-adalah', 'disabilitas intelektual adalah') + '.'),
+  p('Anak berkebutuhan khusus juga sering memiliki masalah makan lain, seperti sangat pilih-pilih makanan atau menolak tekstur tertentu. Bila pilihan makanannya sangat sempit, risiko kekurangan zat gizi meningkat dan bisa ikut memperkuat pica. Pembahasan masalah makan yang lebih luas ada di artikel ' + a('gangguan-makan-anak-abk', 'gangguan makan anak ABK') + ' dan ' + a('cara-mengatasi-picky-eater-anak-autis', 'cara mengatasi picky eater anak autis') + '.'),
+  p('Satu hal yang perlu diingat: tidak semua anak autis atau anak dengan disabilitas intelektual mengalami pica. Setiap anak perlu dinilai sendiri-sendiri, dengan memperhatikan benda apa yang dimakan, seberapa sering, dalam situasi apa, dan apa dampaknya bagi kesehatan anak.'),
+
+  '<h2 id="bahaya">Bahaya dan komplikasi pica</h2>',
+  p('Bahaya pica sangat bergantung pada benda yang dimakan dan jumlahnya. ' + ext(URL_MP_PICA, 'MedlinePlus') + ' menyebut tiga komplikasi utama: bezoar, yaitu gumpalan benda yang tidak bisa dicerna dan tertahan di dalam tubuh, paling sering di lambung; infeksi; dan keracunan timbal. MedlinePlus juga menyebut gejala yang mungkin muncul, seperti nyeri perut, mual, dan kembung akibat sumbatan di lambung atau usus, rasa lelah, serta masalah perilaku dan sekolah yang bisa menjadi tanda keracunan timbal atau kurang gizi.'),
+  p('Cleveland Clinic menyebut daftar kondisi lain yang dapat timbul akibat pica: anemia, infeksi cacing gelang (askariasis), sembelit, ketidakseimbangan elektrolit, gangguan irama jantung, keracunan timbal, serta sumbatan usus halus dan usus besar. Pica juga dapat merusak gigi, terutama bila benda yang dimakan keras. Masalah gigi pada anak berkebutuhan khusus dibahas di artikel ' + a('cara-membawa-anak-autis-ke-dokter-gigi', 'cara membawa anak autis ke dokter gigi') + '.'),
+  p('Keracunan timbal patut mendapat perhatian khusus. ' + ext(URL_CDC_LEAD, 'CDC') + ' (Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat) menyatakan tidak ada kadar timbal dalam darah anak yang dianggap aman, dan kadar rendah pun dikaitkan dengan keterlambatan perkembangan, kesulitan belajar, dan masalah perilaku. CDC menyebut anak di bawah 6 tahun lebih mudah terpapar karena kebiasaan memasukkan tangan dan benda ke mulut, dan dampak keracunan timbal bisa permanen. Sumber timbal yang disebut CDC antara lain serpihan cat timbal dan debu yang mengandung timbal.'),
+  p('Infeksi juga perlu diwaspadai. Cleveland Clinic menjelaskan bahwa parasit yang hidup di tanah dapat menginfeksi orang yang memakan tanah atau lempung, dan kotoran hewan, terutama kotoran hewan peliharaan, bisa mengandung parasit dan kuman lain. Gejala cacingan dan anemia sering muncul perlahan, sehingga pemeriksaan berkala penting bagi anak yang sering memakan tanah.'),
+  p('Ada pula dampak emosional. Cleveland Clinic mencatat orang dengan pica sering merasa malu, sehingga enggan mencari pertolongan atau menceritakannya kepada dokter. Pada anak yang lebih besar, sikap orang tua yang tenang dan tidak mempermalukan akan membuat anak lebih terbuka.'),
+
+  '<h2 id="diagnosis">Cara dokter memeriksa anak dengan pica</h2>',
+  p('MedlinePlus menegaskan tidak ada satu tes tunggal untuk pica. Diagnosis ditegakkan dari cerita orang tua, pengamatan perilaku anak, dan kriteria waktu minimal 1 bulan. Pemeriksaan penunjang dilakukan terutama untuk mencari penyebab yang bisa diobati dan komplikasi yang sudah terjadi.'),
+  ul([
+    '<strong>Tes darah untuk zat gizi.</strong> MedlinePlus menyebut dokter dapat memeriksa kadar zat besi dan seng dalam darah, serta tes untuk anemia.',
+    '<strong>Tes kadar timbal.</strong> Menurut MedlinePlus, kadar timbal harus selalu diperiksa pada anak yang mungkin memakan cat atau benda yang dilapisi debu cat timbal.',
+    '<strong>Tes infeksi.</strong> MedlinePlus menyebut dokter dapat memeriksa infeksi bila anak memakan tanah yang terkontaminasi atau kotoran hewan. Cleveland Clinic menyebut pemeriksaan darah, urine, dan tinja dipakai untuk mencari infeksi, keracunan, dan gangguan elektrolit.',
+    '<strong>Pemeriksaan pencitraan.</strong> Cleveland Clinic menyebut rontgen, CT scan, MRI, atau USG dapat dipakai untuk mencari sumbatan atau kerusakan di dalam tubuh.',
+    '<strong>Pemeriksaan jantung.</strong> Cleveland Clinic memberi contoh elektrokardiogram (EKG) untuk melihat gangguan irama jantung yang bisa muncul akibat ketidakseimbangan elektrolit.',
+  ]),
+  p('Sebelum ke dokter, catat benda apa yang dimakan anak, sejak kapan, seberapa sering, dan pada situasi apa, misalnya saat bosan, saat cemas, atau saat tidak diawasi. Bawa contoh bendanya bila memungkinkan. Catatan sederhana ini sangat membantu dokter menentukan pemeriksaan yang diperlukan. Di Indonesia, langkah awal bisa dimulai dari dokter umum di puskesmas atau dokter anak, yang kemudian dapat merujuk ke psikolog, psikiater anak, atau dokter spesialis lain sesuai kebutuhan. Informasi layanan tumbuh kembang di sekitar Yogyakarta ada di artikel ' + a('klinik-tumbuh-kembang-anak-yogyakarta', 'klinik tumbuh kembang anak Yogyakarta') + '.'),
+
+  '<h2 id="penanganan">Penanganan pica pada anak</h2>',
+  p('MedlinePlus menyebut penanganan pica harus terlebih dahulu mengatasi kekurangan zat gizi atau masalah medis lain, seperti keracunan timbal. Setelah itu, penanganan melibatkan perilaku, lingkungan, dan edukasi keluarga. Pendekatan ini masuk akal: bila pemicunya kekurangan zat besi, terapi perilaku saja tidak akan cukup.'),
+  diag(`${IMG}/pica-langkah.webp`, 'Diagram alur enam langkah penanganan pica: periksa medis, perbaiki gizi, atur lingkungan, terapi perilaku, edukasi keluarga, dan pantau berkala', 'Enam langkah penanganan pica yang disusun dari MedlinePlus dan Cleveland Clinic. Urutan dan detailnya ditentukan bersama tim kesehatan.'),
+  p('<strong>Terapi perilaku.</strong> Cleveland Clinic menyebut terapi sebagai bentuk penanganan utama pica. Pilihannya antara lain terapi perilaku yang mengajarkan cara mengatasi dorongan dan strategi mengubah kebiasaan, serta <em>differential reinforcement</em>, yaitu mengarahkan anak pada perilaku dan kegiatan lain sebagai pengganti. MedlinePlus menyebut satu bentuk terapi mengaitkan perilaku pica dengan konsekuensi ringan, lalu memberi penghargaan saat anak memakan makanan biasa. Penerapan prinsip penguatan perilaku pada anak dibahas di artikel ' + a('terapi-aba', 'terapi ABA') + ' dan ' + a('token-economy-untuk-anak-abk', 'token economy untuk anak ABK') + '.'),
+  p('<strong>Pengaturan lingkungan.</strong> Menyingkirkan benda yang sering dimakan adalah langkah paling praktis. Simpan sabun, kapur, kertas, dan bahan kimia di tempat tertutup, perbaiki dinding yang catnya mengelupas, dan bersihkan rambut serta benang yang tercecer. Cleveland Clinic menekankan pengawasan dan penghapusan benda bermasalah sebagai hal yang sangat penting untuk anak dengan disabilitas intelektual.'),
+  p('<strong>Edukasi keluarga.</strong> Semua orang yang mengasuh anak, termasuk kakek nenek, pengasuh, dan guru, perlu memakai cara yang sama. Bila satu orang memarahi dan orang lain membiarkan, anak akan bingung dan perilakunya sulit berubah.'),
+  p('<strong>Obat.</strong> MedlinePlus menyebut obat dapat membantu mengurangi perilaku makan yang tidak normal bila pica merupakan bagian dari gangguan perkembangan seperti disabilitas intelektual. Cleveland Clinic menyebut hanya sedikit obat yang kemungkinan membantu, dan efek sampingnya membuat obat jarang dipakai luas. Keputusan pemberian obat sepenuhnya ada di tangan dokter.'),
+  p('Keberhasilan penanganan berbeda pada tiap anak. MedlinePlus menyebut pada banyak kasus gangguan ini berlangsung beberapa bulan lalu hilang sendiri, tetapi bisa berlanjut sampai remaja atau dewasa, terutama pada anak dengan gangguan perkembangan. Cleveland Clinic menyebut anak biasanya tumbuh melewati pica, terutama bila diajari membedakan benda yang bisa dan tidak bisa dimakan.'),
+
+  '<h2 id="rumah">Langkah orang tua di rumah dan sekolah</h2>',
+  p('Dukungan sehari-hari menentukan apakah hasil terapi bertahan. Berikut langkah praktis yang bisa dilakukan orang tua dan guru, disusun dari prinsip penanganan MedlinePlus dan Cleveland Clinic:'),
+  ul([
+    '<strong>Amati polanya.</strong> Catat kapan anak paling sering memakan benda bukan makanan. Bila terjadi saat bosan, siapkan kegiatan yang menyibukkan tangan dan mulut dengan aman.',
+    '<strong>Sediakan pengganti yang aman.</strong> Untuk anak yang mencari sensasi mengunyah, tanyakan kepada terapis okupasi tentang mainan kunyah atau camilan bertekstur renyah yang aman.',
+    '<strong>Ajarkan dengan gambar.</strong> Gunakan kartu bergambar "boleh dimakan" dan "tidak boleh dimakan". Cara membuat jadwal dan alat bantu visual ada di artikel ' + a('cara-membuat-jadwal-visual-untuk-anak-autis', 'cara membuat jadwal visual untuk anak autis') + '.',
+    '<strong>Beri pujian yang spesifik.</strong> Puji anak saat ia membuang benda ke tempat sampah atau memilih camilan biasa. Pujian yang tepat waktu lebih efektif daripada omelan.',
+    '<strong>Jaga kebersihan tangan dan kuku.</strong> Cuci tangan setelah bermain di luar, terutama bagi anak yang sering memakan tanah, untuk mengurangi risiko infeksi.',
+    '<strong>Tetap tenang.</strong> Hindari mempermalukan anak di depan orang lain. Cleveland Clinic mencatat rasa malu membuat orang dengan pica enggan terbuka.',
+  ]),
+  p('Di sekolah, sampaikan kepada guru benda apa yang biasa dimakan anak, agar kelas bisa menyimpan kapur, lem, plastisin, atau kertas bekas dengan lebih aman. Guru pendamping juga dapat mengarahkan anak ke kegiatan lain saat terlihat tanda-tanda akan memasukkan benda ke mulut. Kerja sama rumah dan sekolah sangat penting, seperti dibahas di artikel ' + a('tips-mendampingi-anak-autis', 'tips mendampingi anak autis') + '.'),
+  p('Segera bawa anak ke fasilitas kesehatan bila ia memakan benda yang mungkin beracun, mengeluh sakit perut hebat, muntah berulang, perut membesar dan keras, tidak bisa buang air besar, atau tampak sangat lemas. Kondisi seperti ini bisa menandakan keracunan atau sumbatan yang perlu ditangani cepat.'),
+  p('Pica bukan tanda anak nakal atau orang tua gagal mendidik. Dengan pemeriksaan yang tepat, perbaikan gizi, lingkungan yang aman, dan terapi perilaku yang konsisten, banyak anak dapat mengurangi bahkan berhenti dari kebiasaan ini.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(bFaq),
+];
+
+articles.push({
+  slug: 'gangguan-pica-pada-anak',
+  titleTag: 'Gangguan Pica pada Anak: Ciri, Penyebab, Bahaya | YUKA',
+  metaDesc: 'Gangguan pica pada anak: pengertian, benda yang sering dimakan, kapan masih wajar, penyebab, kaitan dengan autisme, bahaya keracunan timbal, pemeriksaan, dan penanganannya, berdasarkan MedlinePlus, Cleveland Clinic, dan CDC.',
+  keywords: 'gangguan pica pada anak, pica pada anak, pica adalah, anak suka makan tanah, pica anak autis',
+  ogTitle: 'Gangguan Pica pada Anak: Ciri, Penyebab, dan Penanganan',
+  ogDesc: 'Panduan untuk orang tua: mengenali pica, bahayanya, pemeriksaan dokter, dan cara menanganinya di rumah dan sekolah.',
+  h1: 'Gangguan Pica pada Anak: Ciri, Penyebab, Bahaya, dan Cara Mengatasinya',
+  crumb: 'Gangguan Pica pada Anak',
+  category: 'Kesehatan',
+  datePublished: '2026-12-14T08:00:00+07:00', dateModified: '2026-12-14T08:00:00+07:00',
+  dateDisplay: '14 Desember 2026', readTime: '14 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: 'Dokumentasi/artikel/gangguan-pica-pada-anak-foto-yuka-1206.webp', w: 1200, h: 800,
+    alt: 'Anak-anak dan pendamping duduk melingkar di lantai rumah sambil memegang mangkuk dalam kegiatan bersama',
+    caption: 'Suasana kegiatan makan dan memasak bersama di YUKA. Foto ini dokumentasi kegiatan, bukan gambaran anak dengan pica.',
+    credit: DOK,
+  },
+  bodyHtml: bBody.join('\n'), faq: bFaq,
+  related: [
+    { href: '/artikel/gangguan-makan-anak-abk', title: 'Gangguan Makan Anak ABK', desc: 'Tanda, penyebab, dan penanganan.' },
+    { href: '/artikel/gangguan-pemrosesan-sensorik', title: 'Gangguan Pemrosesan Sensorik', desc: 'Kebutuhan sensorik anak.' },
+    { href: '/artikel/cara-mengatasi-picky-eater-anak-autis', title: 'Picky Eater pada Anak Autis', desc: 'Cara memperluas pilihan makanan.' },
+  ],
+  tags: ['Pica', 'GangguanMakan', 'Autisme'],
+  sources: [
+    { url: URL_MP_PICA, label: 'MedlinePlus: Pica (definisi, gejala, pemeriksaan, penanganan, komplikasi)' },
+    { url: URL_CC_PICA, label: 'Cleveland Clinic: Pica (kelompok berisiko, benda yang dimakan, penyebab, kriteria diagnosis, terapi)' },
+    { url: URL_CDC_LEAD, label: 'CDC: About Childhood Lead Poisoning Prevention (bahaya timbal pada anak)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter.',
+});
+
+
 // [ARTIKEL_BERIKUTNYA]
 
 function prepare() {
