@@ -585,6 +585,183 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau konseling genetik.',
 });
 
+
+// ---------------------------------------------------------------------------
+// Artikel 4: executive function pada anak ADHD (26 Des 2026)
+// Keyword: "executive function pada anak adhd" (tab Riset Keyword Batch 5)
+// ---------------------------------------------------------------------------
+const URL_HCDC_EF = 'https://developingchild.harvard.edu/resource-guides/guide-executive-function/';
+const URL_HCDC_INB = 'https://developingchild.harvard.edu/resources/videos/inbrief-executive-function-skills-for-life-and-learning/';
+const URL_HCDC_ACT = 'https://developingchild.harvard.edu/resources/handouts-tools/activities-guide-enhancing-and-practicing-executive-function-skills/';
+const URL_NIMH_ADHD = 'https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know';
+const URL_CDC_ADHD_SX = 'https://www.cdc.gov/adhd/signs-symptoms/index.html';
+const URL_CDC_ADHD_TX = 'https://www.cdc.gov/adhd/treatment/index.html';
+const URL_CDC_ADHD_SCH = 'https://www.cdc.gov/adhd/treatment/classroom.html';
+const E_HERO = 'https://commons.wikimedia.org/wiki/File:SMP_Muhammadiyah_1_Jombang-43.jpg';
+
+const eSections = [
+  ['pengertian', 'Apa itu executive function'],
+  ['komponen', 'Tiga keterampilan inti executive function'],
+  ['kaitan-adhd', 'Kaitan executive function dengan ADHD'],
+  ['tanda', 'Tanda executive function yang masih lemah'],
+  ['penanganan', 'Penanganan ADHD yang ikut membantu'],
+  ['rumah', 'Melatih executive function di rumah'],
+  ['sekolah', 'Dukungan di sekolah'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const eFaq = [
+  { q: 'Apa itu executive function pada anak?', a: 'Executive function atau fungsi eksekutif adalah sekumpulan keterampilan berpikir yang membantu anak merencanakan, memusatkan perhatian, berganti tugas, dan mengerjakan beberapa hal sekaligus. Pusat Perkembangan Anak Universitas Harvard menggambarkannya seperti menara kendali lalu lintas udara di otak yang mengatur informasi, membuat keputusan, dan merencanakan ke depan.' },
+  { q: 'Apa saja komponen executive function?', a: 'Harvard menggambarkan executive function sebagai kemampuan untuk fokus, menyimpan dan mengolah informasi di dalam pikiran, menyaring gangguan, dan berganti haluan. Ketiganya sering diringkas sebagai memori kerja, kontrol diri atau kontrol hambatan, dan fleksibilitas berpikir.' },
+  { q: 'Apakah anak ADHD pasti punya masalah executive function?', a: 'Tidak bisa digeneralisasi. NIMH menyebut pemeriksaan ADHD bisa mencakup tes psikologi yang menilai memori kerja dan fungsi eksekutif, seperti merencanakan dan mengambil keputusan, untuk melihat kekuatan dan tantangan anak. Hasilnya berbeda pada setiap anak, jadi perlu dinilai satu per satu oleh profesional.' },
+  { q: 'Apa tanda executive function yang lemah pada anak ADHD?', a: 'Tanda yang sering terlihat sejalan dengan gejala kurang perhatian yang dijelaskan NIMH: sulit mengatur tugas dan waktu, sering kehilangan barang seperti tas dan buku, lupa kegiatan harian atau tugas sekolah, sulit mengikuti instruksi sampai selesai, dan mudah teralih oleh hal lain.' },
+  { q: 'Apakah executive function bisa dilatih?', a: 'Bisa. Harvard menegaskan tidak ada yang lahir dengan keterampilan ini, tetapi setiap orang lahir dengan potensi untuk mengembangkannya lewat interaksi dan latihan. NIMH juga menyebut latihan kognitif dapat sedikit memperbaiki tugas yang dilatih, seperti memori, perhatian, kontrol hambatan, perencanaan, dan fleksibilitas berpikir, walaupun tidak banyak mengubah gejala inti hiperaktif dan impulsif.' },
+  { q: 'Terapi apa yang dianjurkan untuk anak ADHD?', a: 'Menurut CDC, untuk anak di bawah 6 tahun, American Academy of Pediatrics menganjurkan pelatihan orang tua dalam manajemen perilaku sebagai penanganan pertama sebelum mencoba obat. Untuk anak 6 tahun ke atas, anjurannya gabungan obat dan terapi perilaku, dan sekolah dapat menjadi bagian dari penanganan.' },
+  { q: 'Bagaimana guru membantu siswa ADHD yang sulit mengatur tugas?', a: 'CDC menyebut pelatihan keterampilan organisasi di sekolah mengajarkan anak mengatur waktu, merencanakan, dan merapikan perlengkapan sekolah. CDC juga menyarankan tugas yang jelas, peringatan sebelum pergantian kegiatan, umpan balik positif yang sering, mengurangi gangguan di kelas, dan komunikasi rutin dengan orang tua.' },
+  { q: 'Apakah obat ADHD memperbaiki executive function?', a: 'CDC menyebut 70 sampai 80 persen anak dengan ADHD mengalami gejala yang lebih sedikit saat minum obat stimulan, dan NIMH menyebut stimulan bekerja dengan meningkatkan zat kimia otak yang berperan dalam berpikir dan perhatian. Namun obat bukan satu-satunya jalan, dan keputusan obat selalu diambil bersama dokter dengan memperhatikan efek samping.' },
+];
+
+addDiagram(`${IMG}/executive-function-tiga-inti.webp`, svg.cards('Tiga keterampilan inti', 'Dirangkum dari Pusat Perkembangan Anak Harvard', [
+  { h: 'Memori kerja', items: ['Menyimpan informasi di pikiran', 'Mengolahnya untuk tugas', 'Contoh: ingat instruksi tiga langkah'] },
+  { h: 'Kontrol diri', items: ['Menyaring gangguan', 'Menahan dorongan sesaat', 'Contoh: tetap mengerjakan PR walau ada TV'] },
+  { h: 'Fleksibilitas berpikir', items: ['Berganti haluan', 'Menyesuaikan rencana', 'Contoh: pindah dari main ke belajar'] },
+]));
+addDiagram(`${IMG}/executive-function-tanda.webp`, svg.grid('Tanda sehari-hari yang perlu diperhatikan', 'Berdasarkan gejala kurang perhatian menurut NIMH', ['Keterampilan', 'Tanda yang terlihat', 'Contoh di rumah atau sekolah'], [
+  ['Mengatur tugas dan waktu', 'Sulit mengatur kegiatan dan tenggat', 'PR baru dikerjakan larut malam'],
+  ['Mengingat', 'Lupa kegiatan harian dan tugas', 'Lupa membawa buku atau tugas'],
+  ['Merawat barang', 'Sering kehilangan barang', 'Tas, buku, atau alat tulis hilang'],
+  ['Menyelesaikan tugas', 'Sulit mengikuti instruksi sampai selesai', 'Pekerjaan berhenti di tengah jalan'],
+  ['Menjaga fokus', 'Mudah teralih oleh hal lain', 'Berhenti menulis karena suara di luar'],
+], [270, 400, 438]));
+addDiagram(`${IMG}/executive-function-rumah.webp`, svg.flow('Melatih executive function di rumah', 'Disusun dari NIMH, CDC, dan Harvard', [
+  { h: 'Aturan jelas', d: 'Bahasa singkat dan langsung, lalu puji perilaku yang sesuai.' },
+  { h: 'Pecah tugas', d: 'Tugas besar dibagi menjadi langkah kecil yang bisa diselesaikan.' },
+  { h: 'Tulis dan tempel', d: 'Daftar tugas, jadwal, dan pengingat di tempat yang terlihat.' },
+  { h: 'Dampingi', d: 'Hadir dan terlibat saat anak bekerja agar ia tetap di jalur.' },
+  { h: 'Main sambil latih', d: 'Permainan yang melatih memori, aturan, dan menunggu giliran.' },
+  { h: 'Rutinitas tetap', d: 'Jadwal harian yang bisa ditebak, dengan peringatan sebelum berganti.' },
+]));
+addDiagram(`${IMG}/executive-function-kelas.webp`, svg.cards('Dukungan di kelas', 'Strategi yang disebut CDC untuk siswa ADHD', [
+  { h: 'Tugas', items: ['Instruksi jelas dan dicek pemahamannya', 'Tugas pendek, tidak berulang', 'Pilihan cara menunjukkan hasil'] },
+  { h: 'Lingkungan', items: ['Kurangi gangguan', 'Peringatan sebelum pergantian', 'Waktu istirahat'] },
+  { h: 'Umpan balik', items: ['Pujian sering untuk perilaku positif', 'Laporan harian ke orang tua', 'Sistem penghargaan'] },
+  { h: 'Keterampilan', items: ['Latihan mengatur waktu', 'Latihan merencanakan', 'Merapikan perlengkapan'] },
+]));
+
+const eBody = [
+  p('<strong>Executive function pada anak ADHD</strong> adalah kumpulan keterampilan berpikir, seperti merencanakan, mengingat instruksi, menahan dorongan, dan berganti tugas, yang sering menjadi tantangan sehari-hari bagi anak dengan ADHD (attention deficit hyperactivity disorder). ' + ext(URL_HCDC_EF, 'Pusat Perkembangan Anak Universitas Harvard') + ' menggambarkan executive function seperti menara kendali lalu lintas udara di otak, yang membantu kita mengelola informasi, membuat keputusan, dan merencanakan ke depan.'),
+  p('Orang tua anak ADHD sering mengeluhkan hal yang mirip: anak lupa membawa buku, PR tidak selesai, kamar berantakan, atau instruksi baru dijalankan separuh. Keluhan seperti ini kerap dianggap malas atau tidak disiplin, padahal banyak di antaranya berkaitan dengan keterampilan yang memang masih berkembang. Artikel ini membahas pengertian executive function, tiga keterampilan intinya, kaitannya dengan ADHD, tanda-tanda yang perlu diperhatikan, penanganan, serta cara melatihnya di rumah dan di sekolah. Sumber utamanya Harvard, NIMH (Institut Nasional Kesehatan Mental Amerika Serikat), dan CDC.'),
+  toc(eSections),
+
+  '<h2 id="pengertian">Apa itu executive function</h2>',
+  p('Dalam bahasa Indonesia, executive function biasa disebut fungsi eksekutif. Harvard menjelaskan bahwa keterampilan executive function membantu kita merencanakan, memusatkan perhatian, berganti haluan, dan mengerjakan beberapa tugas sekaligus. Keterampilan ini dibutuhkan di setiap tahap kehidupan, dari masa kanak-kanak sampai dewasa.'),
+  p('Perumpamaan menara kendali dipakai Harvard dengan sengaja. Di bandara yang sibuk, menara kendali mengatur kedatangan dan keberangkatan puluhan pesawat di beberapa landasan sekaligus. Di otak, ' + ext(URL_HCDC_INB, 'Harvard') + ' menyebut mekanisme serupa itulah fungsi eksekutif, yaitu sekelompok keterampilan yang membantu kita memperhatikan beberapa aliran informasi sekaligus dan mengubah rencana bila perlu.'),
+  p('Contoh sehari-harinya sangat dekat dengan kehidupan keluarga. Harvard memberi gambaran orang tua yang menyiapkan makan malam sambil membantu PR anak dan mencatat janji yang harus dijadwalkan, atau orang yang memilih menarik napas panjang alih-alih membunyikan klakson saat mobil di depannya tidak langsung bergerak ketika lampu hijau. Semua itu memerlukan kemampuan mengatur perhatian, mengingat, dan menahan diri.'),
+  p('Kabar baiknya, keterampilan ini bisa tumbuh. Harvard menegaskan bahwa tidak ada orang yang lahir dengan keterampilan executive function, tetapi setiap orang lahir dengan kemampuan untuk mengembangkannya. Menurut Harvard, membangun dasar-dasar awal keterampilan ini termasuk tugas paling penting sekaligus paling menantang pada masa anak usia dini, dan kekuatannya sangat penting bagi perkembangan yang sehat sepanjang masa kanak-kanak, remaja, sampai awal dewasa. Harvard juga menekankan bahwa lingkungan tempat anak tinggal, belajar, tumbuh, dan bermain dapat dirancang untuk mendukung anak membangun keterampilan ini, sehingga rumah dan sekolah sama-sama berperan.'),
+
+  '<h2 id="komponen">Tiga keterampilan inti executive function</h2>',
+  p('Harvard menggambarkan executive function sebagai kemampuan untuk fokus, menyimpan dan mengolah informasi di dalam pikiran, menyaring gangguan, dan berganti haluan. Kemampuan ini sering dirangkum menjadi tiga keterampilan inti yang saling terkait.'),
+  diag(`${IMG}/executive-function-tiga-inti.webp`, 'Diagram tiga keterampilan inti executive function: memori kerja, kontrol diri, dan fleksibilitas berpikir, masing-masing dengan contoh', 'Tiga keterampilan inti executive function, dirangkum dari Pusat Perkembangan Anak Harvard. Contoh sehari-hari disusun Tim YUKA.'),
+  p('<strong>Memori kerja.</strong> Kemampuan menyimpan informasi di dalam pikiran lalu mengolahnya. Harvard memberi contoh mengingat nomor telepon yang baru disebutkan tetangga sampai sempat menuliskannya. Pada anak, memori kerja dipakai saat mengikuti instruksi tiga langkah dari guru, misalnya "buka buku, kerjakan nomor lima, lalu kumpulkan".'),
+  p('<strong>Kontrol diri atau kontrol hambatan.</strong> Kemampuan menyaring gangguan dan menahan dorongan sesaat. Contoh dari Harvard adalah menarik napas alih-alih langsung membunyikan klakson. Pada anak, keterampilan ini dipakai saat menunggu giliran bicara, tetap mengerjakan tugas walau teman bercanda, atau tidak langsung merebut mainan.'),
+  p('<strong>Fleksibilitas berpikir.</strong> Kemampuan berganti haluan dan menyesuaikan rencana. Harvard memberi contoh orang tua yang fokus pada pekerjaan saat diperlukan dan pada keluarga saat keluarga membutuhkan. Pada anak, keterampilan ini terlihat saat ia bisa beralih dari bermain ke belajar, atau mencoba cara lain ketika cara pertama tidak berhasil.'),
+  p('Ketiga keterampilan ini bekerja bersama. Mengerjakan PR matematika, misalnya, membutuhkan memori kerja untuk mengingat langkah soal, kontrol diri untuk tidak tergoda bermain, dan fleksibilitas untuk mencoba cara lain saat jawabannya keliru. Kemampuan merencanakan dan mengatur yang sering kita sebut "pandai mengatur diri" pada dasarnya lahir dari gabungan ketiganya.'),
+
+  '<h2 id="kaitan-adhd">Kaitan executive function dengan ADHD</h2>',
+  p(ext(URL_NIMH_ADHD, 'NIMH') + ' menjelaskan ADHD sebagai gangguan perkembangan yang ditandai gejala kurang perhatian, hiperaktivitas, dan impulsivitas yang menetap. Sebagian orang terutama mengalami gejala kurang perhatian, sebagian lain terutama hiperaktif dan impulsif, dan sebagian mengalami keduanya. Kurang perhatian berarti kesulitan memusatkan perhatian, hiperaktivitas berarti menunjukkan energi berlebih atau terlalu banyak bergerak dan berbicara, sedangkan impulsivitas berarti bertindak tanpa berpikir atau kesulitan mengendalikan diri.'),
+  p('Bila dibandingkan, banyak gejala kurang perhatian yang dijelaskan NIMH bersinggungan dengan keterampilan executive function: kesulitan mengatur tugas dan kegiatan, mengatur waktu, dan memenuhi tenggat; kesulitan mengikuti instruksi atau menyelesaikan tugas; sering kehilangan barang; mudah teralih; serta lupa kegiatan harian atau tugas. Impulsivitas, yaitu bertindak tanpa berpikir, juga dekat dengan keterampilan kontrol diri.'),
+  p('NIMH juga menyebut bahwa dalam proses pemeriksaan ADHD, tenaga profesional dapat memberikan tes psikologi yang menilai keterampilan kognitif seperti memori kerja dan fungsi eksekutif (kemampuan seperti merencanakan dan mengambil keputusan), kemampuan visual dan spasial, atau penalaran. Tes seperti ini membantu mengenali kekuatan dan tantangan anak, serta mengenali atau menyingkirkan kemungkinan kesulitan belajar. Artinya, profil executive function setiap anak ADHD bisa berbeda dan perlu dinilai satu per satu.'),
+  p(ext(URL_CDC_ADHD_SX, 'CDC') + ' menyebut ADHD dapat muncul dalam tiga bentuk: dominan kurang perhatian, dominan hiperaktif-impulsif, atau gabungan keduanya, dan bentuknya bisa berubah seiring waktu. Pada bentuk dominan kurang perhatian, CDC menggambarkan anak sulit mengatur atau menyelesaikan tugas, memperhatikan detail, atau mengikuti instruksi dan percakapan, mudah teralih, dan lupa detail rutinitas harian. Gambaran ini sangat dekat dengan keterampilan executive function. Pengertian ADHD yang lebih lengkap ada di artikel ' + a('adhd-adalah', 'ADHD adalah') + ' dan ' + a('perbedaan-autis-dan-adhd', 'perbedaan autis dan ADHD') + '.'),
+  p('CDC juga menegaskan bahwa wajar bila anak sesekali sulit fokus atau berperilaku, tetapi anak dengan ADHD tidak sekadar tumbuh keluar dari perilaku itu. Gejalanya berlanjut, bisa berat, dan menimbulkan kesulitan di sekolah, di rumah, atau dengan teman. Karena itu, keluhan seperti sering lupa atau berantakan yang terus berulang sebaiknya tidak langsung dicap malas.'),
+
+  '<h2 id="tanda">Tanda executive function yang masih lemah</h2>',
+  p('Tabel visual berikut merangkum tanda sehari-hari berdasarkan gejala kurang perhatian menurut NIMH. Tanda-tanda ini bukan alat diagnosis, tetapi membantu orang tua dan guru menggambarkan kesulitan anak secara lebih tepat saat berkonsultasi.'),
+  diag(`${IMG}/executive-function-tanda.webp`, 'Tabel visual lima keterampilan yang sering menjadi tantangan: mengatur tugas dan waktu, mengingat, merawat barang, menyelesaikan tugas, dan menjaga fokus, dengan tanda dan contohnya', 'Tanda sehari-hari yang berkaitan dengan executive function, berdasarkan gejala kurang perhatian menurut NIMH. Contoh disusun Tim YUKA.'),
+  ul([
+    '<strong>Sulit memulai dan menyelesaikan tugas.</strong> NIMH menyebut kesulitan menyelesaikan tugas yang memerlukan perhatian berkelanjutan, seperti PR dan proyek besar.',
+    '<strong>Kesalahan karena kurang teliti.</strong> NIMH menyebut kesulitan memperhatikan detail yang berujung pada kesalahan ceroboh di sekolah.',
+    '<strong>Tidak tampak mendengarkan.</strong> Anak sulit mendengarkan saat diajak bicara langsung, menurut NIMH.',
+    '<strong>Fokus berlebihan pada hal yang disukai.</strong> CDC mencatat anak dengan ADHD bisa sangat tenggelam dalam kegiatan yang menarik minatnya dan butuh bantuan tambahan untuk mengalihkan perhatian.',
+    '<strong>Kesulitan pada masa remaja.</strong> NIMH menyebut remaja dengan ADHD biasanya tidak lagi terlalu hiperaktif, tetapi gejala kurang perhatian dan impulsivitas umumnya berlanjut dan dapat menimbulkan tantangan akademik, organisasi, atau hubungan.',
+  ]),
+  p('Perlu diingat, CDC menyebut tidak ada satu tes tunggal untuk mendiagnosis ADHD, dan banyak masalah lain seperti gangguan tidur, kecemasan, depresi, dan jenis kesulitan belajar tertentu dapat menimbulkan gejala serupa. Karena itu, langkah pertama bila orang tua khawatir adalah berbicara dengan tenaga kesehatan. Proses diagnosis di Indonesia dibahas di artikel ' + a('diagnosis-adhd-di-indonesia', 'diagnosis ADHD di Indonesia') + '.'),
+
+  '<h2 id="penanganan">Penanganan ADHD yang ikut membantu</h2>',
+  p(ext(URL_CDC_ADHD_TX, 'CDC') + ' menyebut terapi perilaku dapat membantu mengurangi perilaku bermasalah dan meningkatkan keterampilan regulasi diri, dan sebaiknya dimulai segera setelah diagnosis. Regulasi diri sangat dekat dengan executive function, karena keduanya menyangkut kemampuan anak mengatur perhatian, perasaan, dan tindakannya.'),
+  table('Anjuran penanganan ADHD menurut usia', ['Usia anak', 'Anjuran penanganan', 'Sumber'], [
+    ['Di bawah 6 tahun', 'Pelatihan orang tua dalam manajemen perilaku sebagai langkah pertama, sebelum mencoba obat', 'CDC, merujuk American Academy of Pediatrics'],
+    ['6 sampai 12 tahun', 'Obat dan terapi perilaku bersama, termasuk pelatihan orang tua; sekolah ikut menjadi bagian penanganan', 'CDC'],
+    ['Remaja', 'Obat bersama jenis terapi perilaku dan pelatihan lain untuk remaja', 'CDC'],
+    ['Semua usia', 'Dukungan sekolah seperti manajemen perilaku di kelas dan latihan keterampilan organisasi', 'CDC'],
+  ]),
+  p('<strong>Pelatihan orang tua.</strong> CDC menyebut pelatihan orang tua dalam manajemen perilaku memberi orang tua keterampilan dan strategi untuk membantu anaknya, dan pada anak kecil terbukti bekerja sama baiknya dengan obat. Anak kecil juga lebih banyak mengalami efek samping obat ADHD dibanding anak yang lebih besar, sehingga terapi perilaku menjadi langkah awal yang penting.'),
+  p('<strong>Terapi perilaku dan CBT.</strong> NIMH menjelaskan terapi perilaku dapat berupa bantuan praktis, seperti mengatur tugas atau menyelesaikan pekerjaan sekolah, belajar keterampilan sosial, atau memantau perilaku sendiri. Terapi perilaku kognitif membantu anak menyadari tantangan perhatian dan konsentrasinya, lalu melatih keterampilan untuk meningkatkan fokus dan keteraturan, misalnya dengan memecah tugas besar menjadi langkah kecil yang lebih mudah dikelola. Lihat juga artikel ' + a('terapi-perilaku-kognitif-anak', 'terapi perilaku kognitif anak') + '.'),
+  p('<strong>Latihan kognitif.</strong> NIMH menyebut latihan kognitif terbukti sedikit memperbaiki tugas yang dilatih, misalnya memori, perhatian, kontrol hambatan, perencanaan, dan fleksibilitas berpikir pada orang dengan ADHD. Namun perbaikan itu biasanya tidak berpindah menjadi perubahan pada gejala inti ADHD, yaitu impulsivitas dan hiperaktivitas. Jadi latihan semacam ini sebaiknya dianggap pelengkap, bukan pengganti penanganan utama.'),
+  p('<strong>Obat.</strong> CDC menyebut 70 sampai 80 persen anak dengan ADHD mengalami gejala yang lebih sedikit saat minum obat stimulan, dan NIMH menjelaskan stimulan bekerja dengan meningkatkan kadar zat kimia otak yang berperan dalam berpikir dan perhatian. CDC juga mengingatkan kemungkinan efek samping seperti sulit tidur dan berkurangnya nafsu makan, sehingga dosis perlu dipantau dan disesuaikan oleh dokter.'),
+
+  '<h2 id="rumah">Melatih executive function di rumah</h2>',
+  p('Harvard menegaskan bahwa walaupun kita tidak lahir dengan keterampilan executive function, kita lahir dengan potensi untuk mengembangkannya melalui interaksi dan latihan. Harvard bahkan menyusun ' + ext(URL_HCDC_ACT, 'panduan aktivitas') + ' berisi berbagai kegiatan dan permainan sesuai usia, dari bayi sampai remaja, yang dapat dipakai orang dewasa untuk mendukung dan menguatkan keterampilan ini pada anak.'),
+  diag(`${IMG}/executive-function-rumah.webp`, 'Diagram alur enam cara melatih executive function di rumah: aturan jelas, pecah tugas, tulis dan tempel, dampingi, main sambil latih, dan rutinitas tetap', 'Cara melatih executive function di rumah, disusun dari NIMH, CDC, dan Harvard. Sesuaikan dengan usia dan kemampuan anak.'),
+  ul([
+    '<strong>Aturan yang jelas dan pujian yang konsisten.</strong> NIMH menyarankan memakai bahasa yang jelas, sederhana, dan langsung untuk menjelaskan aturan dan harapan, lalu memberi penguatan positif berupa pujian atau hadiah yang konsisten untuk perilaku yang diharapkan. Contoh sistem penghargaan ada di artikel ' + a('positive-behavior-support-pbs-anak', 'positive behavior support') + '.',
+    '<strong>Pecah tugas besar.</strong> Sejalan dengan contoh terapi perilaku kognitif dari NIMH, tugas seperti "rapikan kamar" lebih mudah bila dipecah menjadi "masukkan baju kotor ke keranjang", "susun buku di rak", dan seterusnya.',
+    '<strong>Tulis dan tempel pengingat.</strong> NIMH menyarankan remaja dan orang dewasa dengan ADHD memprioritaskan tugas yang mendesak dan menuliskan tugas, pesan, janji, dan pengingat penting. Untuk anak, daftar bergambar atau jadwal visual bisa membantu, seperti dibahas di artikel ' + a('jadwal-harian-anak-adhd', 'jadwal harian anak ADHD') + '.',
+    '<strong>Dampingi, bukan mengambil alih.</strong> NIMH menyebut orang tua dapat memberi bantuan praktis atau sekadar hadir dan terlibat saat anak bekerja, sehingga anak merasa bertanggung jawab, termotivasi, dan tetap fokus.',
+    '<strong>Bersabar dan fleksibel.</strong> NIMH mengingatkan bahwa ADHD bisa membuat frustrasi baik bagi anak maupun orang di sekitarnya, dan sebagian anak perlu strategi yang berbeda untuk berhasil.',
+    '<strong>Beri ruang untuk minat.</strong> NIMH menyarankan memberi kesempatan anak mencoba berbagai kegiatan agar ia menemukan bakat uniknya dan percaya diri dengan kemampuannya.',
+  ]),
+  p('Permainan sederhana juga bisa menjadi latihan. Permainan yang menuntut anak mengingat aturan, menunggu giliran, atau berhenti saat musik berhenti melatih memori kerja dan kontrol diri tanpa terasa seperti belajar. Kuncinya adalah konsisten, singkat, dan menyenangkan. Pengelolaan emosi yang sering ikut menjadi tantangan dibahas di artikel ' + a('cara-mendukung-emosi-anak-berkebutuhan-khusus', 'mendukung emosi anak berkebutuhan khusus') + '.'),
+
+  '<h2 id="sekolah">Dukungan di sekolah</h2>',
+  p(ext(URL_CDC_ADHD_SCH, 'CDC') + ' menyebut anak dengan ADHD bisa berhasil di sekolah dengan dukungan orang tua, guru, dan pihak sekolah. American Academy of Pediatrics, yang dikutip CDC, menganjurkan agar lingkungan sekolah menjadi bagian dari setiap rencana penanganan ADHD. Dua strategi sekolah yang menurut CDC terbukti membantu adalah manajemen perilaku di kelas dan pelatihan keterampilan organisasi.'),
+  p('Manajemen perilaku di kelas, menurut CDC, membantu siswa membangun perilaku positif dengan sistem penghargaan atau laporan harian, dan mengurangi perilaku negatif. Pelatihan keterampilan organisasi mengajarkan anak mengatur waktu, merencanakan, dan merapikan perlengkapan sekolah agar belajarnya optimal dan gangguan berkurang. Dua keterampilan terakhir ini adalah wujud nyata executive function di sekolah.'),
+  p('CDC mencatat bahwa walaupun sebagian besar penelitian tentang manajemen perilaku di kelas dilakukan di sekolah dasar, pendekatan ini terbukti bekerja untuk siswa dari semua usia. Namun menurut laporan orang tua di Amerika Serikat, hanya sekitar 1 dari 3 anak dengan ADHD yang mendapat manajemen perilaku di kelas. CDC juga menyebut sebagian besar siswa dengan ADHD tidak belajar di kelas pendidikan khusus, tetapi tetap membutuhkan dukungan tambahan setiap hari. Untuk anak yang ikut program anak usia dini seperti PAUD, strategi ini biasanya paling efektif bila orang tua dan pendidik bekerja sama membantu anak.'),
+  diag(`${IMG}/executive-function-kelas.webp`, 'Diagram empat kelompok dukungan di kelas untuk siswa ADHD: tugas, lingkungan, umpan balik, dan keterampilan', 'Strategi dukungan di kelas yang disebut CDC untuk siswa dengan ADHD.'),
+  p('CDC juga memberi contoh langkah praktis untuk guru: memberi umpan balik dan perhatian yang sering untuk perilaku positif, memberi peringatan tambahan sebelum pergantian kegiatan atau perubahan rutinitas, membuat tugas yang jelas dan mengecek apakah siswa paham, memberi pilihan cara menunjukkan penguasaan materi, mengurangi gangguan di kelas, membuat tugas yang tidak panjang dan berulang, mengamati dan berbicara dengan siswa tentang apa yang membantu atau mengganggunya, serta berkomunikasi rutin dengan orang tua. CDC juga menyebut anak dengan ADHD lebih terbantu oleh disiplin positif yang membuat rutinitas lebih bisa ditebak dan dicapai, dibanding disiplin yang menghukum.'),
+  p('NIMH menambahkan contoh penyesuaian di sekolah, seperti tempat duduk yang diutamakan, beban tugas yang dikurangi, dan tambahan waktu ujian. Di Indonesia, penyesuaian seperti ini dapat dituangkan dalam ' + a('program-pembelajaran-individual', 'program pembelajaran individual') + ', dan guru dapat memperdalam pengelolaan kelas lewat artikel ' + a('classroom-management-kelas-inklusi', 'classroom management kelas inklusi') + '. Kerja sama erat antara sekolah, orang tua, dan tenaga kesehatan, seperti ditegaskan CDC, membuat anak mendapat dukungan yang ia butuhkan.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(eFaq),
+];
+
+articles.push({
+  slug: 'executive-function-pada-anak-adhd',
+  titleTag: 'Executive Function pada Anak ADHD: Tanda dan Cara Melatih | YUKA',
+  metaDesc: 'Executive function pada anak ADHD: pengertian fungsi eksekutif, tiga keterampilan inti (memori kerja, kontrol diri, fleksibilitas), kaitannya dengan gejala ADHD, tanda sehari-hari, penanganan, serta cara melatihnya di rumah dan sekolah, berdasarkan Harvard, NIMH, dan CDC.',
+  keywords: 'executive function pada anak adhd, fungsi eksekutif anak, executive function adalah, memori kerja anak adhd, melatih fungsi eksekutif',
+  ogTitle: 'Executive Function pada Anak ADHD: Tanda dan Cara Melatihnya',
+  ogDesc: 'Panduan untuk orang tua dan guru: memahami fungsi eksekutif, mengenali tantangannya pada anak ADHD, dan cara melatihnya.',
+  h1: 'Executive Function pada Anak ADHD: Pengertian, Tanda, dan Cara Melatihnya',
+  crumb: 'Executive Function pada Anak ADHD',
+  category: 'Pendidikan',
+  datePublished: '2026-12-26T08:00:00+07:00', dateModified: '2026-12-26T08:00:00+07:00',
+  dateDisplay: '26 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/executive-function-hero.webp`, w: 1200, h: 800,
+    alt: 'Deretan pohon dalam polybag di halaman sebuah sekolah dengan gedung beratap genteng di belakangnya',
+    caption: 'Lingkungan SMP Muhammadiyah 1 Jombang. CDC menganjurkan agar sekolah menjadi bagian dari rencana penanganan ADHD.',
+    credit: CM(E_HERO, 'Indonesiagood', 'CC BY 4.0'),
+  },
+  bodyHtml: eBody.join('\n'), faq: eFaq,
+  related: [
+    { href: '/artikel/adhd-adalah', title: 'ADHD Adalah', desc: 'Pengertian dan gejala ADHD.' },
+    { href: '/artikel/jadwal-harian-anak-adhd', title: 'Jadwal Harian Anak ADHD', desc: 'Rutinitas yang membantu anak.' },
+    { href: '/artikel/diagnosis-adhd-di-indonesia', title: 'Diagnosis ADHD di Indonesia', desc: 'Langkah pemeriksaan ADHD.' },
+  ],
+  tags: ['ADHD', 'ExecutiveFunction', 'FungsiEksekutif'],
+  sources: [
+    { url: URL_HCDC_EF, label: 'Harvard Center on the Developing Child: A Guide to Executive Function (pengertian, perumpamaan menara kendali)' },
+    { url: URL_HCDC_INB, label: 'Harvard Center on the Developing Child: InBrief Executive Function (fokus, memori kerja, menyaring gangguan, berganti haluan)' },
+    { url: URL_HCDC_ACT, label: 'Harvard Center on the Developing Child: Activities Guide (melatih executive function sesuai usia)' },
+    { url: URL_NIMH_ADHD, label: 'NIMH: ADHD, What You Need to Know (gejala, pemeriksaan fungsi eksekutif, terapi, latihan kognitif, tips orang tua)' },
+    { url: URL_CDC_ADHD_SX, label: 'CDC: Symptoms of ADHD (bentuk ADHD dan gejalanya)' },
+    { url: URL_CDC_ADHD_TX, label: 'CDC: Treatment of ADHD (terapi perilaku, anjuran per usia, obat)' },
+    { url: URL_CDC_ADHD_SCH, label: 'CDC: ADHD in the Classroom (manajemen perilaku, pelatihan organisasi, tips guru)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau psikolog.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
