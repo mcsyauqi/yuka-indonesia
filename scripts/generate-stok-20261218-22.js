@@ -549,6 +549,164 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 4: auditory processing disorder anak (21 Des 2026)
+// Keyword: "auditory processing disorder anak" (tab Riset Keyword Batch 5, baris 40)
+// Foto isi: frame video Dokumentasi YUKA (21 Jan 2026, IMG_8416.MOV), belum pernah dipakai artikel lain.
+// ---------------------------------------------------------------------------
+const URL_NHS_APD = 'https://www.nhs.uk/conditions/auditory-processing-disorder/';
+const URL_ASHA_APD = 'https://www.asha.org/public/hearing/understanding-auditory-processing-disorders-in-children/';
+const URL_KH_APD = 'https://kidshealth.org/en/parents/central-auditory.html';
+const P_HERO = 'https://commons.wikimedia.org/wiki/File:Audiologists_bridge_hearing_services_gap_during_LAMAT25_(8942593).jpg';
+
+const pSections = [
+  ['pengertian', 'Apa itu auditory processing disorder'],
+  ['bukan-tuli', 'APD bukan gangguan pendengaran biasa'],
+  ['tanda', 'Tanda APD pada anak di rumah dan sekolah'],
+  ['mirip', 'APD, ADHD, autisme, dan gangguan bahasa'],
+  ['penyebab', 'Penyebab dan faktor risiko'],
+  ['diagnosis', 'Pemeriksaan dan diagnosis APD'],
+  ['penanganan', 'Penanganan APD'],
+  ['strategi', 'Strategi praktis di rumah dan kelas'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const pFaq = [
+  { q: 'Apa itu auditory processing disorder pada anak?', a: 'Auditory processing disorder (APD) adalah kondisi ketika seseorang kesulitan memahami bunyi, termasuk kata-kata yang diucapkan. KidsHealth (Nemours) menjelaskan bahwa pada anak dengan APD, telinga dan otak tidak berkoordinasi sepenuhnya, sehingga ada yang mengganggu cara otak mengenali dan menafsirkan bunyi, terutama ucapan. Nama lainnya central auditory processing disorder (CAPD).' },
+  { q: 'Apakah anak dengan APD berarti tuli?', a: 'Tidak. NHS menegaskan APD bukan masalah pendengaran, dan orang dengan APD biasanya memiliki pendengaran normal. KidsHealth menjelaskan anak dengan APD biasanya bisa mendengar bunyi yang diberikan satu per satu di ruangan yang sangat sunyi, tetapi sulit mengenali perbedaan kecil antarbunyi dalam kata, terutama di tempat bising.' },
+  { q: 'Apa tanda APD pada anak?', a: 'Menurut ASHA, anak dengan APD bisa kesulitan memahami ucapan di tempat bising, mengikuti instruksi, dan membedakan bunyi ucapan yang mirip. Anak sering meminta orang mengulang perkataannya, seolah-olah mengalami gangguan pendengaran. Di sekolah, anak bisa kesulitan mengeja, membaca, dan memahami penjelasan lisan di kelas.' },
+  { q: 'Berapa banyak anak yang mengalami APD?', a: 'KidsHealth (Nemours) menyebut APD dialami sekitar 3 sampai 5 persen anak usia sekolah. Angka ini menunjukkan APD bukan kondisi yang sangat jarang, tetapi sering tidak dikenali karena gejalanya mirip kondisi lain seperti ADHD, keterlambatan bicara dan bahasa, atau kesulitan belajar.' },
+  { q: 'Siapa yang bisa mendiagnosis APD?', a: 'ASHA dan KidsHealth menegaskan bahwa diagnosis APD hanya bisa ditegakkan oleh audiolog, yaitu tenaga ahli pendengaran. Guru, psikolog, dan terapis wicara memberi informasi penting tentang kesulitan anak, tetapi pemeriksaan APD sendiri dilakukan audiolog lewat serangkaian tes mendengar di ruangan kedap suara.' },
+  { q: 'Mulai usia berapa anak bisa diperiksa APD?', a: 'NHS menyebut tes APD biasanya tidak dilakukan pada anak di bawah 7 tahun. ASHA menjelaskan sebagian besar tes APD mensyaratkan anak berusia minimal 7 atau 8 tahun, karena fungsi otak anak yang lebih muda masih sangat bervariasi sehingga hasil tes sulit ditafsirkan. Bila ada kekhawatiran lebih awal, pemeriksaan pendengaran dan bahasa tetap bisa dilakukan.' },
+  { q: 'Apakah APD bisa sembuh?', a: 'NHS dan KidsHealth menyebut belum ada obat yang menyembuhkan APD, tetapi ada banyak hal yang membantu. ASHA menjelaskan sebagian anak mengalami perbaikan penuh atau seolah tumbuh melewati kesulitannya, sementara sebagian lain tetap memiliki sisa kesulitan. KidsHealth menyebut sistem pendengaran baru berkembang penuh sekitar usia 14 tahun, sehingga banyak anak mendengar lebih baik seiring waktu.' },
+  { q: 'Bagaimana guru bisa membantu siswa dengan APD?', a: 'KidsHealth menyarankan guru berbicara sedikit lebih lambat dan jelas, mendudukkan anak di tempat ia bisa melihat dan mendengar guru dengan baik, serta mengurangi kebisingan dan gangguan di kelas. NHS menyebut alat bantu berupa earpiece nirkabel yang terhubung ke mikrofon kecil yang dipakai guru. Instruksi singkat, kata kunci, dan catatan tertulis juga membantu.' },
+];
+
+addDiagram(`${IMG}/auditory-processing-disorder-tanda.webp`, svg.cards('Tanda APD yang sering terlihat', 'Rangkuman dari ASHA, NHS, dan KidsHealth', [
+  { h: 'Di tempat bising', items: ['Sulit menangkap ucapan', 'Cepat kewalahan', 'Lebih baik di ruang sunyi'] },
+  { h: 'Saat diberi instruksi', items: ['Sering minta diulang', 'Sulit ikut instruksi lisan', 'Bingung instruksi panjang'] },
+  { h: 'Bunyi ucapan', items: ['Sulit bedakan bunyi mirip', 'Sulit dengan orang bicara cepat', 'Sulit dengan logat kuat'] },
+  { h: 'Di sekolah', items: ['Sulit mengeja dan membaca', 'Sulit paham penjelasan lisan', 'Lebih baik setelah tahu tugasnya'] },
+]));
+addDiagram(`${IMG}/auditory-processing-disorder-area.webp`, svg.grid('Area kesulitan yang diperiksa audiolog', 'Disusun dari penjelasan KidsHealth (Nemours)', ['Area', 'Yang terjadi', 'Contoh situasi'], [
+  ['Auditory figure-ground', 'Sulit memahami ucapan di tengah kebisingan', 'Kelas ramai atau terbuka'],
+  ['Auditory closure', 'Sulit mengisi bagian ucapan yang hilang', 'Guru bicara cepat atau suara teredam'],
+  ['Dichotic listening', 'Sulit memahami dua ucapan bersamaan', 'Guru dan teman bicara dari dua sisi'],
+  ['Temporal processing', 'Sulit membedakan bunyi dan intonasi', 'Mat dan pat, tanya atau perintah'],
+  ['Binaural interaction', 'Sulit menentukan arah bunyi', 'Mencari sumber suara di ruangan'],
+], [300, 430, 378]));
+addDiagram(`${IMG}/auditory-processing-disorder-penanganan.webp`, svg.flow('Tiga jalur penanganan APD', 'Disusun dari ASHA, NHS, dan KidsHealth', [
+  { h: 'Diagnosis audiolog', d: 'Tes mendengar di ruang kedap suara untuk menentukan jenis kesulitan.' },
+  { h: 'Ubah lingkungan', d: 'Kurangi bising, tempat duduk dekat guru, mikrofon jarak jauh.' },
+  { h: 'Strategi kompensasi', d: 'Melatih bahasa, memori, perhatian, dan cara mendengar aktif.' },
+  { h: 'Latihan langsung', d: 'Auditory training dengan terapis, di klinik, sekolah, atau rumah.' },
+  { h: 'Bantuan lain', d: 'Terapi wicara atau okupasi untuk kebutuhan di luar mendengar.' },
+  { h: 'Evaluasi berkala', d: 'Pantau kemajuan dan sesuaikan program anak.' },
+]));
+
+const pBody = [
+  p('<strong>Auditory processing disorder anak</strong> (APD) adalah kondisi ketika anak kesulitan memahami bunyi di sekitarnya, termasuk kata-kata yang diucapkan, walaupun pendengarannya normal. ' + ext(URL_NHS_APD, 'NHS') + ' (layanan kesehatan nasional Inggris) menegaskan bahwa APD bukan masalah pendengaran. Masalahnya terletak pada cara otak mengolah bunyi yang sudah diterima telinga.'),
+  p('Anak dengan APD sering dicap tidak memperhatikan, malas, atau tidak patuh karena sering bertanya ulang dan tidak mengikuti instruksi. Padahal ia sudah berusaha. Artikel ini membahas pengertian APD, perbedaannya dengan gangguan pendengaran, tanda di rumah dan sekolah, kemiripannya dengan ADHD dan gangguan bahasa, penyebab, cara diagnosis, pilihan penanganan, serta strategi praktis bagi orang tua dan guru. Sumber utamanya NHS, ASHA, dan KidsHealth (Nemours).'),
+  toc(pSections),
+
+  '<h2 id="pengertian">Apa itu auditory processing disorder</h2>',
+  p(ext(URL_KH_APD, 'KidsHealth') + ' (situs informasi kesehatan anak dari Nemours Children\'s Health, ditinjau oleh audiolog) menjelaskan bahwa anak dengan APD, yang juga disebut central auditory processing disorder (CAPD), tidak memahami apa yang mereka dengar dengan cara yang sama seperti anak lain. Penyebabnya, telinga dan otak tidak berkoordinasi sepenuhnya, sehingga ada yang mengganggu cara otak mengenali dan menafsirkan bunyi, terutama ucapan.'),
+  p('KidsHealth menyebut APD dialami sekitar 3 sampai 5 persen anak usia sekolah. Artinya, di kelas berisi 30 siswa, mungkin ada satu anak yang mengalaminya. Gejalanya bisa ringan sampai berat dan muncul dalam berbagai bentuk. NHS menyebut APD sering bermula sejak masa kanak-kanak, walaupun sebagian orang baru mengalaminya di usia lebih tua.'),
+  p(ext(URL_ASHA_APD, 'ASHA') + ' (American Speech-Language-Hearing Association, asosiasi profesi audiolog dan terapis wicara di Amerika Serikat) mencatat bahwa kesadaran tentang APD meningkat pesat, tetapi bersamaan dengan itu muncul banyak salah paham. Istilah APD sering dipakai secara longgar untuk berbagai kesulitan, padahal tidak semua masalah belajar, bahasa, dan komunikasi disebabkan APD. Karena itu, ASHA menekankan bahwa berapa pun banyaknya gejala yang tampak, hanya diagnosis yang cermat yang bisa memastikan anak benar-benar mengalami APD.'),
+
+  '<h2 id="bukan-tuli">APD bukan gangguan pendengaran biasa</h2>',
+  p('Orang tua sering kaget ketika hasil tes pendengaran anak normal, padahal anak sering tampak tidak mendengar. NHS menjelaskan bahwa orang dengan APD biasanya memiliki pendengaran normal. KidsHealth merinci bahwa anak dengan APD biasanya mampu mendengar bunyi yang diberikan satu per satu di lingkungan yang sangat sunyi, seperti ruangan kedap suara. Masalahnya, mereka sulit mengenali perbedaan kecil antarbunyi dalam kata, walaupun bunyinya cukup keras untuk didengar.'),
+  p('Kesulitan ini biasanya muncul dalam situasi mendengar yang tidak ideal. Menurut KidsHealth, contohnya saat ada kebisingan latar atau di ruangan yang bergema seperti aula. Anak dengan APD bisa kesulitan memahami apa yang dikatakan kepadanya di tempat ramai seperti kelas, lapangan bermain, acara olahraga, kantin sekolah, atau pesta. Sayangnya, tempat-tempat inilah yang menjadi bagian besar hari anak.'),
+  p('Perbedaan ini penting untuk penanganan. Anak dengan gangguan pendengaran karena masalah telinga mungkin membutuhkan alat bantu dengar yang memperkeras bunyi, sedangkan pada APD, KidsHealth menyebut memperkeras suara tidak selalu membantu. Yang lebih membantu adalah membuat ucapan lebih jelas dan mengurangi gangguan di sekitarnya. Penjelasan tentang jenis gangguan pendengaran karena masalah telinga ada di artikel ' + a('gangguan-pendengaran-konduktif-vs-sensorineural', 'gangguan pendengaran konduktif dan sensorineural') + ' dan ' + a('tuna-rungu-adalah', 'tuna rungu adalah') + '.'),
+  p('Karena itu, langkah pertama bila anak tampak sulit mendengar tetap pemeriksaan pendengaran biasa. NHS menyarankan menemui dokter bila anak sulit mendengar atau memahami ucapan, lalu dokter dapat merujuk ke spesialis pendengaran. Bila pendengarannya normal tetapi kesulitan tetap ada, barulah APD dipertimbangkan. Urutan ini memastikan masalah telinga yang perlu ditangani lebih dulu, misalnya infeksi telinga yang berulang, tidak terlewat sebelum anak menjalani tes APD.'),
+
+  '<h2 id="tanda">Tanda APD pada anak di rumah dan sekolah</h2>',
+  p('ASHA menjelaskan bahwa anak dengan APD dapat menunjukkan berbagai keluhan mendengar. Mereka bisa kesulitan memahami ucapan di lingkungan bising, mengikuti instruksi, dan membedakan bunyi ucapan yang mirip. Kadang mereka berperilaku seolah-olah mengalami gangguan pendengaran, sering meminta orang mengulang atau memperjelas perkataannya. NHS menambahkan bahwa anak dengan APD bisa sulit memahami orang yang berbicara di tempat bising, orang dengan logat yang kuat, atau orang yang berbicara cepat.'),
+  diag(`${IMG}/auditory-processing-disorder-tanda.webp`, 'Diagram empat kelompok tanda APD: di tempat bising, saat diberi instruksi, bunyi ucapan, dan di sekolah', 'Tanda APD yang sering terlihat menurut ASHA, NHS, dan KidsHealth. Tanda ini juga bisa muncul pada kondisi lain, jadi bukan alat diagnosis.'),
+  p('Di sekolah, ASHA menyebut anak dengan APD dapat kesulitan mengeja, membaca, dan memahami informasi yang disampaikan secara lisan di kelas. Menariknya, prestasi mereka di pelajaran yang tidak terlalu bergantung pada mendengar sering jauh lebih baik, dan mereka biasanya mampu menyelesaikan tugas secara mandiri begitu tahu apa yang diharapkan. Pola ini sering menjadi petunjuk bagi guru yang jeli.'),
+  p('KidsHealth memberi tiga pertanyaan sederhana untuk orang tua: Apakah lingkungan bising membuat anak kewalahan saat ia berusaha mendengar? Apakah perilaku dan kemampuan mendengarnya membaik di tempat yang lebih tenang? Apakah anak kesulitan mengikuti instruksi lisan, baik yang sederhana maupun yang rumit? Bila jawabannya sering ya, catat contoh-contohnya untuk dibawa saat konsultasi.'),
+  p('Perlu diingat, tanda-tanda ini tidak cukup untuk menyimpulkan APD. Kesulitan mengikuti instruksi juga bisa disebabkan keterlambatan bahasa, masalah perhatian, atau kecemasan. Bagian berikutnya membahas mengapa APD sering tertukar dengan kondisi lain.'),
+
+  '<h2 id="mirip">APD, ADHD, autisme, dan gangguan bahasa</h2>',
+  p('KidsHealth menyebut APD sering disalahpahami karena banyak gejalanya mirip dengan gangguan lain. Gejala APD juga bisa tertutup oleh masalah lain seperti keterlambatan bicara dan bahasa, kesulitan belajar, ADHD, dan depresi. NHS mencatat bahwa APD sering ditemukan pada orang dengan kesulitan perhatian, bahasa, dan belajar, seperti disleksia dan ADHD.'),
+  p('ASHA memberi penjelasan yang lebih tegas. APD adalah gangguan pendengaran sentral yang bukan akibat gangguan yang lebih luas seperti autisme, disabilitas intelektual, atau gangguan perhatian. Contohnya, anak dengan ADHD bisa menjadi pendengar yang buruk dan sulit memahami atau mengingat informasi lisan, tetapi pengolahan bunyi di otaknya utuh; perhatiannya yang terganggu. Anak autis juga bisa sangat kesulitan memahami bahasa lisan, tetapi penyebabnya kondisi autisme itu sendiri, bukan gangguan khusus pada pengolahan bunyi.'),
+  p('Pada anak-anak seperti ini, ASHA menyebut tidak tepat memberi label APD walaupun perilakunya tampak mirip. Namun ASHA juga mencatat bahwa APD bisa terjadi bersamaan dengan ADHD atau gangguan lain, dan hanya pemeriksaan yang cermat yang dapat memisahkan pengaruh masing-masing. KidsHealth menambahkan bahwa masalah memori pendengaran, masalah perhatian pendengaran, dan kepekaan terhadap suara bukan gejala APD, walaupun juga bisa membuat anak sulit memakai informasi bunyi dengan benar.'),
+  p('Karena tumpang tindih ini, pemeriksaan sebaiknya melibatkan beberapa tenaga ahli. Penjelasan tentang kondisi yang sering tertukar dengan APD ada di artikel ' + a('adhd-adalah', 'ADHD adalah') + ', ' + a('gangguan-bahasa-reseptif-dan-ekspresif', 'gangguan bahasa reseptif dan ekspresif') + ', dan ' + a('disleksia-adalah', 'disleksia adalah') + '.'),
+
+  '<h2 id="penyebab">Penyebab dan faktor risiko</h2>',
+  p('NHS menyebut penyebab APD tidak selalu jelas. KidsHealth juga menyebut penyebab APD pada seorang anak sering tidak diketahui, dan kadang ada lebih dari satu penyebab. Menurut KidsHealth, bukti yang ada menunjukkan anak dengan riwayat cedera kepala, keracunan timbal, gangguan kejang, atau infeksi telinga kronis memiliki risiko lebih tinggi.'),
+  p('Infeksi telinga yang berulang patut mendapat perhatian khusus, karena sering dianggap sepele. Infeksi telinga tengah yang berulang dapat membuat anak tidak mendengar dengan jelas selama berminggu-minggu pada usia ketika ia sedang belajar bahasa. Pengobatan infeksi telinga yang tuntas dan pemeriksaan pendengaran setelahnya adalah langkah sederhana yang bisa dilakukan orang tua. Bahaya timbal pada anak juga dibahas di artikel ' + a('gangguan-pica-pada-anak', 'gangguan pica pada anak') + '.'),
+  p('Perkembangan otak juga berperan. KidsHealth menjelaskan bahwa sistem pendengaran baru berkembang penuh sekitar usia 14 tahun. Itulah sebabnya banyak anak yang didiagnosis APD dapat mengembangkan kemampuan mendengar yang lebih baik seiring sistem pendengarannya matang. Hal ini menjadi kabar baik sekaligus alasan untuk memulai dukungan sedini mungkin, karena KidsHealth menyebut strategi yang dimulai pada usia lebih muda dapat membantu perkembangan jalur pendengaran.'),
+
+  '<h2 id="diagnosis">Pemeriksaan dan diagnosis APD</h2>',
+  p('ASHA dan KidsHealth menegaskan bahwa diagnosis APD hanya bisa ditegakkan oleh audiolog. Menurut ASHA, audiolog memberikan serangkaian tes di ruangan kedap suara. Anak diminta memperhatikan berbagai sinyal bunyi lalu meresponsnya dengan mengulang, menekan tombol, atau cara lain. Tes yang mengukur respons fisiologis sistem pendengaran terhadap bunyi juga dapat dilakukan.'),
+  p('NHS merinci contoh tes yang mungkin dijalani anak: mendengarkan ucapan dengan kebisingan di latar belakang, melengkapi bagian kata yang hilang, memakai elektroda di kepala untuk mengukur reaksi otak terhadap bunyi, serta tes memori, pemecahan masalah, dan konsentrasi. Usia juga menentukan. NHS menyebut tes APD biasanya tidak dilakukan pada anak di bawah 7 tahun, dan ASHA menjelaskan sebagian besar tes mensyaratkan anak berusia minimal 7 atau 8 tahun karena fungsi otak anak yang lebih muda masih sangat bervariasi.'),
+  diag(`${IMG}/auditory-processing-disorder-area.webp`, 'Tabel visual lima area kesulitan yang diperiksa audiolog pada APD: auditory figure-ground, auditory closure, dichotic listening, temporal processing, dan binaural interaction', 'Lima area kesulitan yang sering dicari audiolog pada anak dengan APD, disusun dari KidsHealth (Nemours).'),
+  p('Setelah diagnosis, audiolog menentukan jenis kesulitannya. KidsHealth menyebut lima area utama: <em>auditory figure-ground</em> (sulit memahami ucapan di tengah kebisingan), <em>auditory closure</em> (sulit mengisi bagian ucapan yang hilang), <em>dichotic listening</em> (sulit memahami dua ucapan bersamaan), <em>temporal processing</em> (sulit membedakan bunyi seperti mat dan pat serta intonasi), dan <em>binaural interaction</em> (sulit menentukan arah bunyi). ASHA menekankan bahwa jenis kesulitan ini menentukan program penanganan yang tepat.'),
+  p('ASHA juga menyebut pendekatan tim multidisiplin sangat penting: guru menjelaskan kesulitan akademik, psikolog menilai fungsi kognitif, dan terapis wicara memeriksa kemampuan bahasa lisan dan tulisan. Di Indonesia, layanan audiologi umumnya tersedia di rumah sakit dengan poli THT dan klinik pendengaran. Informasi layanan tumbuh kembang di sekitar Yogyakarta ada di artikel ' + a('klinik-tumbuh-kembang-anak-yogyakarta', 'klinik tumbuh kembang anak Yogyakarta') + '.'),
+
+  '<h2 id="penanganan">Penanganan APD</h2>',
+  p('Belum ada obat yang menyembuhkan APD. NHS dan KidsHealth sama-sama menyebut ada banyak hal yang dapat membantu. ASHA mengingatkan bahwa tidak ada satu metode ajaib yang cocok untuk semua anak, walaupun banyak klaim "penyembuhan ajaib" beredar di internet. Penanganan harus sangat individual dan disesuaikan dengan jenis kesulitan masing-masing anak.'),
+  diag(`${IMG}/auditory-processing-disorder-penanganan.webp`, 'Diagram alur penanganan APD: diagnosis audiolog, ubah lingkungan, strategi kompensasi, latihan langsung, bantuan lain, dan evaluasi berkala', 'Jalur penanganan APD yang disusun dari ASHA, NHS, dan KidsHealth. Program tiap anak ditentukan bersama audiolog.'),
+  p('ASHA menyebut penanganan APD umumnya berfokus pada tiga area. Pertama, <strong>mengubah lingkungan belajar dan komunikasi</strong> agar anak lebih mudah menangkap informasi lisan, termasuk memakai alat elektronik bantu dengar dan cara guru menyampaikan materi. Kedua, <strong>strategi kompensasi</strong>, yaitu memperkuat kemampuan bahasa, pemecahan masalah, memori, dan perhatian untuk membantu mengatasi kesulitan mendengar, sekaligus mengajarkan anak menjadi pendengar yang aktif. Ketiga, <strong>latihan langsung</strong> untuk memperbaiki kesulitan pendengarannya, bisa dengan bantuan komputer atau latihan satu lawan satu dengan terapis.'),
+  p('NHS menyebut latihan untuk memperbaiki kemampuan mendengar dan konsentrasi ini disebut <em>auditory training</em>, yang dapat dilakukan bersama spesialis pendengaran atau secara mandiri. Untuk mengurangi kebisingan, NHS menyebut anak sekolah dengan APD dapat disarankan memakai earpiece nirkabel yang terhubung ke mikrofon kecil yang dipakai guru. KidsHealth menyebut alat ini sistem mikrofon jarak jauh, dulu dikenal sebagai sistem FM, yang menonjolkan suara pembicara di atas kebisingan latar. Pembahasan alat bantu dengar di sekolah ada di artikel ' + a('alat-bantu-dengar-untuk-anak-sekolah', 'alat bantu dengar untuk anak sekolah') + '.'),
+  p('Bentuk latihan langsung bermacam-macam. KidsHealth menyebut sejumlah program berbantuan komputer dirancang untuk anak dengan APD, terutama untuk membantu otak mengolah bunyi di lingkungan bising, dan terapi individual biasanya direkomendasikan audiolog berdasarkan hasil tes anak. ASHA menambahkan bahwa sebagian program cocok dijalankan di rumah, sementara yang lain mengharuskan anak mengikuti sesi terapi di sekolah atau klinik. Jenis, frekuensi, dan intensitas terapi juga harus disesuaikan dengan jenis kesulitan pendengaran anak, sehingga program yang berhasil untuk anak lain belum tentu cocok untuk anak Anda.'),
+  p('KidsHealth juga menyebut bantuan tenaga ahli lain untuk gejala di luar mendengar, misalnya terapi okupasi untuk masalah sensorik. ASHA menyebut hasil terapi tidak bisa ditentukan sejak awal: sebagian anak mengalami perbaikan penuh, sebagian lain tetap memiliki sisa kesulitan. Namun dengan penanganan yang tepat, semua anak dengan APD dapat belajar menjadi peserta aktif dalam keberhasilan mendengar, belajar, dan berkomunikasinya sendiri.'),
+
+  '<h2 id="strategi">Strategi praktis di rumah dan kelas</h2>',
+  p('Banyak bantuan untuk anak dengan APD justru datang dari kebiasaan sederhana orang dewasa di sekitarnya. NHS dan KidsHealth memberi sejumlah saran yang bisa langsung diterapkan:'),
+  table('Strategi mendukung anak dengan APD', ['Strategi', 'Cara melakukannya', 'Sumber'], [
+    ['Kurangi kebisingan', 'Matikan TV dan radio saat bicara, pakai karpet atau perabot lunak untuk meredam gema', 'NHS'],
+    ['Bicara jelas, tidak terlalu cepat', 'Kecepatan sedikit lebih lambat dengan suara jelas; lebih keras tidak selalu membantu', 'NHS, KidsHealth'],
+    ['Wajah terlihat', 'Minta anak melihat wajah pembicara, jangan menutup mulut saat bicara', 'NHS, KidsHealth'],
+    ['Instruksi pendek (chunking)', 'Kalimat sederhana, sedikit kata, satu kata kunci, langkah lebih sedikit', 'NHS, KidsHealth'],
+    ['Minta anak mengulang', 'Anak mengulang instruksi untuk memastikan ia paham', 'KidsHealth'],
+    ['Bantuan visual', 'Catatan, daftar tugas, kalender bergambar, rutinitas tetap, teks terjemahan di layar', 'KidsHealth'],
+  ]),
+  p('Di kelas, KidsHealth menyarankan guru berbicara sedikit lebih lambat dengan jelas dan sengaja, serta mendudukkan anak di tempat ia bisa melihat dan mendengar guru dengan lebih baik. NHS menyarankan mengulang atau menyusun ulang kalimat bila perlu dan menghindari kalimat panjang yang rumit. Penataan kelas yang mendukung semua siswa dibahas di artikel ' + a('classroom-management-kelas-inklusi', 'classroom management kelas inklusi') + '.'),
+  dok('Dokumentasi/artikel/auditory-processing-disorder-anak-foto-yuka-1206.webp', 'Seorang pendamping perempuan berkerudung dan seorang remaja laki-laki duduk berhadapan di lantai, mengerjakan lembar kerja di atas meja lipat kecil', 'Suasana kegiatan di YUKA: pendamping membimbing siswa mengerjakan tugas secara bertatap muka di tempat yang tenang. Foto ini dokumentasi kegiatan, bukan gambaran anak dengan APD.'),
+  p('KidsHealth juga menekankan pentingnya mendorong anak membela kebutuhannya sendiri, misalnya memberi tahu orang dewasa saat sulit mendengar. Anak yang pemalu dapat memakai kartu atau isyarat yang sudah disepakati dengan guru dan orang tua. Yang terpenting, ingatkan anak bahwa tidak ada yang perlu dimalukan, karena setiap orang belajar dengan cara berbeda. Bersabarlah, karena proses ini sulit bagi anak dan membutuhkan waktu.'),
+  p('Guru dan staf sekolah mungkin belum banyak mengenal APD. KidsHealth menyarankan orang tua berbagi informasi dan membicarakannya dengan sekolah agar terbangun pemahaman tentang kondisi ini dan dampaknya pada belajar. KidsHealth juga menjelaskan bahwa APD secara teknis tidak digolongkan sebagai kesulitan belajar, dan anak dengan APD biasanya tidak perlu masuk program pendidikan khusus. Yang lebih sering dibutuhkan adalah rencana penyesuaian di kelas sesuai tingkat kesulitan anak, misalnya posisi duduk, alat bantu dengar jarak jauh, dan instruksi tertulis.'),
+  p('Program pembelajaran individual dapat mencatat penyesuaian yang dibutuhkan anak, seperti tempat duduk, instruksi tertulis, dan cara ujian. Contohnya dibahas di artikel ' + a('program-pembelajaran-individual', 'program pembelajaran individual') + '. Bila anak juga mengalami keterlambatan bicara, kerja sama dengan terapis wicara membantu, seperti dijelaskan di artikel ' + a('terapi-wicara', 'terapi wicara') + '.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(pFaq),
+];
+
+articles.push({
+  slug: 'auditory-processing-disorder-anak',
+  titleTag: 'Auditory Processing Disorder (APD) pada Anak | YUKA',
+  metaDesc: 'Auditory processing disorder (APD) pada anak: pengertian, bedanya dengan gangguan pendengaran, tanda di rumah dan sekolah, kemiripan dengan ADHD, penyebab, tes audiolog, penanganan, dan strategi di kelas, berdasarkan NHS, ASHA, dan KidsHealth.',
+  keywords: 'auditory processing disorder anak, apd pada anak, gangguan pemrosesan pendengaran, central auditory processing disorder, capd anak',
+  ogTitle: 'Auditory Processing Disorder (APD) pada Anak: Tanda dan Penanganan',
+  ogDesc: 'Panduan untuk orang tua dan guru: mengenali APD, membedakannya dari gangguan pendengaran dan ADHD, serta strategi di rumah dan kelas.',
+  h1: 'Auditory Processing Disorder (APD) pada Anak: Tanda, Diagnosis, dan Penanganannya',
+  crumb: 'Auditory Processing Disorder pada Anak',
+  category: 'Kesehatan',
+  datePublished: '2026-12-21T08:00:00+07:00', dateModified: '2026-12-21T08:00:00+07:00',
+  dateDisplay: '21 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/auditory-processing-disorder-hero.webp`, w: 1200, h: 800,
+    alt: 'Dua siswa sekolah dasar berseragam kuning duduk di kursi memakai headphone dan mengangkat tangan saat tes pendengaran, didampingi tenaga kesehatan',
+    caption: 'Pemeriksaan pendengaran (skrining audiologi) siswa di Halliday-Smith Primary School, Saint Kitts dan Nevis, Maret 2025. Siswa mengangkat tangan setiap kali mendengar bunyi.',
+    credit: CM(P_HERO, 'Maj. Stephani Schafer, U.S. Air Force', 'PD'),
+  },
+  bodyHtml: pBody.join('\n'), faq: pFaq,
+  related: [
+    { href: '/artikel/gangguan-bahasa-reseptif-dan-ekspresif', title: 'Gangguan Bahasa Reseptif dan Ekspresif', desc: 'Kondisi yang sering tertukar dengan APD.' },
+    { href: '/artikel/alat-bantu-dengar-untuk-anak-sekolah', title: 'Alat Bantu Dengar di Sekolah', desc: 'Pilihan alat dan penggunaannya.' },
+    { href: '/artikel/disleksia-adalah', title: 'Disleksia', desc: 'Kesulitan membaca pada anak.' },
+  ],
+  tags: ['APD', 'Pendengaran', 'KesulitanBelajar'],
+  sources: [
+    { url: URL_NHS_APD, label: 'NHS: Auditory processing disorder (gejala, tes, penanganan, saran sehari-hari)' },
+    { url: URL_ASHA_APD, label: 'ASHA: Understanding Auditory Processing Disorders in Children (definisi, diagnosis audiolog, tiga jalur penanganan)' },
+    { url: URL_KH_APD, label: 'KidsHealth (Nemours): Auditory Processing Disorder (prevalensi, area kesulitan, faktor risiko, strategi rumah dan kelas)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 6 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan audiolog atau dokter.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 

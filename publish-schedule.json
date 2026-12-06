@@ -138,5 +138,15 @@
     "category": "Kesehatan",
     "readTime": "15 menit baca",
     "date": "2026-12-20"
+  },
+  {
+    "slug": "auditory-processing-disorder-anak",
+    "file": "artikel/auditory-processing-disorder-anak.html",
+    "title": "Auditory Processing Disorder (APD) pada Anak: Tanda, Diagnosis, dan Penanganannya",
+    "description": "Auditory processing disorder (APD) pada anak: pengertian, bedanya dengan gangguan pendengaran, tanda di rumah dan sekolah, kemiripan dengan ADHD, penyebab, tes audiolog, penanganan, dan strategi di kelas, berdasarkan NHS, ASHA, dan KidsHealth.",
+    "image": "assets/images/artikel/auditory-processing-disorder-hero.webp",
+    "category": "Kesehatan",
+    "readTime": "15 menit baca",
+    "date": "2026-12-21"
   }
 ]
