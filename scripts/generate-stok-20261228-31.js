@@ -243,6 +243,194 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 12 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter, psikolog, atau terapis.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 2: M-CHAT skrining autisme (29 Des 2026)
+// Keyword: "m-chat screening autis" (tab Riset Keyword Batch 4, baris 178)
+// Hero: foto asli Wikimedia Commons (Posyandu Kalimalang, CC0). Isi: 4 diagram SVG.
+// Butir kuesioner M-CHAT-R/F TIDAK direproduksi (hak cipta Robins, Fein, & Barton); hanya ditautkan.
+// ---------------------------------------------------------------------------
+const URL_MCHAT = 'https://mchatscreen.com/';
+const URL_MCHAT_SC = 'https://mchatscreen.com/mchat-rf/scoring/';
+const URL_MCHAT_GL = 'https://mchatscreen.com/mchat-rf/';
+const URL_MCHAT_ID = 'https://www.mchatscreen.com/wp-content/uploads/2015/05/M-CHAT-R_F_Indonesian.pdf';
+const URL_ROBINS = 'https://pubmed.ncbi.nlm.nih.gov/24366990/';
+const URL_CDC_SCR = 'https://www.cdc.gov/autism/hcp/diagnosis/screening.html';
+const URL_AAP_DX = 'https://www.healthychildren.org/English/health-issues/conditions/Autism/Pages/Diagnosing-Autism.aspx';
+const URL_PI_MCHAT = 'https://paediatricaindonesiana.org/index.php/paediatrica-indonesiana/article/view/2626';
+const MC_HERO = 'https://commons.wikimedia.org/wiki/File:Membantu_Kegiatan_Posyandu_Kalimalang.jpg';
+
+const mcSections = [
+  ['pengertian', 'Apa itu M-CHAT'],
+  ['kapan', 'Kapan skrining M-CHAT dilakukan'],
+  ['isi', 'Apa yang ditanyakan M-CHAT'],
+  ['skor', 'Cara membaca hasil M-CHAT-R/F'],
+  ['akurasi', 'Seberapa akurat M-CHAT'],
+  ['indonesia', 'M-CHAT di Indonesia'],
+  ['tips', 'Tips agar hasil skrining lebih bermakna'],
+  ['setelah', 'Langkah setelah hasil skrining keluar'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const mcFaq = [
+  { q: 'Apa itu M-CHAT?', a: 'M-CHAT adalah singkatan dari Modified Checklist for Autism in Toddlers, yaitu daftar pertanyaan untuk orang tua yang dipakai menyaring kemungkinan autisme pada balita. Versi yang kini direkomendasikan pengembangnya adalah M-CHAT-R/F (Revised with Follow-Up) karya Robins, Fein, dan Barton (2009), sebuah alat skrining dua tahap berbasis laporan orang tua.' },
+  { q: 'M-CHAT untuk anak usia berapa?', a: 'M-CHAT-R dirancang untuk menyaring balita usia 16 sampai 30 bulan. American Academy of Pediatrics (AAP) menganjurkan semua anak menjalani skrining khusus autisme saat kunjungan kesehatan rutin usia 18 dan 24 bulan.' },
+  { q: 'Berapa jumlah pertanyaan M-CHAT-R?', a: 'M-CHAT-R berisi 20 pertanyaan yang dijawab ya atau tidak oleh orang tua. Skor total berkisar 0 sampai 20, dihitung dari jumlah jawaban yang menunjukkan kemungkinan autisme lebih tinggi.' },
+  { q: 'Apa arti skor M-CHAT 3 sampai 7?', a: 'Menurut pedoman resmi M-CHAT, skor 3 sampai 7 berarti kemungkinan autisme sedang. Langkah berikutnya adalah wawancara lanjutan (Follow-Up) oleh tenaga kesehatan untuk butir-butir yang berisiko. Bila setelah wawancara lanjutan masih ada 2 butir atau lebih yang berisiko, hasilnya positif dan anak perlu dirujuk untuk intervensi dini dan evaluasi diagnostik.' },
+  { q: 'Apakah hasil M-CHAT positif berarti anak pasti autis?', a: 'Tidak. M-CHAT adalah alat skrining, bukan alat diagnosis. Dalam penelitian validasi Robins dan rekan (2014) terhadap 16.071 balita, anak yang hasilnya tetap positif setelah wawancara lanjutan memiliki risiko 47,5 persen didiagnosis autisme dan 94,6 persen memiliki keterlambatan atau masalah perkembangan lain. Diagnosis tetap harus ditegakkan lewat evaluasi oleh dokter atau psikolog.' },
+  { q: 'Apakah skor M-CHAT rendah berarti anak pasti tidak autis?', a: 'Tidak selalu. Pedoman M-CHAT menyebut anak dengan skor 0 sampai 2 tetap perlu dirujuk bila pemantauan perkembangan atau alat lain menunjukkan kemungkinan autisme, dan anak di bawah 2 tahun disarankan diskrining ulang pada usia 24 bulan. Bila orang tua tetap khawatir, sampaikan kepada dokter anak.' },
+  { q: 'Apakah ada M-CHAT bahasa Indonesia?', a: 'Ada. Situs resmi M-CHAT menyediakan terjemahan bahasa Indonesia M-CHAT-R/F yang diterjemahkan oleh Soetjiningsih, Trisna Windiani, Sugitha Adnyana, dan Apik Lestari pada 2014. Formulir dapat diunduh gratis dari situs resminya, tetapi tetap merupakan materi berhak cipta yang tidak boleh diubah.' },
+  { q: 'Bolehkah orang tua mengisi M-CHAT sendiri di rumah?', a: 'Orang tua boleh membaca dan mengisi formulir dari situs resmi untuk bahan diskusi, karena M-CHAT memang dijawab oleh orang tua. Namun penilaian lanjutan, terutama wawancara Follow-Up untuk skor sedang, sebaiknya dilakukan tenaga kesehatan, dan hasilnya perlu dibicarakan dengan dokter anak.' },
+];
+
+addDiagram(`${IMG}/m-chat-dua-tahap.webp`, svg.flow('Dua tahap M-CHAT-R/F', 'Alur dari pedoman resmi M-CHAT', [
+  { h: 'Tahap 1', d: 'Orang tua menjawab 20 pertanyaan ya atau tidak.' },
+  { h: 'Hitung skor', d: 'Jumlahkan jawaban yang menunjukkan risiko lebih tinggi.' },
+  { h: 'Tahap 2', d: 'Skor 3 sampai 7: wawancara lanjutan untuk butir berisiko.' },
+  { h: 'Hasil', d: 'Negatif atau positif skrining.' },
+  { h: 'Tindak lanjut', d: 'Positif: rujuk intervensi dini dan evaluasi diagnostik.' },
+]));
+addDiagram(`${IMG}/m-chat-skor.webp`, svg.grid('Arti skor total M-CHAT-R', 'Dari pedoman penilaian resmi M-CHAT', ['Skor', 'Kemungkinan', 'Langkah berikutnya'], [
+  ['0 sampai 2', 'Rendah', 'Tanpa wawancara lanjutan; skrining ulang usia 24 bulan bila belum 2 tahun'],
+  ['3 sampai 7', 'Sedang', 'Wawancara lanjutan; positif bila masih 2 butir atau lebih berisiko'],
+  ['8 sampai 20', 'Tinggi', 'Langsung rujuk intervensi dini dan evaluasi diagnostik'],
+]));
+addDiagram(`${IMG}/m-chat-jadwal.webp`, svg.cards('Jadwal skrining yang dianjurkan AAP', 'Dikutip CDC dari rekomendasi American Academy of Pediatrics', [
+  { h: 'Skrining perkembangan umum', items: ['Usia 9 bulan', 'Usia 18 bulan', 'Usia 30 bulan'] },
+  { h: 'Skrining khusus autisme', items: ['Usia 18 bulan', 'Usia 24 bulan'] },
+  { h: 'Skrining tambahan bila', items: ['Lahir prematur atau berat lahir rendah', 'Punya saudara kandung autis', 'Ada gejala atau kekhawatiran'] },
+]));
+addDiagram(`${IMG}/m-chat-setelah-skrining.webp`, svg.flow('Setelah hasil skrining keluar', 'Disusun dari pedoman M-CHAT, AAP, dan CDC', [
+  { h: 'Bawa hasilnya', d: 'Diskusikan formulir dan skor dengan dokter anak.' },
+  { h: 'Wawancara lanjutan', d: 'Untuk skor sedang, oleh tenaga kesehatan.' },
+  { h: 'Rujukan', d: 'Ke dokter tumbuh kembang, psikolog anak, atau ahli autisme.' },
+  { h: 'Intervensi dini', d: 'Boleh dimulai tanpa menunggu diagnosis final.' },
+  { h: 'Pantau terus', d: 'Skrining ulang dan pemantauan milestone rutin.' },
+]));
+
+const mcBody = [
+  p('<strong>M-CHAT</strong> (<em>Modified Checklist for Autism in Toddlers</em>) adalah kuesioner skrining autisme untuk balita usia 16 sampai 30 bulan yang dijawab oleh orang tua, dan versi terbarunya, M-CHAT-R/F, bekerja dalam dua tahap untuk memperkirakan seberapa besar kemungkinan seorang anak autis. Menurut ' + ext(URL_MCHAT, 'situs resmi M-CHAT') + ' yang dikelola pengembangnya, Diana L. Robins, M-CHAT-R/F adalah alat skrining dua tahap berbasis laporan orang tua untuk menilai kemungkinan autisme. Hasilnya bukan diagnosis, melainkan petunjuk apakah anak perlu diperiksa lebih lanjut.'),
+  p('Banyak orang tua pertama kali mendengar M-CHAT dari dokter anak, bidan, atau saat membaca tentang tanda awal autisme di internet. Pertanyaan yang muncul pun beragam: kapan sebaiknya diisi, bagaimana membaca skornya, dan apa yang harus dilakukan bila hasilnya berisiko. Artikel ini menjelaskan M-CHAT secara lengkap berdasarkan pedoman resmi pengembangnya, rekomendasi American Academy of Pediatrics (AAP) dan CDC, serta penelitian di Indonesia.'),
+  toc(mcSections),
+
+  '<h2 id="pengertian">Apa itu M-CHAT</h2>',
+  p('M-CHAT pertama kali dikembangkan pada 1999, lalu direvisi menjadi M-CHAT-R/F (Revised with Follow-Up) oleh Diana L. Robins, Deborah Fein, dan Marianne Barton pada 2009. Huruf R berarti revisi, sedangkan F berarti dilengkapi wawancara lanjutan (<em>Follow-Up</em>). Wawancara lanjutan inilah yang membedakan M-CHAT-R/F dari daftar periksa biasa: jawaban orang tua yang menunjukkan risiko dikonfirmasi ulang dengan pertanyaan lebih rinci dan contoh perilaku sehari-hari, sehingga hasil positif yang keliru bisa berkurang.'),
+  p('Tujuan skrining berbeda dengan diagnosis. Skrining dilakukan pada semua anak, termasuk yang tampak berkembang baik, untuk menemukan anak yang perlu diperiksa lebih dalam. Diagnosis dilakukan pada anak yang sudah terjaring, lewat evaluasi menyeluruh oleh tenaga ahli. ' + ext(URL_AAP_DX, 'AAP') + ' menjelaskan bahwa diagnosis autisme umumnya memerlukan tes dan pengamatan perilaku khusus serta banyak informasi dari keluarga, dan dapat dilakukan dokter anak atau dirujuk ke dokter anak spesialis tumbuh kembang, psikolog anak, atau ahli autisme lain.'),
+  p('M-CHAT bukan satu-satunya alat skrining. ' + ext(URL_CDC_SCR, 'CDC') + ' menyebut ada banyak alat skrining perkembangan dan menegaskan bahwa CDC tidak menyetujui atau merekomendasikan alat tertentu. Meski begitu, M-CHAT-R/F termasuk yang paling luas dipakai di dunia karena singkat, bisa diisi orang tua dalam beberapa menit, dan tersedia gratis untuk penggunaan klinis, penelitian, dan pendidikan. Pengertian umum autisme dibahas di artikel ' + a('autisme-adalah', 'autisme adalah') + '.'),
+  table('Ringkasan fakta M-CHAT-R/F', ['Aspek', 'Keterangan', 'Sumber'], [
+    ['Nama lengkap', 'Modified Checklist for Autism in Toddlers, Revised with Follow-Up', 'Situs resmi M-CHAT'],
+    ['Pengembang', 'Robins, Fein, dan Barton (2009)', 'Situs resmi M-CHAT'],
+    ['Usia anak', '16 sampai 30 bulan', 'Terjemahan resmi M-CHAT-R/F'],
+    ['Bentuk', '20 pertanyaan ya atau tidak, diisi orang tua, ditambah wawancara lanjutan', 'Pedoman penilaian M-CHAT'],
+    ['Skor', '0 sampai 2 rendah, 3 sampai 7 sedang, 8 sampai 20 tinggi', 'Pedoman penilaian M-CHAT'],
+    ['Biaya', 'Gratis untuk klinis, penelitian, pendidikan; berhak cipta', 'Pedoman penggunaan M-CHAT'],
+    ['Bahasa Indonesia', 'Tersedia, diterjemahkan Soetjiningsih dan rekan (2014)', 'Situs resmi M-CHAT'],
+  ]),
+
+  '<h2 id="kapan">Kapan skrining M-CHAT dilakukan</h2>',
+  p('M-CHAT-R dirancang untuk balita usia 16 sampai 30 bulan. Di luar rentang usia itu, hasil M-CHAT-R tidak bisa ditafsirkan memakai patokan skor resminya, sehingga anak yang lebih besar memerlukan alat skrining atau pemeriksaan lain yang sesuai usianya.'),
+  p('CDC mengutip rekomendasi AAP agar semua anak menjalani skrining keterlambatan dan disabilitas perkembangan saat kunjungan kesehatan rutin pada usia 9, 18, dan 30 bulan. Selain itu, semua anak sebaiknya menjalani skrining khusus autisme saat kunjungan usia 18 dan 24 bulan. Skrining tambahan mungkin diperlukan bila anak berisiko tinggi, misalnya memiliki saudara kandung autis, atau bila sudah ada gejala.'),
+  diag(`${IMG}/m-chat-jadwal.webp`, 'Diagram tiga kelompok jadwal skrining: skrining perkembangan umum usia 9, 18, dan 30 bulan, skrining khusus autisme usia 18 dan 24 bulan, serta kondisi yang memerlukan skrining tambahan', 'Jadwal skrining perkembangan dan autisme yang dianjurkan AAP, seperti dikutip CDC.'),
+  p('CDC juga menekankan pentingnya memantau lebih ketat anak yang berisiko lebih tinggi mengalami masalah perkembangan karena lahir prematur, berat lahir rendah, atau memiliki saudara kandung atau orang tua dengan autisme. Untuk bayi prematur, perhitungan usia perkembangan biasanya memakai usia koreksi, seperti dijelaskan di artikel ' + a('usia-koreksi-bayi-prematur', 'usia koreksi bayi prematur') + '.'),
+  p('Skrining sebaiknya tidak dianggap pemeriksaan sekali jalan. Seorang anak bisa lolos skrining usia 18 bulan, lalu menunjukkan tanda baru beberapa bulan kemudian. Karena itu, skrining berkala dipadukan dengan pemantauan milestone sehari-hari oleh orang tua. Gambaran milestone sosial anak ada di artikel ' + a('milestone-sosial-emosional-anak-0-3-tahun', 'milestone sosial emosional anak 0-3 tahun') + '.'),
+
+  '<h2 id="isi">Apa yang ditanyakan M-CHAT</h2>',
+  p('M-CHAT-R berisi 20 pertanyaan tentang perilaku anak sehari-hari yang dijawab orang tua dengan ya atau tidak. Pertanyaannya menyangkut hal-hal yang biasanya sudah muncul pada balita yang berkembang tipikal, misalnya apakah anak menunjuk untuk memperlihatkan sesuatu yang menarik, menoleh ketika namanya dipanggil, menirukan orang lain, bermain pura-pura, atau tertarik pada anak lain. Ada juga pertanyaan tentang gerakan atau kepekaan yang tidak biasa.'),
+  p('Banyak butir M-CHAT berkaitan dengan perhatian bersama (<em>joint attention</em>), yaitu kemampuan anak berbagi fokus dengan orang lain, misalnya melihat ke arah yang ditunjuk orang tua lalu menatap balik untuk berbagi rasa senang. Kemampuan ini menjadi salah satu tanda awal yang paling sering berbeda pada anak autis, dan dibahas lebih lengkap di artikel ' + a('joint-attention-anak-autis-kenapa-penting', 'joint attention pada anak autis') + '.'),
+  p('Kami sengaja tidak menyalin daftar pertanyaan M-CHAT-R/F di artikel ini. Menurut ' + ext(URL_MCHAT_GL, 'pedoman penggunaan resmi') + ', M-CHAT-R/F adalah instrumen berhak cipta. Formulir boleh diunduh gratis, tetapi judul, butir pertanyaan, dan petunjuknya tidak boleh diubah tanpa izin, dan menayangkan ulang formulir di situs web memerlukan perjanjian lisensi. Situs lain dipersilakan menautkan ke situs resmi atau langsung ke berkas unduhan. Orang tua dapat membaca ' + ext(URL_MCHAT_ID, 'terjemahan resmi bahasa Indonesia') + ' yang disediakan situs tersebut.'),
+  p('Saat mengisi, jawablah berdasarkan kebiasaan anak sehari-hari, bukan kemampuan yang pernah muncul sekali atau dua kali. Petunjuk di formulir resmi meminta orang tua menjawab sesuai perilaku anak yang biasa. Bila ragu, misalnya anak baru beberapa kali melakukannya, catat contoh nyata perilakunya untuk dibicarakan dengan tenaga kesehatan saat wawancara lanjutan.'),
+
+  '<h2 id="skor">Cara membaca hasil M-CHAT-R/F</h2>',
+  p('Penilaian M-CHAT-R dijelaskan di ' + ext(URL_MCHAT_SC, 'halaman penilaian resmi') + '. Untuk sebagian besar butir, jawaban "ya" berarti kemungkinan rendah (0 poin) dan "tidak" berarti kemungkinan lebih tinggi (1 poin). Ada tiga butir yang dinilai terbalik, yaitu butir 2, 5, dan 12, sehingga jawaban "ya" pada butir tersebut justru bernilai 1 poin. Skor total adalah jumlah jawaban yang menunjukkan kemungkinan lebih tinggi, dari 0 sampai 20.'),
+  diag(`${IMG}/m-chat-skor.webp`, 'Tabel tiga kategori skor M-CHAT-R: 0 sampai 2 kemungkinan rendah, 3 sampai 7 sedang, dan 8 sampai 20 tinggi, beserta langkah berikutnya', 'Arti skor total M-CHAT-R dan langkah berikutnya, dari pedoman penilaian resmi M-CHAT.'),
+  ul([
+    '<strong>Skor 0 sampai 2: kemungkinan rendah.</strong> Anak dinyatakan negatif skrining dan tidak perlu wawancara lanjutan. Namun anak tetap dirujuk bila pemantauan perkembangan atau alat lain menunjukkan kemungkinan autisme, dan anak yang belum berusia 2 tahun sebaiknya diskrining ulang pada usia 24 bulan.',
+    '<strong>Skor 3 sampai 7: kemungkinan sedang.</strong> Tenaga kesehatan melakukan wawancara lanjutan (M-CHAT-R Follow-Up) hanya untuk butir yang berisiko. Bila setelah itu masih ada 2 butir atau lebih yang berisiko, hasilnya positif, dan anak segera dirujuk untuk intervensi dini dan evaluasi diagnostik.',
+    '<strong>Skor 8 sampai 20: kemungkinan tinggi.</strong> Anak dinyatakan positif skrining tanpa perlu wawancara lanjutan, dan segera dirujuk untuk intervensi dini dan evaluasi diagnostik.',
+  ]),
+  p('Pedoman resmi juga menegaskan bahwa skor harus dihitung dari seluruh butir M-CHAT-R. Cara lama yang hanya memakai sebagian butir (misalnya "best7") sudah tidak dianjurkan. Untuk memudahkan, situs resmi menyediakan templat penilaian dan program penilaian Excel yang bisa diunduh gratis.'),
+  diag(`${IMG}/m-chat-dua-tahap.webp`, 'Diagram alur dua tahap M-CHAT-R/F: orang tua menjawab 20 pertanyaan, skor dihitung, wawancara lanjutan untuk skor sedang, hasil skrining, lalu tindak lanjut', 'Alur dua tahap M-CHAT-R/F, dari kuesioner orang tua sampai rujukan, berdasarkan pedoman resmi M-CHAT.'),
+  p('Perhatikan bahwa wawancara lanjutan bukan formalitas. Pada tahap ini, tenaga kesehatan menanyakan contoh perilaku yang lebih spesifik untuk setiap butir berisiko. Jawaban "tidak" di formulir bisa berubah setelah orang tua diberi contoh situasi yang lebih jelas, atau sebaliknya. Itulah sebabnya hasil skor sedang tidak boleh langsung disimpulkan positif tanpa wawancara lanjutan.'),
+
+  '<h2 id="akurasi">Seberapa akurat M-CHAT</h2>',
+  p('Validasi terbesar M-CHAT-R/F dilaporkan ' + ext(URL_ROBINS, 'Robins dan rekan di jurnal Pediatrics (2014)') + '. Penelitian ini menyaring 16.071 balita saat kunjungan kesehatan rutin usia 18 dan 24 bulan di wilayah metropolitan Atlanta dan Connecticut, Amerika Serikat. Orang tua dari balita yang berisiko mengikuti wawancara lanjutan, lalu anak yang tetap berisiko menjalani evaluasi.'),
+  p('Hasilnya, anak dengan skor awal 3 atau lebih dan tetap 2 atau lebih setelah wawancara lanjutan memiliki risiko 47,5 persen didiagnosis autisme dan 94,6 persen memiliki keterlambatan atau masalah perkembangan lain. Artinya, hampir semua anak yang positif skrining memang membutuhkan perhatian, meskipun tidak semuanya autis. Sebagian mungkin mengalami keterlambatan bicara, keterlambatan perkembangan global, atau kondisi lain. Perbedaan keterlambatan perkembangan global dan autisme dibahas di artikel ' + a('apakah-gdd-sama-dengan-autis', 'apakah GDD sama dengan autis') + '.'),
+  p('Para peneliti juga menyimpulkan bahwa skor total bekerja lebih baik daripada cara penilaian alternatif, dan merekomendasikan algoritma tiga tingkat risiko yang kini dipakai. Temuan ini menjadi dasar pedoman penilaian resmi di atas.'),
+  p('Seperti alat skrining lain, M-CHAT bisa meleset. Sebagian anak autis, terutama yang tandanya lebih ringan atau baru tampak jelas setelah usia 2 tahun, bisa lolos skrining. Karena itu, hasil negatif tidak menggantikan kepekaan orang tua. Bila orang tua tetap merasa ada yang berbeda, AAP mendorong mereka menanyakan kepada dokter skrining apa saja yang sudah dijalani anak dan membicarakan hasilnya.'),
+
+  '<h2 id="indonesia">M-CHAT di Indonesia</h2>',
+  p('M-CHAT-R/F sudah memiliki terjemahan resmi bahasa Indonesia yang tersedia di situs pengembangnya. Terjemahan ini dikerjakan oleh Soetjiningsih, Trisna Windiani, Sugitha Adnyana, dan Apik Lestari pada 2014, dan memuat petunjuk penilaian yang sama: risiko rendah untuk skor 0 sampai 2, risiko sedang untuk skor 3 sampai 7 yang dilanjutkan wawancara lanjutan, dan positif bila skor tetap 2 atau lebih setelah wawancara lanjutan.'),
+  p('Gambaran penggunaannya pada anak Indonesia dilaporkan dalam ' + ext(URL_PI_MCHAT, 'penelitian Aditya dan rekan di Paediatrica Indonesiana (2021)') + '. Penelitian ini menyaring anak sehat usia 16 sampai 30 bulan di Jakarta, sebagian di poliklinik 20 rumah sakit di lima wilayah Jakarta dan sebagian lewat formulir daring, dengan total 965 anak yang dianalisis. Hasilnya, 811 anak (84,04 persen) berisiko rendah, 120 anak (12,44 persen) berisiko sedang, dan 34 anak (3,52 persen) berisiko tinggi. Jenis kelamin laki-laki menjadi satu-satunya faktor yang secara bermakna berhubungan dengan hasil risiko tinggi.'),
+  p('Di Indonesia, pemantauan tumbuh kembang anak bisa dimulai di posyandu, puskesmas, atau dokter anak. Bila ada kekhawatiran tentang perkembangan sosial dan komunikasi, sampaikan secara jelas kepada tenaga kesehatan dan tanyakan apakah skrining autisme perlu dilakukan. Langkah-langkah pemantauan dibahas di artikel ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah deteksi dini tumbuh kembang anak') + '. Perkembangan teknologi skrining berbasis kecerdasan buatan juga dibahas di artikel ' + a('ai-artificial-intelligence-untuk-screening-autisme', 'AI untuk skrining autisme') + '.'),
+
+  '<h2 id="tips">Tips agar hasil skrining lebih bermakna</h2>',
+  p('Kuesioner yang singkat tidak berarti boleh diisi asal-asalan. Hasil M-CHAT sangat bergantung pada ketelitian jawaban orang tua, karena alat ini memang dirancang sebagai laporan orang tua. Beberapa kebiasaan berikut membantu agar jawaban benar-benar menggambarkan keseharian anak.'),
+  ul([
+    '<strong>Pakai formulir dari sumber resmi.</strong> Banyak versi tiruan beredar di internet dengan butir yang diubah atau diterjemahkan ulang. Pedoman resmi melarang perubahan judul, butir, dan petunjuk tanpa izin pengembang, jadi versi yang diubah tidak bisa ditafsirkan memakai patokan skor resmi.',
+    '<strong>Isi dalam suasana tenang.</strong> Luangkan waktu, baca setiap pertanyaan sampai selesai, dan bayangkan kebiasaan anak dalam beberapa minggu terakhir, bukan hanya hari itu.',
+    '<strong>Libatkan pengasuh lain.</strong> Bila anak sehari-hari diasuh nenek, pengasuh, atau guru PAUD, tanyakan pengamatan mereka. Anak bisa berperilaku berbeda di rumah dan di tempat lain.',
+    '<strong>Jangan menjawab berdasarkan harapan.</strong> Wajar bila orang tua ingin anaknya tampak baik-baik saja. Namun jawaban yang terlalu optimistis justru bisa menunda bantuan yang dibutuhkan anak.',
+    '<strong>Catat contoh perilaku.</strong> Untuk pertanyaan yang membuat ragu, tulis contoh situasi nyata. Catatan ini sangat berguna saat tenaga kesehatan melakukan wawancara lanjutan.',
+    '<strong>Ulangi sesuai jadwal.</strong> Satu kali skrining menangkap gambaran pada satu waktu. Skrining pada usia 18 bulan dan 24 bulan, sesuai anjuran AAP, memberi gambaran yang lebih utuh tentang perkembangan anak.',
+  ]),
+  p('Satu hal lagi yang sering terlupa: M-CHAT hanya menyaring kemungkinan autisme. Anak tetap perlu dipantau perkembangan bahasa, gerak, dan kemampuan berpikirnya secara umum. Keterlambatan bicara, misalnya, bisa terjadi tanpa autisme dan tetap memerlukan perhatian. Penjelasan tentang keterlambatan bicara ada di artikel ' + a('speech-delay-adalah', 'speech delay adalah') + '.'),
+  p('Bagi guru PAUD dan pendidik, hasil skrining sebaiknya tidak dijadikan label bagi anak di kelas. Yang lebih bermanfaat adalah membagikan pengamatan sehari-hari kepada orang tua dengan bahasa yang tenang, lalu mendorong orang tua berkonsultasi dengan tenaga kesehatan bila ada kekhawatiran. Kerja sama sejak dini antara keluarga, sekolah, dan tenaga kesehatan memudahkan anak mendapat dukungan yang tepat.'),
+
+  '<h2 id="setelah">Langkah setelah hasil skrining keluar</h2>',
+  p('Apa pun hasilnya, M-CHAT adalah awal percakapan dengan tenaga kesehatan, bukan akhir. Berikut langkah yang dirangkum dari pedoman M-CHAT, AAP, dan CDC.'),
+  diag(`${IMG}/m-chat-setelah-skrining.webp`, 'Diagram alur lima langkah setelah skrining: bawa hasil ke dokter, wawancara lanjutan, rujukan ke ahli, intervensi dini, dan pemantauan berkala', 'Langkah setelah hasil skrining M-CHAT keluar, disusun dari pedoman M-CHAT, AAP, dan CDC.'),
+  ul([
+    '<strong>Bawa formulir dan skornya ke dokter anak.</strong> Hasil yang diisi di rumah perlu ditafsirkan bersama tenaga kesehatan, terutama bila skornya sedang dan memerlukan wawancara lanjutan.',
+    '<strong>Minta rujukan bila hasilnya positif.</strong> Pedoman M-CHAT menyebut anak yang positif skrining perlu segera dirujuk untuk evaluasi diagnostik. AAP menyebut evaluasi bisa dilakukan dokter anak atau dirujuk ke dokter anak spesialis tumbuh kembang, psikolog anak, atau ahli autisme lain.',
+    '<strong>Mulai intervensi dini tanpa menunggu.</strong> Pedoman M-CHAT merujuk anak yang positif ke intervensi dini sekaligus evaluasi diagnostik, bukan berurutan. CDC juga menekankan bahwa identifikasi dini sebaiknya diikuti evaluasi, diagnosis, dan penanganan termasuk intervensi perkembangan dini. Penjelasannya ada di artikel ' + a('intervensi-dini', 'intervensi dini') + '.',
+    '<strong>Siapkan catatan perilaku.</strong> Catatan contoh perilaku, video singkat kegiatan sehari-hari, dan riwayat perkembangan membantu tenaga ahli saat evaluasi. Gambaran proses asesmen ada di artikel ' + a('asesmen-abk', 'asesmen anak berkebutuhan khusus') + '.',
+    '<strong>Tetap pantau meski hasilnya negatif.</strong> Skrining ulang pada usia 24 bulan dianjurkan bagi anak yang diskrining sebelum usia 2 tahun, dan pemantauan milestone tetap berjalan.',
+  ]),
+  p('Menunggu hasil evaluasi bisa terasa berat. Selama masa itu, orang tua tetap bisa mendukung perkembangan anak di rumah: mengajak bicara, bermain bersama, membacakan buku, dan menanggapi setiap usaha anak berkomunikasi. Biaya pemeriksaan psikologis anak di Indonesia dibahas di artikel ' + a('tes-psikolog-anak-bayar-berapa', 'tes psikolog anak bayar berapa') + ', dan bukti tentang manfaat intervensi dini dirangkum di artikel ' + a('systematic-review-intervensi-dini-autisme', 'systematic review intervensi dini autisme') + '.'),
+  p('AAP mengingatkan bahwa diagnosis autisme yang lebih awal baik bagi anak dan keluarga, karena dukungan yang dibutuhkan anak bisa dimulai lebih cepat dan orang tua lebih memahami cara anak berpikir dan berkomunikasi. Skrining seperti M-CHAT membantu membuka pintu itu lebih awal.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(mcFaq),
+];
+
+articles.push({
+  slug: 'm-chat-skrining-autisme',
+  titleTag: 'M-CHAT Skrining Autisme: Usia, Skor, dan Langkah Lanjut | YUKA',
+  metaDesc: 'M-CHAT skrining autisme untuk balita 16-30 bulan: pengertian M-CHAT-R/F, jadwal skrining 18 dan 24 bulan, cara membaca skor 0-2, 3-7, dan 8-20, akurasi, versi bahasa Indonesia, dan langkah setelah hasil keluar.',
+  keywords: 'm-chat screening autis, m-chat, m-chat-r/f, skrining autisme balita, tes autis anak 18 bulan',
+  ogTitle: 'M-CHAT Skrining Autisme: Usia, Cara Membaca Skor, dan Langkah Lanjut',
+  ogDesc: 'Panduan untuk orang tua: apa itu M-CHAT-R/F, kapan diisi, arti skornya, dan apa yang dilakukan setelah hasil skrining keluar.',
+  h1: 'M-CHAT Skrining Autisme: Usia, Cara Membaca Skor, dan Langkah Lanjut',
+  crumb: 'M-CHAT Skrining Autisme',
+  category: 'Autisme',
+  datePublished: '2026-12-29T08:00:00+07:00', dateModified: '2026-12-29T08:00:00+07:00',
+  dateDisplay: '29 Desember 2026', readTime: '14 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/m-chat-skrining-autisme-hero.webp`, w: 1200, h: 900,
+    alt: 'Kader posyandu, ibu-ibu, mahasiswa, dan dua anak balita berfoto bersama di depan rumah berpapan nama Posyandu Kalimalang, Desa Tawangargo, Kabupaten Malang',
+    caption: 'Kader dan warga di Posyandu Kalimalang, Kabupaten Malang. Di Indonesia, pemantauan tumbuh kembang balita sering dimulai dari posyandu sebelum dirujuk ke puskesmas atau dokter anak.',
+    credit: `Foto: <a href="${MC_HERO}" target="_blank" rel="nofollow noopener">Ahmadrizky0102</a> / Wikimedia Commons, <a href="${LIC.CC0}" target="_blank" rel="nofollow noopener">CC0</a>.`,
+  },
+  bodyHtml: mcBody.join('\n'), faq: mcFaq,
+  related: [
+    { href: '/artikel/langkah-langkah-deteksi-dini-tumbuh-kembang-anak', title: 'Deteksi Dini Tumbuh Kembang', desc: 'Langkah memantau perkembangan anak.' },
+    { href: '/artikel/joint-attention-anak-autis-kenapa-penting', title: 'Joint Attention pada Anak Autis', desc: 'Tanda awal yang sering terlewat.' },
+    { href: '/artikel/intervensi-dini', title: 'Intervensi Dini', desc: 'Dukungan sejak usia awal.' },
+  ],
+  tags: ['Autisme', 'MCHAT', 'DeteksiDini'],
+  sources: [
+    { url: URL_MCHAT, label: 'Situs resmi M-CHAT (Diana L. Robins): M-CHAT-R/F, alat skrining dua tahap berbasis laporan orang tua' },
+    { url: URL_MCHAT_SC, label: 'M-CHAT: Scoring M-CHAT-R/F (butir terbalik 2, 5, 12; skor 0-2, 3-7, 8-20)' },
+    { url: URL_MCHAT_GL, label: 'M-CHAT: Guidelines for use (hak cipta, lisensi, tautan diperbolehkan)' },
+    { url: URL_MCHAT_ID, label: 'M-CHAT-R/F terjemahan bahasa Indonesia (Soetjiningsih dkk., 2014), usia 16-30 bulan' },
+    { url: URL_ROBINS, label: 'Robins dkk. (2014), Pediatrics 133(1):37-45: Validation of the M-CHAT-R/F (16.071 balita; 47,5 dan 94,6 persen)' },
+    { url: URL_CDC_SCR, label: 'CDC: Clinical Screening for Autism Spectrum Disorder (rekomendasi AAP 9/18/30 bulan dan 18/24 bulan)' },
+    { url: URL_AAP_DX, label: 'AAP HealthyChildren.org: How Is Autism Diagnosed? (skrining semua anak, siapa yang mendiagnosis)' },
+    { url: URL_PI_MCHAT, label: 'Aditya dkk. (2021), Paediatrica Indonesiana: skrining M-CHAT-R pada 965 anak usia 16-30 bulan di Jakarta' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 12 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti skrining dan evaluasi oleh tenaga kesehatan.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
