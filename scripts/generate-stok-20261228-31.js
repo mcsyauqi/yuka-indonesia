@@ -431,6 +431,200 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 12 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti skrining dan evaluasi oleh tenaga kesehatan.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 3: autisme regresif (30 Des 2026)
+// Keyword: "autisme regresif apa itu" (tab Riset Keyword Batch 5, baris 9)
+// Hero: foto asli Wikimedia Commons (benda, bukan potret anak). Isi: 4 diagram SVG.
+// ---------------------------------------------------------------------------
+const URL_TAN21 = 'https://pubmed.ncbi.nlm.nih.gov/33491292/';
+const URL_HANSEN08 = 'https://pubmed.ncbi.nlm.nih.gov/18191778/';
+const URL_OZ10 = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2923050/';
+const URL_BOT19 = 'https://pubmed.ncbi.nlm.nih.gov/30917924/';
+const URL_TAYLOR14 = 'https://pubmed.ncbi.nlm.nih.gov/24814559/';
+const URL_CDC_AE2 = 'https://www.cdc.gov/act-early/about/index.html';
+const URL_CDC_ASD2 = 'https://www.cdc.gov/autism/signs-symptoms/index.html';
+const URL_AAP_DX2 = 'https://www.healthychildren.org/English/health-issues/conditions/Autism/Pages/Diagnosing-Autism.aspx';
+
+const rgSections = [
+  ['pengertian', 'Apa itu autisme regresif'],
+  ['seberapa-sering', 'Seberapa sering regresi terjadi'],
+  ['usia', 'Usia munculnya regresi'],
+  ['tanda', 'Kemampuan apa yang biasanya hilang'],
+  ['pola', 'Regresi tiba-tiba atau perlahan'],
+  ['penyebab', 'Apa penyebabnya'],
+  ['pembeda', 'Kondisi lain yang juga membuat anak kehilangan kemampuan'],
+  ['langkah', 'Yang perlu dilakukan orang tua'],
+  ['dukungan', 'Mendampingi anak sehari-hari'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const rgFaq = [
+  { q: 'Apa itu autisme regresif?', a: 'Autisme regresif adalah pola munculnya autisme ketika anak yang sebelumnya tampak berkembang sesuai usia kemudian kehilangan kemampuan yang sudah dikuasainya, terutama kemampuan bahasa dan sosial. Dalam penelitian, kondisi ini disebut regresi autistik. Istilah ini menggambarkan cara gejala muncul, bukan jenis autisme yang terpisah dalam kriteria diagnosis.' },
+  { q: 'Berapa persen anak autis yang mengalami regresi?', a: 'Meta-analisis Tan dan rekan (2021) yang menggabungkan 75 penelitian dengan 33.014 peserta memperkirakan sekitar 30 persen anak autis mengalami regresi. Angkanya bervariasi menurut definisi: sekitar 20 persen bila yang dihitung hanya kehilangan bahasa, dan sekitar 40 persen bila kehilangan bahasa dan/atau sosial.' },
+  { q: 'Pada usia berapa regresi autisme biasanya terjadi?', a: 'Dalam meta-analisis yang sama, rata-rata tertimbang usia mulai regresi adalah 19,8 bulan, yaitu di tahun kedua kehidupan anak. Tinjauan Boterberg dan rekan (2019) juga menyebut regresi secara historis digambarkan terjadi pada tahun kedua.' },
+  { q: 'Kemampuan apa saja yang bisa hilang?', a: 'Yang paling sering hilang adalah kemampuan bahasa (misalnya kata-kata yang sudah diucapkan) dan kemampuan sosial (misalnya kontak mata, senyum berbagi, menoleh saat dipanggil). Menurut ringkasan meta-analisis Tan dan rekan, kemampuan motorik biasanya tidak terdampak.' },
+  { q: 'Apakah vaksin menyebabkan autisme regresif?', a: 'Tidak ditemukan bukti hubungan tersebut. Meta-analisis Taylor dan rekan (2014) terhadap lima studi kohort dengan 1.256.407 anak dan lima studi kasus kontrol dengan 9.920 anak tidak menemukan hubungan antara vaksinasi, termasuk vaksin MMR, thimerosal, maupun merkuri, dengan autisme atau gangguan spektrum autisme.' },
+  { q: 'Apakah anak dengan autisme regresif bisa mendapatkan kembali kemampuannya?', a: 'Perjalanan setiap anak berbeda, dan penelitian yang kami rujuk belum memberi cara meramalkan siapa yang akan memperoleh kembali kemampuannya. Tinjauan Boterberg dan rekan (2019) menyebut hasil penelitian tentang perkembangan anak dengan regresi masih belum konsisten. Yang bisa dilakukan orang tua adalah segera memeriksakan anak dan memulai intervensi dini, karena dukungan yang dimulai lebih awal memberi anak lebih banyak kesempatan berkembang.' },
+  { q: 'Apakah kehilangan kemampuan selalu berarti autisme?', a: 'Tidak. Kehilangan kemampuan juga bisa terjadi pada kondisi lain, misalnya gangguan pendengaran, sindrom Rett, atau gangguan saraf tertentu. Karena itu anak yang kehilangan kemampuan perlu diperiksa dokter secara menyeluruh, bukan langsung disimpulkan autis.' },
+  { q: 'Kapan orang tua harus segera memeriksakan anak?', a: 'CDC menganjurkan bertindak lebih awal bila anak kehilangan kemampuan yang dulu sudah dimilikinya. Jangan menunggu: bicarakan dengan dokter anak, sampaikan kemampuan apa yang hilang dan sejak kapan, lalu minta pemeriksaan perkembangan dan rujukan bila perlu.' },
+];
+
+addDiagram(`${IMG}/autisme-regresif-angka.webp`, svg.grid('Seberapa sering regresi terjadi', 'Meta-analisis Tan dkk. (2021), 75 studi, 33.014 peserta', ['Definisi regresi', 'Perkiraan proporsi'], [
+  ['Gabungan semua studi', '30 persen (rentang kepercayaan 27 sampai 32 persen)'],
+  ['Studi dengan risiko bias rendah', '27 persen'],
+  ['Hanya kehilangan bahasa', '20 persen'],
+  ['Kehilangan bahasa dan/atau sosial', '40 persen'],
+  ['Rata-rata usia mulai regresi', '19,8 bulan'],
+]));
+addDiagram(`${IMG}/autisme-regresif-kemampuan.webp`, svg.cards('Kemampuan yang sering hilang', 'Dirangkum dari Tan dkk. (2021), Hansen dkk. (2008), dan Ozonoff dkk. (2010)', [
+  { h: 'Bahasa', items: ['Kata yang sudah diucapkan', 'Celoteh yang ditujukan ke orang', 'Menjawab panggilan'] },
+  { h: 'Sosial', items: ['Menatap wajah', 'Senyum berbagi', 'Minat bermain bersama'] },
+  { h: 'Biasanya tetap', items: ['Kemampuan motorik', 'Duduk, merangkak, berjalan', 'Tetap pantau semua bidang'] },
+]));
+addDiagram(`${IMG}/autisme-regresif-pembeda.webp`, svg.grid('Kondisi lain yang perlu disingkirkan', 'Pemeriksaan ditentukan dokter sesuai kondisi anak', ['Kondisi', 'Mengapa perlu dicek'], [
+  ['Gangguan pendengaran', 'Anak tampak tidak menoleh dan bicaranya mundur'],
+  ['Sindrom Rett', 'Kehilangan kemampuan bicara dan penggunaan tangan, terutama anak perempuan'],
+  ['Gangguan saraf atau kejang', 'Beberapa kondisi kejang bisa disertai hilangnya kemampuan bahasa'],
+  ['Keterlambatan perkembangan global', 'Anak tertinggal di banyak bidang perkembangan sekaligus'],
+]));
+addDiagram(`${IMG}/autisme-regresif-langkah.webp`, svg.flow('Bila anak kehilangan kemampuan', 'Disusun dari anjuran CDC dan AAP', [
+  { h: 'Catat', d: 'Kemampuan apa yang hilang dan sejak kapan.' },
+  { h: 'Kumpulkan bukti', d: 'Video lama dan baru membantu dokter.' },
+  { h: 'Segera ke dokter', d: 'Jangan menunggu, sampaikan dengan jelas.' },
+  { h: 'Pemeriksaan', d: 'Pendengaran, saraf, dan perkembangan.' },
+  { h: 'Intervensi dini', d: 'Mulai dukungan sambil menunggu diagnosis.' },
+]));
+
+const rgBody = [
+  p('<strong>Autisme regresif</strong> adalah pola munculnya autisme ketika anak yang sebelumnya tampak berkembang sesuai usia, misalnya sudah mengucapkan beberapa kata, menatap wajah, dan tersenyum saat diajak bermain, kemudian kehilangan kemampuan tersebut, umumnya pada tahun kedua kehidupannya. Dalam penelitian, kondisi ini disebut regresi autistik. Menurut ' + ext(URL_TAN21, 'meta-analisis Tan dan rekan (2021)') + ' di jurnal <em>Autism Research</em>, sekitar sepertiga anak dengan gangguan spektrum autisme mengalami kehilangan kemampuan seperti ini.'),
+  p('Bagi orang tua, pengalaman ini sering terasa sangat membingungkan dan menyakitkan. Anak yang dulu memanggil "mama" tiba-tiba berhenti bicara, atau anak yang dulu senang bermain cilukba seolah tidak lagi tertarik pada orang di sekitarnya. Artikel ini menjelaskan apa itu autisme regresif, seberapa sering terjadi, kemampuan apa yang biasanya hilang, apa yang diketahui tentang penyebabnya, kondisi lain yang perlu disingkirkan, dan langkah yang sebaiknya segera diambil, berdasarkan penelitian dan sumber kesehatan tepercaya.'),
+  toc(rgSections),
+
+  '<h2 id="pengertian">Apa itu autisme regresif</h2>',
+  p('Secara tradisional, para ahli menggambarkan dua pola awal munculnya autisme. Pada pola pertama, tanda-tanda autisme sudah terlihat sejak awal kehidupan. Pada pola kedua, yang disebut regresi, anak tampak berkembang biasa lalu kehilangan kemampuan yang sudah dikuasainya. ' + ext(URL_BOT19, 'Tinjauan Boterberg dan rekan (2019)') + ' di jurnal <em>Neuroscience and Biobehavioral Reviews</em> menyebut sekitar sepertiga anak autis tampak kehilangan kemampuan yang sudah terbentuk pada tahun kedua kehidupannya.'),
+  p('Perlu dipahami, autisme regresif bukan diagnosis tersendiri. Anak yang mengalami regresi tetap didiagnosis gangguan spektrum autisme, sama seperti anak yang tandanya muncul sejak awal. Istilah "regresif" hanya menggambarkan bagaimana gejala tersebut muncul. Tinjauan Boterberg dan rekan bahkan menyimpulkan bahwa penelitian retrospektif belum memberi jawaban jelas apakah regresi merupakan subtipe autisme yang berbeda, dan pembagian lama antara "muncul sejak awal" dan "regresi" tampaknya tidak sepenuhnya cocok dengan temuan penelitian.'),
+  p('Sebagai pengingat, ' + ext(URL_CDC_ASD2, 'CDC') + ' menjelaskan autisme sebagai disabilitas perkembangan yang disebabkan perbedaan pada otak, dengan ciri utama kesulitan komunikasi dan interaksi sosial serta perilaku atau minat yang terbatas dan berulang. Ciri-ciri ini sama, baik pada anak dengan pola regresi maupun tanpa regresi. Penjelasan umum tentang autisme tersedia di artikel ' + a('autisme-adalah', 'autisme adalah') + ', dan tingkat dukungan yang dibutuhkan dibahas di artikel ' + a('apa-itu-autisme-level-1-2-3', 'autisme level 1, 2, dan 3') + '.'),
+  table('Ringkasan fakta autisme regresif', ['Pertanyaan', 'Jawaban singkat', 'Sumber'], [
+    ['Seberapa sering?', 'Sekitar 30 persen anak autis (gabungan 75 studi)', 'Tan dkk., 2021'],
+    ['Usia mulai?', 'Rata-rata tertimbang 19,8 bulan', 'Tan dkk., 2021'],
+    ['Kemampuan yang hilang?', 'Bahasa dan/atau sosial; motorik biasanya tidak terdampak', 'Tan dkk., 2021'],
+    ['Diagnosis terpisah?', 'Tidak; tetap gangguan spektrum autisme', 'Boterberg dkk., 2019'],
+    ['Disebabkan vaksin?', 'Tidak ada hubungan menurut meta-analisis lebih dari 1,2 juta anak', 'Taylor dkk., 2014'],
+    ['Langkah pertama?', 'Segera bicarakan dengan dokter, jangan menunggu', 'CDC'],
+  ]),
+
+  '<h2 id="seberapa-sering">Seberapa sering regresi terjadi</h2>',
+  p('Angka kejadian regresi sangat bergantung pada cara mendefinisikannya. Meta-analisis Tan dan rekan menelaah 97 penelitian yang terbit sejak 2010, dan 75 di antaranya dengan total 33.014 peserta memiliki data yang cukup untuk digabungkan. Hasilnya, proporsi gabungan regresi autistik adalah 30 persen, dengan rentang kepercayaan 27 sampai 32 persen. Penulis mencatat bahwa angka ini lebih rendah sedikit dari tinjauan sistematis tahun 2013 yang melaporkan 32 persen.'),
+  diag(`${IMG}/autisme-regresif-angka.webp`, 'Tabel proporsi regresi autistik menurut definisi: gabungan 30 persen, studi risiko bias rendah 27 persen, hanya bahasa 20 persen, bahasa dan/atau sosial 40 persen, serta rata-rata usia mulai 19,8 bulan', 'Perkiraan proporsi regresi autistik menurut definisi yang dipakai, dari meta-analisis Tan dan rekan (2021).'),
+  p('Variasinya besar. Pada studi dengan risiko bias rendah, angkanya 27 persen. Bila regresi hanya dihitung dari kehilangan bahasa, angkanya sekitar 20 persen, sedangkan bila mencakup kehilangan bahasa dan/atau sosial, angkanya naik menjadi sekitar 40 persen. Para penulis menekankan pentingnya definisi baku regresi autistik dan alat ukur yang bisa dipakai berulang kali sepanjang masa kanak-kanak awal.'),
+  p('Temuan serupa terlihat pada ' + ext(URL_HANSEN08, 'studi CHARGE yang dilaporkan Hansen dan rekan (2008)') + ' terhadap anak usia 2 sampai 5 tahun dengan autisme yang dikonfirmasi lewat pemeriksaan baku. Sebanyak 15 persen (50 dari 333 anak) kehilangan kemampuan bahasa sekaligus sosial, sedangkan 41 persen (138 dari 333 anak) kehilangan salah satunya. Para peneliti menyimpulkan bahwa mensyaratkan hilangnya kemampuan bahasa membuat frekuensi regresi tampak jauh lebih kecil dari kenyataannya.'),
+
+  '<h2 id="usia">Usia munculnya regresi</h2>',
+  p('Dalam meta-analisis Tan dan rekan, rata-rata tertimbang usia mulai regresi adalah 19,8 bulan, atau sekitar satu tahun delapan bulan. Ini sejalan dengan gambaran klasik yang dikutip Boterberg dan rekan bahwa kehilangan kemampuan biasanya terjadi pada tahun kedua kehidupan. Pada rentang usia inilah banyak anak seharusnya sedang menambah kosakata dan makin aktif berinteraksi, sehingga kemunduran sering lebih mudah disadari keluarga.'),
+  p('Meski begitu, penelitian prospektif menunjukkan gambaran yang lebih halus. ' + ext(URL_OZ10, 'Ozonoff dan rekan (2010)') + ' mengikuti 25 bayi yang kemudian didiagnosis autisme dan 25 bayi berkembang tipikal, dengan pemeriksaan pada usia 6, 12, 18, 24, dan 36 bulan. Frekuensi menatap wajah, senyum berbagi, dan celoteh yang ditujukan kepada orang lain sangat mirip di kedua kelompok pada usia 6 bulan, tetapi menurun secara bermakna seiring waktu pada kelompok yang kemudian didiagnosis autisme. Perbedaan antarkelompok sudah bermakna pada usia 12 bulan untuk sebagian besar perilaku yang diamati.'),
+  p('Yang menarik, meskipun pemeriksaan berulang mencatat kehilangan kemampuan pada sebagian besar bayi autis dalam studi itu, sebagian besar orang tuanya tidak melaporkan adanya regresi. Para peneliti menyimpulkan bahwa lebih banyak anak mungkin mengalami perjalanan regresif daripada yang selama ini diduga, tetapi metode laporan orang tua kurang mampu menangkapnya. Bagi orang tua, pesan pentingnya: kemunduran tidak selalu dramatis dan bisa terjadi sedikit demi sedikit.'),
+
+  '<h2 id="tanda">Kemampuan apa yang biasanya hilang</h2>',
+  p('Ringkasan meta-analisis Tan dan rekan menyebut bahwa laporan orang tua secara retrospektif maupun pengamatan prospektif menunjukkan hilangnya kemampuan bahasa dan/atau sosial, sedangkan kemampuan motorik biasanya tidak terdampak. Berikut contoh kemampuan yang sering dilaporkan hilang.'),
+  diag(`${IMG}/autisme-regresif-kemampuan.webp`, 'Diagram tiga kelompok: kemampuan bahasa yang sering hilang, kemampuan sosial yang sering hilang, dan kemampuan motorik yang biasanya tetap', 'Kemampuan yang sering hilang pada regresi autistik, dirangkum dari Tan dkk. (2021), Hansen dkk. (2008), dan Ozonoff dkk. (2010).'),
+  ul([
+    '<strong>Bahasa.</strong> Kata-kata yang sudah diucapkan tidak lagi dipakai, celoteh berkurang, atau anak berhenti memakai suara untuk memanggil dan meminta. Pada sebagian anak, kata-kata hilang setelah beberapa bulan sempat dipakai.',
+    '<strong>Perhatian pada orang.</strong> Anak jarang menatap wajah, tidak lagi tersenyum balik, atau tampak tidak mendengar ketika dipanggil, padahal sebelumnya biasa menoleh.',
+    '<strong>Bermain bersama.</strong> Minat pada permainan bergantian seperti cilukba atau tepuk tangan berkurang, dan anak lebih sering bermain sendiri dengan cara yang berulang.',
+    '<strong>Berbagi perhatian.</strong> Anak berhenti menunjuk untuk memperlihatkan sesuatu atau tidak lagi melihat ke arah yang ditunjuk orang tua. Kemampuan ini dibahas di artikel ' + a('joint-attention-anak-autis-kenapa-penting', 'joint attention pada anak autis') + '.',
+  ]),
+  p('Hansen dan rekan juga mencatat bahwa anak dengan regresi memiliki skor komunikasi yang lebih rendah secara bermakna dibandingkan anak autis tanpa kehilangan kemampuan, meski para penulis mengingatkan bahwa arti klinis perbedaan itu belum pasti karena ukuran efeknya kecil. Di luar itu, mereka hanya menemukan sedikit perbedaan perkembangan, demografis, atau medis antara kedua kelompok.'),
+  p('Banyak orang tua menyadari regresi lewat kemampuan bicara. Namun perlu diingat, keterlambatan bicara tidak sama dengan kehilangan kemampuan bicara. Anak yang belum pernah bisa bicara berbeda dengan anak yang dulu bisa lalu berhenti. Perbedaan keterlambatan bicara dan autisme dibahas di artikel ' + a('speech-delay-adalah', 'speech delay adalah') + '.'),
+
+  '<h2 id="pola">Regresi tiba-tiba atau perlahan</h2>',
+  p('Gambaran regresi yang paling sering diceritakan adalah kemunduran yang cukup jelas dalam beberapa minggu atau bulan. Namun studi prospektif Ozonoff dan rekan menunjukkan banyak bayi mengalami penurunan perilaku sosial secara bertahap, yang tidak selalu disadari sebagai "kehilangan" oleh orang tuanya. Itulah sebabnya para peneliti mendorong pemantauan perkembangan berulang, bukan hanya mengandalkan ingatan orang tua di kemudian hari.'),
+  p('Boterberg dan rekan menyarankan agar penelitian mendatang memadukan pendekatan kategoris (ada atau tidak ada regresi) dengan pendekatan dimensional, yaitu melihat seberapa besar dan seberapa cepat perubahan kemampuan terjadi. Dengan kata lain, regresi mungkin lebih tepat dipandang sebagai rentang, mulai dari penurunan halus sampai kehilangan yang nyata, bukan dua kotak terpisah.'),
+  p('Untuk keluarga, cara paling praktis menangkap perubahan halus adalah dokumentasi. Foto dan video sehari-hari, catatan kata-kata pertama, serta buku catatan kesehatan anak bisa menjadi bukti berharga ketika dibandingkan dari bulan ke bulan. Pemantauan milestone secara berkala, seperti dijelaskan di artikel ' + a('milestone-sosial-emosional-anak-0-3-tahun', 'milestone sosial emosional anak 0-3 tahun') + ', membantu orang tua melihat apakah anak bertambah, menetap, atau justru berkurang kemampuannya.'),
+
+  '<h2 id="penyebab">Apa penyebabnya</h2>',
+  p('Sampai saat ini, penyebab pasti regresi autistik belum diketahui. Tinjauan Boterberg dan rekan membahas berbagai dugaan etiologi dalam penelitian retrospektif, tetapi menyimpulkan bahwa hasilnya belum konsisten dan belum memberi jawaban jelas. Para penulis menekankan perlunya definisi dan metode penelitian yang lebih sistematis.'),
+  p('Satu hal yang sudah diteliti secara luas adalah dugaan hubungan dengan vaksin, karena regresi sering terjadi pada usia yang berdekatan dengan jadwal imunisasi. ' + ext(URL_TAYLOR14, 'Meta-analisis Taylor dan rekan (2014)') + ' di jurnal <em>Vaccine</em> menggabungkan lima studi kohort dengan 1.256.407 anak dan lima studi kasus kontrol dengan 9.920 anak. Data kohort tidak menunjukkan hubungan antara vaksinasi dan autisme maupun gangguan spektrum autisme, dan tidak ada hubungan dengan vaksin MMR, thimerosal, atau merkuri. Data kasus kontrol juga tidak menemukan bukti peningkatan risiko.'),
+  p('Kedekatan waktu antara dua peristiwa tidak berarti yang satu menyebabkan yang lain. Usia 12 sampai 24 bulan adalah masa ketika banyak tanda autisme mulai tampak jelas, sekaligus masa banyak jadwal kesehatan anak. Bagi orang tua yang sedang mencari jawaban, rasa bersalah sering muncul. Penting untuk diingat bahwa regresi bukan akibat salah asuh dan bukan akibat sesuatu yang dilakukan atau tidak dilakukan orang tua. Pembahasan faktor yang diteliti dalam penyebab autisme ada di artikel ' + a('apa-penyebab-autis-pada-anak', 'apa penyebab autis pada anak') + ' dan ' + a('penyebab-autisme-penelitian-genetik-terbaru', 'penelitian genetik terbaru tentang autisme') + '.'),
+
+  '<h2 id="pembeda">Kondisi lain yang juga membuat anak kehilangan kemampuan</h2>',
+  p('Kehilangan kemampuan pada balita tidak selalu berarti autisme. Ada beberapa kondisi lain yang perlu disingkirkan oleh dokter, sehingga anak yang mengalami kemunduran sebaiknya diperiksa secara menyeluruh. Pemeriksaan apa yang dibutuhkan ditentukan dokter sesuai gejala dan riwayat anak.'),
+  diag(`${IMG}/autisme-regresif-pembeda.webp`, 'Tabel empat kondisi yang perlu disingkirkan saat anak kehilangan kemampuan: gangguan pendengaran, sindrom Rett, gangguan saraf atau kejang, dan keterlambatan perkembangan global', 'Kondisi lain yang perlu dipertimbangkan dokter saat anak kehilangan kemampuan.'),
+  ul([
+    '<strong>Gangguan pendengaran.</strong> Anak yang pendengarannya menurun bisa tampak tidak menoleh saat dipanggil dan bicaranya mundur. Pemeriksaan pendengaran hampir selalu menjadi bagian dari evaluasi. Jenis gangguan pendengaran dibahas di artikel ' + a('gangguan-pendengaran-konduktif-vs-sensorineural', 'gangguan pendengaran konduktif dan sensorineural') + '.',
+    '<strong>Sindrom Rett.</strong> Kondisi genetik yang terutama terjadi pada anak perempuan, ditandai kehilangan kemampuan bicara dan penggunaan tangan setelah periode perkembangan yang tampak normal. Penjelasannya ada di artikel ' + a('sindrom-rett', 'sindrom Rett') + '.',
+    '<strong>Gangguan saraf dan kejang.</strong> Beberapa kondisi kejang dapat disertai hilangnya kemampuan bahasa, sehingga dokter mungkin menyarankan pemeriksaan saraf bila ada tanda yang mengarah ke sana.',
+    '<strong>Keterlambatan perkembangan lain.</strong> Anak dengan keterlambatan perkembangan global juga bisa tampak tertinggal di banyak bidang. Bedanya dengan autisme dibahas di artikel ' + a('apakah-gdd-sama-dengan-autis', 'apakah GDD sama dengan autis') + '.',
+  ]),
+  p('Karena banyaknya kemungkinan ini, orang tua tidak perlu menebak sendiri. Peran orang tua adalah menyadari perubahan, mencatatnya, dan segera membawanya ke tenaga kesehatan. Diagnosis menjadi tugas dokter dan tim ahli.'),
+
+  '<h2 id="langkah">Yang perlu dilakukan orang tua</h2>',
+  p(ext(URL_CDC_AE2, 'CDC') + ' melalui program Learn the Signs. Act Early. menegaskan bahwa orang tua paling mengenal anaknya, dan menganjurkan bertindak lebih awal bila anak belum mencapai milestone, kehilangan kemampuan yang dulu sudah dimilikinya, atau orang tua punya kekhawatiran lain. Kehilangan kemampuan termasuk tanda yang secara tegas disebut sebagai alasan untuk segera bertindak.'),
+  diag(`${IMG}/autisme-regresif-langkah.webp`, 'Diagram alur lima langkah bila anak kehilangan kemampuan: catat, kumpulkan bukti video, segera ke dokter, pemeriksaan pendengaran saraf dan perkembangan, serta intervensi dini', 'Langkah yang sebaiknya segera diambil bila anak kehilangan kemampuan, disusun dari anjuran CDC dan AAP.'),
+  ul([
+    '<strong>Catat perubahan.</strong> Tuliskan kemampuan apa yang hilang, kapan pertama kali disadari, dan apakah ada peristiwa yang bersamaan, seperti sakit, pindah rumah, atau kelahiran adik.',
+    '<strong>Kumpulkan video.</strong> Video lama saat anak masih melakukan kemampuan tersebut dan video terbaru sangat membantu dokter melihat perubahan secara langsung.',
+    '<strong>Segera ke dokter anak.</strong> Jangan menunggu kemampuan kembali sendiri. Sampaikan dengan jelas bahwa anak kehilangan kemampuan, bukan hanya terlambat.',
+    '<strong>Ikuti pemeriksaan lanjutan.</strong> ' + ext(URL_AAP_DX2, 'AAP') + ' menjelaskan diagnosis autisme memerlukan tes dan pengamatan perilaku khusus serta informasi dari keluarga, dan dokter anak dapat merujuk ke dokter anak spesialis tumbuh kembang, psikolog anak, atau ahli autisme lain. Skrining seperti ' + a('m-chat-skrining-autisme', 'M-CHAT') + ' bisa menjadi salah satu langkah awal pada usia 16 sampai 30 bulan.',
+    '<strong>Mulai intervensi dini.</strong> Dukungan perkembangan sebaiknya dimulai sesegera mungkin, tanpa menunggu semua pemeriksaan selesai. Penjelasannya ada di artikel ' + a('intervensi-dini', 'intervensi dini') + '.',
+  ]),
+  p('Di rumah, teruskan interaksi yang hangat meski anak tampak kurang merespons: ajak bicara dengan kalimat pendek, tirukan suara dan gerakannya, ikuti minatnya saat bermain, dan beri jeda agar anak punya kesempatan merespons. Langkah pemantauan perkembangan di Indonesia dibahas di artikel ' + a('langkah-langkah-deteksi-dini-tumbuh-kembang-anak', 'langkah deteksi dini tumbuh kembang anak') + ', dan pilihan layanan di Yogyakarta ada di artikel ' + a('klinik-tumbuh-kembang-anak-yogyakarta', 'klinik tumbuh kembang anak Yogyakarta') + '.'),
+  p('Menghadapi kemunduran anak bukan hal mudah. Orang tua juga perlu dukungan, baik dari keluarga, komunitas orang tua anak berkebutuhan khusus, maupun tenaga profesional. Semakin cepat kebutuhan anak dikenali, semakin cepat pula ia mendapat dukungan yang tepat untuk tumbuh sesuai potensinya.'),
+
+  '<h2 id="dukungan">Mendampingi anak sehari-hari</h2>',
+  p('Masa antara menyadari kemunduran dan mendapat diagnosis sering terasa panjang. Selama menunggu, ada banyak hal yang tetap bisa dilakukan keluarga untuk mendukung anak. Yang paling penting, terus hadir dan terhubung dengan anak, meski responsnya berkurang dibanding sebelumnya.'),
+  ul([
+    '<strong>Ikuti minat anak.</strong> Bila anak sedang tertarik pada benda tertentu, ikut bermain dengan benda itu, lalu beri komentar singkat tentang apa yang ia lakukan. Cara ini membuka peluang interaksi tanpa memaksa.',
+    '<strong>Gunakan bahasa sederhana.</strong> Pakai kalimat pendek dan ulangi kata-kata kunci dalam kegiatan sehari-hari, misalnya saat makan, mandi, dan berpakaian.',
+    '<strong>Beri waktu menunggu.</strong> Setelah bertanya atau mengajak, beri jeda beberapa detik agar anak punya kesempatan merespons dengan cara apa pun, misalnya menatap, menunjuk, atau bersuara.',
+    '<strong>Jaga rutinitas.</strong> Rutinitas yang teratur membantu anak merasa aman dan memudahkan orang tua mengamati perubahan dari hari ke hari. Jadwal bergambar bisa membantu, seperti dijelaskan di artikel ' + a('jadwal-visual-anak-autis', 'jadwal visual anak autis') + '.',
+    '<strong>Rayakan kemajuan kecil.</strong> Satu kata yang muncul kembali, satu tatapan, atau satu senyum balasan layak dihargai. Kemajuan sering datang bertahap.',
+  ]),
+  p('Orang tua juga perlu menjaga dirinya sendiri. Rasa sedih, bingung, atau menyalahkan diri sendiri adalah reaksi yang wajar ketika anak kehilangan kemampuan yang dulu dimilikinya. Berbagi cerita dengan pasangan, keluarga, atau sesama orang tua anak berkebutuhan khusus bisa meringankan beban. Bila beban terasa terlalu berat, tidak ada salahnya berkonsultasi dengan psikolog. Tips mendampingi anak autis tersedia di artikel ' + a('tips-mendampingi-anak-autis', 'tips mendampingi anak autis') + '.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(rgFaq),
+];
+
+const RG_HERO = 'https://commons.wikimedia.org/wiki/File:Baby_toys.jpg';
+articles.push({
+  slug: 'autisme-regresif',
+  titleTag: 'Autisme Regresif: Pengertian, Usia, Tanda, dan Langkah | YUKA',
+  metaDesc: 'Autisme regresif adalah pola autisme ketika anak kehilangan kemampuan bahasa atau sosial yang sudah dikuasai. Simak seberapa sering terjadi (sekitar 30 persen), usia rata-rata 19,8 bulan, tanda, kondisi pembeda, dan langkah bagi orang tua.',
+  keywords: 'autisme regresif, autisme regresif apa itu, regresi autisme, anak autis kehilangan kemampuan bicara, regressive autism',
+  ogTitle: 'Autisme Regresif: Pengertian, Usia Muncul, Tanda, dan Langkah Orang Tua',
+  ogDesc: 'Panduan untuk orang tua: memahami regresi autistik, mengenali kemampuan yang hilang, dan langkah yang perlu segera diambil.',
+  h1: 'Autisme Regresif: Pengertian, Usia Muncul, Tanda, dan Langkah Orang Tua',
+  crumb: 'Autisme Regresif',
+  category: 'Autisme',
+  datePublished: '2026-12-30T08:00:00+07:00', dateModified: '2026-12-30T08:00:00+07:00',
+  dateDisplay: '30 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/autisme-regresif-hero.webp`, w: 1200, h: 900,
+    alt: 'Aneka mainan bayi di atas kain gelap: cermin kain berbentuk apel, buku kain bergambar, gelas susun, bola berlubang hijau, boneka tangan dinosaurus, dan mainan gigitan',
+    caption: 'Mainan bayi seperti cermin, buku kain, dan gelas susun sering menjadi sarana anak menunjukkan kemampuan sosial dan bahasanya. Mengamati cara anak bermain dari waktu ke waktu membantu orang tua menyadari bila ada kemampuan yang berkurang.',
+    credit: `Foto: <a href="${RG_HERO}" target="_blank" rel="nofollow noopener">Mvolz</a> / Wikimedia Commons, <a href="${LIC.CC0}" target="_blank" rel="nofollow noopener">CC0</a>.`,
+  },
+  bodyHtml: rgBody.join('\n'), faq: rgFaq,
+  related: [
+    { href: '/artikel/m-chat-skrining-autisme', title: 'M-CHAT Skrining Autisme', desc: 'Skrining autisme untuk balita.' },
+    { href: '/artikel/sindrom-rett', title: 'Sindrom Rett', desc: 'Kondisi lain dengan kehilangan kemampuan.' },
+    { href: '/artikel/intervensi-dini', title: 'Intervensi Dini', desc: 'Dukungan sejak usia awal.' },
+  ],
+  tags: ['Autisme', 'Regresi', 'DeteksiDini'],
+  sources: [
+    { url: URL_TAN21, label: 'Tan dkk. (2021), Autism Research 14(3):582-598: meta-analisis prevalensi dan usia mulai regresi (30 persen, 19,8 bulan)' },
+    { url: URL_HANSEN08, label: 'Hansen dkk. (2008), Ambulatory Pediatrics: regresi dalam studi CHARGE (15 dan 41 persen)' },
+    { url: URL_OZ10, label: 'Ozonoff dkk. (2010), JAACAP: studi prospektif munculnya tanda awal autisme' },
+    { url: URL_BOT19, label: 'Boterberg dkk. (2019), Neuroscience and Biobehavioral Reviews: tinjauan kritis regresi pada ASD' },
+    { url: URL_TAYLOR14, label: 'Taylor dkk. (2014), Vaccine: meta-analisis vaksin dan autisme' },
+    { url: URL_CDC_AE2, label: 'CDC: Learn the Signs. Act Early. (bertindak lebih awal bila anak kehilangan kemampuan)' },
+    { url: URL_CDC_ASD2, label: 'CDC: Signs and Symptoms of Autism Spectrum Disorder' },
+    { url: URL_AAP_DX2, label: 'AAP HealthyChildren.org: How Is Autism Diagnosed?' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 12 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau psikolog.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
