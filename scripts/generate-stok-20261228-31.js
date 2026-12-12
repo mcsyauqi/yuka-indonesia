@@ -625,6 +625,186 @@ articles.push({
   sourcesCheckedNote: 'Sumber diperiksa 12 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau psikolog.',
 });
 
+// ---------------------------------------------------------------------------
+// Artikel 4: hidroterapi anak cerebral palsy (31 Des 2026)
+// Keyword: "hydrotherapy anak cerebral palsy" (tab Riset Keyword Batch 4, baris 152)
+// Hero: foto asli Wikimedia Commons (perlengkapan kolam, bukan potret anak). Isi: 4 diagram SVG.
+// ---------------------------------------------------------------------------
+const URL_PAULUKA = 'https://pubmed.ncbi.nlm.nih.gov/39688349/';
+const URL_TAO = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12151372/';
+const URL_XIANG = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11606126/';
+const URL_GORTER = 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3228376/';
+const URL_CDC_CP = 'https://www.cdc.gov/cerebral-palsy/data-research/index.html';
+const URL_CDC_CP_DATA = 'https://archive.cdc.gov/www_cdc_gov/ncbddd/cp/data.html';
+const HT_HERO = 'https://commons.wikimedia.org/wiki/File:Pool_Toys_(1333043384).jpg';
+
+const htSections = [
+  ['pengertian', 'Apa itu hidroterapi untuk cerebral palsy'],
+  ['cara-kerja', 'Mengapa latihan di air bisa membantu'],
+  ['bentuk', 'Bentuk hidroterapi yang diteliti'],
+  ['bukti', 'Apa kata penelitian'],
+  ['cocok', 'Siapa yang bisa mendapat manfaat'],
+  ['keamanan', 'Keamanan dan hal yang perlu diperhatikan'],
+  ['air-darat', 'Memadukan latihan air dan darat'],
+  ['memulai', 'Cara memulai hidroterapi'],
+  ['faq', 'Pertanyaan yang sering diajukan'],
+];
+
+const htFaq = [
+  { q: 'Apa itu hidroterapi untuk anak cerebral palsy?', a: 'Hidroterapi atau terapi akuatik adalah latihan dan terapi fisik yang dilakukan di dalam air, biasanya di kolam, untuk membantu anak dengan cerebral palsy melatih gerak tubuh. Dalam penelitian, bentuknya beragam, mulai dari fisioterapi akuatik, metode Halliwick, latihan renang, sampai latihan berjalan di air.' },
+  { q: 'Apakah hidroterapi efektif untuk anak cerebral palsy?', a: 'Penelitian menunjukkan manfaat yang kecil sampai sedang untuk kemampuan motorik kasar. Meta-analisis Tao dan rekan (2025) terhadap 16 uji acak menemukan hidroterapi lebih baik daripada perawatan konvensional untuk motorik kasar, terutama pada program lebih dari 10 minggu. Namun meta-analisis Pauluka dan rekan (2025) menilai kualitas buktinya rendah dan menyimpulkan latihan di air sebanding dengan latihan di darat.' },
+  { q: 'Apakah hidroterapi bisa menggantikan fisioterapi biasa?', a: 'Sebaiknya tidak. Bukti yang ada menunjukkan latihan di air sebanding dengan latihan di darat, bukan jauh lebih unggul. Para peneliti menyarankan studi lanjutan tentang kombinasi latihan air dan darat. Dalam praktik, hidroterapi lebih tepat dipandang sebagai pelengkap program fisioterapi yang disusun terapis.' },
+  { q: 'Berapa lama hidroterapi perlu dilakukan agar terasa manfaatnya?', a: 'Dalam meta-analisis Tao dan rekan (2025), program yang berlangsung lebih dari 10 minggu dikaitkan dengan perbaikan motorik kasar yang bermakna, sedangkan program 10 minggu atau kurang tidak menunjukkan efek bermakna. Frekuensi dan lamanya sesi tetap sebaiknya ditentukan bersama terapis.' },
+  { q: 'Mulai usia berapa anak cerebral palsy bisa hidroterapi?', a: 'Penelitian yang dirangkum Pauluka dan rekan (2025) melibatkan anak usia 2 sampai 18 tahun, dan Tao dan rekan (2025) menemukan manfaat yang konsisten pada anak usia 6 tahun ke bawah maupun di atas 6 tahun. Kesiapan tiap anak berbeda, jadi keputusan sebaiknya diambil bersama dokter dan fisioterapis.' },
+  { q: 'Apakah hidroterapi aman untuk anak cerebral palsy yang mengalami kejang?', a: 'Kegiatan di air memerlukan kehati-hatian ekstra bagi anak yang pernah kejang. Data CDC tahun 2010 menunjukkan sekitar 42 persen anak dengan cerebral palsy juga mengalami epilepsi. Diskusikan dengan dokter sebelum memulai, pastikan kejang terkontrol sesuai penilaian dokter, dan pastikan anak selalu didampingi satu lawan satu oleh terapis atau pendamping terlatih di dalam air.' },
+  { q: 'Apakah berenang biasa sama dengan hidroterapi?', a: 'Tidak persis sama. Hidroterapi disusun dan dipandu terapis dengan tujuan latihan tertentu, sedangkan berenang adalah aktivitas fisik atau rekreasi. Keduanya bisa bermanfaat. Gorter dan Currie (2011) mencatat berenang termasuk aktivitas fisik yang paling sering dilaporkan pada anak dan remaja dengan cerebral palsy.' },
+  { q: 'Apakah hidroterapi membantu mengurangi kekakuan otot?', a: 'Tinjauan Xiang dan rekan (2024) menyebut sifat khusus air dapat membantu mengurangi spastisitas, meningkatkan rentang gerak, dan menambah kekuatan otot. Namun dalam meta-analisis Tao dan rekan (2025), perubahan tonus otot tidak bermakna secara statistik. Artinya, manfaat terhadap kekakuan otot belum terbukti kuat.' },
+];
+
+addDiagram(`${IMG}/hidroterapi-cp-manfaat-air.webp`, svg.cards('Mengapa air membantu latihan', 'Dirangkum dari Gorter dan Currie (2011) serta Xiang dkk. (2024)', [
+  { h: 'Daya apung', items: ['Mengurangi beban tubuh', 'Gerakan terasa lebih ringan', 'Anak bisa mencoba posisi baru'] },
+  { h: 'Tahanan air', items: ['Melatih kekuatan otot', 'Gerakan lebih terkontrol', 'Beban bertambah sesuai kecepatan'] },
+  { h: 'Suasana bermain', items: ['Latihan terasa seperti main', 'Motivasi anak meningkat', 'Ruang bergerak lebih bebas'] },
+]));
+addDiagram(`${IMG}/hidroterapi-cp-bukti.webp`, svg.grid('Ringkasan bukti penelitian', 'Tiga tinjauan terbaru tentang terapi akuatik dan cerebral palsy', ['Penelitian', 'Cakupan', 'Temuan utama'], [
+  ['Pauluka dkk., 2025', '15 uji acak, 369 anak usia 2 sampai 18 tahun', 'Bukti kualitas rendah; latihan air sebanding dengan latihan darat'],
+  ['Tao dkk., 2025', '16 uji acak, hidroterapi vs perawatan konvensional', 'Motorik kasar membaik; program lebih dari 10 minggu lebih jelas'],
+  ['Xiang dkk., 2024', '18 artikel, cerebral palsy spastik', 'Motorik kasar, jalan, kekuatan otot, kualitas hidup membaik'],
+]));
+addDiagram(`${IMG}/hidroterapi-cp-keamanan.webp`, svg.cards('Keamanan sebelum dan saat terapi', 'Hal yang perlu dibicarakan dengan dokter dan terapis', [
+  { h: 'Sebelum mulai', items: ['Konsultasi dokter anak', 'Bahas riwayat kejang', 'Cek luka kulit dan infeksi'] },
+  { h: 'Saat di kolam', items: ['Pendampingan satu lawan satu', 'Terapis terlatih di air', 'Kolam bersih dan aman'] },
+  { h: 'Setelah sesi', items: ['Perhatikan kelelahan', 'Keringkan dan hangatkan tubuh', 'Catat perubahan anak'] },
+]));
+addDiagram(`${IMG}/hidroterapi-cp-langkah.webp`, svg.flow('Langkah memulai hidroterapi', 'Disusun dari temuan penelitian dan praktik rehabilitasi', [
+  { h: 'Konsultasi', d: 'Dokter rehabilitasi medik atau dokter anak.' },
+  { h: 'Tentukan tujuan', d: 'Misalnya berjalan, keseimbangan, atau kebugaran.' },
+  { h: 'Cari terapis', d: 'Fisioterapis yang berpengalaman di air.' },
+  { h: 'Jalankan rutin', d: 'Program cukup panjang, dipadukan latihan darat.' },
+  { h: 'Evaluasi', d: 'Ukur kemajuan bersama terapis secara berkala.' },
+]));
+
+const htBody = [
+  p('<strong>Hidroterapi untuk anak cerebral palsy</strong> adalah latihan dan terapi fisik yang dilakukan di dalam air, biasanya di kolam, untuk membantu anak melatih kemampuan gerak kasar, kekuatan otot, dan kebugaran dengan memanfaatkan daya apung dan tahanan air. Menurut ' + ext(URL_TAO, 'meta-analisis Tao dan rekan (2025)') + ' di jurnal <em>PLOS One</em>, hidroterapi merupakan terapi yang populer bagi anak dengan cerebral palsy dan gangguan neuromotor lain, meskipun efektivitasnya dibandingkan metode fisioterapi lain masih diperdebatkan.'),
+  p('Banyak orang tua tertarik pada terapi air karena anak tampak lebih bebas bergerak dan lebih gembira di kolam. Pertanyaannya, seberapa besar manfaatnya, apakah bisa menggantikan fisioterapi biasa, dan apa saja yang perlu diperhatikan agar aman? Artikel ini merangkum bukti penelitian terbaru tentang hidroterapi atau terapi akuatik untuk anak dengan cerebral palsy, lengkap dengan panduan memulainya.'),
+  toc(htSections),
+
+  '<h2 id="pengertian">Apa itu hidroterapi untuk cerebral palsy</h2>',
+  p('Cerebral palsy adalah sekelompok gangguan gerak dan postur akibat kelainan atau cedera pada otak yang sedang berkembang. Tao dan rekan menggambarkannya sebagai disabilitas yang disebabkan malformasi atau cedera otak yang terjadi sejak masa kehamilan sampai masa bayi. ' + ext(URL_CDC_CP, 'CDC') + ' menyebut cerebral palsy sebagai disabilitas motorik yang paling umum pada masa kanak-kanak. Penjelasan lengkap tentang kondisi ini ada di artikel ' + a('cerebral-palsy-adalah', 'cerebral palsy adalah') + '.'),
+  p('Hidroterapi, yang dalam literatur juga disebut terapi akuatik (<em>aquatic therapy</em>), memindahkan sebagian latihan fisioterapi ke dalam air. Anak melakukan gerakan, latihan keseimbangan, latihan berjalan, atau aktivitas renang yang disesuaikan dengan kemampuannya, dengan pendampingan terapis. Tujuannya tetap sama dengan fisioterapi di darat: meningkatkan kemampuan gerak fungsional agar anak lebih mandiri dalam kegiatan sehari-hari.'),
+  p('Di dalam tinjauan Pauluka dan rekan (2025), latihan berbasis air dikelompokkan menjadi fisioterapi akuatik, metode Halliwick, latihan renang, serta latihan berjalan dan latihan fisik lain di air. Setiap bentuk punya penekanan berbeda, dan bukti penelitiannya pun tidak sama, seperti dijelaskan di bagian berikutnya.'),
+  table('Ringkasan fakta hidroterapi untuk cerebral palsy', ['Pertanyaan', 'Jawaban singkat', 'Sumber'], [
+    ['Untuk siapa diteliti?', 'Anak dan remaja usia 2 sampai 18 tahun, sebagian besar bisa berjalan', 'Pauluka dkk., 2025'],
+    ['Manfaat utama?', 'Perbaikan motorik kasar dengan efek kecil sampai sedang', 'Tao dkk., 2025; Pauluka dkk., 2025'],
+    ['Dibanding latihan darat?', 'Sebanding; fisioterapi akuatik sedikit lebih baik dengan bukti kualitas rendah', 'Pauluka dkk., 2025'],
+    ['Lama program?', 'Lebih dari 10 minggu lebih jelas manfaatnya', 'Tao dkk., 2025'],
+    ['Keseimbangan dan tonus otot?', 'Belum bermakna secara statistik', 'Tao dkk., 2025'],
+    ['Perlu perhatian khusus?', 'Sekitar 42 persen anak CP juga epilepsi (data 2010)', 'CDC'],
+  ]),
+
+  '<h2 id="cara-kerja">Mengapa latihan di air bisa membantu</h2>',
+  p('Air memiliki sifat fisik yang membuatnya berbeda dari latihan di lantai. ' + ext(URL_XIANG, 'Tinjauan Xiang dan rekan (2024)') + ' di jurnal <em>European Journal of Medical Research</em> menyebut terapi akuatik dapat membantu mengurangi spastisitas, meningkatkan rentang gerak, dan menambah kekuatan otot berkat sifat-sifat khusus air.'),
+  diag(`${IMG}/hidroterapi-cp-manfaat-air.webp`, 'Diagram tiga alasan air membantu latihan: daya apung yang mengurangi beban tubuh, tahanan air yang melatih kekuatan, dan suasana bermain yang meningkatkan motivasi', 'Tiga alasan latihan di air dapat membantu anak dengan cerebral palsy, dirangkum dari Gorter dan Currie (2011) serta Xiang dan rekan (2024).'),
+  p('Daya apung mengurangi beban tubuh yang harus ditopang anak. Anak yang di darat kesulitan berdiri atau melangkah tanpa bantuan bisa mencoba posisi dan gerakan baru di air dengan risiko jatuh yang lebih kecil. Inilah sebabnya ' + ext(URL_GORTER, 'Gorter dan Currie (2011)') + ' di <em>International Journal of Pediatrics</em> menyebut program latihan air mungkin sangat bermanfaat bagi anak dan remaja dengan keterbatasan gerak yang berat, ketika aktivitas fisik di darat sulit dilakukan.'),
+  p('Di sisi lain, air juga memberi tahanan pada setiap gerakan. Tahanan ini bisa dimanfaatkan terapis sebagai beban latihan untuk menguatkan otot. Selain itu, suasana di kolam sering terasa seperti bermain, sehingga anak lebih termotivasi mengikuti latihan yang berulang-ulang. Xiang dan rekan juga menyimpulkan bahwa terapi akuatik dapat meningkatkan kemampuan komunikasi sosial anak dengan cerebral palsy spastik, di samping fungsi motoriknya.'),
+  p('Latihan di air juga memberi kesempatan anak bergerak aktif, yang penting bagi kebugaran jantung dan paru. Dalam tinjauannya, Xiang dan rekan menemukan bahwa bentuk latihan aerobik adalah jenis terapi akuatik yang paling sering dipakai, dan terapi akuatik dapat meningkatkan fungsi kardiopulmoner anak dengan cerebral palsy spastik.'),
+
+  '<h2 id="bentuk">Bentuk hidroterapi yang diteliti</h2>',
+  p('Tidak semua terapi air sama. Berikut bentuk-bentuk yang muncul dalam penelitian, sesuai pengelompokan Pauluka dan rekan.'),
+  ul([
+    '<strong>Fisioterapi akuatik.</strong> Latihan terapeutik yang dirancang fisioterapis dan dilakukan di air, misalnya latihan penguatan, peregangan, keseimbangan, dan perubahan posisi. Dalam meta-analisis Pauluka dan rekan, bentuk inilah yang menunjukkan hasil motorik kasar sedikit lebih baik dibanding latihan di darat.',
+    '<strong>Metode Halliwick.</strong> Pendekatan yang mengajarkan kemampuan menyesuaikan diri dan mengendalikan tubuh di air secara bertahap. Pauluka dan rekan tidak menemukan perbedaan bermakna antara Halliwick dan latihan di darat untuk motorik kasar.',
+    '<strong>Latihan renang.</strong> Program berenang yang disesuaikan untuk anak. Hasil untuk motorik kasar juga tidak berbeda bermakna dari latihan di darat menurut meta-analisis yang sama, meski berenang tetap bermanfaat sebagai aktivitas fisik.',
+    '<strong>Latihan berjalan dan latihan fisik lain di air.</strong> Misalnya latihan melangkah di kolam dangkal atau latihan aerobik. Gorter dan Currie mencatat sebagian besar studi setelah 2005 berfokus pada latihan aerobik di air pada anak dan remaja dengan kemampuan fungsi yang lebih baik.',
+  ]),
+  p('Perbedaan ini penting bagi orang tua. Mengajak anak berenang di kolam umum tentu menyenangkan dan sehat, tetapi berbeda dengan sesi fisioterapi akuatik yang punya tujuan latihan terukur. Keduanya bisa saling melengkapi.'),
+
+  '<h2 id="bukti">Apa kata penelitian</h2>',
+  p('Penelitian tentang terapi akuatik untuk cerebral palsy terus bertambah, tetapi kualitasnya beragam. Berikut ringkasan tiga tinjauan terbaru.'),
+  diag(`${IMG}/hidroterapi-cp-bukti.webp`, 'Tabel ringkasan tiga tinjauan penelitian: Pauluka dan rekan 2025, Tao dan rekan 2025, serta Xiang dan rekan 2024, dengan cakupan dan temuan utamanya', 'Ringkasan tiga tinjauan terbaru tentang terapi akuatik untuk anak dengan cerebral palsy.'),
+  p('<strong>Pauluka dan rekan (2025).</strong> ' + ext(URL_PAULUKA, 'Tinjauan sistematis dan meta-analisis di jurnal Child: Care, Health and Development') + ' ini membandingkan latihan di air dengan latihan di darat. Penelitian ini mencakup 15 studi dengan 369 anak usia 2 sampai 18 tahun, sebagian besar bisa berjalan dan memiliki cerebral palsy spastik hemiparesis atau diparesis. Bukti berkualitas rendah menunjukkan fisioterapi akuatik menghasilkan fungsi motorik kasar yang lebih tinggi daripada latihan di darat, dengan efek kecil (empat uji, 93 anak). Tidak ada perbedaan bermakna untuk Halliwick maupun latihan renang. Para penulis menyimpulkan bahwa karena risiko bias yang tinggi, ketidaktepatan, dan inkonsistensi, latihan di air dapat dianggap sebanding dengan latihan di darat.'),
+  p('<strong>Tao dan rekan (2025).</strong> Meta-analisis ini mencakup 16 uji acak yang membandingkan hidroterapi dengan perawatan konvensional. Hasilnya, hidroterapi secara bermakna memperbaiki fungsi motorik kasar, dengan efek yang konsisten pada anak usia 6 tahun ke bawah maupun di atas 6 tahun. Analisis berdasarkan lama program menunjukkan bahwa program lebih dari 10 minggu dikaitkan dengan perbaikan bermakna, sedangkan program 10 minggu atau kurang tidak menunjukkan efek bermakna. Hidroterapi juga menunjukkan kecenderungan positif pada motorik halus, tetapi tidak ada perbaikan bermakna pada keseimbangan maupun tonus otot.'),
+  p('<strong>Xiang dan rekan (2024).</strong> Tinjauan cakupan ini menganalisis 18 artikel tentang terapi akuatik pada cerebral palsy spastik. Para penulis melaporkan perbaikan kemampuan motorik kasar, efisiensi berjalan, kekuatan otot, kemampuan aktivitas sehari-hari, dan kualitas hidup. Mereka juga mencatat bahwa intervensi lima kali seminggu tampak paling efektif dalam studi yang dianalisis, dan bahwa perbaikan fungsi berkaitan dengan usia anak, jenis cerebral palsy, dan tingkat klasifikasi fungsi motorik kasarnya.'),
+  p('Kesimpulan yang adil dari ketiganya: hidroterapi kemungkinan bermanfaat untuk kemampuan motorik kasar, dengan efek yang kecil sampai sedang, dan lebih jelas bila dijalankan cukup lama. Namun hidroterapi belum terbukti jauh lebih unggul daripada latihan di darat, dan banyak studinya kecil dengan risiko bias tinggi. Pauluka dan rekan menyarankan penelitian mendatang membandingkan kombinasi latihan air dan darat dengan latihan darat saja.'),
+
+  '<h2 id="cocok">Siapa yang bisa mendapat manfaat</h2>',
+  p('Sebagian besar penelitian melibatkan anak yang bisa berjalan, terutama dengan cerebral palsy spastik hemiparesis (satu sisi tubuh) atau diparesis (terutama kedua tungkai). Jadi bukti terkuat berlaku untuk kelompok ini. Meski begitu, Gorter dan Currie menekankan bahwa latihan air justru berpotensi sangat bermanfaat bagi anak dengan keterbatasan gerak yang berat, yang sulit beraktivitas fisik di darat, dan mereka menyebut informasi tentang keamanan serta manfaat bagi kelompok ini sangat dibutuhkan.'),
+  p('Data CDC tahun 2010 dari jaringan pemantauan cerebral palsy di Amerika Serikat memberi gambaran keragaman kemampuan anak: sekitar 58,9 persen anak dengan cerebral palsy dapat berjalan mandiri, 7,8 persen berjalan dengan alat bantu genggam, dan 33,3 persen memiliki kemampuan berjalan yang terbatas atau tidak bisa berjalan. Karena kemampuan setiap anak berbeda, program hidroterapi perlu disesuaikan secara individual. Jenis-jenis cerebral palsy lain dibahas di artikel ' + a('cerebral-palsy-ataksik', 'cerebral palsy ataksik') + ' dan ' + a('cerebral-palsy-athetoid-adalah', 'cerebral palsy athetoid') + '.'),
+  p('Hidroterapi juga bisa menarik bagi anak yang mudah bosan dengan latihan di matras. Suasana air yang menyenangkan bisa membuat latihan berulang terasa lebih ringan. Namun ada pula anak yang takut air atau tidak nyaman dengan suara dan suasana kolam. Bagi anak seperti ini, pengenalan perlu dilakukan pelan-pelan, dan keputusan akhir tetap memperhatikan kenyamanan anak.'),
+  p('Usia juga bukan penghalang utama. Tao dan rekan menemukan manfaat motorik kasar yang konsisten baik pada anak usia 6 tahun ke bawah maupun di atas 6 tahun, sedangkan Xiang dan rekan mencatat bahwa besarnya perbaikan berkaitan dengan usia anak, jenis cerebral palsy, dan tingkat klasifikasi fungsi motorik kasarnya. Artinya, dua anak dengan diagnosis yang sama bisa merespons hidroterapi secara berbeda. Karena itu, tujuan dan harapan sebaiknya disusun bersama terapis berdasarkan kondisi anak saat ini, bukan berdasarkan pengalaman anak lain. Pengertian klasifikasi dan kode diagnosis cerebral palsy dapat dibaca di artikel ' + a('kode-icd-10-cerebral-palsy', 'kode ICD-10 cerebral palsy') + '.'),
+
+  '<h2 id="keamanan">Keamanan dan hal yang perlu diperhatikan</h2>',
+  p('Kegiatan di air selalu membawa risiko, sehingga keamanan harus menjadi prioritas. Hal ini terutama penting bagi anak dengan cerebral palsy yang sering memiliki kondisi penyerta. ' + ext(URL_CDC_CP_DATA, 'Data CDC tahun 2010') + ' menunjukkan sekitar 42 persen anak yang teridentifikasi cerebral palsy oleh jaringan pemantauan CDC juga mengalami epilepsi. Kejang di dalam air sangat berbahaya bila anak tidak didampingi dengan baik.'),
+  diag(`${IMG}/hidroterapi-cp-keamanan.webp`, 'Diagram tiga tahap keamanan hidroterapi: sebelum mulai, saat di kolam, dan setelah sesi, masing-masing dengan hal yang perlu diperhatikan', 'Hal yang perlu dibicarakan dengan dokter dan terapis untuk keamanan hidroterapi.'),
+  ul([
+    '<strong>Konsultasi dokter lebih dulu.</strong> Bicarakan riwayat kejang, kondisi jantung dan paru, luka atau infeksi kulit, serta kondisi lain sebelum memulai. Dokter dapat menilai apakah hidroterapi aman untuk anak saat ini.',
+    '<strong>Pendampingan satu lawan satu.</strong> Anak dengan cerebral palsy sebaiknya selalu didampingi terapis atau pendamping terlatih di dalam air, bukan hanya diawasi dari tepi kolam.',
+    '<strong>Pilih fasilitas yang tepat.</strong> Kolam yang bersih, kedalaman yang sesuai, akses masuk yang aman, dan ruang ganti yang memadai memudahkan anak dan pendamping.',
+    '<strong>Perhatikan kelelahan.</strong> Latihan di air bisa melelahkan walau terasa ringan. Perhatikan tanda kelelahan, menggigil, atau rasa tidak nyaman, dan hentikan sesi bila perlu.',
+    '<strong>Perhatikan postur dan kebutuhan khusus.</strong> Anak dengan gangguan menelan, kelainan tulang belakang, atau alat bantu tertentu memerlukan penyesuaian. Masalah tulang belakang pada cerebral palsy dibahas di artikel ' + a('skoliosis-pada-anak-cerebral-palsy', 'skoliosis pada anak cerebral palsy') + '.',
+  ]),
+  p('Dengan persiapan yang baik, hidroterapi bisa menjadi pengalaman yang aman dan menyenangkan. Kuncinya adalah komunikasi terbuka antara orang tua, dokter, dan terapis tentang kondisi anak dari waktu ke waktu.'),
+
+  '<h2 id="air-darat">Memadukan latihan air dan darat</h2>',
+  p('Karena bukti menunjukkan latihan di air sebanding dengan latihan di darat, pertanyaan yang lebih berguna bagi orang tua bukan "mana yang lebih baik", melainkan "bagaimana keduanya bisa saling melengkapi". Pauluka dan rekan secara khusus menyarankan agar penelitian mendatang membandingkan kombinasi latihan air dan darat dengan latihan darat saja, karena pendekatan gabungan inilah yang paling mendekati praktik sehari-hari.'),
+  p('Dalam praktik, air sering dipakai sebagai tempat anak mencoba gerakan yang belum bisa ia lakukan di darat, misalnya berdiri dengan topangan lebih ringan atau melangkah tanpa takut jatuh. Setelah itu, terapis biasanya membantu anak memindahkan kemampuan tersebut ke darat, karena pada akhirnya anak perlu bergerak di lingkungan sehari-hari: di rumah, di sekolah, dan di tempat umum. Latihan darat juga tetap penting untuk kemampuan yang tidak bisa dilatih di air, seperti berpindah dari kursi ke tempat tidur atau memakai alat bantu jalan.'),
+  p('Bagi keluarga, pertimbangan praktis juga menentukan. Akses ke kolam terapi, biaya, waktu tempuh, dan kenyamanan anak di air berbeda-beda. Bila hidroterapi sulit dijangkau secara rutin, program latihan darat yang konsisten di rumah dan di tempat terapi tetap memberi manfaat. Sebaliknya, bila anak sangat menikmati air dan sulit termotivasi di matras, sesi air bisa menjadi cara menjaga semangat latihan.'),
+  p('Sebelum memutuskan, orang tua bisa mengajukan beberapa pertanyaan kepada terapis: apa tujuan spesifik sesi air untuk anak saya, bagaimana kemajuan akan diukur, berapa lama program direncanakan, bagaimana prosedur keamanan bila anak kejang atau tersedak air, dan latihan apa yang perlu dilanjutkan di rumah. Jawaban atas pertanyaan ini membantu memastikan hidroterapi benar-benar menjadi bagian dari rencana terapi yang terarah, bukan sekadar kegiatan tambahan.'),
+
+  '<h2 id="memulai">Cara memulai hidroterapi</h2>',
+  p('Bila orang tua tertarik mencoba hidroterapi, langkah berikut dapat menjadi panduan. Langkah ini disusun dari temuan penelitian di atas dan praktik rehabilitasi pada umumnya.'),
+  diag(`${IMG}/hidroterapi-cp-langkah.webp`, 'Diagram alur lima langkah memulai hidroterapi: konsultasi dokter, tentukan tujuan, cari terapis berpengalaman, jalankan rutin bersama latihan darat, dan evaluasi berkala', 'Langkah memulai hidroterapi untuk anak dengan cerebral palsy.'),
+  ul([
+    '<strong>Konsultasi dengan dokter.</strong> Dokter spesialis rehabilitasi medik atau dokter anak dapat menilai kesiapan anak dan merujuk ke layanan yang sesuai.',
+    '<strong>Tentukan tujuan yang jelas.</strong> Misalnya memperbaiki cara berjalan, melatih keseimbangan duduk, menambah kekuatan tungkai, atau meningkatkan kebugaran. Tujuan yang jelas memudahkan evaluasi.',
+    '<strong>Cari fisioterapis berpengalaman di air.</strong> Tanyakan pengalaman terapis menangani anak dengan cerebral palsy di kolam, serta bagaimana mereka menjaga keamanan.',
+    '<strong>Jalankan cukup lama dan rutin.</strong> Temuan Tao dan rekan menunjukkan manfaat lebih jelas pada program lebih dari 10 minggu. Padukan dengan latihan di darat, karena bukti menunjukkan keduanya sebanding dan saling melengkapi.',
+    '<strong>Evaluasi kemajuan.</strong> Minta terapis mengukur kemajuan secara berkala, misalnya kemampuan berdiri, berjalan, atau berpindah posisi, agar program bisa disesuaikan.',
+  ]),
+  p('Hidroterapi bukan satu-satunya pilihan. Banyak latihan bisa dilakukan di rumah dengan panduan terapis, seperti dijelaskan di artikel ' + a('latihan-fisioterapi-anak-di-rumah', 'latihan fisioterapi anak di rumah') + '. Terapi lain yang sering dipadukan antara lain ' + a('terapi-okupasi-untuk-anak-cerebral-palsy', 'terapi okupasi untuk anak cerebral palsy') + ', ' + a('terapi-fisik-untuk-abk', 'terapi fisik untuk ABK') + ', dan ' + a('terapi-pijat-anak-cerebral-palsy', 'terapi pijat anak cerebral palsy') + '. Kemandirian sehari-hari, seperti berpakaian sendiri, dibahas di artikel ' + a('self-dressing-anak-cerebral-palsy-tips', 'tips self-dressing anak cerebral palsy') + '.'),
+  p('Yang terpenting, pilih terapi yang bisa dijalankan secara konsisten, aman, dan disukai anak. Latihan yang dinikmati anak biasanya lebih mudah dipertahankan dalam jangka panjang, dan konsistensi itulah yang membantu anak berkembang sesuai potensinya.'),
+
+  '<h2 id="faq">Pertanyaan yang sering diajukan</h2>',
+  faqBlock(htFaq),
+];
+
+articles.push({
+  slug: 'hidroterapi-anak-cerebral-palsy',
+  titleTag: 'Hidroterapi Anak Cerebral Palsy: Manfaat, Bukti, Keamanan | YUKA',
+  metaDesc: 'Hidroterapi untuk anak cerebral palsy: pengertian terapi akuatik, mengapa air membantu latihan, bentuk terapi (fisioterapi akuatik, Halliwick, renang), bukti penelitian terbaru, keamanan, dan cara memulainya.',
+  keywords: 'hydrotherapy anak cerebral palsy, hidroterapi cerebral palsy, terapi air anak cp, terapi akuatik cerebral palsy, aquatic therapy cerebral palsy',
+  ogTitle: 'Hidroterapi untuk Anak Cerebral Palsy: Manfaat, Bukti, dan Keamanan',
+  ogDesc: 'Panduan untuk orang tua: apa itu hidroterapi, apa kata penelitian, siapa yang cocok, dan cara memulainya dengan aman.',
+  h1: 'Hidroterapi untuk Anak Cerebral Palsy: Manfaat, Bukti Penelitian, dan Keamanan',
+  crumb: 'Hidroterapi Anak Cerebral Palsy',
+  category: 'Terapi',
+  datePublished: '2026-12-31T08:00:00+07:00', dateModified: '2026-12-31T08:00:00+07:00',
+  dateDisplay: '31 Desember 2026', readTime: '15 menit baca',
+  authorName: 'Tim YUKA',
+  image: {
+    file: `${IMG}/hidroterapi-anak-cerebral-palsy-hero.webp`, w: 1200, h: 800,
+    alt: 'Perlengkapan kolam di tepi kolam renang: pelampung ban hijau, dua bola, papan pelampung bermotif, beberapa pool noodle hijau, kasur angin, dan keranjang berisi mainan bebek karet',
+    caption: 'Alat bantu apung seperti pool noodle, papan pelampung, dan ban pelampung sering dipakai dalam latihan di air untuk membantu anak menjaga posisi tubuh.',
+    credit: CM(HT_HERO, 'Marcus Quigmire', 'CC BY 2.0'),
+  },
+  bodyHtml: htBody.join('\n'), faq: htFaq,
+  related: [
+    { href: '/artikel/cerebral-palsy-adalah', title: 'Cerebral Palsy Adalah', desc: 'Pengertian, jenis, dan penanganan CP.' },
+    { href: '/artikel/terapi-okupasi-untuk-anak-cerebral-palsy', title: 'Terapi Okupasi untuk Anak CP', desc: 'Melatih kemandirian sehari-hari.' },
+    { href: '/artikel/latihan-fisioterapi-anak-di-rumah', title: 'Latihan Fisioterapi di Rumah', desc: 'Latihan yang bisa dilakukan orang tua.' },
+  ],
+  tags: ['CerebralPalsy', 'Hidroterapi', 'TerapiFisik'],
+  sources: [
+    { url: URL_PAULUKA, label: 'Pauluka dkk. (2025), Child: Care, Health and Development: latihan air vs darat pada anak CP (15 studi, 369 anak)' },
+    { url: URL_TAO, label: 'Tao dkk. (2025), PLOS One: hidroterapi dan kemampuan motorik anak CP (16 uji acak; program lebih dari 10 minggu)' },
+    { url: URL_XIANG, label: 'Xiang dkk. (2024), European Journal of Medical Research: terapi akuatik untuk CP spastik, tinjauan cakupan (18 artikel)' },
+    { url: URL_GORTER, label: 'Gorter dan Currie (2011), International Journal of Pediatrics: program latihan air untuk anak dan remaja dengan CP' },
+    { url: URL_CDC_CP, label: 'CDC: Cerebral Palsy, disabilitas motorik paling umum pada masa kanak-kanak' },
+    { url: URL_CDC_CP_DATA, label: 'CDC (arsip): Data and Statistics for Cerebral Palsy (data 2010: epilepsi 42 persen, kemampuan berjalan)' },
+  ],
+  sourcesCheckedNote: 'Sumber diperiksa 12 Desember 2026. Artikel ini informasi umum untuk orang tua dan guru, bukan pengganti pemeriksaan dokter atau fisioterapis.',
+});
+
 // [ARTIKEL_BERIKUTNYA]
 
 
