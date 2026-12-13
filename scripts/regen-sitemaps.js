@@ -75,9 +75,22 @@ function isSelfCanonical(file) {
   return !tag || tag.includes(`/artikel/${cleanSlug(file)}"`);
 }
 
+// Ahrefs audit 2026-12-13: pre-deployed articles still waiting in
+// publish-schedule.json were listed in the sitemap before blog.html linked them,
+// so crawlers found them with zero internal links ("Orphan page" error). Keep a
+// scheduled article out until the publish workflow removes it from the queue.
+function scheduledFiles() {
+  try {
+    return new Set(JSON.parse(read('publish-schedule.json'))
+      .filter((e) => e.date > TODAY)
+      .map((e) => path.basename(e.file)));
+  } catch { return new Set(); }
+}
+
 function articlePages(meta) {
+  const scheduled = scheduledFiles();
   return fs.readdirSync('artikel')
-    .filter((file) => file.endsWith('.html') && isSelfCanonical(file))
+    .filter((file) => file.endsWith('.html') && isSelfCanonical(file) && !scheduled.has(file))
     .sort()
     .map((file) => {
       const loc = `${SITE}/artikel/${cleanSlug(file)}`;
