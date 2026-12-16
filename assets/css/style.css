@@ -3504,3 +3504,18 @@ p {
         font-size: 1.25rem;
     }
 }
+
+/* E2E 2026-12-16: accessibility and motion polish (appended, overrides earlier rules) */
+html{scroll-padding-top:90px}
+.footer h4{color:var(--white)}
+.card-meta{color:var(--gray-700)}
+.form-group input,.form-group textarea,.form-group select{border-color:var(--gray-600)}
+.form-group input:focus-visible,.form-group textarea:focus-visible,.form-group select:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.btn{transition-property:transform,box-shadow,background-color,color,border-color;transition-timing-function:ease-in-out}
+.btn:active{transform:scale(.97)}
+@media (prefers-reduced-motion: reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+html{scroll-behavior:auto}
+.animate-on-scroll,[data-aos]{opacity:1!important;transform:none!important}
+.btn:active{transform:none}
+}

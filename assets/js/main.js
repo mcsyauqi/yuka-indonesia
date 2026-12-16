@@ -24,9 +24,21 @@ function initNavbar() {
 
     // Toggle mobile menu
     if (navbarToggle && navbarMenu) {
+        navbarToggle.setAttribute('aria-expanded', 'false');
+        navbarToggle.setAttribute('aria-controls', 'navbarMenu');
+        const setMenu = function(open) {
+            navbarToggle.classList.toggle('active', open);
+            navbarMenu.classList.toggle('active', open);
+            navbarToggle.setAttribute('aria-expanded', String(open));
+        };
         navbarToggle.addEventListener('click', function() {
-            this.classList.toggle('active');
-            navbarMenu.classList.toggle('active');
+            setMenu(!navbarMenu.classList.contains('active'));
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && navbarMenu.classList.contains('active')) {
+                setMenu(false);
+                navbarToggle.focus();
+            }
         });
 
         // Close menu when clicking on a link
@@ -35,6 +47,7 @@ function initNavbar() {
             link.addEventListener('click', function() {
                 navbarToggle.classList.remove('active');
                 navbarMenu.classList.remove('active');
+                navbarToggle.setAttribute('aria-expanded', 'false');
             });
         });
     }
@@ -247,12 +260,15 @@ function initGalleryLightbox() {
     // Create lightbox element
     const lightbox = document.createElement('div');
     lightbox.className = 'lightbox';
+    lightbox.setAttribute('role', 'dialog');
+    lightbox.setAttribute('aria-modal', 'true');
+    lightbox.setAttribute('aria-label', 'Foto galeri');
     lightbox.innerHTML = `
         <div class="lightbox-content">
-            <button class="lightbox-close" aria-label="Close">&times;</button>
-            <button class="lightbox-prev" aria-label="Previous">&lsaquo;</button>
-            <button class="lightbox-next" aria-label="Next">&rsaquo;</button>
-            <img src="" alt="Gallery Image">
+            <button class="lightbox-close" aria-label="Tutup">&times;</button>
+            <button class="lightbox-prev" aria-label="Foto sebelumnya">&lsaquo;</button>
+            <button class="lightbox-next" aria-label="Foto berikutnya">&rsaquo;</button>
+            <img alt="">
         </div>
     `;
 
@@ -317,6 +333,8 @@ function initGalleryLightbox() {
         .lightbox-next:hover {
             background: rgba(255, 255, 255, 0.2);
         }
+        .gallery-item:focus-visible { outline: 3px solid #2B3A67; outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) { .lightbox { transition: none; } }
         .lightbox-prev { left: -60px; }
         .lightbox-next { right: -60px; }
         @media (max-width: 768px) {
@@ -332,15 +350,33 @@ function initGalleryLightbox() {
     const prevBtn = lightbox.querySelector('.lightbox-prev');
     const nextBtn = lightbox.querySelector('.lightbox-next');
     let currentIndex = 0;
-    const images = Array.from(galleryItems).map(item => item.querySelector('img')?.src).filter(Boolean);
+    const thumbs = Array.from(galleryItems).map(item => item.querySelector('img'));
+    let lastFocus = null;
+    function show(i) {
+        currentIndex = i;
+        const img = thumbs[i];
+        if (!img) return;
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt || '';
+    }
 
-    // Open lightbox
+    // Open lightbox (pointer and keyboard)
     galleryItems.forEach((item, index) => {
-        item.addEventListener('click', function() {
-            currentIndex = index;
-            lightboxImg.src = images[currentIndex];
+        if (!thumbs[index]) return;
+        if (!item.hasAttribute('tabindex')) item.setAttribute('tabindex', '0');
+        item.setAttribute('role', 'button');
+        const caption = item.querySelector('.overlay span');
+        item.setAttribute('aria-label', 'Perbesar foto: ' + ((caption && caption.textContent.trim()) || thumbs[index].alt || ''));
+        const open = function() {
+            lastFocus = item;
+            show(index);
             lightbox.classList.add('active');
             document.body.style.overflow = 'hidden';
+            closeBtn.focus();
+        };
+        item.addEventListener('click', open);
+        item.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
         });
     });
 
@@ -355,19 +391,18 @@ function initGalleryLightbox() {
     function closeLightbox() {
         lightbox.classList.remove('active');
         document.body.style.overflow = '';
+        if (lastFocus) lastFocus.focus();
     }
 
     // Navigation
     prevBtn.addEventListener('click', function(e) {
         e.stopPropagation();
-        currentIndex = (currentIndex - 1 + images.length) % images.length;
-        lightboxImg.src = images[currentIndex];
+        show((currentIndex - 1 + thumbs.length) % thumbs.length);
     });
 
     nextBtn.addEventListener('click', function(e) {
         e.stopPropagation();
-        currentIndex = (currentIndex + 1) % images.length;
-        lightboxImg.src = images[currentIndex];
+        show((currentIndex + 1) % thumbs.length);
     });
 
     // Keyboard navigation
@@ -413,9 +448,22 @@ function initFormValidation() {
             });
 
             if (isValid) {
-                // Show success message
-                showToast('Pesan berhasil dikirim! Kami akan segera menghubungi Anda.');
-                form.reset();
+                // ponytail: static site has no backend, so the message goes to the
+                // foundation's WhatsApp (same number as every other CTA). Add a form
+                // backend here if email delivery is ever wanted.
+                const field = function(n) { const el = form.elements[n]; return el ? el.value.trim() : ''; };
+                const subjectEl = form.elements.subject;
+                const subject = subjectEl && subjectEl.selectedIndex > 0 ? subjectEl.options[subjectEl.selectedIndex].text : '';
+                const text = 'Assalamualaikum, saya ingin menghubungi YUKA.\n\n'
+                    + 'Nama: ' + field('name') + '\n'
+                    + 'Email: ' + field('email') + '\n'
+                    + (field('phone') ? 'Telepon: ' + field('phone') + '\n' : '')
+                    + (subject ? 'Subjek: ' + subject + '\n' : '')
+                    + '\n' + field('message');
+                const url = 'https://wa.me/' + (form.dataset.wa || '6281229912332') + '?text=' + encodeURIComponent(text);
+                const win = window.open(url, '_blank', 'noopener');
+                if (!win) window.location.href = url;
+                showToast('WhatsApp dibuka dengan pesan Anda. Tekan Kirim di WhatsApp agar pesan sampai ke kami.');
             }
         });
     });

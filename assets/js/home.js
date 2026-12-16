@@ -23,8 +23,10 @@ const whenIdle = (fn) =>
 // case of a desktop window being widened past the breakpoint after load, which
 // would otherwise apply aos.css (opacity: 0) with no AOS around to reveal it.
 const desktop = window.matchMedia('(min-width: 768px)');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const startAOS = () => loadScript('assets/vendor/aos.js', () => AOS.init({
+    disable: reduceMotion,
     duration: 800,
     easing: 'ease-out-cubic',
     once: true,
@@ -48,9 +50,11 @@ const initGallery = () => new Swiper('.gallery-swiper', {
     centeredSlides: true,
     loop: true,
     speed: 800,
-    autoplay: {
+    // Auto-advance stops for reduced-motion users and pauses under the pointer.
+    autoplay: reduceMotion ? false : {
         delay: 4000,
         disableOnInteraction: false,
+        pauseOnMouseEnter: true,
     },
     pagination: {
         el: '.swiper-pagination',

@@ -101,8 +101,6 @@
                     ]
                 },
                 "sameAs": [
-                    "https://www.instagram.com/yuka_yogyakarta",
-                    "https://www.facebook.com/yukayogyakarta",
                     "https://wa.me/6281229912332"
                 ]
             },
@@ -283,7 +281,7 @@
                     <svg style="position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#9ca3af;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
                     </svg>
-                    <input type="text" id="blogSearch" placeholder="Cari artikel..." autocomplete="off"
+                    <input type="text" id="blogSearch" name="q" aria-label="Cari artikel" placeholder="Cari artikel..." autocomplete="off"
                         style="width:100%;padding:0.65rem 1rem 0.65rem 2.75rem;border:1.5px solid var(--gray-200);border-radius:50px;font-size:0.95rem;font-family:inherit;outline:none;transition:border-color .2s;box-sizing:border-box;"
                         onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--gray-200)'">
                     <button id="blogSearchClear" onclick="clearSearch()" aria-label="Hapus pencarian"
@@ -313,7 +311,7 @@
             </style>
 
             <!-- Result count -->
-            <p id="blogCount" style="color:var(--gray-500);margin-bottom:1.5rem;font-size:0.9rem;text-align:center;"></p>
+            <p id="blogCount" aria-live="polite" style="color:var(--gray-700);margin-bottom:1.5rem;font-size:0.9rem;text-align:center;"></p>
 
             <div class="blog-grid" id="blogGrid">
                 <!-- Article: Oppositional Defiant Disorder (ODD) pada Anak: Gejala, Penyebab, dan Penanganannya -->
@@ -6695,35 +6693,6 @@
                 <!-- Article: Piramida Sensori Integrasi -->
                 
                 <!-- Article: Pengertian ABK -->
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/museum-gunung-merapi-anak-anak-menonton-auditorium-merah-012.webp" alt="Anak-anak berkebutuhan khusus didampingi guru mengikuti sesi belajar di ruang auditorium" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title">
-                            <a href="artikel/pengertian-abk">Pengertian ABK: Definisi, Jenis, dan Dasar Hukum di Indonesia</a>
-                        </h3>
-                        <p class="card-text">Pengertian ABK adalah anak yang butuh dukungan tambahan agar dapat belajar setara. Pahami definisi, jenis, dasar hukum, dan langkah awal orang tua.</p>
-                        <div class="card-meta">
-                            <span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-                                    <line x1="16" y1="2" x2="16" y2="6"/>
-                                    <line x1="8" y1="2" x2="8" y2="6"/>
-                                    <line x1="3" y1="10" x2="21" y2="10"/>
-                                </svg>
-                                31 Jul 2026
-                            </span>
-                            <span>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                                </svg>
-                                13 menit baca
-                            </span>
-                        </div>
-                    </div>
-                </article>
                 <!-- Article: Hanen Approach Terapi Bahasa Anak -->
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
@@ -6823,21 +6792,9 @@
                 <!-- Article: Hari Autis Sedunia: Dari Kesadaran ke Penerimaan -->
                 <article class="card blog-card animate-on-scroll"><div class="card-image"><img src="Dokumentasi/museum-gunung-merapi-anak-sekolah-kunjungan-museum-foto-bersama-047.webp" alt="Rombongan siswa dan pendamping berfoto bersama saat kunjungan edukasi ke museum sebagai gambaran partisipasi di ruang publik" loading="lazy"></div><div class="card-body"><span class="card-category">Autisme</span><h2 class="card-title"><a href="artikel/hari-autis-sedunia">Hari Autis Sedunia: Dari Kesadaran ke Penerimaan</a></h2><p class="card-excerpt">Hari Autis Sedunia perlu bergerak dari kesadaran menuju penerimaan, akses, partisipasi, dan penghormatan terhadap suara orang autistik.</p><div class="card-meta"><span>30 Juli 2026</span><span>14 menit baca</span></div></div></article>
                 <!-- Article: Person Centered Planning Disabilitas: Panduan Praktis -->
-                <article class="card blog-card animate-on-scroll"><div class="card-image"><img src="Dokumentasi/16-feb-2026-siswa-abk-memotong-sayur-preparing.webp" alt="Siswa berkebutuhan khusus menyiapkan sayur sebagai contoh kegiatan bermakna dalam person centered planning disabilitas" loading="lazy"></div><div class="card-body"><span class="card-category">Pendidikan</span><h2 class="card-title"><a href="artikel/person-centered-planning-disabilitas">Person Centered Planning Disabilitas: Panduan Praktis</a></h2><p class="card-excerpt">Person centered planning disabilitas membantu anak dan keluarga menyusun tujuan berdasarkan pilihan, kekuatan, kebutuhan, dan kehidupan yang diinginkan.</p><div class="card-meta"><span>29 Juli 2026</span><span>13 menit baca</span></div></div></article>
                 <!-- Article: Sekolah SLB untuk Anak Apa? Panduan Memilih -->
-                <article class="card blog-card animate-on-scroll"><div class="card-image"><img src="Dokumentasi/16-feb-2026-siswa-abk-menyiapkan-makanan-dibawa-pulang-02.webp" alt="Siswa berkebutuhan khusus menyiapkan makanan dalam kegiatan belajar keterampilan di sekolah" loading="lazy"></div><div class="card-body"><span class="card-category">Pendidikan</span><h2 class="card-title"><a href="artikel/sekolah-slb-untuk-anak-apa">Sekolah SLB untuk Anak Apa? Panduan Memilih</a></h2><p class="card-excerpt">Sekolah SLB untuk anak apa? Kenali kebutuhan yang dilayani, beda SLB dan inklusi, asesmen, serta checklist memilih sekolah yang sesuai.</p><div class="card-meta"><span>29 Juli 2026</span><span>13 menit baca</span></div></div></article>
                 <!-- Article: Stem Cell Therapy untuk Autisme: Status dan Risiko -->
-                <article class="card blog-card animate-on-scroll"><div class="card-image"><img src="Dokumentasi/16-feb-2026-siswa-abk-menyiapkan-makanan-dibawa-pulang-01.webp" alt="Siswa autistik berlatih keterampilan sehari-hari sebagai bagian dukungan perkembangan berbasis kebutuhan" loading="lazy"></div><div class="card-body"><span class="card-category">Pendidikan</span><h2 class="card-title"><a href="artikel/stem-cell-therapy-untuk-autisme-perkembangan">Stem Cell Therapy untuk Autisme: Status dan Risiko</a></h2><p class="card-excerpt">Stem cell therapy untuk autisme masih diteliti. Pahami status bukti, risiko, uji klinis, klaim yang perlu diwaspadai, dan pertanyaan untuk dokter.</p><div class="card-meta"><span>29 Juli 2026</span><span>14 menit baca</span></div></div></article>
                 <!-- Article: Hiperaktif Artinya Apa? Panduan Aman untuk Orang Tua -->
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image"><img height="900" width="1200" src="Dokumentasi/museum-gunung-merapi-pengunjung-menonton-presentasi-museum-054.webp" alt="Siswa Sekolah Inklusi Taruna Imani YUKA menyimak tayangan presentasi saat kunjungan edukasi ke museum" loading="lazy"></div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h2 class="card-title"><a href="artikel/hiperaktif-artinya">Hiperaktif Artinya Apa? Panduan Aman untuk Orang Tua</a></h2>
-                        <p class="card-excerpt">Hiperaktif artinya aktivitas dan impuls yang tinggi. Pelajari bedanya dengan ADHD, tanda yang perlu dievaluasi, dan dukungan aman untuk anak.</p>
-                        <div class="card-meta"><span>29 Juli 2026</span><span>13 menit baca</span></div>
-                    </div>
-                </article>
                 <!-- Article: Ciri-Ciri ABK: Panduan Deteksi Dini untuk Orang Tua -->
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
@@ -8951,28 +8908,6 @@
                 <!-- Additional Articles -->
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-dua-perempuan-berhijab-belajar-bersama-004.webp" alt="Dua perempuan berhijab belajar bersama di lingkungan pendidikan inklusi YUKA Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title"><a href="artikel/asesmen-abk">Asesmen ABK: Pengertian, Jenis & Prosesnya</a></h3>
-                        <p class="card-text">Asesmen ABK adalah proses evaluasi komprehensif untuk mengetahui kebutuhan, potensi, dan hambatan anak berkebutuhan khusus dalam belajar.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-bersama-outdoor-046.webp" alt="Anak-anak belajar bersama di kegiatan outdoor YUKA, Sleman, Yogyakarta - ilustrasi pembelajaran komunikasi inklusif" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Komunikasi</span>
-                        <h3 class="card-title"><a href="artikel/bahasa-isyarat">Bahasa Isyarat: Jenis & Cara Belajar BISINDO</a></h3>
-                        <p class="card-text">Bahasa isyarat adalah sistem komunikasi visual yang digunakan oleh komunitas tuli. Pelajari jenis dan cara mempelajari BISINDO di Indonesia.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
                         <img src="Dokumentasi/21-jan-2026-siswa-belajar-ruang-kelas-005.webp" alt="Siswa berkebutuhan khusus belajar bersama di ruang kelas Sekolah Inklusi Taruna Imani YUKA, Sleman, Yogyakarta - lingkungan belajar yang mendukung komunikasi termasuk bahasa isyarat BISINDO" loading="lazy">
                     </div>
                     <div class="card-body">
@@ -8984,17 +8919,6 @@
                 </article>
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
-                        <img src="Dokumentasi/cpao-keluarga-muslim-bermain-bersama-053.webp" alt="Keluarga muslim bermain bersama mendampingi anak dengan cerebral palsy di lingkungan yang inklusif" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Disabilitas</span>
-                        <h3 class="card-title"><a href="artikel/cerebral-palsy-adalah">Cerebral Palsy: Jenis, Penyebab & Penanganan</a></h3>
-                        <p class="card-text">Cerebral palsy adalah gangguan gerakan dan postur yang disebabkan oleh kerusakan otak. Pelajari jenis, penyebab, dan cara penanganan pada anak.</p>
-                        <div class="card-meta"><span>2026</span><span>6 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
                         <img src="Dokumentasi/21-jan-2026-spanduk-student-day-sekolah-inklusi-011.webp" alt="Spanduk Student Day di Sekolah Inklusi Taruna Imani YUKA, contoh kegiatan pendidikan inklusi yang didukung melalui program CSR pendidikan" loading="lazy">
                     </div>
                     <div class="card-body">
@@ -9002,17 +8926,6 @@
                         <h3 class="card-title"><a href="artikel/csr-pendidikan">CSR Pendidikan untuk Anak Berkebutuhan Khusus</a></h3>
                         <p class="card-text">Program CSR pendidikan membantu perusahaan berkontribusi pada pendidikan ABK. Pelajari manfaat dan cara memulai program CSR yang berdampak.</p>
                         <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-keluarga-muslim-bermain-bersama-053.webp" alt="Keluarga muslim bermain bersama di lingkungan yang inklusif, menggambarkan kebersamaan dan dukungan bagi semua anggota keluarga termasuk penyandang disabilitas" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Disabilitas</span>
-                        <h3 class="card-title"><a href="artikel/disabilitas-adalah">Disabilitas Adalah: Jenis, Hak & Dukungan</a></h3>
-                        <p class="card-text">Disabilitas adalah kondisi yang membatasi kemampuan seseorang dalam beraktivitas. Pelajari jenis, hak hukum, dan dukungan yang tersedia di Indonesia.</p>
-                        <div class="card-meta"><span>2026</span><span>6 menit baca</span></div>
                     </div>
                 </article>
                 <article class="card blog-card animate-on-scroll">
@@ -9050,50 +8963,6 @@
                 </article>
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-spanduk-student-day-sekolah-inklusi-011.webp" alt="Spanduk hijau bertuliskan Student Day Sekolah Inklusi Taruna Imani terpasang di dinding kayu" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title"><a href="artikel/gpk-adalah">GPK Adalah: Guru Pembimbing Khusus di Sekolah Inklusi dan Dasar Aturannya</a></h3>
-                        <p class="card-text">GPK adalah guru pembimbing khusus di sekolah inklusi. Pahami tugas, syarat, dasar hukum terbaru (Permendikbudristek 48/2023), dan bedanya dengan shadow teacher.</p>
-                        <div class="card-meta"><span>2026</span><span>4 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/artikel/hiperaktif-adalah-kegiatan-seni-candi.webp" alt="Rombongan anak dan pendamping berkostum tari tradisional warna-warni berpose ceria di tangga batu sebuah candi" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">ADHD</span>
-                        <h3 class="card-title"><a href="artikel/hiperaktif-adalah">Hiperaktif: Ciri-Ciri, Penyebab & Cara Menangani</a></h3>
-                        <p class="card-text">Hiperaktif adalah kondisi yang ditandai dengan aktivitas berlebihan, kesulitan fokus, dan impulsivitas. Pelajari ciri-ciri, penyebab, dan cara menanganinya.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-siswa-belajar-di-rumah-tradisional-001.webp" alt="Anak belajar di rumah dengan suasana nyaman dan hangat, ilustrasi homeschooling untuk anak berkebutuhan khusus" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title"><a href="artikel/homeschooling-anak-berkebutuhan-khusus">Homeschooling untuk ABK: Panduan & Legalitas</a></h3>
-                        <p class="card-text">Homeschooling bisa menjadi alternatif pendidikan yang efektif untuk ABK. Pelajari panduan lengkap, biaya, dan aspek legalitasnya di Indonesia.</p>
-                        <div class="card-meta"><span>2026</span><span>6 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-peserta-kelas-memasak-foto-bersama-076.webp" alt="Peserta kelas memasak YUKA foto bersama, menunjukkan semangat kebersamaan dan inklusi sosial di Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Sosial</span>
-                        <h3 class="card-title"><a href="artikel/inklusi-sosial">Inklusi Sosial: Pengertian, Prinsip & Penerapan</a></h3>
-                        <p class="card-text">Inklusi sosial adalah upaya untuk memastikan semua individu, termasuk penyandang disabilitas, dapat berpartisipasi penuh dalam masyarakat.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
                         <img src="Dokumentasi/21-jan-2026-anak-anak-belajar-bersama-guru-013.webp" alt="Anak-anak berkebutuhan khusus belajar bersama guru dalam program intervensi dini di Sekolah Inklusi Taruna Imani YUKA, Sleman, Yogyakarta" loading="lazy">
                     </div>
                     <div class="card-body">
@@ -9105,45 +8974,12 @@
                 </article>
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-bersama-043.webp" alt="Anak-anak belajar memasak bersama di kegiatan YUKA, mengembangkan kecerdasan kinestetik dan interpersonal" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title"><a href="artikel/kecerdasan-majemuk">Kecerdasan Majemuk: 9 Jenis Menurut Howard Gardner</a></h3>
-                        <p class="card-text">Teori kecerdasan majemuk Howard Gardner menjelaskan bahwa manusia memiliki 9 jenis kecerdasan berbeda. Pelajari penerapannya dalam pendidikan ABK.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
                         <img src="Dokumentasi/cocopandan-lemon-ibu-anak-belajar-membuat-kerajinan-004.webp" alt="Ibu dan anak belajar membuat kerajinan bersama, latihan motorik halus melalui aktivitas kreatif di lingkungan YUKA" loading="lazy">
                     </div>
                     <div class="card-body">
                         <span class="card-category">Terapi</span>
                         <h3 class="card-title"><a href="artikel/latihan-motorik-halus">Latihan Motorik Halus: 25+ Aktivitas untuk ABK</a></h3>
                         <p class="card-text">Latihan motorik halus membantu ABK mengembangkan koordinasi tangan dan mata. Temukan 25+ aktivitas yang bisa dilakukan di rumah.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-tradisional-045.webp" alt="Anak-anak belajar memasak tradisional dengan pendekatan Montessori di YUKA, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Terapi</span>
-                        <h3 class="card-title"><a href="artikel/montessori-adalah">Montessori: Metode & Penerapan untuk ABK</a></h3>
-                        <p class="card-text">Metode Montessori menekankan kemandirian dan pembelajaran berbasis sensorik. Pelajari bagaimana metode ini dapat diterapkan untuk anak berkebutuhan khusus.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-membuat-kue-halloween-lucu-032.webp" alt="Anak-anak sedang melatih motorik halus melalui kegiatan membuat kue di YUKA, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Motorik</span>
-                        <h3 class="card-title"><a href="artikel/motorik-halus">Motorik Halus: Tahapan & Cara Stimulasi pada Anak</a></h3>
-                        <p class="card-text">Motorik halus mencakup gerakan kecil yang melibatkan jari tangan dan koordinasi mata. Pelajari tahapan perkembangan dan cara stimulasi yang tepat.</p>
                         <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
                     </div>
                 </article>
@@ -9160,89 +8996,12 @@
                 </article>
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
-                        <img src="Dokumentasi/cpao-kunjungan-kelompok-rumah-tradisional-jawa-056.webp" alt="Kunjungan kelompok ke rumah tradisional Jawa bersama YUKA di Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Sosial</span>
-                        <h3 class="card-title"><a href="artikel/panti-asuhan-yogyakarta">Panti Asuhan & Yayasan Disabilitas di Yogyakarta</a></h3>
-                        <p class="card-text">Daftar lengkap panti asuhan dan yayasan yang mendukung penyandang disabilitas di Yogyakarta, beserta cara membantu dan berkontribusi.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-siswa-belajar-di-rumah-tradisional-001.webp" alt="Siswa-siswa belajar di lingkungan rumah tradisional, pendidikan khusus YUKA Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title"><a href="artikel/pendidikan-khusus">Pendidikan Khusus: Jenis & Program Individual ABK</a></h3>
-                        <p class="card-text">Pendidikan khusus dirancang untuk memenuhi kebutuhan unik ABK. Pelajari jenis layanan, jenis sekolah, dan Program Pembelajaran Individual (PPI).</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-keluarga-muslim-bermain-bersama-053.webp" alt="Keluarga muslim bermain bersama, menggambarkan keharmonisan dan dukungan terhadap penyandang disabilitas di Indonesia" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Disabilitas</span>
-                        <h3 class="card-title"><a href="artikel/penyandang-disabilitas">Penyandang Disabilitas: Hak & Kartu Disabilitas</a></h3>
-                        <p class="card-text">Penyandang disabilitas memiliki hak yang dilindungi undang-undang. Pelajari hak-hak mereka, cara mendapatkan kartu disabilitas, dan dukungan yang tersedia.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-laki-laki-duduk-sofa-014.webp" alt="Anak laki-laki duduk di sofa, ilustrasi artikel perbedaan autis dan ADHD pada anak berkebutuhan khusus" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">ADHD</span>
-                        <h3 class="card-title"><a href="artikel/perbedaan-autis-dan-adhd">Perbedaan Autis dan ADHD: Gejala & Penanganan</a></h3>
-                        <p class="card-text">Autisme dan ADHD sering terlihat mirip namun memiliki perbedaan mendasar. Pelajari gejala, diagnosis, dan penanganan yang tepat untuk masing-masing kondisi.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
                         <img src="Dokumentasi/21-jan-2026-siswa-belajar-di-rumah-tradisional-001.webp" alt="Siswa belajar di lingkungan pendidikan inklusi dengan pendampingan individual, penerapan Program Pembelajaran Individual PPI" loading="lazy">
                     </div>
                     <div class="card-body">
                         <span class="card-category">Pendidikan</span>
                         <h3 class="card-title"><a href="artikel/program-pembelajaran-individual">Program Pembelajaran Individual (PPI) untuk ABK</a></h3>
                         <p class="card-text">Program Pembelajaran Individual adalah rencana pendidikan yang disesuaikan khusus untuk setiap ABK. Pelajari komponen dan cara menyusun PPI yang efektif.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-kue-001.webp" alt="Anak-anak berkebutuhan khusus belajar memasak kue sebagai bagian dari terapi sensori integrasi di YUKA Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Terapi</span>
-                        <h3 class="card-title"><a href="artikel/sensori-integrasi">Sensori Integrasi: Gangguan & Terapi untuk ABK</a></h3>
-                        <p class="card-text">Gangguan sensori integrasi mempengaruhi kemampuan otak memproses informasi indera. Pelajari tanda-tanda gangguan dan terapi yang efektif untuk ABK.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/artikel/strategi-mengajar-anak-autis-di-kelas-pendampingan.webp" alt="Peserta duduk di lantai menunjuk lembar kerja di meja lipat kecil, di meja sebelahnya ada gunting dan bahan kerajinan" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Pendidikan</span>
-                        <h3 class="card-title"><a href="artikel/shadow-teacher-adalah">Shadow Teacher Adalah: Peran, Tugas, Syarat, dan Bedanya dengan GPK</a></h3>
-                        <p class="card-text">Shadow teacher adalah pendamping individual ABK di kelas. Pahami tugas, syarat, status hukum, dan bedanya dengan GPK menurut aturan terbaru.</p>
-                        <div class="card-meta"><span>2026</span><span>4 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-siswa-belajar-ruang-kelas-tradisional-006.webp" alt="Siswa-siswa belajar di ruang kelas Sekolah Luar Biasa, suasana pembelajaran yang inklusif dan menyenangkan" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Sekolah</span>
-                        <h3 class="card-title"><a href="artikel/slb-adalah">SLB Adalah: Jenis, Kurikulum & Daftar SLB Yogyakarta</a></h3>
-                        <p class="card-text">SLB (Sekolah Luar Biasa) adalah lembaga pendidikan khusus untuk ABK. Pelajari jenis SLB, kurikulum yang digunakan, dan daftar SLB di Yogyakarta.</p>
                         <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
                     </div>
                 </article>
@@ -9259,72 +9018,6 @@
                 </article>
                 <article class="card blog-card animate-on-scroll">
                     <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-anak-anak-belajar-di-rumah-002.webp" alt="Anak-anak belajar di rumah dengan pendampingan, menggambarkan suasana belajar yang mendukung bagi anak slow learner" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Belajar</span>
-                        <h3 class="card-title"><a href="artikel/slow-learner">Slow Learner: Ciri-Ciri, Penyebab & Cara Mengajar</a></h3>
-                        <p class="card-text">Slow learner adalah anak yang memiliki kemampuan belajar di bawah rata-rata namun tidak termasuk tunagrahita. Pelajari ciri-ciri dan strategi mengajar yang efektif.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-ibu-anak-membuat-kue-bersama-007.webp" alt="Ibu dan anak membuat kue bersama sebagai aktivitas stimulasi bicara dan komunikasi anak" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Bicara</span>
-                        <h3 class="card-title"><a href="artikel/speech-delay-adalah">Speech Delay: Penyebab, Tanda & Cara Menangani Anak</a></h3>
-                        <p class="card-text">Speech delay atau keterlambatan bicara pada anak perlu ditangani sedini mungkin. Pelajari penyebab, tanda-tanda, dan cara penanganan yang tepat.</p>
-                        <div class="card-meta"><span>2026</span><span>6 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-bermain-kartu-rumah-tropis-012.webp" alt="Anak-anak bermain kartu sebagai bagian dari aktivitas terapi di lingkungan YUKA, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Terapi</span>
-                        <h3 class="card-title"><a href="artikel/terapi-aba">Terapi ABA: Metode, Manfaat & Penerapan Anak Autis</a></h3>
-                        <p class="card-text">Terapi ABA (Applied Behavior Analysis) adalah salah satu terapi paling efektif untuk anak autis. Pelajari metode, manfaat, dan cara penerapannya.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-bersama-043.webp" alt="Anak-anak sedang melakukan kegiatan terapi bermain melalui aktivitas memasak bersama di YUKA, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Terapi</span>
-                        <h3 class="card-title"><a href="artikel/terapi-bermain">Terapi Bermain untuk Anak Berkebutuhan Khusus</a></h3>
-                        <p class="card-text">Terapi bermain memanfaatkan aktivitas bermain untuk membantu ABK mengembangkan keterampilan sosial, emosional, dan kognitif secara menyenangkan.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-kue-001.webp" alt="Anak-anak berkebutuhan khusus belajar memasak kue sebagai bagian dari terapi okupasi di YUKA, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Terapi</span>
-                        <h3 class="card-title"><a href="artikel/terapi-okupasi">Terapi Okupasi untuk Anak Berkebutuhan Khusus</a></h3>
-                        <p class="card-text">Terapi okupasi membantu ABK mengembangkan kemampuan untuk melakukan aktivitas sehari-hari secara mandiri. Pelajari manfaat dan prosesnya.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/21-jan-2026-keluarga-belajar-bersama-dirumah-003.webp" alt="Keluarga belajar bersama di rumah, mendukung perkembangan bicara dan bahasa anak" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Terapi</span>
-                        <h3 class="card-title"><a href="artikel/terapi-wicara">Terapi Wicara untuk Anak Berkebutuhan Khusus</a></h3>
-                        <p class="card-text">Terapi wicara membantu ABK mengembangkan kemampuan komunikasi verbal dan non-verbal. Pelajari jenis, manfaat, dan proses terapi wicara.</p>
-                        <div class="card-meta"><span>2026</span><span>4 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
                         <img src="Dokumentasi/21-jan-2026-anak-anak-belajar-bersama-guru-013.webp" alt="Anak-anak belajar bersama guru di lingkungan pendidikan inklusi YUKA, menunjukkan pendampingan terapis speech delay dalam proses pembelajaran" loading="lazy">
                     </div>
                     <div class="card-body">
@@ -9332,39 +9025,6 @@
                         <h3 class="card-title"><a href="artikel/terapis-speech-delay">Terapis Speech Delay: Cara Menemukan & Biaya Terapi</a></h3>
                         <p class="card-text">Panduan menemukan terapis speech delay yang tepat untuk anak Anda. Pelajari cara memilih terapis, estimasi biaya, dan apa yang diharapkan dari terapi.</p>
                         <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-kunjungan-kelompok-rumah-tradisional-jawa-056.webp" alt="Anak-anak didampingi guru mengunjungi rumah tradisional Jawa dalam program wisata edukasi YUKA, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Disabilitas</span>
-                        <h3 class="card-title"><a href="artikel/tuna-daksa-adalah">Tuna Daksa: Pengertian, Jenis & Dukungan</a></h3>
-                        <p class="card-text">Tuna daksa adalah istilah untuk individu dengan keterbatasan fisik atau motorik. Pelajari pengertian, jenis, dan bentuk dukungan yang diperlukan.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-kegiatan-pembelajaran-tradisional-057.webp" alt="Anak-anak sedang mengikuti kegiatan pembelajaran di YUKA, Yayasan Ukhuwah Kaffah Amanatullah, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Disabilitas</span>
-                        <h3 class="card-title"><a href="artikel/tuna-rungu-adalah">Tuna Rungu: Pengertian, Jenis & Komunikasi</a></h3>
-                        <p class="card-text">Tuna rungu adalah kondisi kehilangan pendengaran sebagian atau seluruhnya. Pelajari jenis, penyebab, dan cara berkomunikasi dengan penyandang tuna rungu.</p>
-                        <div class="card-meta"><span>2026</span><span>5 menit baca</span></div>
-                    </div>
-                </article>
-                <article class="card blog-card animate-on-scroll">
-                    <div class="card-image">
-                        <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-tradisional-069.webp" alt="Anak-anak mengikuti kegiatan pembelajaran di YUKA, Sleman, Yogyakarta" loading="lazy">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-category">Disabilitas</span>
-                        <h3 class="card-title"><a href="artikel/tuna-wicara-adalah">Tuna Wicara: Pengertian, Penyebab & Penanganan</a></h3>
-                        <p class="card-text">Tuna wicara adalah kondisi ketidakmampuan bicara yang mempengaruhi komunikasi. Pelajari penyebab, jenis, dan cara mendukung penyandang tuna wicara.</p>
-                        <div class="card-meta"><span>2026</span><span>4 menit baca</span></div>
                     </div>
                 </article>
             </div>
@@ -9393,7 +9053,15 @@
         let searchQuery = '';
         let visibleCount = BATCH;
 
-        const allCards = Array.from(document.querySelectorAll('#blogGrid .blog-card'));
+        // Guard against a card being inserted twice by the publish workflow.
+        const seenHref = new Set();
+        const allCards = Array.from(document.querySelectorAll('#blogGrid .blog-card')).filter(card => {
+            const a = card.querySelector('.card-title a') || card.querySelector('a');
+            const href = a ? a.getAttribute('href') : '';
+            if (href && seenHref.has(href)) { card.remove(); return false; }
+            seenHref.add(href);
+            return true;
+        });
 
         function getCardCategory(card) {
             const el = card.querySelector('.card-category');
@@ -9440,6 +9108,7 @@
             visibleCount = BATCH;
             document.querySelectorAll('.chip').forEach(c => {
                 c.classList.toggle('chip-active', c.dataset.cat === cat);
+                c.setAttribute('aria-pressed', String(c.dataset.cat === cat));
             });
             render();
         };
@@ -9465,6 +9134,15 @@
             document.getElementById('blogSearchClear').style.display = searchQuery ? 'block' : 'none';
             render();
         });
+
+        // Deep link: /blog?q=... (advertised to search engines via SearchAction)
+        const initialQ = new URLSearchParams(window.location.search).get('q');
+        if (initialQ) {
+            const box = document.getElementById('blogSearch');
+            box.value = initialQ;
+            searchQuery = initialQ.toLowerCase().trim();
+            document.getElementById('blogSearchClear').style.display = 'block';
+        }
 
         // Initial render
         render();
@@ -9496,21 +9174,6 @@
                     <div class="brand-name">YUKA</div>
                     <p>Yayasan Ukhuwah Kaffah Amanatullah adalah lembaga sosial, pendidikan, dan dakwah yang berfokus pada pendidikan inklusi untuk anak berkebutuhan khusus di Sleman, Yogyakarta.</p>
                     <div class="social-links">
-                        <a href="#" aria-label="Instagram">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                            </svg>
-                        </a>
-                        <a href="#" aria-label="Facebook">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-                            </svg>
-                        </a>
-                        <a href="#" aria-label="YouTube">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                            </svg>
-                        </a>
                         <a href="https://wa.me/6281229912332" aria-label="WhatsApp">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
