@@ -9,7 +9,7 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - Program utama: Sekolah Inklusi Taruna Imani, pendidikan inklusi ABK, program terapi, donasi/beasiswa, sosial dan dakwah Islam
 - Target: orang tua ABK, donatur, relawan, guru/pendamping pendidikan khusus, perusahaan CSR
 - Tone: hangat, caring, profesional, informatif, islami
-- Visual: navy `#2B3A67`, gold `#FFD700`, accent red/cyan, font Poppins + Amiri
+- Visual (dicek live 2026-12-16 terhadap token `:root` di `assets/css/style.css`): primary navy `#2B3A67` (light `#3D4F8A`, dark `#1A2544`), secondary gold `#FFD700` (pasangan gradien `#FFE082`), accent orange `#FF6F00`, accent red `#E53935` dan cyan `#00BCD4` terdefinisi tapi belum dipakai di halaman utama. Teks sekunder minimal `--gray-700` `#616161` (`--gray-500` `#9E9E9E` gagal kontras 4.5:1 di latar putih). Font Poppins 400/500/600/700, Amiri hanya untuk teks Arab di /donasi.
 
 ### Tech Stack
 - Static HTML + CSS + vanilla JS, no app framework
