@@ -1807,6 +1807,12 @@
       <priority>0.7</priority>
     </url>
     <url>
+      <loc>https://www.yukaindonesia.com/artikel/sindrom-williams-pada-anak</loc>
+      <lastmod>2026-12-18</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+    </url>
+    <url>
       <loc>https://www.yukaindonesia.com/artikel/skoliosis-pada-anak-cerebral-palsy</loc>
       <lastmod>2026-09-28</lastmod>
       <changefreq>monthly</changefreq>
@@ -2294,7 +2300,7 @@
     </url>
     <url>
       <loc>https://www.yukaindonesia.com/blog</loc>
-      <lastmod>2026-12-16</lastmod>
+      <lastmod>2026-12-17</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
     </url>
