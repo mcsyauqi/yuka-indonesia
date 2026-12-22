@@ -18,7 +18,7 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 
 ### Tech Stack
 - Static HTML + CSS + vanilla JS, no app framework
-- Hosting: Vercel with `cleanUrls: true`
+- Hosting: Coolify, not Vercel. Live routing is in the Coolify field `custom_nginx_configuration`; `vercel.json` is not read in production (see `CLAUDE.md`)
 - Main config: `vercel.json`, `robots.txt`, `llms.txt`
 - CSS: `assets/css/style.css` (68KB) and minified `assets/css/style.min.css` (51KB)
 - JS: `assets/js/main.js` (18KB), `assets/js/main.min.js` (17KB), `assets/js/analytics.js` (15KB)
