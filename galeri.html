@@ -42,13 +42,8 @@
 
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap"></noscript>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
     <!-- Favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
@@ -87,8 +82,11 @@
         }
     }
     </script>
+    <link data-gaya rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link data-gaya rel="preload" href="/assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link data-gaya rel="stylesheet" href="/assets/css/style.min.css?v=0e682a1a">
 </head>
-<body>
+<body class="yk">
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="container">
@@ -106,11 +104,7 @@
                 <a href="/donasi" class="btn btn-primary btn-sm">Donasi</a>
             </div>
 
-            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <button class="navbar-toggle" id="navbarToggle" type="button">Menu</button>
         </div>
     </nav>
 
@@ -132,13 +126,13 @@
          ===================================================== -->
     <section class="section bg-white">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="section-header">
                 <span class="subtitle">Life Skill - 15 Februari 2026</span>
                 <h2>Kegiatan Memasak Bersama</h2>
                 <p>Setiap hari Sabtu, siswa-siswa Sekolah Inklusi Taruna Imani belajar keterampilan hidup melalui kegiatan memasak. Dari mempersiapkan bahan, memasak bersama, hingga menyajikan makanan untuk dibawa pulang.</p>
             </div>
 
-            <div class="gallery-grid animate-on-scroll" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="gallery-grid sisa-3">
                 <div class="gallery-item">
                     <img src="Dokumentasi/16-feb-2026-siswa-abk-selfie-kegiatan-memasak.webp" alt="Siswa ABK berfoto bersama saat kegiatan memasak" width="800" height="600" loading="lazy">
                     <div class="overlay"><span>Keceriaan Memasak Bersama</span></div>
@@ -168,13 +162,13 @@
          ===================================================== -->
     <section class="section bg-white">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="section-header">
                 <span class="subtitle">Wisata Edukasi</span>
                 <h2>Menjelajah Warisan Budaya di Candi Plaosan</h2>
                 <p>Anak-anak YUKA belajar mengenal sejarah dan budaya Nusantara melalui kunjungan ke Candi Plaosan. Dengan mengenakan kostum tradisional, mereka merasakan langsung keindahan warisan leluhur.</p>
             </div>
 
-            <div class="gallery-grid animate-on-scroll" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="gallery-grid sisa-2 genap">
                 <div class="gallery-item">
                     <img src="Dokumentasi/candi-plaosan-anak-anak-kostum-tradisional-borobudur-014.webp" alt="Anak-anak YUKA mengenakan kostum tradisional Jawa" width="800" height="600" loading="lazy">
                     <div class="overlay"><span>Bangga Berbusana Tradisional</span></div>
@@ -264,13 +258,13 @@
          ===================================================== -->
     <section class="section bg-primary-light">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="section-header">
                 <span class="subtitle">Kelas Keterampilan</span>
                 <h2>Belajar Memasak dengan Cinta</h2>
                 <p>Program kelas kuliner mengajarkan anak-anak keterampilan memasak sebagai bekal kemandirian. Dari membuat kue hingga masakan tradisional, semua dilakukan dengan penuh kegembiraan.</p>
             </div>
 
-            <div class="gallery-grid animate-on-scroll" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="gallery-grid sisa-2 genap">
                 <div class="gallery-item">
                     <img src="Dokumentasi/cpao-anak-anak-belajar-memasak-kue-001.webp" alt="Belajar membuat kue" width="800" height="600" loading="lazy">
                     <div class="overlay"><span>Chef Cilik Beraksi</span></div>
@@ -360,13 +354,13 @@
          ===================================================== -->
     <section class="section bg-white">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="section-header">
                 <span class="subtitle">Wisata Sains</span>
                 <h2>Petualangan Sains di Museum Gunung Merapi</h2>
                 <p>Kunjungan ke Museum Gunung Merapi memberikan pengalaman belajar yang menyenangkan tentang geologi dan kebencanaan. Anak-anak belajar memahami alam dengan cara yang interaktif.</p>
             </div>
 
-            <div class="gallery-grid animate-on-scroll" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="gallery-grid sisa-2 genap">
                 <div class="gallery-item">
                     <img src="Dokumentasi/museum-gunung-merapi-anak-anak-dalam-bus-traveling-001.webp" alt="Perjalanan menuju museum" width="800" height="600" loading="lazy">
                     <div class="overlay"><span>Perjalanan Dimulai</span></div>
@@ -456,13 +450,13 @@
          ===================================================== -->
     <section class="section bg-primary-light">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="section-header">
                 <span class="subtitle">Kreativitas</span>
                 <h2>Kreativitas Tanpa Batas</h2>
                 <p>Melalui kegiatan membatik, eksperimen sains, dan berbagai kerajinan tangan, anak-anak mengembangkan kreativitas dan keterampilan motorik mereka dengan cara yang menyenangkan.</p>
             </div>
 
-            <div class="gallery-grid animate-on-scroll" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="gallery-grid genap">
                 <div class="gallery-item">
                     <img src="Dokumentasi/cocopandan-lemon-pelatihan-membatik-wanita-berhijab-001.webp" alt="Pelatihan membatik" width="800" height="600" loading="lazy">
                     <div class="overlay"><span>Belajar Membatik</span></div>
@@ -496,13 +490,13 @@
          ===================================================== -->
     <section class="section bg-white">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="section-header">
                 <span class="subtitle">Keseharian YUKA</span>
                 <h2>Aktivitas Belajar di Sekolah</h2>
                 <p>Dokumentasi kegiatan belajar mengajar sehari-hari di Sekolah Inklusi Taruna Imani YUKA.</p>
             </div>
 
-            <div class="gallery-grid animate-on-scroll" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="gallery-grid sisa-2 genap">
                 <div class="gallery-item">
                     <img src="Dokumentasi/21 Jan 2026/IMG_8414.webp" alt="Pelatihan keterampilan" width="800" height="600" loading="lazy">
                     <div class="overlay"><span>Pelatihan Keterampilan</span></div>
@@ -645,13 +639,13 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Yayasan Ukhuwah Kaffah Amanatullah. Hak Cipta Dilindungi.</p>
-                <p>Dibuat dengan <span style="color: #e74c3c;">&hearts;</span> oleh <a href="https://creativism.id" target="_blank">Creativism</a></p>
+                <p>Dibuat dengan <span>&hearts;</span> oleh <a href="https://creativism.id" target="_blank">Creativism</a></p>
             </div>
         </div>
     </footer>
 
     <!-- JavaScript -->
-    <script src="assets/js/main.min.js" defer></script>
+    <script src="assets/js/main.min.js?v=d8b30d30" defer></script>
 
     <script src="assets/js/analytics.js" defer></script>
 <script src="/assets/js/yuka-conversions.js" defer></script>

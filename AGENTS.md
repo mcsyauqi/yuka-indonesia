@@ -9,7 +9,7 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - Program utama: Sekolah Inklusi Taruna Imani, pendidikan inklusi ABK, program terapi, donasi/beasiswa, sosial dan dakwah Islam
 - Target: orang tua ABK, donatur, relawan, guru/pendamping pendidikan khusus, perusahaan CSR
 - Tone: hangat, caring, profesional, informatif, islami
-- Visual: navy `#2B3A67`, gold `#FFD700`, accent red `#E53935` / cyan `#00BCD4`, font Poppins + Amiri
+- Visual: lihat bagian "Desain situs" di bawah (desain 2026-12-23).
 - Logo: `Logo/Logo.webp` (180×60), favicon `Icon.ico`
 - Address: Jl. Kronggahan Raya II, RT 04 RW 07, Kronggahan II, Trihanggo, Gamping, Sleman (Utara RSA UGM)
 - WhatsApp: +62 812-2991-2332
@@ -20,7 +20,7 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - Static HTML + CSS + vanilla JS, no app framework
 - Hosting: Coolify, not Vercel. Live routing is in the Coolify field `custom_nginx_configuration`; `vercel.json` is not read in production (see `CLAUDE.md`)
 - Main config: `vercel.json`, `robots.txt`, `llms.txt`
-- CSS: `assets/css/style.css` (68KB) and minified `assets/css/style.min.css` (51KB)
+- CSS: `assets/css/style.css` (sumber) dan `assets/css/style.min.css` (hasil `node scripts/redesign/minify-css.js`)
 - JS: `assets/js/main.js` (18KB), `assets/js/main.min.js` (17KB), `assets/js/analytics.js` (15KB)
 - Report generation: `data/node_modules/` has `docx` dependency for DOCX report generation
 - IndexNow key: `18e6b8d14c264b7533b34b39f60e71db` (file exists at root)
@@ -147,11 +147,11 @@ Each article in `artikel/` follows this template:
   - SEO meta tags (title, description, keywords, canonical, robots)
   - Open Graph meta (og:type article, og:url, og:title, og:description, og:image)
   - Favicon: ../Icon.ico
-  - Google Fonts: Poppins + Amiri (preload)
+  - Huruf Poppins dan Amiri dari `assets/fonts/` (dipasang `pasang-desain.js`)
   - Stylesheet: ../assets/css/style.min.css
   - JSON-LD: Article schema (headline, description, image, author, publisher, dates)
   - JSON-LD: FAQPage schema (minimal 7 pertanyaan, sama dengan FAQ yang terlihat)
-  - Inline <style> for article-specific CSS (header, body, TOC, images, share, tags, related)
+  - Tanpa <style> per halaman: semua gaya di assets/css/style.css
 </head>
 <body>
   - <nav> with logo, nav links (clean URLs: /, /tentang, /program, /galeri, /blog, /kontak, /donasi)
@@ -179,6 +179,21 @@ Each article in `artikel/` follows this template:
 - JSON-LD `@id` in some articles still uses `.html` URL — separate issue from social share, not causing GSC redirect errors.
 
 ---
+
+## Desain situs: "Donasi yang Jelas" (dipasang 2026-12-23, pilihan Syauqi)
+
+**Aturan utama: redesign tidak mengubah konten.** Kata, judul, alamat, meta, schema, tautan, dan alt tetap; yang boleh diubah lewat berkas gaya hanya tampilan.
+
+- **Satu sumber gaya:** `assets/css/style.css`. Sesudah mengubahnya: `node scripts/redesign/minify-css.js`, lalu `node scripts/redesign/pasang-desain.js --semua` (memperbarui nomor versi di semua halaman). JANGAN menulis `<style>` per halaman atau atribut `style`; pemasang membuangnya.
+- **Halaman baru dari generator mana pun:** `node scripts/redesign/pasang-desain.js artikel/<slug>.html`. `renderArticlePage()` dan `publish-scheduled.yml` sudah memanggilnya. Pemeriksa: `node scripts/redesign/pasang-desain.js --cek` wajib nol.
+- **Huruf:** Poppins 400/500/600/700 dilayani sendiri dari `assets/fonts/` (tanpa Google Fonts), Amiri hanya untuk teks Arab. h1 54-57 px, h2 38 px, tebal 700, rata kiri.
+- **Warna:** navy `#2B3A67`, navy tua `#1A2544`, kuning `#FFD700`, lavender `#E8EAF6`, abu `#F5F5F5`, krem `#FFF8E6` (garis `#EED98A`, khusus kotak baca juga dan peringatan), kaki halaman `#212121`, teks `#4D5263`.
+- **Ciri:** pita navy dengan foto rapat ke tepi kanan (`.hr`, `.lp-hero`, `.article-header .ah-atas`); bilah kuning berisi fakta (rekening, angka, breadcrumb, tanggal artikel: `.dn`, `.trust`, `.breadcrumb`, `.ah-bilah`); kolom bergaris atas tebal 4 px, yang terakhir kuning (`.programs-grid`, `.kolom`); kartu kuitansi bersobekan titik dengan nominal miring (`.kuitansi`, `.miring`); stabilo kuning pada kalimat (`.stabilo`); ajakan di bilah kuning (`.ajakan`, `.cta-section`); daftar isi menempel di kolom kiri artikel (`.toc`).
+- **Sudut:** tombol 8 px, foto 12 px, blok besar 16 px.
+- **Dilarang kembali:** gradien, kaca buram, bintik melayang, tombol pil, kartu putih berbayang dengan ikon dalam lingkaran, garis aksen di kiri kotak, judul rata tengah, animasi muncul saat digulir (AOS), Swiper, `home.js`.
+- **Foto:** hanya foto yang sudah tayang; foto anak lain menunggu izin orang tua.
+- **Panduan merek:** folder Drive https://drive.google.com/drive/folders/1scDLm2RE-7oNti7GtUu9sezG0mtQ6BSJ (versi lama di subfolder "Versi lama").
+- **Kembali ke versi lama:** tag git `sebelum-redesign-2026-12-23`. Daftar halaman dan kemajuan: `REDESIGN-HALAMAN.md`.
 
 ## Scripts Inventory
 
@@ -313,8 +328,8 @@ Credentials: `D:/Projects/Creativism App/.env` (TRELLO_API_KEY, TRELLO_TOKEN)
 
 ### Report Branding
 - `report-assets/brand.json` — brand colors, font, logo path, website
-- `report-assets/header.html` — branded HTML report header (logo + gradient)
-- `report-assets/footer.html` — branded HTML report footer (navy bar + gold border)
+- `report-assets/header.html` — branded HTML report header (logo di pita navy, bilah kuning)
+- `report-assets/footer.html` — branded HTML report footer (bilah kuning)
 - `report-assets/logo.webp` — logo for reports
 
 ---

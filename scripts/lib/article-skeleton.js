@@ -8,10 +8,11 @@ const fs = require('fs');
 const path = require('path');
 
 const MARKERS = [
-  ['font-poppins', /fonts\.googleapis\.com\/css2\?family=Poppins/],
+  ['font-poppins', /assets\/fonts\/poppins-700-latin\.woff2/],
   ['style.min.css', /assets\/css\/style(\.min)?\.css/],
   ['navbar', /class="navbar"/],
   ["article-header", /class="article-header"/],
+  ['desain-baru (jalankan scripts/redesign/pasang-desain.js)', /class="ah-atas[ "]/],
   ['breadcrumb', /class="breadcrumb"[^>]*>[\s\S]{0,400}?<a /],
   ['card-category', /class="card-category"/],
   ['article-meta', /class="article-meta"/],
@@ -67,7 +68,8 @@ function missingSkeletonParts(html, { root } = {}) {
       // Foto potret hanya lolos kalau kerangka memotongnya (max-height + object-fit: cover di
       // .article-featured-image img), seperti template kanonik. Tanpa itu potret tampil setinggi
       // layar (kasus uu-no-19-tahun-2011-tentang-apa, 2026-10-06).
-      const cropped = /\.article-featured-image img\s*\{[^}]*max-height:[^}]*object-fit:\s*cover/.test(html);
+      // Sejak desain 2026-12-23 potongan hero diatur satu tempat, di assets/css/style.css.
+      const cropped = /class="ah-atas[ "]/.test(html);
       if (s && s.h > s.w && !cropped) missing.push(`hero-portrait-uncropped(${s.w}x${s.h})`);
     }
   }

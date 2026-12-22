@@ -10,8 +10,9 @@
 - **Tone**: Hangat, caring, profesional, informatif, islami
 - **Primary Color**: #2B3A67 (Navy Blue)
 - **Secondary Color**: #FFD700 (Gold)
-- **Accent**: #E53935 (Red), #00BCD4 (Cyan)
-- **Font**: Poppins (primary), Amiri (Arabic)
+- **Pendukung**: navy tua #1A2544, lavender #E8EAF6, krem #FFF8E6
+- **Font**: Poppins (primary), Amiri (Arabic), dilayani sendiri
+- **Desain**: "Donasi yang Jelas", aturan lengkap di CLAUDE.md bagian "Desain situs"
 
 ## Tech Stack
 - Static HTML + CSS (no framework)

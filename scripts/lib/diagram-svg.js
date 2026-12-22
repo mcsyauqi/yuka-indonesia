@@ -1,7 +1,7 @@
 'use strict';
 // Pembuat diagram SVG sederhana untuk gambar isi artikel YUKA (alur, kartu, daftar periksa).
 // Teks ditulis sebagai <text> (bukan raster), warna mengikuti brand: navy #2B3A67, gold #FFD700,
-// cyan #00BCD4, merah #E53935. Kanvas 1200x760 agar tidak terpotong oleh max-height figure 560px.
+// lavender #E8EAF6 (desain 2026-12-23: garis atas tebal, angka besar, tanpa kartu membulat). Kanvas 1200x760 agar tidak terpotong oleh max-height figure 560px.
 const W = 1200, H = 760;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -22,11 +22,11 @@ function tspans(lines, x, y, lh, attrs = '') {
 
 function frame(title, subtitle, inner) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(title)}">
-<rect width="${W}" height="${H}" fill="#F7F8FC"/>
+<rect width="${W}" height="${H}" fill="#FFFFFF"/>
 <rect width="${W}" height="96" fill="#2B3A67"/>
-<rect y="96" width="${W}" height="6" fill="#FFD700"/>
+<rect y="96" width="${W}" height="14" fill="#FFD700"/>
 <text x="48" y="58" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">${esc(title)}</text>
-${subtitle ? `<text x="48" y="142" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#4A5578">${esc(subtitle)}</text>` : ''}
+${subtitle ? `<text x="48" y="150" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#4A5578">${esc(subtitle)}</text>` : ''}
 ${inner}
 <text x="${W - 48}" y="${H - 22}" text-anchor="end" font-family="Poppins, Arial, sans-serif" font-size="18" fill="#7A84A3">Diagram: Tim YUKA (yukaindonesia.com)</text>
 </svg>
@@ -41,11 +41,11 @@ function flow(title, subtitle, steps) {
   steps.forEach((s, i) => {
     const r = Math.floor(i / cols), c = i % cols;
     const x = 48 + c * (bw + 36), y = 176 + r * (bh + 40);
-    inner += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="18" fill="#FFFFFF" stroke="#2B3A67" stroke-width="2"/>`;
-    inner += `<circle cx="${x + 38}" cy="${y + 40}" r="24" fill="#FFD700"/><text x="${x + 38}" y="${y + 49}" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#2B3A67">${i + 1}</text>`;
-    inner += tspans(wrap(s.h, Math.floor((bw - 90) / 13)), x + 74, y + 36, 28, 'font-family="Poppins, Arial, sans-serif" font-size="23" font-weight="700" fill="#2B3A67"');
-    inner += tspans(wrap(s.d, Math.floor(bw / 11.5)), x + 24, y + 108, 27, 'font-family="Poppins, Arial, sans-serif" font-size="19" fill="#333B57"');
-    if (c < cols - 1 && i < steps.length - 1) inner += `<path d="M${x + bw + 6} ${y + bh / 2} l24 0 m-10 -10 l10 10 l-10 10" stroke="#00BCD4" stroke-width="4" fill="none"/>`;
+    inner += `<rect x="${x}" y="${y}" width="${bw}" height="6" fill="${i === steps.length - 1 ? '#FFD700' : '#2B3A67'}"/>`;
+    inner += `<text x="${x}" y="${y + 62}" font-family="Poppins, Arial, sans-serif" font-size="54" font-weight="700" fill="#2B3A67">${i + 1}</text>`;
+    inner += tspans(wrap(s.h, Math.floor((bw - 90) / 13)), x + 58, y + 40, 28, 'font-family="Poppins, Arial, sans-serif" font-size="23" font-weight="700" fill="#2B3A67"');
+    inner += tspans(wrap(s.d, Math.floor(bw / 11.5)), x, y + 112, 27, 'font-family="Poppins, Arial, sans-serif" font-size="19" fill="#333B57"');
+    if (c < cols - 1 && i < steps.length - 1) inner += `<path d="M${x + bw + 6} ${y + bh / 2} l24 0 m-10 -10 l10 10 l-10 10" stroke="#2B3A67" stroke-width="4" fill="none"/>`;
   });
   return frame(title, subtitle, inner);
 }
@@ -59,9 +59,9 @@ function cards(title, subtitle, list) {
   let inner = '';
   list.forEach((card, i) => {
     const x = 48 + i * (bw + 28), y = 176;
-    const col = card.color || '#2B3A67';
-    inner += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="18" fill="#FFFFFF" stroke="${col}" stroke-width="3"/>`;
-    inner += `<rect x="${x}" y="${y}" width="${bw}" height="78" rx="18" fill="${col}"/><rect x="${x}" y="${y + 50}" width="${bw}" height="28" fill="${col}"/>`;
+    const col = i === n - 1 && n > 1 ? '#1A2544' : '#2B3A67'; // satu keluarga navy; card.color lama diabaikan
+    inner += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="12" fill="#E8EAF6"/>`;
+    inner += `<rect x="${x}" y="${y}" width="${bw}" height="78" rx="12" fill="${col}"/><rect x="${x}" y="${y + 50}" width="${bw}" height="28" fill="${col}"/>`;
     inner += tspans(wrap(card.h, Math.floor(bw / 14.5)), x + 22, y + 34, 28, 'font-family="Poppins, Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF"');
     let yy = y + 116;
     for (const it of card.items) {

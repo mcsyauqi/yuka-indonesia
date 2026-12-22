@@ -80,6 +80,8 @@ jobs:
             node scripts/validate-jsonld.js "$file"
             # GA4 key events (donation_cta_click, whatsapp_click) must load on every article.
             node scripts/ensure-conversion-tracking.js "$file"
+            # Desain 2026-12-23: generator lama pun keluar dengan tampilan yang sama.
+            node scripts/redesign/pasang-desain.js "$file"
 
             # Fail early if the article is missing its page shell. Articles here
             # come from a fresh one-off generator each batch, and the 2026-09-05
@@ -148,13 +150,13 @@ jobs:
             DISPLAY_DATE=$(date -d "$pubdate" +"%d %b %Y" 2>/dev/null || date -j -f "%Y-%m-%d" "$pubdate" +"%d %b %Y" 2>/dev/null || echo "$pubdate")
 
             # Append to email rows
-            EMAIL_ROWS="${EMAIL_ROWS}<tr><td style='padding:16px;border-bottom:1px solid #eee'><strong style='font-size:16px'>${title}</strong><br><small style='color:#666'>Kategori: ${category} | ${readtime} | ${DISPLAY_DATE}</small><br><span style='color:#555;font-size:13px'>${desc}</span><br><a href='https://www.yukaindonesia.com/artikel/${slug}' style='display:inline-block;margin-top:8px;padding:8px 16px;background:#2e7d32;color:#ffffff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold'>Baca Artikel &rarr;</a></td></tr>"
+            EMAIL_ROWS="${EMAIL_ROWS}<tr><td style='padding:16px;border-bottom:1px solid #eee'><strong style='font-size:16px'>${title}</strong><br><small style='color:#666'>Kategori: ${category} | ${readtime} | ${DISPLAY_DATE}</small><br><span style='color:#555;font-size:13px'>${desc}</span><br><a href='https://www.yukaindonesia.com/artikel/${slug}' style='display:inline-block;margin-top:8px;padding:8px 16px;background:#2B3A67;color:#ffffff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold'>Baca Artikel &rarr;</a></td></tr>"
 
             # Create blog card HTML. Use the clean URL path in blog links even
             # when the schedule entry keeps the physical .html file path.
             CLEAN_FILE="artikel/$slug"
             CARD="                <!-- Article: $title -->
-                          <article class=\"card blog-card animate-on-scroll\">
+                          <article class=\"card blog-card\">
                               <div class=\"card-image\">
                                   <img src=\"$image\" alt=\"$title\" loading=\"lazy\">
                               </div>
@@ -257,13 +259,13 @@ jobs:
           <html>
           <head><meta charset="UTF-8"></head>
           <body style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;padding:20px">
-            <div style="background:#2e7d32;color:white;padding:20px;border-radius:8px 8px 0 0;text-align:center">
+            <div style="background:#2B3A67;color:white;padding:24px 20px;border-bottom:10px solid #FFD700">
               <h2 style="margin:0">Artikel YUKA Baru Tayang!</h2>
               <p style="margin:5px 0 0;opacity:0.9">${PUBLISHED_COUNT} artikel berhasil dipublikasikan</p>
             </div>
-            <div style="border:1px solid #ddd;border-top:none;padding:20px;border-radius:0 0 8px 8px">
+            <div style="border:1px solid #cfd3e3;border-top:none;padding:20px">
               <p>Halo Kak Syauqi,</p>
-              <p>Berikut artikel yang baru saja dipublikasikan di <a href="https://yukaindonesia.com/blog.html" style="color:#2e7d32">yukaindonesia.com</a>:</p>
+              <p>Berikut artikel yang baru saja dipublikasikan di <a href="https://yukaindonesia.com/blog.html" style="color:#2B3A67">yukaindonesia.com</a>:</p>
               <table style="width:100%;border-collapse:collapse;margin:15px 0">
                 <tbody>
                   ${EMAIL_ROWS}
@@ -274,7 +276,7 @@ jobs:
               </p>
               <hr style="border:none;border-top:1px solid #eee;margin:20px 0">
               <p style="color:#999;font-size:12px;text-align:center">
-                Email otomatis dari GitHub Actions | <a href="https://yukaindonesia.com" style="color:#2e7d32">YUKA Indonesia</a>
+                Email otomatis dari GitHub Actions | <a href="https://yukaindonesia.com" style="color:#2B3A67">YUKA Indonesia</a>
               </p>
             </div>
           </body>

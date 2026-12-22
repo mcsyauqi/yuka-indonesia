@@ -9,7 +9,7 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - Program utama: Sekolah Inklusi Taruna Imani, pendidikan inklusi ABK, program terapi, donasi/beasiswa, sosial dan dakwah Islam
 - Target: orang tua ABK, donatur, relawan, guru/pendamping pendidikan khusus, perusahaan CSR
 - Tone: hangat, caring, profesional, informatif, islami
-- Visual (dicek live 2026-12-16 terhadap token `:root` di `assets/css/style.css`): primary navy `#2B3A67` (light `#3D4F8A`, dark `#1A2544`), secondary gold `#FFD700` (pasangan gradien `#FFE082`), accent orange `#FF6F00`, accent red `#E53935` dan cyan `#00BCD4` terdefinisi tapi belum dipakai di halaman utama. Teks sekunder minimal `--gray-700` `#616161` (`--gray-500` `#9E9E9E` gagal kontras 4.5:1 di latar putih). Font Poppins 400/500/600/700, Amiri hanya untuk teks Arab di /donasi.
+- Visual: lihat bagian "Desain situs" di bawah (desain 2026-12-23).
 
 ### Tech Stack
 - Static HTML + CSS + vanilla JS, no app framework
@@ -26,8 +26,8 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
   4. Verify live: fetch the canonical URL with a cache-busting query and confirm the expected revision marker, header, or status code actually appears. A `200` alone is not proof.
   5. Rollback: the previous nginx config is kept as a copy in the session scratchpad, and Coolify keeps the prior image for redeploy.
 - Main config: `vercel.json`, `robots.txt`, `llms.txt`
-- CSS: `assets/css/style.css` and minified `assets/css/style.min.css`
-- JS: `assets/js/main.js`, `assets/js/main.min.js`, `assets/js/analytics.js`
+- CSS: `assets/css/style.css` (sumber) dan `assets/css/style.min.css` (hasil `node scripts/redesign/minify-css.js`)
+- JS: `assets/js/main.js` (disalin apa adanya ke `assets/js/main.min.js`), `assets/js/analytics.js`
 - Analytics: GA4 `G-LDXC5GQF61`
 
 ### Core Site Files
@@ -77,6 +77,21 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - Many report/script/screenshot artifacts are untracked existing work. Do not delete or reset them unless explicitly asked.
 - `data/node_modules/` is dependency code for report/doc generation; do not treat it as project source.
 - Latest observed Git HEAD during scan: check `git rev-parse --short HEAD` before making release/deploy claims.
+
+## Desain situs: "Donasi yang Jelas" (dipasang 2026-12-23, pilihan Syauqi)
+
+**Aturan utama: redesign tidak mengubah konten.** Kata, judul, alamat, meta, schema, tautan, dan alt tetap; yang boleh diubah lewat berkas gaya hanya tampilan.
+
+- **Satu sumber gaya:** `assets/css/style.css`. Sesudah mengubahnya: `node scripts/redesign/minify-css.js`, lalu `node scripts/redesign/pasang-desain.js --semua` (memperbarui nomor versi di semua halaman). JANGAN menulis `<style>` per halaman atau atribut `style`; pemasang membuangnya.
+- **Halaman baru dari generator mana pun:** `node scripts/redesign/pasang-desain.js artikel/<slug>.html`. `renderArticlePage()` dan `publish-scheduled.yml` sudah memanggilnya. Pemeriksa: `node scripts/redesign/pasang-desain.js --cek` wajib nol.
+- **Huruf:** Poppins 400/500/600/700 dilayani sendiri dari `assets/fonts/` (tanpa Google Fonts), Amiri hanya untuk teks Arab. h1 54-57 px, h2 38 px, tebal 700, rata kiri.
+- **Warna:** navy `#2B3A67`, navy tua `#1A2544`, kuning `#FFD700`, lavender `#E8EAF6`, abu `#F5F5F5`, krem `#FFF8E6` (garis `#EED98A`, khusus kotak baca juga dan peringatan), kaki halaman `#212121`, teks `#4D5263`.
+- **Ciri:** pita navy dengan foto rapat ke tepi kanan (`.hr`, `.lp-hero`, `.article-header .ah-atas`); bilah kuning berisi fakta (rekening, angka, breadcrumb, tanggal artikel: `.dn`, `.trust`, `.breadcrumb`, `.ah-bilah`); kolom bergaris atas tebal 4 px, yang terakhir kuning (`.programs-grid`, `.kolom`); kartu kuitansi bersobekan titik dengan nominal miring (`.kuitansi`, `.miring`); stabilo kuning pada kalimat (`.stabilo`); ajakan di bilah kuning (`.ajakan`, `.cta-section`); daftar isi menempel di kolom kiri artikel (`.toc`).
+- **Sudut:** tombol 8 px, foto 12 px, blok besar 16 px.
+- **Dilarang kembali:** gradien, kaca buram, bintik melayang, tombol pil, kartu putih berbayang dengan ikon dalam lingkaran, garis aksen di kiri kotak, judul rata tengah, animasi muncul saat digulir (AOS), Swiper, `home.js`.
+- **Foto:** hanya foto yang sudah tayang; foto anak lain menunggu izin orang tua.
+- **Panduan merek:** folder Drive https://drive.google.com/drive/folders/1scDLm2RE-7oNti7GtUu9sezG0mtQ6BSJ (versi lama di subfolder "Versi lama").
+- **Kembali ke versi lama:** tag git `sebelum-redesign-2026-12-23`. Daftar halaman dan kemajuan: `REDESIGN-HALAMAN.md`.
 
 ## Foto real Dokumentasi YUKA: minimal 1 dari 3 artikel (WAJIB, directive Syauqi 2026-12-02)
 

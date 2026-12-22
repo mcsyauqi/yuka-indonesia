@@ -42,13 +42,8 @@
 
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap"></noscript>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
 
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
@@ -163,8 +158,11 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
     <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <link data-gaya rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link data-gaya rel="preload" href="/assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link data-gaya rel="stylesheet" href="/assets/css/style.min.css?v=0e682a1a">
 </head>
-<body>
+<body class="yk">
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="container">
@@ -182,11 +180,7 @@
                 <a href="/donasi" class="btn btn-primary btn-sm">Donasi</a>
             </div>
 
-            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <button class="navbar-toggle" id="navbarToggle" type="button">Menu</button>
         </div>
     </nav>
 
@@ -207,9 +201,9 @@
     <section class="section bg-white">
         <div class="container">
             <div class="contact-grid">
-                <div class="contact-info animate-on-scroll">
+                <div class="contact-info">
                     <h3>Informasi Kontak</h3>
-                    <p style="color: var(--gray-600); margin-bottom: 2rem;">Jangan ragu untuk menghubungi kami. Kami siap melayani Anda dengan sepenuh hati.</p>
+                    <p>Jangan ragu untuk menghubungi kami. Kami siap melayani Anda dengan sepenuh hati.</p>
 
                     <div class="contact-list">
                         <div class="contact-item">
@@ -260,7 +254,7 @@
                         </div>
                     </div>
 
-                    <h4 style="margin-bottom: 1rem;">Ikuti Kami</h4>
+                    <h4>Ikuti Kami</h4>
                     <div class="social-links">
                         <a href="https://wa.me/6281229912332" aria-label="WhatsApp">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -270,7 +264,7 @@
                     </div>
                 </div>
 
-                <div class="contact-form animate-on-scroll">
+                <div class="contact-form">
                     <h3>Kirim Pesan</h3>
                     <form data-validate>
                         <div class="form-row">
@@ -319,13 +313,13 @@
     </section>
 
     <!-- Map Section -->
-    <section class="section bg-gray" style="padding: 0;">
-        <div class="container-lg" style="max-width: 100%; padding: 0;">
+    <section class="peta">
+        <div class="container-lg">
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.2073!2d110.3389!3d-7.7567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a59f0b35f7a4d%3A0x1234567890abcdef!2sJl.%20Kronggahan%20Raya%20II%2C%20Trihanggo%2C%20Gamping%2C%20Sleman!5e0!3m2!1sid!2sid!4v1705900000000"
                 width="100%"
                 height="450"
-                style="border:0;"
+               
                 allowfullscreen=""
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
@@ -337,50 +331,48 @@
     <!-- Quick Contact -->
     <section class="section bg-white">
         <div class="container">
-            <div class="section-header animate-on-scroll">
+            <div class="sesudah"><div class="section-header">
                 <span class="subtitle">Kontak Cepat</span>
                 <h2>Hubungi Langsung via WhatsApp</h2>
                 <p>Cara tercepat untuk menghubungi kami</p>
             </div>
-            <div class="text-center animate-on-scroll">
                 <a href="https://wa.me/6281229912332?text=Assalamualaikum,%20saya%20ingin%20bertanya%20tentang%20YUKA" class="btn btn-primary btn-lg" target="_blank">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
                         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
                     </svg>
                     Chat via WhatsApp
-                </a>
-            </div>
+                </a></div>
         </div>
     </section>
 
     <!-- FAQ Kontak -->
     <section class="section bg-gray">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
+        <div class="container tanya">
+            <div class="section-header">
                 <span class="subtitle">Pertanyaan Umum</span>
                 <h2>Pertanyaan yang Sering Ditanyakan</h2>
                 <p>Temukan jawaban atas pertanyaan umum tentang YUKA dan layanan kami</p>
             </div>
-            <div class="faq-grid animate-on-scroll" style="max-width:800px;margin:0 auto;">
-                <div class="faq-item" style="background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
-                    <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.75rem;">Bagaimana cara mendaftarkan anak saya di program YUKA?</h3>
-                    <p style="color:var(--gray-600);margin:0;">Anda dapat menghubungi kami melalui WhatsApp di nomor +62 812-2991-2332 atau datang langsung ke kantor kami di Jl. Kronggahan Raya II, Sleman. Tim kami akan melakukan asesmen awal untuk menentukan program yang paling sesuai dengan kebutuhan anak Anda.</p>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Bagaimana cara mendaftarkan anak saya di program YUKA?</h3>
+                    <p>Anda dapat menghubungi kami melalui WhatsApp di nomor +62 812-2991-2332 atau datang langsung ke kantor kami di Jl. Kronggahan Raya II, Sleman. Tim kami akan melakukan asesmen awal untuk menentukan program yang paling sesuai dengan kebutuhan anak Anda.</p>
                 </div>
-                <div class="faq-item" style="background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
-                    <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.75rem;">Apakah YUKA menerima donasi dalam bentuk barang?</h3>
-                    <p style="color:var(--gray-600);margin:0;">Ya, kami menerima donasi dalam bentuk barang seperti alat tulis, buku pelajaran, perlengkapan terapi, dan kebutuhan sehari-hari. Hubungi kami terlebih dahulu untuk koordinasi pengiriman atau pengantaran barang donasi.</p>
+                <div class="faq-item">
+                    <h3>Apakah YUKA menerima donasi dalam bentuk barang?</h3>
+                    <p>Ya, kami menerima donasi dalam bentuk barang seperti alat tulis, buku pelajaran, perlengkapan terapi, dan kebutuhan sehari-hari. Hubungi kami terlebih dahulu untuk koordinasi pengiriman atau pengantaran barang donasi.</p>
                 </div>
-                <div class="faq-item" style="background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
-                    <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.75rem;">Apakah saya bisa menjadi relawan di YUKA?</h3>
-                    <p style="color:var(--gray-600);margin:0;">Tentu saja! Kami sangat menyambut relawan dari berbagai latar belakang, terutama yang memiliki keahlian di bidang pendidikan, psikologi, terapi, atau bidang lainnya. Kirim pesan melalui formulir di atas atau WhatsApp dengan subjek "Relawan".</p>
+                <div class="faq-item">
+                    <h3>Apakah saya bisa menjadi relawan di YUKA?</h3>
+                    <p>Tentu saja! Kami sangat menyambut relawan dari berbagai latar belakang, terutama yang memiliki keahlian di bidang pendidikan, psikologi, terapi, atau bidang lainnya. Kirim pesan melalui formulir di atas atau WhatsApp dengan subjek "Relawan".</p>
                 </div>
-                <div class="faq-item" style="background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
-                    <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.75rem;">Bagaimana cara perusahaan bermitra dengan YUKA untuk program CSR?</h3>
-                    <p style="color:var(--gray-600);margin:0;">Kami membuka kerjasama <a href="/artikel/csr-pendidikan" style="color:var(--gold);">CSR pendidikan</a> dengan perusahaan yang ingin berkontribusi pada pendidikan anak berkebutuhan khusus. Hubungi kami melalui email atau WhatsApp untuk mendiskusikan bentuk kerjasama yang sesuai.</p>
+                <div class="faq-item">
+                    <h3>Bagaimana cara perusahaan bermitra dengan YUKA untuk program CSR?</h3>
+                    <p>Kami membuka kerjasama <a href="/artikel/csr-pendidikan">CSR pendidikan</a> dengan perusahaan yang ingin berkontribusi pada pendidikan anak berkebutuhan khusus. Hubungi kami melalui email atau WhatsApp untuk mendiskusikan bentuk kerjasama yang sesuai.</p>
                 </div>
-                <div class="faq-item" style="background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
-                    <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.75rem;">Di mana saya bisa membaca artikel seputar ABK dan pendidikan inklusi?</h3>
-                    <p style="color:var(--gray-600);margin:0;">Kami memiliki artikel edukatif di <a href="/blog" style="color:var(--gold);">Blog YUKA</a> yang membahas topik seperti <a href="/artikel/pendidikan-inklusi" style="color:var(--gold);">pendidikan inklusi</a>, <a href="/artikel/autisme-adalah" style="color:var(--gold);">autisme</a>, <a href="/artikel/adhd-adalah" style="color:var(--gold);">ADHD</a>, dan berbagai jenis <a href="/artikel/abk-adalah-anak-berkebutuhan-khusus" style="color:var(--gold);">anak berkebutuhan khusus</a>.</p>
+                <div class="faq-item">
+                    <h3>Di mana saya bisa membaca artikel seputar ABK dan pendidikan inklusi?</h3>
+                    <p>Kami memiliki artikel edukatif di <a href="/blog">Blog YUKA</a> yang membahas topik seperti <a href="/artikel/pendidikan-inklusi">pendidikan inklusi</a>, <a href="/artikel/autisme-adalah">autisme</a>, <a href="/artikel/adhd-adalah">ADHD</a>, dan berbagai jenis <a href="/artikel/abk-adalah-anak-berkebutuhan-khusus">anak berkebutuhan khusus</a>.</p>
                 </div>
             </div>
         </div>
@@ -448,13 +440,13 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Yayasan Ukhuwah Kaffah Amanatullah. Hak Cipta Dilindungi.</p>
-                <p>Dibuat dengan <span style="color: #e74c3c;">&hearts;</span> oleh <a href="https://creativism.id" target="_blank">Creativism</a></p>
+                <p>Dibuat dengan <span>&hearts;</span> oleh <a href="https://creativism.id" target="_blank">Creativism</a></p>
             </div>
         </div>
     </footer>
 
     <!-- JavaScript -->
-    <script src="assets/js/main.min.js" defer></script>
+    <script src="assets/js/main.min.js?v=d8b30d30" defer></script>
 
     <script src="assets/js/analytics.js" defer></script>
 <script src="/assets/js/yuka-conversions.js" defer></script>

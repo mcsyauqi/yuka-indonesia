@@ -42,13 +42,8 @@
 
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap"></noscript>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
 
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NGO","@id":"https://www.yukaindonesia.com/#organization","name":"Yayasan Ukhuwah Kaffah Amanatullah","alternateName":["YUKA","Ukhuwah Kaffah Amanatullah","Amanatullah"],"url":"https://www.yukaindonesia.com/","logo":"https://www.yukaindonesia.com/Logo/Logo.webp","image":"https://www.yukaindonesia.com/Logo/Logo.webp","description":"Lembaga sosial, pendidikan, dan dakwah yang berfokus pada pendidikan inklusi untuk anak berkebutuhan khusus di Sleman, Yogyakarta.","email":"info@yukaindonesia.com","telephone":"+62-812-2991-2332","address":{"@type":"PostalAddress","streetAddress":"Jalan Kronggahan Raya II, RT 04 RW 07, Kronggahan II, Trihanggo, Gamping","addressLocality":"Sleman","addressRegion":"Daerah Istimewa Yogyakarta","postalCode":"55591","addressCountry":"ID"},"areaServed":{"@type":"Country","name":"Indonesia"},"foundingDate":"2024-03-13","knowsAbout":["pendidikan inklusi","anak berkebutuhan khusus","sekolah inklusi","donasi pendidikan","terapi anak berkebutuhan khusus"],"contactPoint":{"@type":"ContactPoint","telephone":"+62-812-2991-2332","contactType":"customer support","areaServed":"ID","availableLanguage":["id","en"]}},{"@type":"WebSite","@id":"https://www.yukaindonesia.com/#website","url":"https://www.yukaindonesia.com/","name":"YUKA Indonesia","alternateName":"Yayasan Ukhuwah Kaffah Amanatullah","publisher":{"@id":"https://www.yukaindonesia.com/#organization"},"inLanguage":"id-ID","potentialAction":{"@type":"SearchAction","target":"https://www.yukaindonesia.com/blog?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"CollectionPage","@id":"https://www.yukaindonesia.com/program#webpage","url":"https://www.yukaindonesia.com/program","name":"Program YUKA","description":"Program pendidikan inklusi, terapi, sosial, dakwah, dan pemberdayaan anak berkebutuhan khusus.","isPartOf":{"@id":"https://www.yukaindonesia.com/#website"},"about":{"@id":"https://www.yukaindonesia.com/#organization"},"inLanguage":"id-ID","breadcrumb":{"@id":"https://www.yukaindonesia.com/program#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://www.yukaindonesia.com/program#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://www.yukaindonesia.com/"},{"@type":"ListItem","position":2,"name":"Program","item":"https://www.yukaindonesia.com/program"}]},{"@type":"ItemList","@id":"https://www.yukaindonesia.com/program#program-list","name":"Program YUKA","itemListElement":[{"@type":"ListItem","position":1,"name":"Pendidikan inklusi"},{"@type":"ListItem","position":2,"name":"Terapi dan pendampingan ABK"},{"@type":"ListItem","position":3,"name":"Program sosial dan dakwah"},{"@type":"ListItem","position":4,"name":"Dukungan donasi pendidikan"}]}]}</script>
@@ -57,8 +52,11 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
     <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <link data-gaya rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link data-gaya rel="preload" href="/assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link data-gaya rel="stylesheet" href="/assets/css/style.min.css?v=0e682a1a">
 </head>
-<body>
+<body class="yk">
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="container">
@@ -76,11 +74,7 @@
                 <a href="/donasi" class="btn btn-primary btn-sm">Donasi</a>
             </div>
 
-            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <button class="navbar-toggle" id="navbarToggle" type="button">Menu</button>
         </div>
     </nav>
 
@@ -102,10 +96,10 @@
     <section class="section bg-white" id="pendidikan">
         <div class="container">
             <div class="about-grid">
-                <div class="about-image animate-on-scroll">
+                <div class="about-image">
                     <img src="Dokumentasi/21 Jan 2026/20260121_115538.webp" alt="Sertifikat pelatihan kewirausahaan mendukung program pendidikan inklusi untuk anak berkebutuhan khusus di YUKA" width="800" height="600" loading="lazy">
                 </div>
-                <div class="about-content animate-on-scroll">
+                <div class="about-content">
                     <span class="subtitle text-primary">Program Unggulan</span>
                     <h2>Pendidikan Inklusi</h2>
                     <p class="lead">Sekolah inklusi dengan kurikulum adaptif untuk anak berkebutuhan khusus yang setara dengan homeschooling dan diakui pemerintah melalui PKBM.</p>
@@ -113,9 +107,9 @@
 
                     <p>Baru mengenal pendekatan ini? Pelajari dulu pengertian, konsep, dan dasar hukum <a href="artikel/pendidikan-inklusi">pendidikan inklusi</a> supaya lebih mudah memahami cara kerja program kami.</p>
 
-                    <p>Program ini berjalan di <a href="/sekolah-inklusi-sleman" style="color: var(--primary); text-decoration: underline; font-weight: 600;">Sekolah Inklusi Sleman Taruna Imani</a>, dikelola oleh <a href="/yayasan-abk-yogyakarta" style="color: var(--primary); text-decoration: underline; font-weight: 600;">yayasan ABK di Yogyakarta</a>. Ingin ikut menopang biayanya? Salurkan lewat <a href="/donasi-pendidikan-abk" style="color: var(--primary); text-decoration: underline; font-weight: 600;">donasi pendidikan ABK</a>, <a href="/zakat-pendidikan-abk" style="color: var(--primary); text-decoration: underline; font-weight: 600;">zakat pendidikan ABK</a>, atau kemitraan <a href="/csr-pendidikan-inklusi" style="color: var(--primary); text-decoration: underline; font-weight: 600;">CSR pendidikan inklusi</a> untuk perusahaan.</p>
+                    <p>Program ini berjalan di <a href="/sekolah-inklusi-sleman">Sekolah Inklusi Sleman Taruna Imani</a>, dikelola oleh <a href="/yayasan-abk-yogyakarta">yayasan ABK di Yogyakarta</a>. Ingin ikut menopang biayanya? Salurkan lewat <a href="/donasi-pendidikan-abk">donasi pendidikan ABK</a>, <a href="/zakat-pendidikan-abk">zakat pendidikan ABK</a>, atau kemitraan <a href="/csr-pendidikan-inklusi">CSR pendidikan inklusi</a> untuk perusahaan.</p>
 
-                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Fitur Program:</h4>
+                    <h4>Fitur Program:</h4>
                     <ul class="about-features">
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" style="color: var(--primary);">
@@ -163,13 +157,13 @@
     <section class="section bg-gray" id="sosial">
         <div class="container">
             <div class="about-grid">
-                <div class="about-content animate-on-scroll" style="order: 1;">
+                <div class="about-content">
                     <span class="subtitle text-primary">Program Kemanusiaan</span>
                     <h2>Sosial & Kemanusiaan</h2>
                     <p class="lead">Program bantuan sosial dan rencana pengembangan panti asuhan untuk anak berkebutuhan khusus dewasa yang tidak memiliki pendamping keluarga.</p>
                     <p>Kami menyadari bahwa anak-anak berkebutuhan khusus membutuhkan pendampingan tidak hanya saat usia sekolah, tetapi juga ketika dewasa. Program sosial YUKA hadir untuk memastikan mereka tetap mendapat tempat dan tidak terabaikan.</p>
 
-                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Rencana Program:</h4>
+                    <h4>Rencana Program:</h4>
                     <ul class="about-features">
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" style="color: var(--primary);">
@@ -209,7 +203,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="about-image animate-on-scroll" style="order: 2;">
+                <div class="about-image">
                     <img src="Dokumentasi/21 Jan 2026/20260121_120255.webp" alt="Fasilitas pendukung program sosial dan kemanusiaan YUKA untuk anak berkebutuhan khusus di Yogyakarta" width="800" height="600" loading="lazy">
                 </div>
             </div>
@@ -220,16 +214,16 @@
     <section class="section bg-white" id="dakwah">
         <div class="container">
             <div class="about-grid">
-                <div class="about-image animate-on-scroll">
+                <div class="about-image">
                     <img src="Dokumentasi/21 Jan 2026/IMG_8417.webp" alt="Suasana kelas Sekolah Inklusi Taruna Imani untuk program dakwah kajian Islam dan tahfiz Al-Quran" width="800" height="600" loading="lazy">
                 </div>
-                <div class="about-content animate-on-scroll">
+                <div class="about-content">
                     <span class="subtitle text-primary">Program Spiritual</span>
                     <h2>Dakwah & Kajian Islam</h2>
                     <p class="lead">Pengajian rutin, kajian keislaman, dan edukasi nilai-nilai Al-Qur'an sebagai landasan pembentukan karakter yang kuat.</p>
                     <p>Program dakwah YUKA tidak hanya untuk anak-anak didik, tetapi juga untuk orang tua dan masyarakat luas. Kami percaya bahwa pendidikan karakter islami harus melibatkan seluruh ekosistem keluarga dan komunitas.</p>
 
-                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Kegiatan Dakwah:</h4>
+                    <h4>Kegiatan Dakwah:</h4>
                     <ul class="about-features">
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" style="color: var(--primary);">
@@ -276,53 +270,33 @@
     <!-- Why Our Programs -->
     <section class="section bg-primary">
         <div class="container">
-            <div class="section-header animate-on-scroll">
-                <span class="subtitle" style="color: var(--secondary);">Keunggulan Program</span>
-                <h2 style="color: var(--white);">Mengapa Program Kami Berbeda?</h2>
+            <div class="section-header">
+                <span class="subtitle">Keunggulan Program</span>
+                <h2>Mengapa Program Kami Berbeda?</h2>
             </div>
-            <div class="programs-grid" style="grid-template-columns: repeat(4, 1fr);">
-                <div class="card program-card animate-on-scroll" style="background: rgba(255,255,255,0.1); color: white;">
-                    <div class="icon" style="background: rgba(255,255,255,0.2); color: white;">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
-                        </svg>
-                    </div>
-                    <h3 style="color: white;">Pendekatan Personal</h3>
-                    <p style="color: rgba(255,255,255,0.8);">Setiap anak mendapat perhatian khusus sesuai kebutuhannya</p>
+            <div class="programs-grid kol-4">
+                <div class="kolom-isi">
+                    <h3>Pendekatan Personal</h3>
+                    <p>Setiap anak mendapat perhatian khusus sesuai kebutuhannya</p>
                 </div>
-                <div class="card program-card animate-on-scroll" style="background: rgba(255,255,255,0.1); color: white;">
-                    <div class="icon" style="background: rgba(255,255,255,0.2); color: white;">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                        </svg>
-                    </div>
-                    <h3 style="color: white;">Legal & Terpercaya</h3>
-                    <p style="color: rgba(255,255,255,0.8);">Terdaftar resmi dengan pengelolaan transparan</p>
+                <div class="kolom-isi">
+                    <h3>Legal & Terpercaya</h3>
+                    <p>Terdaftar resmi dengan pengelolaan transparan</p>
                 </div>
-                <div class="card program-card animate-on-scroll" style="background: rgba(255,255,255,0.1); color: white;">
-                    <div class="icon" style="background: rgba(255,255,255,0.2); color: white;">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                        </svg>
-                    </div>
-                    <h3 style="color: white;">Berorientasi Masa Depan</h3>
-                    <p style="color: rgba(255,255,255,0.8);">Mempersiapkan anak menghadapi era digital dan AI</p>
+                <div class="kolom-isi">
+                    <h3>Berorientasi Masa Depan</h3>
+                    <p>Mempersiapkan anak menghadapi era digital dan AI</p>
                 </div>
-                <div class="card program-card animate-on-scroll" style="background: rgba(255,255,255,0.1); color: white;">
-                    <div class="icon" style="background: rgba(255,255,255,0.2); color: white;">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                        </svg>
-                    </div>
-                    <h3 style="color: white;">Nilai Islami</h3>
-                    <p style="color: rgba(255,255,255,0.8);">Pendidikan berbasis Al-Qur'an dan Sunnah</p>
+                <div class="kolom-isi">
+                    <h3>Nilai Islami</h3>
+                    <p>Pendidikan berbasis Al-Qur'an dan Sunnah</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- CTA Section -->
-    <section class="cta-section" style="background: var(--gray-900);">
+    <section class="cta-section">
         <div class="container">
             <h2>Tertarik Bergabung dengan Program Kami?</h2>
             <p>Hubungi kami untuk informasi lebih lanjut tentang pendaftaran atau cara berkontribusi dalam program-program YUKA.</p>
@@ -334,9 +308,9 @@
     </section>
 
     <!-- Footer -->
-    <div id="baca-juga-indeksasi-orphan" class="related-cluster" style="background:#fff8e6;border:1px solid #f6d88b;border-radius:12px;padding:18px 20px;margin:26px auto;max-width:1100px;">
-                <p style="margin:0 0 8px;font-weight:700;color:#8a5b00;">Baca juga: opsi pendidikan dan dokumen pendukung anak</p>
-                <ul style="margin:0;padding-left:20px;line-height:1.8;">
+    <div id="baca-juga-indeksasi-orphan" class="related-cluster">
+                <p>Baca juga: opsi pendidikan dan dokumen pendukung anak</p>
+                <ul>
                     <li><a href="artikel/apa-itu-homeschooling">Apa Itu Homeschooling? Panduan Memahami Belajar Berbasis Keluarga</a></li>
                     <li><a href="artikel/homeschooling-adalah">Homeschooling Adalah Apa? Pengertian, Bentuk, dan Cara Memulainya</a></li>
                     <li><a href="artikel/apakah-homeschooling-dapat-ijazah">Apakah Homeschooling Dapat Ijazah? Kenali Paket A, B, dan C</a></li>
@@ -413,13 +387,13 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Yayasan Ukhuwah Kaffah Amanatullah. Hak Cipta Dilindungi.</p>
-                <p>Dibuat dengan <span style="color: #e74c3c;">&hearts;</span> oleh <a href="https://creativism.id" target="_blank">Creativism</a></p>
+                <p>Dibuat dengan <span>&hearts;</span> oleh <a href="https://creativism.id" target="_blank">Creativism</a></p>
             </div>
         </div>
     </footer>
 
     <!-- JavaScript -->
-    <script src="assets/js/main.min.js" defer></script>
+    <script src="assets/js/main.min.js?v=d8b30d30" defer></script>
 
     <script src="assets/js/analytics.js" defer></script>
 <script src="/assets/js/yuka-conversions.js" defer></script>

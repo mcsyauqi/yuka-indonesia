@@ -2,9 +2,9 @@
 /*
  * Kerangka halaman artikel KANONIK YUKA, satu sumber (cycle #74, 2026-10-07).
  *
- * Diangkat apa adanya dari template generator kanonik (gen-respite-care-2026-10-04.js,
- * sama dengan artikel/sibling-anak-berkebutuhan-khusus.html): font Poppins, pita header
- * navy + breadcrumb, article-featured-image, article-content/article-body, related-articles,
+ * Diangkat apa adanya dari template generator kanonik (gen-respite-care-2026-10-04.js),
+ * lalu diberi desain "Donasi yang Jelas" (2026-12-23) oleh scripts/redesign/pasang-desain.js: pita navy
+ * dengan foto di kanan, bilah kuning berisi tanggal, article-featured-image, article-content/article-body, related-articles,
  * article-tags, article-sources, article-share, CTA donasi, lalu footer/GA4 dari article-shell.
  *
  * Kenapa ada: batch MinTiv 2026-10-06 (uu-no-19-tahun-2011-tentang-apa, sensory-seeking-behavior-anak,
@@ -20,6 +20,7 @@ const path = require('path');
 const { ensureArticleShell, missingShellParts } = require('./article-shell');
 const { missingSkeletonParts } = require('./article-skeleton');
 const { checkArticleQuality } = require('./article-quality');
+const { pasang } = require('../redesign/pasang-desain');
 
 const SITE = 'https://www.yukaindonesia.com';
 const ROOT = path.resolve(__dirname, '..', '..');
@@ -27,18 +28,6 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').repl
 const stripTags = (s) => String(s).replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
 
 const EDITORIAL_DEFAULT = "<aside data-catchup=\"editorial-policy\" style=\"margin:28px 0;padding:16px;border:1px solid #d9dfeb;border-radius:10px\"><strong>Catatan editorial:</strong> Artikel ini adalah informasi umum, bukan pengganti konsultasi tenaga profesional. Baca <a href=\"/kebijakan-editorial\">Kebijakan Editorial YUKA</a> atau laporkan koreksi ke <a href=\"mailto:info@yukaindonesia.com\">info@yukaindonesia.com</a>.</aside>";
-
-// Gaya tambahan untuk elemen isi yang dipakai beberapa generator (figure isi, kotak jawaban, peringatan).
-const EXTRA_CSS = `
-        .article-body figure { margin: 2rem 0; border-radius: 12px; overflow: hidden; background: var(--gray-50); }
-        .article-body figure img { width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: min(80vh, 720px); object-fit: contain; }
-        .article-body figure figcaption { padding: 0.7rem 1rem; font-size: 0.9rem; color: var(--gray-600); line-height: 1.6; }
-        .article-body figure .kredit { display: block; font-size: 0.8rem; margin-top: 0.25rem; }
-        .warning-box { background: #fff1f1; border-left: 4px solid #c0392b; padding: 1.25rem 1.5rem; margin: 2rem 0; border-radius: 0 12px 12px 0; }
-        .article-body table:not(.classification-table) { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 1rem; }
-        .article-body table:not(.classification-table) th, .article-body table:not(.classification-table) td { border: 1px solid var(--gray-200); padding: 0.75rem 1rem; text-align: left; vertical-align: top; }
-        .article-body table:not(.classification-table) th { background: var(--primary); color: var(--white); }
-        @media (max-width: 700px) { .article-header h1 { font-size: 1.8rem !important; } .article-body table { display: block; overflow-x: auto; } }`;
 
 /**
  * a = { slug, titleTag, metaDesc, keywords, ogTitle, ogDesc, datePublished, dateModified, dateDisplay,
@@ -141,15 +130,6 @@ function renderArticlePage(a) {
     <meta name="twitter:description" content="${esc(a.ogDesc)}">
     <meta name="twitter:image" content="${IMAGE_URL}">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap"></noscript>
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="../assets/css/style.min.css">
-
     <!-- BlogPosting Schema -->
     <script type="application/ld+json">${JSON.stringify(blogPosting)}</script>
 
@@ -159,56 +139,6 @@ function renderArticlePage(a) {
     <!-- FAQ Schema -->
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
 
-    <style>
-        .article-header { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); padding: 8rem 0 4rem; color: var(--white); }
-        .article-header h1 { color: var(--white) !important; }
-        .article-header .breadcrumb a { color: rgba(255,255,255,0.8); }
-        .article-header .breadcrumb .current { color: var(--white); }
-        .article-meta { display: flex; gap: 2rem; margin-top: 1.5rem; flex-wrap: wrap; }
-        .article-meta span { display: flex; align-items: center; gap: 0.5rem; color: rgba(255,255,255,0.9); font-size: 0.9rem; }
-        .article-content { max-width: 800px; margin: 0 auto; padding: 3rem 1.5rem; }
-        .article-featured-image { margin: -2rem auto 2rem; max-width: 900px; border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15); background: var(--white); }
-        .article-featured-image img { width: 100%; height: auto; display: block; }
-        .article-featured-image img { max-height: 620px; object-fit: cover; object-position: center 35%; }
-        .article-featured-image figcaption { padding: 0.75rem 1rem; font-size: 0.9rem; color: var(--gray-600); background: var(--gray-50); line-height: 1.6; }
-        .article-featured-image .kredit { display: block; font-size: 0.8rem; color: var(--gray-600); margin-top: 0.25rem; }
-        .article-featured-image .kredit a { color: #1565C0; text-decoration: underline; }
-        .article-body { font-size: 1.1rem; line-height: 1.9; color: var(--gray-700); }
-        .article-body h2 { color: var(--primary); margin: 2.5rem 0 1rem; font-size: 1.75rem; }
-        .article-body h3 { color: var(--gray-800); margin: 2rem 0 1rem; font-size: 1.35rem; }
-        .article-body p { margin-bottom: 1.5rem; }
-        .article-body ul, .article-body ol { margin: 1.5rem 0; padding-left: 2rem; }
-        .article-body a { color: #1565C0; text-decoration: underline; text-underline-offset: 2px; }
-        .article-body a:hover { color: #0D47A1; }
-        .jawaban-singkat { background: #F1F5FF; border-left: 4px solid var(--primary); padding: 1.25rem 1.5rem; border-radius: 0 12px 12px 0; margin-bottom: 1.5rem; }
-        .jawaban-singkat p { margin: 0; }
-        .story-highlight { background: linear-gradient(135deg, #e3f2fd 0%, #fff 100%); border: 2px solid #2196F3; border-radius: 16px; padding: 2rem; margin: 2rem 0; }
-        .story-highlight h3 { color: #1565C0; margin-top: 0; }
-        .article-tags { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--gray-200); }
-        .article-tags a { background: var(--gray-100); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.875rem; color: var(--gray-600); }
-        .article-share { display: flex; align-items: center; gap: 1rem; margin-top: 2rem; }
-        .share-buttons { display: flex; gap: 0.5rem; }
-        .share-btn { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); }
-        .share-btn.whatsapp { background: #25D366; }
-        .share-btn.facebook { background: #1877F2; }
-        .toc { background: var(--gray-50); border: 1px solid var(--gray-200); border-radius: 12px; padding: 1.5rem 2rem; margin: 2rem 0; }
-        .toc h3 { margin-top: 0; color: var(--primary); font-size: 1.1rem; }
-        .toc ol { margin: 0; padding-left: 1.5rem; }
-        .toc li { margin-bottom: 0.5rem; }
-        .toc a { color: var(--gray-700); text-decoration: none; }
-        .info-box { background: #fff3e0; border-left: 4px solid #ff9800; padding: 1.5rem; margin: 2rem 0; border-radius: 0 12px 12px 0; }
-        .info-box h4 { color: #e65100; margin-top: 0; }
-        .related-articles { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
-        .related-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 12px; padding: 1.5rem; }
-        .related-card h4 { font-size: 1rem; margin: 0 0 0.5rem; }
-        .related-card a { color: var(--primary); text-decoration: none; font-weight: 600; }
-        .related-card p { font-size: 0.9rem; color: var(--gray-600); margin: 0; }
-        .classification-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 1rem; }
-        .classification-table th, .classification-table td { border: 1px solid var(--gray-200); padding: 0.75rem 1rem; text-align: left; vertical-align: top; }
-        .classification-table th { background: var(--primary); color: var(--white); font-weight: 600; }
-        .classification-table tr:nth-child(even) { background: var(--gray-50); }
-${EXTRA_CSS}
-    </style>
     <!-- Favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
@@ -305,6 +235,8 @@ ${a.bodyHtml.trim()}
 </html>`;
   if (!faqSchema) html = html.replace(/\n    <!-- FAQ Schema -->\n    <script type="application\/ld\+json">null<\/script>\n/, '\n');
   html = ensureArticleShell(html, a.slug);
+  // Desain (huruf, berkas gaya, kepala artikel dua kolom, bilah kuning) dipasang di satu tempat.
+  html = pasang(html);
   // Tag konversi GA4 (donation_cta_click, whatsapp_click), sama dengan scripts/ensure-conversion-tracking.js.
   if (!html.includes('yuka-conversions.js')) {
     const i = html.lastIndexOf('</body>');
