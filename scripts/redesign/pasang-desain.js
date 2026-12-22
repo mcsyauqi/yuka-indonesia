@@ -124,6 +124,8 @@ function pasang(html) {
     });
   }
   badan = kepalaArtikel(badan);
+  // Foto utama artikel ada di layar pertama, jadi dimuat lebih dulu
+  badan = badan.replace(/(class="article-featured-image"[^>]*>(?:\s*<picture>[\s\S]*?)?\s*<img )(?![^>]*fetchpriority)/, '$1fetchpriority="high" ');
   // Tabel yang belum punya pembungkus geser
   badan = badan.replace(/(<(div|figure)\b[^>]*>\s*)?<table\b[\s\S]*?<\/table>/gi, (x, buka) => {
     if (buka && /table-wrap|table-responsive|table-biaya|tbl-wrap|gulir|impact-table/.test(buka)) return x;
