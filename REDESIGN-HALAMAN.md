@@ -6,443 +6,443 @@ Desain pilihan nomor 4, "Donasi yang Jelas". Hanya desain yang berubah, isi dan 
 - Salinan kerja: `C:/_robot/yukaindonesia-redesign/`, alat bantu di `C:/_robot/yukaindonesia-alat/`.
 - Gaya: `assets/css/style.css` (sumber) lalu `node scripts/redesign/minify-css.js`, lalu `node scripts/redesign/pasang-desain.js --semua`.
 - Pemeriksa: `node scripts/redesign/pasang-desain.js --cek` (nol halaman bergaya lama).
-- Kembali ke versi lama: tag git `sebelum-redesign-2026-12-23`; `git revert <commit redesign>` lalu push ke main (sudah dicoba di cabang uji).
+- Kembali ke versi lama: tag git `sebelum-redesign-2026-12-23`; `git revert 203d73b..<commit redesign terakhir>` lalu push ke main (sudah dicoba di cabang uji).
 - Jumlah halaman di sitemap: 407.
 
 ## Tahap
 - [x] Potret isi situs lama (407 halaman), foto dan kecepatan sebelum
 - [x] Gaya baru, kerangka beranda, halaman utama, layanan, artikel, 404
-- [ ] Perbandingan isi dan pemeriksaan tampilan semua halaman
-- [ ] Tayang
-- [ ] Sesudah tayang: panduan merek, Brand Kit, video 1 dan 2, CLAUDE.md, AGENTS.md, skill, memori
-- [ ] Laporan Trello
+- [x] Perbandingan isi dan pemeriksaan tampilan semua halaman (422 halaman live, lebar 1440 dan 390, nol temuan)
+- [x] Tayang 23 Desember 2026
+- [x] Sesudah tayang: panduan merek, Brand Kit, video 1 dan 2 (belum diunggah ke YouTube), CLAUDE.md, AGENTS.md, skill, memori
+- [x] Laporan Trello
 
 ## Halaman utama dan layanan (18)
-- [ ] /
-- [ ] /blog
-- [ ] /csr-pendidikan-inklusi
-- [ ] /donasi
-- [ ] /donasi-pendidikan-abk
-- [ ] /galeri
-- [ ] /kebijakan-editorial
-- [ ] /konsultasi-abk-sleman
-- [ ] /kontak
-- [ ] /program
-- [ ] /sekolah-autis-yogyakarta
-- [ ] /sekolah-inklusi-sleman
-- [ ] /tentang
-- [ ] /terapi-okupasi-sleman
-- [ ] /terapi-sensori-integrasi-yogyakarta
-- [ ] /terapi-wicara-jogja
-- [ ] /yayasan-abk-yogyakarta
-- [ ] /zakat-pendidikan-abk
+- [x] /
+- [x] /blog
+- [x] /csr-pendidikan-inklusi
+- [x] /donasi
+- [x] /donasi-pendidikan-abk
+- [x] /galeri
+- [x] /kebijakan-editorial
+- [x] /konsultasi-abk-sleman
+- [x] /kontak
+- [x] /program
+- [x] /sekolah-autis-yogyakarta
+- [x] /sekolah-inklusi-sleman
+- [x] /tentang
+- [x] /terapi-okupasi-sleman
+- [x] /terapi-sensori-integrasi-yogyakarta
+- [x] /terapi-wicara-jogja
+- [x] /yayasan-abk-yogyakarta
+- [x] /zakat-pendidikan-abk
 
 ## Profil (2)
-- [ ] /profil/bu-yupie-nurul-azkia
-- [ ] /profil/pak-diyat
+- [x] /profil/bu-yupie-nurul-azkia
+- [x] /profil/pak-diyat
 
 ## Di luar sitemap
-- [ ] /404
-- [ ] /data-pendidikan-inklusi-yogyakarta
-- [ ] /glosarium
-- [ ] /artikel/autisme-regresif
-- [ ] /artikel/conduct-disorder-pada-anak
-- [ ] /artikel/executive-function-pada-anak-adhd
-- [ ] /artikel/gangguan-artikulasi-pada-anak
-- [ ] /artikel/hidroterapi-anak-cerebral-palsy
-- [ ] /artikel/m-chat-skrining-autisme
-- [ ] /artikel/milestone-sosial-emosional-anak-0-3-tahun
-- [ ] /artikel/penerapan-inklusi-sosial
-- [ ] /artikel/prinsip-inklusi-sosial
-- [ ] /artikel/sindrom-down-mosaik
-- [ ] /artikel/stimming-anak-autis
-- [ ] /artikel/teori-inklusi-sosial
+- [x] /404
+- [x] /data-pendidikan-inklusi-yogyakarta
+- [x] /glosarium
+- [x] /artikel/autisme-regresif
+- [x] /artikel/conduct-disorder-pada-anak
+- [x] /artikel/executive-function-pada-anak-adhd
+- [x] /artikel/gangguan-artikulasi-pada-anak
+- [x] /artikel/hidroterapi-anak-cerebral-palsy
+- [x] /artikel/m-chat-skrining-autisme
+- [x] /artikel/milestone-sosial-emosional-anak-0-3-tahun
+- [x] /artikel/penerapan-inklusi-sosial
+- [x] /artikel/prinsip-inklusi-sosial
+- [x] /artikel/sindrom-down-mosaik
+- [x] /artikel/stimming-anak-autis
+- [x] /artikel/teori-inklusi-sosial
 
 ## Artikel (387)
-- [ ] /artikel/abk-adalah-anak-berkebutuhan-khusus
-- [ ] /artikel/abk-itu-seperti-apa
-- [ ] /artikel/abk-menghadapi-era-ai
-- [ ] /artikel/adaptasi-soal-ujian-untuk-anak-abk
-- [ ] /artikel/adhd-adalah
-- [ ] /artikel/adhd-dan-gangguan-kecemasan-pada-anak
-- [ ] /artikel/adhd-dan-masalah-tidur-anak
-- [ ] /artikel/adhd-singkatan-dari-apa
-- [ ] /artikel/aging-with-autism-tantangan-dan-solusi
-- [ ] /artikel/ai-artificial-intelligence-untuk-screening-autisme
-- [ ] /artikel/ai-chatbot-untuk-anak-berkebutuhan-khusus
-- [ ] /artikel/alat-bantu-belajar-anak-disleksia
-- [ ] /artikel/alat-bantu-dengar-untuk-anak-sekolah
-- [ ] /artikel/amputasi-kongenital-pada-anak
-- [ ] /artikel/anak-abk-dan-bullying-cara-mencegah
-- [ ] /artikel/anak-abk-harus-sekolah-dimana
-- [ ] /artikel/anak-aktif-atau-hiperaktif
-- [ ] /artikel/anakku-hiperaktif
-- [ ] /artikel/anggaran-pendidikan-khusus
-- [ ] /artikel/apa-itu-aksesibilitas-pendidikan
-- [ ] /artikel/apa-itu-autisme-level-1-2-3
-- [ ] /artikel/apa-itu-homeschooling
-- [ ] /artikel/apa-itu-keterampilan-sosial-anak
-- [ ] /artikel/apa-itu-motorik-halus
-- [ ] /artikel/apa-itu-spina-bifida-pada-anak
-- [ ] /artikel/apa-penyebab-autis-pada-anak
-- [ ] /artikel/apa-perbedaan-sekolah-inklusi-dan-slb
-- [ ] /artikel/apa-saja-3-pilar-pendidikan
-- [ ] /artikel/apa-saja-4-tahap-perkembangan-menurut-piaget
-- [ ] /artikel/apa-saja-contoh-life-skills-untuk-anak-abk
-- [ ] /artikel/apa-saja-hak-anak-berkebutuhan-khusus
-- [ ] /artikel/apa-saja-program-pemerintah-untuk-penyandang-disabilitas
-- [ ] /artikel/apa-saja-terapi-anak-berkebutuhan-khusus
-- [ ] /artikel/apa-saja-terapi-perilaku-untuk-autisme
-- [ ] /artikel/apa-yang-dimaksud-dengan-fasilitas-pendidikan
-- [ ] /artikel/apa-yang-dimaksud-dengan-sekolah-luar-biasa
-- [ ] /artikel/apakah-anak-hiperaktif-bisa-disembuhkan
-- [ ] /artikel/apakah-gdd-sama-dengan-autis
-- [ ] /artikel/apakah-homeschooling-dapat-ijazah
-- [ ] /artikel/apakah-speech-delay-bisa-sembuh
-- [ ] /artikel/apakah-tuna-rungu-bisa-sembuh
-- [ ] /artikel/aplikasi-ai-untuk-terapi-wicara-anak
-- [ ] /artikel/aplikasi-belajar-membaca-untuk-anak-disleksia
-- [ ] /artikel/aplikasi-komunikasi-aac-terbaik-untuk-anak
-- [ ] /artikel/apraksia-bicara-pada-anak
-- [ ] /artikel/art-therapy-untuk-anak-trauma
-- [ ] /artikel/asesmen-abk
-- [ ] /artikel/asesmen-abk-sebelum-masuk-sekolah
-- [ ] /artikel/asesmen-akademik-anak-berkebutuhan-khusus
-- [ ] /artikel/asperger-syndrome-adalah
-- [ ] /artikel/asuransi-kesehatan-untuk-anak-disabilitas
-- [ ] /artikel/attachment-disorder-pada-anak
-- [ ] /artikel/auditory-processing-disorder-anak
-- [ ] /artikel/augmentative-communication-untuk-anak-di-rumah
-- [ ] /artikel/autisme-adalah
-- [ ] /artikel/autisme-ringan-seperti-apa
-- [ ] /artikel/babbling-dan-cooing-tahap-perkembangan-bahasa
-- [ ] /artikel/bagaimana-cara-membuat-kartu-disabilitas
-- [ ] /artikel/bagaimana-cara-menyalurkan-donasi
-- [ ] /artikel/bagaimana-cara-terbaik-untuk-mengajarkan-kemandirian-kepada-anak-berkebutuhan-kh
-- [ ] /artikel/bahasa-isyarat
-- [ ] /artikel/bahasa-isyarat-tuna-rungu
-- [ ] /artikel/bahasa-tuna-rungu
-- [ ] /artikel/bantuan-biaya-homeschooling
-- [ ] /artikel/belajar-memasak-untuk-anak-berkebutuhan-khusus
-- [ ] /artikel/belajar-membaca-ala-montessori
-- [ ] /artikel/berapa-biaya-terapi-anak-berkebutuhan-khusus
-- [ ] /artikel/berapa-biaya-terapi-bicara-anak
-- [ ] /artikel/berapa-iq-anak-abk
-- [ ] /artikel/berapa-iq-anak-yang-normal
-- [ ] /artikel/biaya-homeschooling
-- [ ] /artikel/biaya-shadow-teacher-per-bulan
-- [ ] /artikel/biaya-terapi-anak-autis-per-bulan
-- [ ] /artikel/bisindo-adalah
-- [ ] /artikel/buddy-system-untuk-anak-abk-di-sekolah
-- [ ] /artikel/camouflaging-autisme-pada-wanita-penelitian
-- [ ] /artikel/cara-berkomunikasi-dengan-anak-tuna-rungu
-- [ ] /artikel/cara-melatih-anak-speech-delay-bicara
-- [ ] /artikel/cara-melatih-social-skills-anak-autis-di-rumah
-- [ ] /artikel/cara-melatih-toilet-training-anak-abk
-- [ ] /artikel/cara-membawa-anak-autis-ke-dokter-gigi
-- [ ] /artikel/cara-membuat-jadwal-visual-untuk-anak-autis
-- [ ] /artikel/cara-membuat-rapor-anak-berkebutuhan-khusus
-- [ ] /artikel/cara-memilih-shadow-teacher
-- [ ] /artikel/cara-mendukung-emosi-anak-berkebutuhan-khusus
-- [ ] /artikel/cara-mengajar-anak-disleksia-membaca
-- [ ] /artikel/cara-mengajukan-bantuan-pemerintah-untuk-anak-disabilitas
-- [ ] /artikel/cara-mengatasi-anak-hiperaktif
-- [ ] /artikel/cara-mengatasi-picky-eater-anak-autis
-- [ ] /artikel/cara-mengatasi-tantrum-anak-autis
-- [ ] /artikel/cara-mengatur-waktu-tidur-anak-autis
-- [ ] /artikel/cerebral-palsy-adalah
-- [ ] /artikel/cerebral-palsy-ataksik
-- [ ] /artikel/cerebral-palsy-athetoid-adalah
-- [ ] /artikel/ciri-adhd-tipe-inattentive-pada-anak
-- [ ] /artikel/ciri-ciri-abk
-- [ ] /artikel/ciri-ciri-anak-adhd-berdasarkan-usia
-- [ ] /artikel/classroom-management-kelas-inklusi
-- [ ] /artikel/co-teaching-dalam-kelas-inklusi
-- [ ] /artikel/contoh-motorik-kasar
-- [ ] /artikel/contoh-motorik-kasar-dan-halus
-- [ ] /artikel/csr-pendidikan
-- [ ] /artikel/daftar-aplikasi-belajar-untuk-anak-abk
-- [ ] /artikel/daftar-mainan-edukatif-untuk-anak-autis
-- [ ] /artikel/diagnosis-adhd-di-indonesia
-- [ ] /artikel/diagnosis-autisme-pada-orang-dewasa
-- [ ] /artikel/diagnosis-banding-adhd
-- [ ] /artikel/difabel-adalah
-- [ ] /artikel/diferensiasi-pembelajaran-untuk-anak-abk
-- [ ] /artikel/digital-therapeutics-untuk-adhd-anak
-- [ ] /artikel/disabilitas
-- [ ] /artikel/disabilitas-adalah
-- [ ] /artikel/disabilitas-fisik
-- [ ] /artikel/disabilitas-intelektual
-- [ ] /artikel/disabilitas-intelektual-adalah
-- [ ] /artikel/disabilitas-sensorik
-- [ ] /artikel/disabilitas-tuna-rungu
-- [ ] /artikel/disgrafia-adalah
-- [ ] /artikel/diskalkulia-adalah
-- [ ] /artikel/disleksia-adalah
-- [ ] /artikel/distrofi-otot-duchenne-pada-anak
-- [ ] /artikel/donasi-online
-- [ ] /artikel/down-syndrome-adalah
-- [ ] /artikel/dukungan-keluarga-anak-abk
-- [ ] /artikel/early-start-denver-model-esdm
-- [ ] /artikel/echolalia-anak-autis
-- [ ] /artikel/empati-pada-anak-berkebutuhan-khusus
-- [ ] /artikel/evaluasi-kemajuan-homeschooling
-- [ ] /artikel/floor-time-terapi
-- [ ] /artikel/frekuensi-terapi-wicara-yang-ideal
-- [ ] /artikel/gagap-pada-anak
-- [ ] /artikel/gangguan-bahasa-reseptif-dan-ekspresif
-- [ ] /artikel/gangguan-belajar-spesifik
-- [ ] /artikel/gangguan-emosional-pada-anak-sekolah
-- [ ] /artikel/gangguan-kecemasan-anak
-- [ ] /artikel/gangguan-koordinasi-perkembangan-dcd
-- [ ] /artikel/gangguan-makan-anak-abk
-- [ ] /artikel/gangguan-pemrosesan-sensorik
-- [ ] /artikel/gangguan-pendengaran-konduktif-vs-sensorineural
-- [ ] /artikel/gangguan-perkembangan-pervasif
-- [ ] /artikel/gangguan-pica-pada-anak
-- [ ] /artikel/gangguan-tidur-anak-adhd-solusi
-- [ ] /artikel/golongan-disabilitas-apa-saja
-- [ ] /artikel/gpk-adalah
-- [ ] /artikel/grief-dan-acceptance-orang-tua-anak-abk
-- [ ] /artikel/gut-microbiome-dan-autisme-penelitian
-- [ ] /artikel/hak-pendidikan-anak-disabilitas-intelektual
-- [ ] /artikel/hanen-approach-terapi-bahasa-anak
-- [ ] /artikel/hari-autis-sedunia
-- [ ] /artikel/hari-disabilitas-internasional
-- [ ] /artikel/hearing-aid-vs-cochlear-implant-anak
-- [ ] /artikel/hiperaktif-adalah
-- [ ] /artikel/hiperaktif-artinya
-- [ ] /artikel/hipotiroid-pada-anak-down-syndrome
-- [ ] /artikel/homeschooling-adalah
-- [ ] /artikel/homeschooling-anak-berkebutuhan-khusus
-- [ ] /artikel/homeschooling-taman-sekar-bandung
-- [ ] /artikel/homeschooling-untuk-anak-autis-kurikulum
-- [ ] /artikel/homeschooling-vs-sekolah-inklusi
-- [ ] /artikel/hubungan-suami-istri-dengan-anak-abk-tips
-- [ ] /artikel/identifikasi-dini-disabilitas-intelektual
-- [ ] /artikel/ijazah-slb-setara-apa
-- [ ] /artikel/indikator-keberhasilan-sekolah-inklusi
-- [ ] /artikel/inklusi-sosial
-- [ ] /artikel/intermittent-explosive-disorder-anak
-- [ ] /artikel/intervensi-dini
-- [ ] /artikel/jadwal-harian-anak-adhd
-- [ ] /artikel/jadwal-visual-anak-autis
-- [ ] /artikel/jenis-disabilitas
-- [ ] /artikel/joint-attention-anak-autis-kenapa-penting
-- [ ] /artikel/jurusan-pendidikan-luar-biasa-ptn-di-indonesia
-- [ ] /artikel/kapan-anak-bilingual-mulai-bicara
-- [ ] /artikel/kartu-disabilitas
-- [ ] /artikel/karyawisata-untuk-anak-berkebutuhan-khusus
-- [ ] /artikel/kebijakan-pendidikan-inklusi-di-indonesia
-- [ ] /artikel/kecerdasan-majemuk
-- [ ] /artikel/kegiatan-dan-stimulasi-motorik-halus
-- [ ] /artikel/kegiatan-motorik-halus
-- [ ] /artikel/kesehatan-mental-remaja-berkebutuhan-khusus
-- [ ] /artikel/kesulitan-belajar
-- [ ] /artikel/keutamaan-merawat-anak-yatim
-- [ ] /artikel/kewirausahaan-anak-muda-disabilitas
-- [ ] /artikel/kisah-ilham-hafiz
-- [ ] /artikel/kisah-mas-ilham-mandiri-telur-asin
-- [ ] /artikel/klinik-tumbuh-kembang-anak-yogyakarta
-- [ ] /artikel/kode-icd-10-cerebral-palsy
-- [ ] /artikel/konsep-inklusi-sosial
-- [ ] /artikel/kuota-pekerja-disabilitas-1-persen-perusahaan
-- [ ] /artikel/kurikulum-fungsional-untuk-anak-tunagrahita
-- [ ] /artikel/kurikulum-homeschooling-standar-nasional
-- [ ] /artikel/langkah-langkah-deteksi-dini-tumbuh-kembang-anak
-- [ ] /artikel/latihan-fisioterapi-anak-di-rumah
-- [ ] /artikel/latihan-motorik-halus
-- [ ] /artikel/laundry-skills-anak-disabilitas-intelektual
-- [ ] /artikel/lebaran-anak-abk
-- [ ] /artikel/lembaga-sertifikasi-terapis-anak-di-indonesia
-- [ ] /artikel/liburan-dengan-anak-berkebutuhan-khusus
-- [ ] /artikel/macam-macam-terapi-pada-anak
-- [ ] /artikel/machine-learning-deteksi-dini-gangguan-perkembangan
-- [ ] /artikel/magang-anak-berkebutuhan-khusus
-- [ ] /artikel/mainan-montessori
-- [ ] /artikel/makanan-yang-harus-dihindari-anak-adhd
-- [ ] /artikel/manfaat-terapi-musik-untuk-anak-autis
-- [ ] /artikel/masalah-penglihatan-pada-anak-down-syndrome
-- [ ] /artikel/media-pembelajaran-braille-untuk-tunanetra
-- [ ] /artikel/melatih-anak-abk-naik-transportasi-umum
-- [ ] /artikel/melatonin-untuk-anak-autis-aman-atau-tidak
-- [ ] /artikel/memilih-yayasan-anak-berkebutuhan-khusus
-- [ ] /artikel/menerima-diagnosis-anak-abk
-- [ ] /artikel/mengajar-anak-abk-menyebrang-jalan
-- [ ] /artikel/mengapa-pendidikan-inklusi-penting
-- [ ] /artikel/mengelola-stres-orang-tua-anak-abk
-- [ ] /artikel/mengukur-kemajuan-belajar-anak-disabilitas-intelektual
-- [ ] /artikel/metode-lovaas-untuk-anak-autis
-- [ ] /artikel/metode-montessori
-- [ ] /artikel/metode-montessori-adalah
-- [ ] /artikel/metode-multisensori-untuk-anak-belajar-membaca
-- [ ] /artikel/metode-prompt-dalam-terapi-wicara
-- [ ] /artikel/milestone-motorik-halus-anak-1-3-tahun
-- [ ] /artikel/milestone-motorik-kasar-anak-0-12-bulan
-- [ ] /artikel/modifikasi-kurikulum-bahasa-indonesia-untuk-abk
-- [ ] /artikel/modifikasi-materi-pelajaran-matematika-untuk-abk
-- [ ] /artikel/money-management-untuk-penyandang-disabilitas
-- [ ] /artikel/montessori-adalah
-- [ ] /artikel/motorik-halus
-- [ ] /artikel/motorik-halus-adalah
-- [ ] /artikel/motorik-kasar-adalah
-- [ ] /artikel/motorik-kasar-contohnya
-- [ ] /artikel/motorik-kasar-dan-halus
-- [ ] /artikel/mutisme-selektif-pada-anak
-- [ ] /artikel/neurodivergent-vs-neurotypical-perbedaan
-- [ ] /artikel/neurologic-music-therapy-untuk-abk
-- [ ] /artikel/non-stimulant-medication-adhd-terbaru
-- [ ] /artikel/oppositional-defiant-disorder-pada-anak
-- [ ] /artikel/orang-tua-baru-terima-diagnosis-anak-abk
-- [ ] /artikel/osteogenesis-imperfecta-pada-anak
-- [ ] /artikel/panti-asuhan-yogyakarta
-- [ ] /artikel/pecs-komunikasi-autis
-- [ ] /artikel/peer-tutoring-di-kelas-inklusi
-- [ ] /artikel/pekerjaan-untuk-penyandang-disabilitas
-- [ ] /artikel/pekerjaan-yang-cocok-untuk-orang-autis
-- [ ] /artikel/pelatihan-guru-inklusi
-- [ ] /artikel/pendidikan-inklusi
-- [ ] /artikel/pendidikan-inklusi-penuh-vs-parsial
-- [ ] /artikel/pendidikan-khusus
-- [ ] /artikel/pendidikan-vokasional-untuk-anak-disabilitas
-- [ ] /artikel/pengertian-abk
-- [ ] /artikel/penilaian-portofolio-anak-abk
-- [ ] /artikel/penuaan-pada-penyandang-down-syndrome
-- [ ] /artikel/penyandang-disabilitas
-- [ ] /artikel/penyebab-adhd-pada-anak
-- [ ] /artikel/penyebab-autisme-penelitian-genetik-terbaru
-- [ ] /artikel/penyebab-tuna-rungu
-- [ ] /artikel/peran-ayah-dalam-pengasuhan-anak-abk
-- [ ] /artikel/peran-orang-tua-pendidikan-inklusi
-- [ ] /artikel/peraturan-pemerintah-tentang-disabilitas
-- [ ] /artikel/perawatan-gigi-anak-berkebutuhan-khusus-tips
-- [ ] /artikel/perbedaan-adhd-dan-autis-pada-anak
-- [ ] /artikel/perbedaan-autis-dan-adhd
-- [ ] /artikel/perbedaan-bisindo-dan-sibi
-- [ ] /artikel/perbedaan-homeschooling-dan-sekolah-formal-untuk-abk
-- [ ] /artikel/perbedaan-motorik-kasar-dan-halus
-- [ ] /artikel/perbedaan-terapi-okupasi-dan-terapi-wicara
-- [ ] /artikel/perbedaan-tunagrahita-dan-autis
-- [ ] /artikel/perda-disabilitas-diy-yogyakarta
-- [ ] /artikel/permainan-motorik-halus
-- [ ] /artikel/permainan-motorik-kasar
-- [ ] /artikel/persiapan-anak-abk-masuk-universitas
-- [ ] /artikel/person-centered-planning-disabilitas
-- [ ] /artikel/piramida-sensori-integrasi
-- [ ] /artikel/pivotal-response-training-prt-autisme
-- [ ] /artikel/play-date-untuk-anak-berkebutuhan-khusus
-- [ ] /artikel/playground-ramah-abk-jogja
-- [ ] /artikel/positive-behavior-support-pbs-anak
-- [ ] /artikel/prebiotik-dan-probiotik-untuk-gut-brain-axis-anak-autis
-- [ ] /artikel/program-pembelajaran-individual
-- [ ] /artikel/program-pemberdayaan-anak-berkebutuhan-khusus
-- [ ] /artikel/program-pemerintah-untuk-abk
-- [ ] /artikel/program-ramadhan-yuka-2026
-- [ ] /artikel/program-rehabilitasi-sosial-anak-disabilitas-kemensos
-- [ ] /artikel/ptsd-pada-anak-gejala-dan-penanganan
-- [ ] /artikel/respite-care-untuk-keluarga-anak-abk
-- [ ] /artikel/retardasi-mental-adalah
-- [ ] /artikel/reward-system-efektif-untuk-anak-autis
-- [ ] /artikel/rubrik-penilaian-anak-berkebutuhan-khusus
-- [ ] /artikel/rutinitas-pagi-anak-autis-cara-membuat
-- [ ] /artikel/screen-time-untuk-anak-autis-batasan
-- [ ] /artikel/sekolah-slb-untuk-anak-apa
-- [ ] /artikel/self-care-untuk-orang-tua-anak-disabilitas
-- [ ] /artikel/self-dressing-anak-cerebral-palsy-tips
-- [ ] /artikel/seni-dan-kreativitas-untuk-anak-disabilitas
-- [ ] /artikel/sensori-integrasi
-- [ ] /artikel/sensory-diet-program-untuk-anak
-- [ ] /artikel/sensory-over-responsivity-pada-anak
-- [ ] /artikel/sensory-seeking-behavior-anak
-- [ ] /artikel/sensory-toys-terbaik-untuk-anak-autis
-- [ ] /artikel/sensory-under-responsivity-adalah
-- [ ] /artikel/shadow-teacher-adalah
-- [ ] /artikel/sibling-anak-berkebutuhan-khusus
-- [ ] /artikel/sindrom-angelman
-- [ ] /artikel/sindrom-fragile-x
-- [ ] /artikel/sindrom-prader-willi
-- [ ] /artikel/sindrom-rett
-- [ ] /artikel/sindrom-williams-pada-anak
-- [ ] /artikel/skoliosis-pada-anak-cerebral-palsy
-- [ ] /artikel/slb-adalah
-- [ ] /artikel/slb-itu-singkatan-dari-apa
-- [ ] /artikel/slb-terdekat
-- [ ] /artikel/slb-tuna-rungu
-- [ ] /artikel/slow-learner
-- [ ] /artikel/social-skills-training-anak-autis
-- [ ] /artikel/social-story-untuk-anak-autis
-- [ ] /artikel/special-olympics-indonesia
-- [ ] /artikel/speech-delay-adalah
-- [ ] /artikel/statistik-anak-disabilitas-indonesia
-- [ ] /artikel/statistik-wakaf-indonesia
-- [ ] /artikel/statistik-zakat-indonesia
-- [ ] /artikel/stem-cell-therapy-untuk-autisme-perkembangan
-- [ ] /artikel/stimulasi-motorik-halus
-- [ ] /artikel/strategi-mengajar-anak-adhd-di-sekolah
-- [ ] /artikel/strategi-mengajar-anak-autis-di-kelas
-- [ ] /artikel/suplemen-untuk-anak-adhd
-- [ ] /artikel/supported-employment-disabilitas-di-indonesia
-- [ ] /artikel/syarat-izin-homeschooling
-- [ ] /artikel/systematic-review-intervensi-dini-autisme
-- [ ] /artikel/tahapan-perkembangan-bermain-anak-abk
-- [ ] /artikel/tanda-keterlambatan-motorik-halus
-- [ ] /artikel/tanda-keterlambatan-motorik-kasar
-- [ ] /artikel/tanda-keterlambatan-motorik-kasar-anak-2-tahun
-- [ ] /artikel/teknologi-asistif-untuk-disabilitas
-- [ ] /artikel/tempat-terapi-anak-jogja
-- [ ] /artikel/terapi-aba
-- [ ] /artikel/terapi-adhd-pada-anak
-- [ ] /artikel/terapi-anak-abk-apa-saja
-- [ ] /artikel/terapi-anak-untuk-apa
-- [ ] /artikel/terapi-bermain
-- [ ] /artikel/terapi-bermain-child-centered-play-therapy
-- [ ] /artikel/terapi-fisik-untuk-abk
-- [ ] /artikel/terapi-fisik-untuk-anak-hipotonia
-- [ ] /artikel/terapi-fisik-untuk-anak-terlambat-jalan
-- [ ] /artikel/terapi-integrasi-sensorik-di-rumah
-- [ ] /artikel/terapi-memasak-anak-berkebutuhan-khusus
-- [ ] /artikel/terapi-musik-anak-berkebutuhan-khusus
-- [ ] /artikel/terapi-musik-untuk-anak-abk
-- [ ] /artikel/terapi-musik-untuk-anak-adhd
-- [ ] /artikel/terapi-okupasi
-- [ ] /artikel/terapi-okupasi-untuk-anak-cerebral-palsy
-- [ ] /artikel/terapi-perilaku-kognitif-anak
-- [ ] /artikel/terapi-pijat-anak-cerebral-palsy
-- [ ] /artikel/terapi-seni-untuk-anak-berkebutuhan-khusus
-- [ ] /artikel/terapi-wicara
-- [ ] /artikel/terapi-wicara-oral-motor-exercises
-- [ ] /artikel/terapis-anak-berkebutuhan-khusus-di-solo
-- [ ] /artikel/terapis-speech-delay
-- [ ] /artikel/tes-psikolog-anak-bayar-berapa
-- [ ] /artikel/tips-mendampingi-anak-autis
-- [ ] /artikel/token-economy-untuk-anak-abk
-- [ ] /artikel/tokoh-penyandang-disabilitas-berprestasi
-- [ ] /artikel/tourette-syndrome-pada-anak
-- [ ] /artikel/transisi-anak-abk-dari-sd-ke-smp
-- [ ] /artikel/transisi-anak-abk-dari-tk-ke-sd
-- [ ] /artikel/transparansi-donasi
-- [ ] /artikel/tuna-daksa-adalah
-- [ ] /artikel/tuna-netra-adalah
-- [ ] /artikel/tuna-netra-rungu
-- [ ] /artikel/tuna-rungu-adalah
-- [ ] /artikel/tuna-rungu-bisa-bicara
-- [ ] /artikel/tuna-rungu-wicara
-- [ ] /artikel/tuna-rungu-wicara-adalah
-- [ ] /artikel/tuna-wicara-adalah
-- [ ] /artikel/tunaganda-adalah
-- [ ] /artikel/tunagrahita-adalah
-- [ ] /artikel/tunagrahita-ringan-sedang-berat-perbedaan
-- [ ] /artikel/tunalaras-adalah
-- [ ] /artikel/twice-exceptional-anak
-- [ ] /artikel/ujian-nasional-anak-abk
-- [ ] /artikel/universal-design-for-learning-udl-abk
-- [ ] /artikel/usia-koreksi-bayi-prematur
-- [ ] /artikel/uu-no-19-tahun-2011-tentang-apa
-- [ ] /artikel/uu-no-8-tahun-2016-tentang-penyandang-disabilitas
-- [ ] /artikel/weighted-vest-anak-autis-manfaat-dan-pilihan
-- [ ] /artikel/what-is-a-milestone-for-a-kid
-- [ ] /artikel/wisata-edukasi-anak-berkebutuhan-khusus
-- [ ] /artikel/yayasan-disabilitas
-- [ ] /artikel/yayasan-sosial
-- [ ] /artikel/yayasan-sosial-anak-berkebutuhan-khusus
-- [ ] /artikel/zat-besi-dan-perkembangan-kognitif-anak
+- [x] /artikel/abk-adalah-anak-berkebutuhan-khusus
+- [x] /artikel/abk-itu-seperti-apa
+- [x] /artikel/abk-menghadapi-era-ai
+- [x] /artikel/adaptasi-soal-ujian-untuk-anak-abk
+- [x] /artikel/adhd-adalah
+- [x] /artikel/adhd-dan-gangguan-kecemasan-pada-anak
+- [x] /artikel/adhd-dan-masalah-tidur-anak
+- [x] /artikel/adhd-singkatan-dari-apa
+- [x] /artikel/aging-with-autism-tantangan-dan-solusi
+- [x] /artikel/ai-artificial-intelligence-untuk-screening-autisme
+- [x] /artikel/ai-chatbot-untuk-anak-berkebutuhan-khusus
+- [x] /artikel/alat-bantu-belajar-anak-disleksia
+- [x] /artikel/alat-bantu-dengar-untuk-anak-sekolah
+- [x] /artikel/amputasi-kongenital-pada-anak
+- [x] /artikel/anak-abk-dan-bullying-cara-mencegah
+- [x] /artikel/anak-abk-harus-sekolah-dimana
+- [x] /artikel/anak-aktif-atau-hiperaktif
+- [x] /artikel/anakku-hiperaktif
+- [x] /artikel/anggaran-pendidikan-khusus
+- [x] /artikel/apa-itu-aksesibilitas-pendidikan
+- [x] /artikel/apa-itu-autisme-level-1-2-3
+- [x] /artikel/apa-itu-homeschooling
+- [x] /artikel/apa-itu-keterampilan-sosial-anak
+- [x] /artikel/apa-itu-motorik-halus
+- [x] /artikel/apa-itu-spina-bifida-pada-anak
+- [x] /artikel/apa-penyebab-autis-pada-anak
+- [x] /artikel/apa-perbedaan-sekolah-inklusi-dan-slb
+- [x] /artikel/apa-saja-3-pilar-pendidikan
+- [x] /artikel/apa-saja-4-tahap-perkembangan-menurut-piaget
+- [x] /artikel/apa-saja-contoh-life-skills-untuk-anak-abk
+- [x] /artikel/apa-saja-hak-anak-berkebutuhan-khusus
+- [x] /artikel/apa-saja-program-pemerintah-untuk-penyandang-disabilitas
+- [x] /artikel/apa-saja-terapi-anak-berkebutuhan-khusus
+- [x] /artikel/apa-saja-terapi-perilaku-untuk-autisme
+- [x] /artikel/apa-yang-dimaksud-dengan-fasilitas-pendidikan
+- [x] /artikel/apa-yang-dimaksud-dengan-sekolah-luar-biasa
+- [x] /artikel/apakah-anak-hiperaktif-bisa-disembuhkan
+- [x] /artikel/apakah-gdd-sama-dengan-autis
+- [x] /artikel/apakah-homeschooling-dapat-ijazah
+- [x] /artikel/apakah-speech-delay-bisa-sembuh
+- [x] /artikel/apakah-tuna-rungu-bisa-sembuh
+- [x] /artikel/aplikasi-ai-untuk-terapi-wicara-anak
+- [x] /artikel/aplikasi-belajar-membaca-untuk-anak-disleksia
+- [x] /artikel/aplikasi-komunikasi-aac-terbaik-untuk-anak
+- [x] /artikel/apraksia-bicara-pada-anak
+- [x] /artikel/art-therapy-untuk-anak-trauma
+- [x] /artikel/asesmen-abk
+- [x] /artikel/asesmen-abk-sebelum-masuk-sekolah
+- [x] /artikel/asesmen-akademik-anak-berkebutuhan-khusus
+- [x] /artikel/asperger-syndrome-adalah
+- [x] /artikel/asuransi-kesehatan-untuk-anak-disabilitas
+- [x] /artikel/attachment-disorder-pada-anak
+- [x] /artikel/auditory-processing-disorder-anak
+- [x] /artikel/augmentative-communication-untuk-anak-di-rumah
+- [x] /artikel/autisme-adalah
+- [x] /artikel/autisme-ringan-seperti-apa
+- [x] /artikel/babbling-dan-cooing-tahap-perkembangan-bahasa
+- [x] /artikel/bagaimana-cara-membuat-kartu-disabilitas
+- [x] /artikel/bagaimana-cara-menyalurkan-donasi
+- [x] /artikel/bagaimana-cara-terbaik-untuk-mengajarkan-kemandirian-kepada-anak-berkebutuhan-kh
+- [x] /artikel/bahasa-isyarat
+- [x] /artikel/bahasa-isyarat-tuna-rungu
+- [x] /artikel/bahasa-tuna-rungu
+- [x] /artikel/bantuan-biaya-homeschooling
+- [x] /artikel/belajar-memasak-untuk-anak-berkebutuhan-khusus
+- [x] /artikel/belajar-membaca-ala-montessori
+- [x] /artikel/berapa-biaya-terapi-anak-berkebutuhan-khusus
+- [x] /artikel/berapa-biaya-terapi-bicara-anak
+- [x] /artikel/berapa-iq-anak-abk
+- [x] /artikel/berapa-iq-anak-yang-normal
+- [x] /artikel/biaya-homeschooling
+- [x] /artikel/biaya-shadow-teacher-per-bulan
+- [x] /artikel/biaya-terapi-anak-autis-per-bulan
+- [x] /artikel/bisindo-adalah
+- [x] /artikel/buddy-system-untuk-anak-abk-di-sekolah
+- [x] /artikel/camouflaging-autisme-pada-wanita-penelitian
+- [x] /artikel/cara-berkomunikasi-dengan-anak-tuna-rungu
+- [x] /artikel/cara-melatih-anak-speech-delay-bicara
+- [x] /artikel/cara-melatih-social-skills-anak-autis-di-rumah
+- [x] /artikel/cara-melatih-toilet-training-anak-abk
+- [x] /artikel/cara-membawa-anak-autis-ke-dokter-gigi
+- [x] /artikel/cara-membuat-jadwal-visual-untuk-anak-autis
+- [x] /artikel/cara-membuat-rapor-anak-berkebutuhan-khusus
+- [x] /artikel/cara-memilih-shadow-teacher
+- [x] /artikel/cara-mendukung-emosi-anak-berkebutuhan-khusus
+- [x] /artikel/cara-mengajar-anak-disleksia-membaca
+- [x] /artikel/cara-mengajukan-bantuan-pemerintah-untuk-anak-disabilitas
+- [x] /artikel/cara-mengatasi-anak-hiperaktif
+- [x] /artikel/cara-mengatasi-picky-eater-anak-autis
+- [x] /artikel/cara-mengatasi-tantrum-anak-autis
+- [x] /artikel/cara-mengatur-waktu-tidur-anak-autis
+- [x] /artikel/cerebral-palsy-adalah
+- [x] /artikel/cerebral-palsy-ataksik
+- [x] /artikel/cerebral-palsy-athetoid-adalah
+- [x] /artikel/ciri-adhd-tipe-inattentive-pada-anak
+- [x] /artikel/ciri-ciri-abk
+- [x] /artikel/ciri-ciri-anak-adhd-berdasarkan-usia
+- [x] /artikel/classroom-management-kelas-inklusi
+- [x] /artikel/co-teaching-dalam-kelas-inklusi
+- [x] /artikel/contoh-motorik-kasar
+- [x] /artikel/contoh-motorik-kasar-dan-halus
+- [x] /artikel/csr-pendidikan
+- [x] /artikel/daftar-aplikasi-belajar-untuk-anak-abk
+- [x] /artikel/daftar-mainan-edukatif-untuk-anak-autis
+- [x] /artikel/diagnosis-adhd-di-indonesia
+- [x] /artikel/diagnosis-autisme-pada-orang-dewasa
+- [x] /artikel/diagnosis-banding-adhd
+- [x] /artikel/difabel-adalah
+- [x] /artikel/diferensiasi-pembelajaran-untuk-anak-abk
+- [x] /artikel/digital-therapeutics-untuk-adhd-anak
+- [x] /artikel/disabilitas
+- [x] /artikel/disabilitas-adalah
+- [x] /artikel/disabilitas-fisik
+- [x] /artikel/disabilitas-intelektual
+- [x] /artikel/disabilitas-intelektual-adalah
+- [x] /artikel/disabilitas-sensorik
+- [x] /artikel/disabilitas-tuna-rungu
+- [x] /artikel/disgrafia-adalah
+- [x] /artikel/diskalkulia-adalah
+- [x] /artikel/disleksia-adalah
+- [x] /artikel/distrofi-otot-duchenne-pada-anak
+- [x] /artikel/donasi-online
+- [x] /artikel/down-syndrome-adalah
+- [x] /artikel/dukungan-keluarga-anak-abk
+- [x] /artikel/early-start-denver-model-esdm
+- [x] /artikel/echolalia-anak-autis
+- [x] /artikel/empati-pada-anak-berkebutuhan-khusus
+- [x] /artikel/evaluasi-kemajuan-homeschooling
+- [x] /artikel/floor-time-terapi
+- [x] /artikel/frekuensi-terapi-wicara-yang-ideal
+- [x] /artikel/gagap-pada-anak
+- [x] /artikel/gangguan-bahasa-reseptif-dan-ekspresif
+- [x] /artikel/gangguan-belajar-spesifik
+- [x] /artikel/gangguan-emosional-pada-anak-sekolah
+- [x] /artikel/gangguan-kecemasan-anak
+- [x] /artikel/gangguan-koordinasi-perkembangan-dcd
+- [x] /artikel/gangguan-makan-anak-abk
+- [x] /artikel/gangguan-pemrosesan-sensorik
+- [x] /artikel/gangguan-pendengaran-konduktif-vs-sensorineural
+- [x] /artikel/gangguan-perkembangan-pervasif
+- [x] /artikel/gangguan-pica-pada-anak
+- [x] /artikel/gangguan-tidur-anak-adhd-solusi
+- [x] /artikel/golongan-disabilitas-apa-saja
+- [x] /artikel/gpk-adalah
+- [x] /artikel/grief-dan-acceptance-orang-tua-anak-abk
+- [x] /artikel/gut-microbiome-dan-autisme-penelitian
+- [x] /artikel/hak-pendidikan-anak-disabilitas-intelektual
+- [x] /artikel/hanen-approach-terapi-bahasa-anak
+- [x] /artikel/hari-autis-sedunia
+- [x] /artikel/hari-disabilitas-internasional
+- [x] /artikel/hearing-aid-vs-cochlear-implant-anak
+- [x] /artikel/hiperaktif-adalah
+- [x] /artikel/hiperaktif-artinya
+- [x] /artikel/hipotiroid-pada-anak-down-syndrome
+- [x] /artikel/homeschooling-adalah
+- [x] /artikel/homeschooling-anak-berkebutuhan-khusus
+- [x] /artikel/homeschooling-taman-sekar-bandung
+- [x] /artikel/homeschooling-untuk-anak-autis-kurikulum
+- [x] /artikel/homeschooling-vs-sekolah-inklusi
+- [x] /artikel/hubungan-suami-istri-dengan-anak-abk-tips
+- [x] /artikel/identifikasi-dini-disabilitas-intelektual
+- [x] /artikel/ijazah-slb-setara-apa
+- [x] /artikel/indikator-keberhasilan-sekolah-inklusi
+- [x] /artikel/inklusi-sosial
+- [x] /artikel/intermittent-explosive-disorder-anak
+- [x] /artikel/intervensi-dini
+- [x] /artikel/jadwal-harian-anak-adhd
+- [x] /artikel/jadwal-visual-anak-autis
+- [x] /artikel/jenis-disabilitas
+- [x] /artikel/joint-attention-anak-autis-kenapa-penting
+- [x] /artikel/jurusan-pendidikan-luar-biasa-ptn-di-indonesia
+- [x] /artikel/kapan-anak-bilingual-mulai-bicara
+- [x] /artikel/kartu-disabilitas
+- [x] /artikel/karyawisata-untuk-anak-berkebutuhan-khusus
+- [x] /artikel/kebijakan-pendidikan-inklusi-di-indonesia
+- [x] /artikel/kecerdasan-majemuk
+- [x] /artikel/kegiatan-dan-stimulasi-motorik-halus
+- [x] /artikel/kegiatan-motorik-halus
+- [x] /artikel/kesehatan-mental-remaja-berkebutuhan-khusus
+- [x] /artikel/kesulitan-belajar
+- [x] /artikel/keutamaan-merawat-anak-yatim
+- [x] /artikel/kewirausahaan-anak-muda-disabilitas
+- [x] /artikel/kisah-ilham-hafiz
+- [x] /artikel/kisah-mas-ilham-mandiri-telur-asin
+- [x] /artikel/klinik-tumbuh-kembang-anak-yogyakarta
+- [x] /artikel/kode-icd-10-cerebral-palsy
+- [x] /artikel/konsep-inklusi-sosial
+- [x] /artikel/kuota-pekerja-disabilitas-1-persen-perusahaan
+- [x] /artikel/kurikulum-fungsional-untuk-anak-tunagrahita
+- [x] /artikel/kurikulum-homeschooling-standar-nasional
+- [x] /artikel/langkah-langkah-deteksi-dini-tumbuh-kembang-anak
+- [x] /artikel/latihan-fisioterapi-anak-di-rumah
+- [x] /artikel/latihan-motorik-halus
+- [x] /artikel/laundry-skills-anak-disabilitas-intelektual
+- [x] /artikel/lebaran-anak-abk
+- [x] /artikel/lembaga-sertifikasi-terapis-anak-di-indonesia
+- [x] /artikel/liburan-dengan-anak-berkebutuhan-khusus
+- [x] /artikel/macam-macam-terapi-pada-anak
+- [x] /artikel/machine-learning-deteksi-dini-gangguan-perkembangan
+- [x] /artikel/magang-anak-berkebutuhan-khusus
+- [x] /artikel/mainan-montessori
+- [x] /artikel/makanan-yang-harus-dihindari-anak-adhd
+- [x] /artikel/manfaat-terapi-musik-untuk-anak-autis
+- [x] /artikel/masalah-penglihatan-pada-anak-down-syndrome
+- [x] /artikel/media-pembelajaran-braille-untuk-tunanetra
+- [x] /artikel/melatih-anak-abk-naik-transportasi-umum
+- [x] /artikel/melatonin-untuk-anak-autis-aman-atau-tidak
+- [x] /artikel/memilih-yayasan-anak-berkebutuhan-khusus
+- [x] /artikel/menerima-diagnosis-anak-abk
+- [x] /artikel/mengajar-anak-abk-menyebrang-jalan
+- [x] /artikel/mengapa-pendidikan-inklusi-penting
+- [x] /artikel/mengelola-stres-orang-tua-anak-abk
+- [x] /artikel/mengukur-kemajuan-belajar-anak-disabilitas-intelektual
+- [x] /artikel/metode-lovaas-untuk-anak-autis
+- [x] /artikel/metode-montessori
+- [x] /artikel/metode-montessori-adalah
+- [x] /artikel/metode-multisensori-untuk-anak-belajar-membaca
+- [x] /artikel/metode-prompt-dalam-terapi-wicara
+- [x] /artikel/milestone-motorik-halus-anak-1-3-tahun
+- [x] /artikel/milestone-motorik-kasar-anak-0-12-bulan
+- [x] /artikel/modifikasi-kurikulum-bahasa-indonesia-untuk-abk
+- [x] /artikel/modifikasi-materi-pelajaran-matematika-untuk-abk
+- [x] /artikel/money-management-untuk-penyandang-disabilitas
+- [x] /artikel/montessori-adalah
+- [x] /artikel/motorik-halus
+- [x] /artikel/motorik-halus-adalah
+- [x] /artikel/motorik-kasar-adalah
+- [x] /artikel/motorik-kasar-contohnya
+- [x] /artikel/motorik-kasar-dan-halus
+- [x] /artikel/mutisme-selektif-pada-anak
+- [x] /artikel/neurodivergent-vs-neurotypical-perbedaan
+- [x] /artikel/neurologic-music-therapy-untuk-abk
+- [x] /artikel/non-stimulant-medication-adhd-terbaru
+- [x] /artikel/oppositional-defiant-disorder-pada-anak
+- [x] /artikel/orang-tua-baru-terima-diagnosis-anak-abk
+- [x] /artikel/osteogenesis-imperfecta-pada-anak
+- [x] /artikel/panti-asuhan-yogyakarta
+- [x] /artikel/pecs-komunikasi-autis
+- [x] /artikel/peer-tutoring-di-kelas-inklusi
+- [x] /artikel/pekerjaan-untuk-penyandang-disabilitas
+- [x] /artikel/pekerjaan-yang-cocok-untuk-orang-autis
+- [x] /artikel/pelatihan-guru-inklusi
+- [x] /artikel/pendidikan-inklusi
+- [x] /artikel/pendidikan-inklusi-penuh-vs-parsial
+- [x] /artikel/pendidikan-khusus
+- [x] /artikel/pendidikan-vokasional-untuk-anak-disabilitas
+- [x] /artikel/pengertian-abk
+- [x] /artikel/penilaian-portofolio-anak-abk
+- [x] /artikel/penuaan-pada-penyandang-down-syndrome
+- [x] /artikel/penyandang-disabilitas
+- [x] /artikel/penyebab-adhd-pada-anak
+- [x] /artikel/penyebab-autisme-penelitian-genetik-terbaru
+- [x] /artikel/penyebab-tuna-rungu
+- [x] /artikel/peran-ayah-dalam-pengasuhan-anak-abk
+- [x] /artikel/peran-orang-tua-pendidikan-inklusi
+- [x] /artikel/peraturan-pemerintah-tentang-disabilitas
+- [x] /artikel/perawatan-gigi-anak-berkebutuhan-khusus-tips
+- [x] /artikel/perbedaan-adhd-dan-autis-pada-anak
+- [x] /artikel/perbedaan-autis-dan-adhd
+- [x] /artikel/perbedaan-bisindo-dan-sibi
+- [x] /artikel/perbedaan-homeschooling-dan-sekolah-formal-untuk-abk
+- [x] /artikel/perbedaan-motorik-kasar-dan-halus
+- [x] /artikel/perbedaan-terapi-okupasi-dan-terapi-wicara
+- [x] /artikel/perbedaan-tunagrahita-dan-autis
+- [x] /artikel/perda-disabilitas-diy-yogyakarta
+- [x] /artikel/permainan-motorik-halus
+- [x] /artikel/permainan-motorik-kasar
+- [x] /artikel/persiapan-anak-abk-masuk-universitas
+- [x] /artikel/person-centered-planning-disabilitas
+- [x] /artikel/piramida-sensori-integrasi
+- [x] /artikel/pivotal-response-training-prt-autisme
+- [x] /artikel/play-date-untuk-anak-berkebutuhan-khusus
+- [x] /artikel/playground-ramah-abk-jogja
+- [x] /artikel/positive-behavior-support-pbs-anak
+- [x] /artikel/prebiotik-dan-probiotik-untuk-gut-brain-axis-anak-autis
+- [x] /artikel/program-pembelajaran-individual
+- [x] /artikel/program-pemberdayaan-anak-berkebutuhan-khusus
+- [x] /artikel/program-pemerintah-untuk-abk
+- [x] /artikel/program-ramadhan-yuka-2026
+- [x] /artikel/program-rehabilitasi-sosial-anak-disabilitas-kemensos
+- [x] /artikel/ptsd-pada-anak-gejala-dan-penanganan
+- [x] /artikel/respite-care-untuk-keluarga-anak-abk
+- [x] /artikel/retardasi-mental-adalah
+- [x] /artikel/reward-system-efektif-untuk-anak-autis
+- [x] /artikel/rubrik-penilaian-anak-berkebutuhan-khusus
+- [x] /artikel/rutinitas-pagi-anak-autis-cara-membuat
+- [x] /artikel/screen-time-untuk-anak-autis-batasan
+- [x] /artikel/sekolah-slb-untuk-anak-apa
+- [x] /artikel/self-care-untuk-orang-tua-anak-disabilitas
+- [x] /artikel/self-dressing-anak-cerebral-palsy-tips
+- [x] /artikel/seni-dan-kreativitas-untuk-anak-disabilitas
+- [x] /artikel/sensori-integrasi
+- [x] /artikel/sensory-diet-program-untuk-anak
+- [x] /artikel/sensory-over-responsivity-pada-anak
+- [x] /artikel/sensory-seeking-behavior-anak
+- [x] /artikel/sensory-toys-terbaik-untuk-anak-autis
+- [x] /artikel/sensory-under-responsivity-adalah
+- [x] /artikel/shadow-teacher-adalah
+- [x] /artikel/sibling-anak-berkebutuhan-khusus
+- [x] /artikel/sindrom-angelman
+- [x] /artikel/sindrom-fragile-x
+- [x] /artikel/sindrom-prader-willi
+- [x] /artikel/sindrom-rett
+- [x] /artikel/sindrom-williams-pada-anak
+- [x] /artikel/skoliosis-pada-anak-cerebral-palsy
+- [x] /artikel/slb-adalah
+- [x] /artikel/slb-itu-singkatan-dari-apa
+- [x] /artikel/slb-terdekat
+- [x] /artikel/slb-tuna-rungu
+- [x] /artikel/slow-learner
+- [x] /artikel/social-skills-training-anak-autis
+- [x] /artikel/social-story-untuk-anak-autis
+- [x] /artikel/special-olympics-indonesia
+- [x] /artikel/speech-delay-adalah
+- [x] /artikel/statistik-anak-disabilitas-indonesia
+- [x] /artikel/statistik-wakaf-indonesia
+- [x] /artikel/statistik-zakat-indonesia
+- [x] /artikel/stem-cell-therapy-untuk-autisme-perkembangan
+- [x] /artikel/stimulasi-motorik-halus
+- [x] /artikel/strategi-mengajar-anak-adhd-di-sekolah
+- [x] /artikel/strategi-mengajar-anak-autis-di-kelas
+- [x] /artikel/suplemen-untuk-anak-adhd
+- [x] /artikel/supported-employment-disabilitas-di-indonesia
+- [x] /artikel/syarat-izin-homeschooling
+- [x] /artikel/systematic-review-intervensi-dini-autisme
+- [x] /artikel/tahapan-perkembangan-bermain-anak-abk
+- [x] /artikel/tanda-keterlambatan-motorik-halus
+- [x] /artikel/tanda-keterlambatan-motorik-kasar
+- [x] /artikel/tanda-keterlambatan-motorik-kasar-anak-2-tahun
+- [x] /artikel/teknologi-asistif-untuk-disabilitas
+- [x] /artikel/tempat-terapi-anak-jogja
+- [x] /artikel/terapi-aba
+- [x] /artikel/terapi-adhd-pada-anak
+- [x] /artikel/terapi-anak-abk-apa-saja
+- [x] /artikel/terapi-anak-untuk-apa
+- [x] /artikel/terapi-bermain
+- [x] /artikel/terapi-bermain-child-centered-play-therapy
+- [x] /artikel/terapi-fisik-untuk-abk
+- [x] /artikel/terapi-fisik-untuk-anak-hipotonia
+- [x] /artikel/terapi-fisik-untuk-anak-terlambat-jalan
+- [x] /artikel/terapi-integrasi-sensorik-di-rumah
+- [x] /artikel/terapi-memasak-anak-berkebutuhan-khusus
+- [x] /artikel/terapi-musik-anak-berkebutuhan-khusus
+- [x] /artikel/terapi-musik-untuk-anak-abk
+- [x] /artikel/terapi-musik-untuk-anak-adhd
+- [x] /artikel/terapi-okupasi
+- [x] /artikel/terapi-okupasi-untuk-anak-cerebral-palsy
+- [x] /artikel/terapi-perilaku-kognitif-anak
+- [x] /artikel/terapi-pijat-anak-cerebral-palsy
+- [x] /artikel/terapi-seni-untuk-anak-berkebutuhan-khusus
+- [x] /artikel/terapi-wicara
+- [x] /artikel/terapi-wicara-oral-motor-exercises
+- [x] /artikel/terapis-anak-berkebutuhan-khusus-di-solo
+- [x] /artikel/terapis-speech-delay
+- [x] /artikel/tes-psikolog-anak-bayar-berapa
+- [x] /artikel/tips-mendampingi-anak-autis
+- [x] /artikel/token-economy-untuk-anak-abk
+- [x] /artikel/tokoh-penyandang-disabilitas-berprestasi
+- [x] /artikel/tourette-syndrome-pada-anak
+- [x] /artikel/transisi-anak-abk-dari-sd-ke-smp
+- [x] /artikel/transisi-anak-abk-dari-tk-ke-sd
+- [x] /artikel/transparansi-donasi
+- [x] /artikel/tuna-daksa-adalah
+- [x] /artikel/tuna-netra-adalah
+- [x] /artikel/tuna-netra-rungu
+- [x] /artikel/tuna-rungu-adalah
+- [x] /artikel/tuna-rungu-bisa-bicara
+- [x] /artikel/tuna-rungu-wicara
+- [x] /artikel/tuna-rungu-wicara-adalah
+- [x] /artikel/tuna-wicara-adalah
+- [x] /artikel/tunaganda-adalah
+- [x] /artikel/tunagrahita-adalah
+- [x] /artikel/tunagrahita-ringan-sedang-berat-perbedaan
+- [x] /artikel/tunalaras-adalah
+- [x] /artikel/twice-exceptional-anak
+- [x] /artikel/ujian-nasional-anak-abk
+- [x] /artikel/universal-design-for-learning-udl-abk
+- [x] /artikel/usia-koreksi-bayi-prematur
+- [x] /artikel/uu-no-19-tahun-2011-tentang-apa
+- [x] /artikel/uu-no-8-tahun-2016-tentang-penyandang-disabilitas
+- [x] /artikel/weighted-vest-anak-autis-manfaat-dan-pilihan
+- [x] /artikel/what-is-a-milestone-for-a-kid
+- [x] /artikel/wisata-edukasi-anak-berkebutuhan-khusus
+- [x] /artikel/yayasan-disabilitas
+- [x] /artikel/yayasan-sosial
+- [x] /artikel/yayasan-sosial-anak-berkebutuhan-khusus
+- [x] /artikel/zat-besi-dan-perkembangan-kognitif-anak
