@@ -113,7 +113,7 @@ function pasang(html) {
   badan = badan.replace(/<[a-z][a-z0-9]*\b[^>]*\sstyle="[^"]*"[^>]*>/gi, (x) => gayaInline(x, artikel));
 
   badan = badan.replace(/ ?\banimate-on-scroll\b/g, '').replace(/ class=""/g, '').replace(/class=" /g, 'class="').replace(/ data-aos(?:-[a-z]+)?="[^"]*"/g, '');
-  badan = badan.replace(/<button class="navbar-toggle" id="navbarToggle"[^>]*>[\s\S]*?<\/button>/, '<button class="navbar-toggle" id="navbarToggle" type="button">Menu</button>');
+  badan = badan.replace(/<button[^>]*id="navbarToggle"[^>]*>[\s\S]*?<\/button>/, '<button class="navbar-toggle" id="navbarToggle" type="button">Menu</button>');
   // Kerangka generator lama: isi langsung di <article> tanpa article-body, hero <img class="article-hero">
   if (/<article class="article-content"/.test(badan) && !/class="article-body"/.test(badan)) {
     badan = badan.replace(/(<article class="article-content"[^>]*>)([\s\S]*?)<\/article>/, (x, buka, isi) => {
@@ -140,6 +140,7 @@ function pasang(html) {
 /** Penanda gaya lama yang tidak boleh tersisa. */
 function sisaLama(html) {
   const s = [];
+  if (!html.includes('type="button">Menu</button>')) s.push('tombol Menu');
   if (!html.includes(`style.min.css?v=${VER}`)) s.push('versi style.min.css');
   if (/fonts\.googleapis\.com/.test(html)) s.push('Google Fonts');
   if (/<style\b(?![^>]*data-tetap)/.test(html.replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g, ''))) s.push('<style> per halaman');
