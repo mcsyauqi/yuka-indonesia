@@ -291,7 +291,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add artikel/*.html blog.html feed.xml sitemap.xml sitemap-pages.xml sitemap-articles.xml publish-schedule.json scripts/update-feed.js
+          # Buka artikel yang baru terbit, tutup yang masih antre (2026-12-23).
+          node scripts/tutup-antrean.js
+          git add .dockerignore artikel/*.html blog.html feed.xml sitemap.xml sitemap-pages.xml sitemap-articles.xml publish-schedule.json scripts/update-feed.js
           git diff --staged --quiet && echo "No changes to commit" && exit 0
           git commit -m "Auto-publish scheduled articles for $(date -u +%Y-%m-%d)"
           git push
@@ -317,6 +319,10 @@ jobs:
       - name: Guard - antrean 3 hari ke depan + mutu antrean
         if: always()
         run: node scripts/check-schedule-gaps.js --window 3 --quality
+
+      - name: Guard - artikel antrean tertutup sebelum tanggalnya
+        if: always()
+        run: node scripts/tutup-antrean.js --check
 
       - name: Fail visibly if any publish date exceeds 3 articles
         if: always()
