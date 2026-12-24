@@ -68,5 +68,55 @@
     "category": "Terapi",
     "readTime": "15 menit baca",
     "date": "2026-12-31"
+  },
+  {
+    "slug": "elopement-anak-autis",
+    "file": "artikel/elopement-anak-autis.html",
+    "title": "Elopement pada Anak Autis: Penyebab, Risiko, dan Strategi Mengatasinya",
+    "description": "Elopement anak autis adalah pergi dari tempat aman tanpa pengawasan. Pelajari penyebab, cara mengamankan rumah, latihan keselamatan, dan rencana darurat.",
+    "image": "assets/images/artikel/elopement-anak-autis-hero.webp",
+    "category": "Autisme",
+    "readTime": "15 menit baca",
+    "date": "2027-01-01"
+  },
+  {
+    "slug": "masalah-jantung-bawaan-anak-down-syndrome",
+    "file": "artikel/masalah-jantung-bawaan-anak-down-syndrome.html",
+    "title": "Masalah Jantung Bawaan pada Anak Down Syndrome: Jenis, Tanda, dan Penanganan",
+    "description": "Hampir separuh bayi Down syndrome lahir dengan kelainan jantung. Kenali jenisnya, tanda bahaya, pentingnya ekokardiografi, pilihan penanganan, dan hasil operasinya.",
+    "image": "assets/images/artikel/masalah-jantung-bawaan-anak-down-syndrome-hero.webp",
+    "category": "Kesehatan",
+    "readTime": "15 menit baca",
+    "date": "2027-01-02"
+  },
+  {
+    "slug": "persiapan-masa-puber-anak-abk",
+    "file": "artikel/persiapan-masa-puber-anak-abk.html",
+    "title": "Persiapan Masa Puber Anak Berkebutuhan Khusus: Panduan untuk Orang Tua",
+    "description": "Persiapan masa puber anak berkebutuhan khusus: kapan mulai, cara menjelaskan perubahan tubuh, latihan haid dan kebersihan, ruang pribadi, serta keselamatan anak.",
+    "image": "assets/images/artikel/persiapan-masa-puber-anak-abk-hero.webp",
+    "category": "Parenting",
+    "readTime": "16 menit baca",
+    "date": "2027-01-03"
+  },
+  {
+    "slug": "ortosis-dan-splint-untuk-anak-cerebral-palsy",
+    "file": "artikel/ortosis-dan-splint-untuk-anak-cerebral-palsy.html",
+    "title": "Ortosis dan Splint untuk Anak Cerebral Palsy: Jenis, Manfaat, dan Cara Merawat",
+    "description": "Ortosis dan splint untuk anak cerebral palsy: jenis AFO, manfaat menurut penelitian, proses pembuatan, cara memakai, dan cara memeriksa kulit anak.",
+    "image": "assets/images/artikel/ortosis-dan-splint-untuk-anak-cerebral-palsy-hero.webp",
+    "category": "Terapi",
+    "readTime": "16 menit baca",
+    "date": "2027-01-04"
+  },
+  {
+    "slug": "theory-of-mind-pada-anak-autis",
+    "file": "artikel/theory-of-mind-pada-anak-autis.html",
+    "title": "Theory of Mind pada Anak Autis: Pengertian, Contoh, dan Cara Mendukungnya",
+    "description": "Theory of mind pada anak autis: pengertian, tes Sally-Anne, tahap perkembangan, kritik penelitian terbaru, contoh sehari-hari, dan kegiatan melatihnya di rumah.",
+    "image": "assets/images/artikel/theory-of-mind-pada-anak-autis-hero.webp",
+    "category": "Autisme",
+    "readTime": "16 menit baca",
+    "date": "2027-01-05"
   }
 ]
