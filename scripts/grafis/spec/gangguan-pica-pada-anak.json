@@ -37,9 +37,9 @@
   "id": "pica-wajar",
   "tata": "tangga",
   "tema": "krem",
-  "judul": "Bayi mengemut itu wajar, **sebulan** berulang tidak",
+  "judul": "Mengemut itu wajar, berulang **sebulan** perlu diperiksa",
   "sumber": "Sumber: MedlinePlus dan Cleveland Clinic",
-  "alt": "Ilustrasi \"Bayi mengemut itu wajar, sebulan berulang tidak\": Bayi bereksplorasi, Awasi, singkirkan benda kecil; Berulang 1 bulan, Konsultasi dokter anak; Makan serpihan cat, Minta tes kadar timbal; Sakit perut, mual, Segera ke dokter.",
+  "alt": "Ilustrasi \"Mengemut itu wajar, berulang sebulan perlu diperiksa\": Bayi bereksplorasi, Awasi, singkirkan benda kecil; Berulang 1 bulan, Konsultasi dokter anak; Makan serpihan cat, Minta tes kadar timbal; Sakit perut, mual, Segera ke dokter.",
   "panel": [
    {
     "n": 1,
@@ -73,7 +73,7 @@
   "tema": "navy",
   "judul": "Tangani dari **gizi** sampai kebiasaan",
   "sumber": "Sumber: MedlinePlus dan Cleveland Clinic",
-  "alt": "Ilustrasi \"Tangani dari gizi sampai kebiasaan\": Periksa medis, Anemia, zat besi, timbal; Perbaiki gizi, Sesuai arahan dokter; Atur rumah, Singkirkan pemicunya; Terapi perilaku, Puji saat makan biasa; Satu suara, Semua pengasuh sama; Pantau, Catat dan kontrol.",
+  "alt": "Ilustrasi \"Tangani dari gizi sampai kebiasaan\": Periksa medis, Anemia, zat besi, timbal; Perbaiki gizi, Sesuai arahan dokter; Atur rumah, Singkirkan pemicunya; Terapi perilaku, Puji saat makan biasa; Satu suara, Cara sama setiap hari; Pantau, Catat dan kontrol.",
   "panel": [
    {
     "n": 1,
@@ -103,7 +103,7 @@
     "n": 5,
     "h": "Satu suara",
     "gambar": "a grandmother, mother and father talking together around a child",
-    "d": "Semua pengasuh sama"
+    "d": "Cara sama setiap hari"
    },
    {
     "n": 6,

@@ -10,7 +10,7 @@ Data yang memang tabel ditulis sebagai `<table>` HTML di artikel.
 1. Tulis `spec/<slug>.json` (contoh: `spec/gangguan-artikulasi-pada-anak.json`). Tiap panel: `h` (2 sampai 4 kata), `d`
    (satu baris pendek), dan `gambar` (deskripsi adegan bahasa Inggris, spesifik ke topik, tanpa tulisan di dalamnya).
 2. `node scripts/grafis/adegan.js <slug>` membuat adegan yang belum ada. LIHAT hasilnya satu per satu.
-3. `node scripts/grafis/buat.js <slug>` merender ke `assets/images/artikel/<id>-g2.webp`. LIHAT hasilnya.
+3. `node scripts/grafis/buat.js <slug>` merender ke `assets/images/artikel/<id>-g3.webp`. LIHAT hasilnya.
    Mengubah grafis yang sudah tayang: `--versi g3`, jangan menimpa berkas (cache).
 4. Pasang lewat `figure()` dari `kit.js`, atau `buat.js --pasang <slug>` untuk mengganti grafis ber-id sama.
 5. `node scripts/check-grafis.js artikel/<slug>.html` wajib lolos.
@@ -29,7 +29,6 @@ Data yang memang tabel ditulis sebagai `<table>` HTML di artikel.
 | `komik` | cerita atau contoh ucapan dengan balon kata |
 | `awan` | perasaan atau fungsi |
 | `obrolan` | pertanyaan dan jawaban |
-| `roda` | satu pusat dan empat pendukung |
 | `angka` | persentase dengan 100 orang, atau angka besar |
 | `skor`, `boleh`, `jantung`, `kaki` | bentuk khusus, lihat `tata.js` dan `gambar-kode.js` |
 

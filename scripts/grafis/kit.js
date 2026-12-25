@@ -97,12 +97,12 @@ function html(g) {
 }
 
 /** Render semua grafis satu artikel. Kembalian: [{ id, file, w, h }] */
-async function render(daftar, { versi = 'g2', browser } = {}) {
+async function render(daftar, { versi = 'g3', browser } = {}) {
   periksa(daftar);
   const sharp = muat('sharp');
   const manifes = fs.existsSync(MANIFES) ? JSON.parse(fs.readFileSync(MANIFES, 'utf8')) : {};
   const br = browser || await muat('playwright').chromium.launch({ channel: 'chrome' });
-  const pg = await br.newPage({ viewport: { width: LEBAR, height: 1400 }, deviceScaleFactor: 1.5 });
+  const pg = await br.newPage({ viewport: { width: LEBAR, height: 1400 }, deviceScaleFactor: 2 });
   const hasil = [];
   try {
     for (const g0 of daftar) {

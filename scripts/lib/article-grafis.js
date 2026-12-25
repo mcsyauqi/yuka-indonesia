@@ -34,6 +34,7 @@ function periksaGrafis(html) {
     if (/Diagram:\s*Tim YUKA/i.test(f)) { s.push(`${(srcs[0] || 'svg').split('/').pop()} masih diagram gaya lama`); continue; }
     if (/^<figure[^>]*class="[^"]*\bgrafis\b/.test(f)) {
       srcs.map(sidik).filter(Boolean).forEach((x) => s.push(x));
+      if (+(f.match(/<img\b[^>]*\swidth="(\d+)"/) || [])[1] < 1400) s.push(`${srcs[0].split('/').pop()} kurang dari 1400px, buram di HP`);
       continue;
     }
     if (/<svg\b/.test(f)) s.push('diagram <svg> di dalam artikel: pakai scripts/grafis');

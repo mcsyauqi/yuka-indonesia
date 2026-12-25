@@ -4,7 +4,7 @@
  * Render grafis satu atau beberapa artikel dari scripts/grafis/spec/<slug>.json.
  *   node scripts/grafis/buat.js <slug> [slug...]          render saja
  *   node scripts/grafis/buat.js --pasang <slug> [...]     render lalu ganti grafis lama ber-id sama di artikel
- *   node scripts/grafis/buat.js --versi g3 ...            nama berkas baru (jangan menimpa berkas yang sudah tayang)
+ *   node scripts/grafis/buat.js --versi g4 ...            nama berkas baru (jangan menimpa berkas yang sudah tayang)
  */
 const fs = require('fs');
 const path = require('path');
@@ -14,7 +14,7 @@ const ROOT = path.resolve(__dirname, '..', '..');
 (async () => {
   const arg = process.argv.slice(2);
   const iv = arg.indexOf('--versi');
-  const versi = iv >= 0 ? arg.splice(iv, 2)[1] : 'g2';
+  const versi = iv >= 0 ? arg.splice(iv, 2)[1] : 'g3';
   const pasang = arg.includes('--pasang');
   let gagal = 0;
   const browser = await muat('playwright').chromium.launch({ channel: 'chrome' }); // satu peramban untuk semua artikel
