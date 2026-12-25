@@ -94,7 +94,7 @@ ul,ol{margin:0}button,input,select,textarea{font:inherit}
 .about-content>p,.isi>p{color:var(--teks);margin-top:16px}.about-content>.lead{color:var(--navy-tua)}
 .about-content h4{margin:28px 0 6px}
 .section>.container>h2+p{margin-top:16px;color:var(--teks);max-width:820px}
-.section>.container>ul:not([class]){list-style:none;padding:0;margin:26px 0;max-width:980px;border-top:1px solid var(--garis)}.section>.container>ul:not([class])>li{padding:13px 0;border-bottom:1px solid var(--garis);color:var(--teks)}.section>.container>ul:not([class]) strong{color:var(--navy-tua)}
+.section>.container>ul:not([class]){list-style:none;padding:0;margin:26px 0;border-top:1px solid var(--garis)}.section>.container>ul:not([class])>li{padding:13px 0;border-bottom:1px solid var(--garis);color:var(--teks)}.section>.container>ul:not([class]) strong{color:var(--navy-tua)}
 
 /* foto + teks */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
@@ -407,7 +407,7 @@ th.kanan,td.kanan{text-align:right}
 .cerita .kolom{margin-top:48px}.cerita .kolom b{display:block;font-size:72px;line-height:1;letter-spacing:-.05em;color:var(--navy)}
 .pernyataan{max-width:980px}.pernyataan p{margin-top:18px;font-size:19px;color:var(--teks)}.pernyataan p+p{color:var(--navy-tua);font-weight:500}
 .sesudah{display:grid;grid-template-columns:1fr auto;gap:20px 60px;align-items:center}.sesudah .section-header{margin:0}.sesudah p.kecil{grid-column:1/-1;color:var(--teks);font-size:15px}
-.identitas{border-top:4px solid var(--navy);padding-top:8px;max-width:980px}.identitas p{padding:13px 0;border-bottom:1px solid var(--garis);color:var(--teks)}.identitas strong{color:var(--navy-tua)}
+.identitas{border-top:4px solid var(--navy);padding-top:8px}.identitas p{padding:13px 0;border-bottom:1px solid var(--garis);color:var(--teks)}.identitas strong{color:var(--navy-tua)}
 
 @media(min-width:901px) and (max-width:1400px){.hr h1{font-size:max(38px,3.95vw)}.lp-hero h1{font-size:max(34px,3.4vw)}.article-header h1{font-size:max(30px,2.9vw)}.dn .container{gap:20px 34px}.dn-rek{padding-left:28px}.dn-rek b{font-size:26px}.kw .kw-atas,.bayar{grid-template-columns:1fr 50%;gap:48px}.km,.tanya{grid-template-columns:290px 1fr;gap:48px}.km-daftar>div{grid-template-columns:190px 1fr}.il{grid-template-columns:340px 1fr;gap:44px}.team-card{grid-template-columns:170px 1fr}.team-image img{width:170px;height:220px}.navbar-menu{gap:22px}}
 @media(max-width:1000px){.kol-4{grid-template-columns:repeat(2,1fr)}.blog-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.team-grid{grid-template-columns:1fr}.dn .container{grid-template-columns:repeat(3,1fr)}.dn-rek{grid-column:1/-1;border-left:0;border-top:2px solid var(--navy-tua);padding:18px 0 0}.contact-grid{gap:44px}.lp-isi .grid{grid-template-columns:1fr 1fr}.fact-grid{grid-template-columns:1fr 1fr}}
@@ -470,3 +470,16 @@ th.kanan,td.kanan{text-align:right}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.navbar,.ajakan,.cta-section,.article-share{display:none}}
+
+/* layar lebar: judul bagian di kolom kiri, isinya di kolom kanan, supaya sisi kanan tidak kosong (25 Des 2026) */
+@media(min-width:1001px){
+ .teks,.teks>article,.lp-isi{display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:56px;align-items:start}
+ .teks>*,.teks>article>*,.lp-isi>*{grid-column:2;min-width:0;max-width:none!important}
+ .teks>:is(article,dl,.fact-grid),.lp-isi>:is(.toc,.cta){grid-column:1/-1}
+ .teks h2,.lp-isi>h2{grid-column:1;font-size:25px;line-height:1.25;margin:52px 0 0}
+ .teks h2+*,.lp-isi>h2+*{margin-top:52px}.teks h2:first-child+*{margin-top:0}
+ .teks>article>p:first-child{grid-column:1/-1;font-size:20px;margin-bottom:0}
+ .lp-isi:has(>.toc+.figure)>.toc{grid-column:1}.lp-isi:has(>.toc+.figure)>.toc :is(ol,ul){columns:1}.lp-isi>.figure{margin-bottom:12px}
+ .lp-isi .grid{gap:32px 30px}
+ .error-content{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:60px}.error-content>*{grid-column:1}.error-content>.error-code{grid-column:2;grid-row:1/4;align-self:center;font-size:300px}.error-content>.error-nav-list{grid-column:1/-1}
+}
