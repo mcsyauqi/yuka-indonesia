@@ -3,9 +3,9 @@
   "id": "jantung-down-jenis",
   "tata": "jantung",
   "tema": "lavender",
-  "judul": "Lima **celah** yang mengubah aliran darah",
+  "judul": "Lima **kelainan** yang mengubah aliran darah",
   "sumber": "Sumber: Skema dari CDC dan Global Down Syndrome Foundation",
-  "alt": "Ilustrasi \"Lima celah yang mengubah aliran darah\": AVSD, Di tengah jantung dan katupnya; VSD, Di antara dua bilik bawah; ASD, Di antara dua serambi atas; PDA, Saluran janin yang tetap terbuka; Tetralogi Fallot, Gabungan empat kelainan.",
+  "alt": "Ilustrasi \"Lima kelainan yang mengubah aliran darah\": AVSD, Di tengah jantung dan katupnya; VSD, Di antara dua bilik bawah; ASD, Di antara dua serambi atas; PDA, Saluran janin yang tetap terbuka; Tetralogi Fallot, Gabungan empat kelainan.",
   "panel": [
    {
     "jenis": "avsd",
@@ -38,9 +38,9 @@
   "id": "jantung-down-tanda",
   "tata": "kuadran",
   "tema": "kuning",
-  "judul": "Jantung lelah terlihat saat bayi **menyusu**",
+  "judul": "Tandanya bisa terlihat saat bayi **menyusu**",
   "sumber": "Tidak semua bayi menunjukkan gejala, jadi pemeriksaan tetap perlu",
-  "alt": "Ilustrasi \"Jantung lelah terlihat saat bayi menyusu\": Menyusu, Sering berhenti, berkeringat; Bernapas, Lebih cepat; Berat badan, Sulit naik; Segera ke IGD, Bibir kebiruan, sesak berat.",
+  "alt": "Ilustrasi \"Tandanya bisa terlihat saat bayi menyusu\": Menyusu, Sering berhenti, berkeringat; Bernapas, Lebih cepat; Berat badan, Sulit naik; Segera ke IGD, Bibir kebiruan, sesak berat.",
   "panel": [
    {
     "n": 1,
