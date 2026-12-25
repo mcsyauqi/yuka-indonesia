@@ -1819,6 +1819,12 @@
       <priority>0.8</priority>
     </url>
     <url>
+      <loc>https://www.yukaindonesia.com/artikel/sindrom-down-mosaik</loc>
+      <lastmod>2026-12-25</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+    </url>
+    <url>
       <loc>https://www.yukaindonesia.com/artikel/sindrom-fragile-x</loc>
       <lastmod>2026-11-25</lastmod>
       <changefreq>monthly</changefreq>
@@ -2342,7 +2348,7 @@
     </url>
     <url>
       <loc>https://www.yukaindonesia.com/blog</loc>
-      <lastmod>2026-12-23</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
     </url>
