@@ -72,7 +72,7 @@
   "tema": "kuning",
   "judul": "Tunggu sebentar, **ia sedang mencoba**",
   "sumber": "Contoh memberi jeda di rumah",
-  "alt": "Ilustrasi \"Tunggu sebentar, ia sedang mencoba\": Haus (ucapan \"Mmm...\"); Menunggu (ucapan \"(tunggu) Mau apa?\"); Berusaha (ucapan \"Mi... minum!\"); Dihargai (ucapan \"Iya, minum. Ini\").",
+  "alt": "Ilustrasi \"Tunggu sebentar, ia sedang mencoba\": Haus (ucapan \"Mmm...\"); Menunggu (ucapan \"Mau apa?\"); Berusaha (ucapan \"Mi... minum!\"); Dihargai (ucapan \"Iya, minum. Ini\").",
   "caption": "Contoh memberi kesempatan anak mencoba dulu sebelum dibantu.",
   "panel": [
    {
@@ -85,7 +85,7 @@
     "n": 2,
     "h": "Menunggu",
     "gambar": "a mother waiting patiently with a smile and an empty cup",
-    "b": "\"(tunggu) Mau **apa**?\""
+    "b": "\"Mau **apa**?\""
    },
    {
     "n": 3,

@@ -13,31 +13,31 @@
     "n": 1,
     "h": "2 bulan",
     "d": "Angkat kepala saat tengkurap",
-    "gambar": "a baby lying on tummy lifting the head"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper lying on tummy lifting the head"
    },
    {
     "n": 2,
     "h": "4 bulan",
     "d": "Kepala tegak saat digendong",
-    "gambar": "a mother holding a baby whose head is upright"
+    "gambar": "a mother holding a baby dressed in a yellow long sleeved footed romper whose head is upright"
    },
    {
     "n": 3,
     "h": "6 bulan",
     "d": "Berguling, mendorong badan",
-    "gambar": "a baby pushing up with straight arms on a mat"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper pushing up with straight arms on a mat"
    },
    {
     "n": 4,
     "h": "9 bulan",
     "d": "Bisa masuk ke posisi duduk",
-    "gambar": "a baby sitting on a rug by itself"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper sitting on a rug by itself"
    },
    {
     "n": 5,
     "h": "12 bulan",
     "d": "Menarik badan untuk berdiri",
-    "gambar": "a baby pulling up to stand holding a sofa"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper pulling up to stand holding a sofa"
    }
   ]
  },
@@ -54,7 +54,7 @@
    {
     "n": 1,
     "h": "Duduk tanpa bantuan",
-    "gambar": "a baby sitting without support holding a toy",
+    "gambar": "a baby dressed in a yellow long sleeved footed romper sitting without support holding a toy",
     "r": [
      3.8,
      9.2
@@ -63,7 +63,7 @@
    {
     "n": 2,
     "h": "Berdiri dengan bantuan",
-    "gambar": "a baby standing while holding the edge of a low table",
+    "gambar": "a baby dressed in a yellow long sleeved footed romper standing while holding the edge of a low table",
     "r": [
      4.8,
      11.4
@@ -72,7 +72,7 @@
    {
     "n": 3,
     "h": "Merangkak",
-    "gambar": "a baby crawling on hands and knees",
+    "gambar": "a baby dressed in a yellow long sleeved footed romper crawling on hands and knees",
     "r": [
      5.2,
      13.5
@@ -121,25 +121,25 @@
     "n": 1,
     "h": "Tengkurap diawasi",
     "d": "Saat bayi bangun",
-    "gambar": "a father lying on the floor face to face with a baby on tummy"
+    "gambar": "a father lying on the floor face to face with a baby dressed in a yellow long sleeved footed romper on tummy"
    },
    {
     "n": 2,
     "h": "Mainan sedikit jauh",
     "d": "Memancing ia bergerak",
-    "gambar": "a baby reaching for a colorful toy just out of reach"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper reaching for a colorful toy just out of reach"
    },
    {
     "n": 3,
     "h": "Latihan duduk",
     "d": "Di pangkuan atau dikelilingi bantal",
-    "gambar": "a baby sitting surrounded by soft pillows"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper sitting surrounded by soft pillows"
    },
    {
     "n": 4,
     "h": "Pegangan kokoh",
     "d": "Sofa atau meja rendah",
-    "gambar": "a baby cruising along a sofa with mother nearby"
+    "gambar": "a baby dressed in a yellow long sleeved footed romper cruising along a sofa with mother nearby"
    }
   ]
  }

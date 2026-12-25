@@ -36,6 +36,8 @@ const ROOT = path.resolve(__dirname, '..', '..');
             let p = h2 < 0 ? -1 : h.indexOf('</p>', h2) + 4;
             // bagian tanpa paragraf (langsung daftar): pasang sesudah daftar pertama
             if (h2 >= 0 && (p < h2 || p > batas)) p = h.slice(h2).search(/<\/(?:ul|ol)>/) + h2 + 5;
+            // bagian yang isinya hanya tabel: pasang tepat di bawah judulnya
+            if (h2 >= 0 && (p < h2 || p > batas)) p = h.indexOf('</h2>', h2) + 5;
             // jangan memisahkan kalimat pengantar (berakhir titik dua) dari daftarnya
             const pengantar = h.slice(p - 5, p) === ':</p>' && h.slice(p, batas).match(/^\s*<(ul|ol)\b[\s\S]*?<\/\1>/);
             if (pengantar) p += pengantar[0].length;
