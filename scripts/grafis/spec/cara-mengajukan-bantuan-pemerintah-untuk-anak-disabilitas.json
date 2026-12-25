@@ -6,6 +6,7 @@
   "judul": "Mengusulkan **belum berarti** diterima",
   "sumber": "Sumber: Cek Bansos Kemensos, Dinas Sosial Kota Bima",
   "alt": "Ilustrasi \"Mengusulkan belum berarti diterima\": Tentukan kebutuhan, Bansos, alat bantu, rehabilitasi; Cocokkan identitas, NIK, KK, alamat; Datangi layanan, Kelurahan dan Dinas Sosial; Pemeriksaan data, Verifikasi dan asesmen; Simpan bukti, Nomor dan tanggal.",
+  "caption": "Alur persiapan pengajuan. Pengusulan dan asesmen bukan keputusan otomatis bahwa bantuan akan diterima.",
   "panel": [
    {
     "n": 1,
@@ -46,6 +47,7 @@
   "judul": "Berkas ini **ditanyakan** dulu ke petugas",
   "sumber": "Bukan syarat nasional untuk semua program",
   "alt": "Ilustrasi \"Berkas ini ditanyakan dulu ke petugas\": Identitas keluarga, KTP, KK, identitas anak; Kondisi, Surat medis bila diminta; Alamat, data sosial, Cek kesesuaian domisili; Syarat daerah, Formulir tambahan resmi.",
+  "caption": "Kelompok berkas untuk persiapan bertanya kepada petugas. Daftar final mengikuti program dan daerah, bukan semata-mata gambar ini.",
   "panel": [
    {
     "n": 1,
@@ -80,6 +82,7 @@
   "judul": "Tidak ada di portal? **Tetap** bertanya",
   "sumber": "Sumber: Cek Bansos Kemensos dan layanan Dinas Sosial",
   "alt": "Ilustrasi \"Tidak ada di portal? Tetap bertanya\": Simpan tanda terima, Nomor, tanggal, unit; Minta penjelasan, Verifikasi atau berkas kurang?; Perbaiki resmi, Dengan data yang benar; Jaga data, Jangan berikan OTP.",
+  "caption": "Tindak lanjut yang tertib membantu keluarga memahami tahap permohonan tanpa bergantung pada calo.",
   "panel": [
    {
     "n": 1,

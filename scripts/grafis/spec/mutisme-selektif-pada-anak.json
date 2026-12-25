@@ -51,7 +51,7 @@
   "tema": "lavender",
   "judul": "Beri **waktu**, jangan mendesak",
   "sumber": "Sikap orang dewasa yang membantu",
-  "alt": "Ilustrasi \"Beri waktu, jangan mendesak\": Beri pilihan, Boleh menunjuk atau mengangguk; Tanggapi hangat, Tenang, tanpa heboh; Jangan mendesak, Mengulang pertanyaan; Jangan memaksa maju, Sediakan cara lain menjawab.",
+  "alt": "Ilustrasi \"Beri waktu, jangan mendesak\": Beri pilihan, Boleh menunjuk atau mengangguk; Tanggapi hangat, Tenang, tanpa heboh; Jangan mendesak, Pertanyaan diulang terus; Jangan dipaksa, Maju dan bicara di kelas.",
   "panel": [
    {
     "n": 1,
@@ -68,13 +68,13 @@
    {
     "n": 3,
     "h": "Jangan mendesak",
-    "d": "Mengulang pertanyaan",
+    "d": "Pertanyaan diulang terus",
     "gambar": "a woman leaning forward asking a shy girl who looks down"
    },
    {
     "n": 4,
-    "h": "Jangan memaksa maju",
-    "d": "Sediakan cara lain menjawab",
+    "h": "Jangan dipaksa",
+    "d": "Maju dan bicara di kelas",
     "gambar": "a shy girl standing in front of a class looking at the floor"
    }
   ]

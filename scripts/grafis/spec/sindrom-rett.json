@@ -3,31 +3,31 @@
   "id": "sindrom-rett-tahap",
   "tata": "jalan",
   "tema": "lavender",
-  "judul": "Empat tahap yang datang **perlahan**",
+  "judul": "Empat tahap, **kebutuhan** berbeda",
   "sumber": "Sumber: rentang usia dari NHS. Tiap anak bisa berbeda",
-  "alt": "Ilustrasi \"Empat tahap yang datang perlahan\": 1. Stagnasi, Mulai 6 sampai 18 bulan, melambat; 2. Kemunduran, Usia 1 sampai 4, tangan dan bicara; 3. Plateau, Mulai 2 sampai 10, kontak membaik; 4. Gerak menurun, Bertahun-tahun, otot kaku, skoliosis.",
+  "alt": "Ilustrasi \"Empat tahap, kebutuhan berbeda\": Stagnasi, Mulai 6 sampai 18 bulan, melambat; Kemunduran, Tangan dan bicara, usia 1 sampai 4; Plateau, Mulai 2 sampai 10, kontak membaik; Gerak menurun, Bertahun-tahun, otot kaku, skoliosis.",
   "panel": [
    {
     "n": 1,
-    "h": "1. Stagnasi",
+    "h": "Stagnasi",
     "d": "Mulai 6 sampai 18 bulan, melambat",
     "gambar": "a baby girl sitting still on a mat with toys untouched beside her"
    },
    {
     "n": 2,
-    "h": "2. Kemunduran",
-    "d": "Usia 1 sampai 4, tangan dan bicara",
+    "h": "Kemunduran",
+    "d": "Tangan dan bicara, usia 1 sampai 4",
     "gambar": "a little girl with both hands clasped together, a toy cup lying in front of her"
    },
    {
     "n": 3,
-    "h": "3. Plateau",
+    "h": "Plateau",
     "d": "Mulai 2 sampai 10, kontak membaik",
     "gambar": "a girl sitting and smiling at her mother, looking at each other"
    },
    {
     "n": 4,
-    "h": "4. Gerak menurun",
+    "h": "Gerak menurun",
     "d": "Bertahun-tahun, otot kaku, skoliosis",
     "gambar": "an older girl in a supportive wheelchair with her father beside"
    }
@@ -40,6 +40,7 @@
   "judul": "Suaranya bisa lewat **tatapan** mata",
   "sumber": "Sumber: NHS",
   "alt": "Ilustrasi \"Suaranya bisa lewat tatapan mata\": Komunikasi, Papan gambar, teknologi tatapan; Gerak dan postur, Fisioterapi, posisi duduk; Kesehatan, Kejang, jantung, napas, gizi; Keseharian, Terapi musik dan air.",
+  "caption": "Penanganan sindrom Rett melibatkan banyak bidang. Gambar ini merangkum jenis dukungan yang disebut NHS.",
   "panel": [
    {
     "n": 1,
