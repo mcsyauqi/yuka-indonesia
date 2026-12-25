@@ -1,0 +1,74 @@
+[
+ {
+  "id": "pengertian-abk-dukung",
+  "setelah": "jenis",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Bukan \"apa kurangnya\", tapi **\"apa yang dibutuhkan\"**",
+  "sumber": "Contoh dukungan",
+  "alt": "Ilustrasi \"Bukan \"apa kurangnya\", tapi \"apa yang dibutuhkan\"\": Hambatan penglihatan, Braille dan materi audio; Hambatan pendengaran, Isyarat, teks, duduk depan; Hambatan gerak, Kursi adaptif, jalur bebas hambatan; Perkembangan saraf, Jadwal visual, jeda gerak.",
+  "caption": "Contoh dukungan untuk beberapa kelompok kebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hambatan penglihatan",
+    "d": "Braille dan materi audio",
+    "gambar": "a blind girl reading braille with headphones beside her"
+   },
+   {
+    "n": 2,
+    "h": "Hambatan pendengaran",
+    "d": "Isyarat, teks, duduk depan",
+    "gambar": "a deaf boy sitting in the front row with a hearing aid"
+   },
+   {
+    "n": 3,
+    "h": "Hambatan gerak",
+    "d": "Kursi adaptif, jalur bebas hambatan",
+    "gambar": "a girl in a wheelchair at an adapted desk"
+   },
+   {
+    "n": 4,
+    "h": "Perkembangan saraf",
+    "d": "Jadwal visual, jeda gerak",
+    "gambar": "a boy looking at a picture schedule in class"
+   }
+  ]
+ },
+ {
+  "id": "pengertian-abk-langkah",
+  "setelah": "dukungan",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Dukungannya **berlapis**",
+  "sumber": "Dukungan yang membantu anak",
+  "alt": "Ilustrasi \"Dukungannya berlapis\": Rutinitas, Bisa ditebak; Langkah kecil, Instruksi dipecah; Usaha dihargai, Bukan hanya hasilnya; Kerja sama, Rumah dan sekolah.",
+  "caption": "Contoh dukungan berlapis dari rumah untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rutinitas",
+    "d": "Bisa ditebak",
+    "gambar": "a boy eating breakfast next to a wall clock"
+   },
+   {
+    "n": 2,
+    "h": "Langkah kecil",
+    "d": "Instruksi dipecah",
+    "gambar": "a mother holding up one finger while a girl puts on a sock"
+   },
+   {
+    "n": 3,
+    "h": "Usaha dihargai",
+    "d": "Bukan hanya hasilnya",
+    "gambar": "a father clapping for a girl drawing"
+   },
+   {
+    "n": 4,
+    "h": "Kerja sama",
+    "d": "Rumah dan sekolah",
+    "gambar": "a mother and a teacher talking at a school gate with a boy"
+   }
+  ]
+ }
+]

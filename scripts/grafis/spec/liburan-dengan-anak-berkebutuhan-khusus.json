@@ -1,0 +1,104 @@
+[
+ {
+  "id": "liburan-abk-tanya",
+  "setelah": "bagaimana-memilih-destinasi-yang-aksesibel-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tanya yang **spesifik**, bukan cuma \"ramah disabilitas\"",
+  "sumber": "Sebelum memilih tempat",
+  "alt": "Ilustrasi \"Tanya yang spesifik, bukan cuma \"ramah disabilitas\"\": Jalur masuk, Ada tangga atau ramp; Toilet dan lift, Muat kursi roda; Antrean, Berapa lama menunggu; Ruang tenang, Untuk jeda.",
+  "caption": "Hal yang ditanyakan ke pengelola sebelum memilih tempat liburan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jalur masuk",
+    "d": "Ada tangga atau ramp",
+    "gambar": "a ramp entrance of a small museum building"
+   },
+   {
+    "n": 2,
+    "h": "Toilet dan lift",
+    "d": "Muat kursi roda",
+    "gambar": "a wide toilet door with a wheelchair sign and a lift"
+   },
+   {
+    "n": 3,
+    "h": "Antrean",
+    "d": "Berapa lama menunggu",
+    "gambar": "a family waiting in a queue with a tired boy"
+   },
+   {
+    "n": 4,
+    "h": "Ruang tenang",
+    "d": "Untuk jeda",
+    "gambar": "a girl resting in a quiet corner with cushions"
+   }
+  ]
+ },
+ {
+  "id": "liburan-abk-tas",
+  "setelah": "apa-yang-perlu-disiapkan-untuk-komunikasi-2",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Isi tas yang **menyelamatkan hari**",
+  "sumber": "Yang dibawa",
+  "alt": "Ilustrasi \"Isi tas yang menyelamatkan hari\": Papan komunikasi, Dan salinan cadangan; Pengisi daya, Untuk perangkat bicara; Kartu identitas, Nama dan kontak; Obat sesuai resep, Dan daftar dosisnya.",
+  "caption": "Perlengkapan komunikasi dan kesehatan yang dibawa saat liburan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Papan komunikasi",
+    "d": "Dan salinan cadangan",
+    "gambar": "a picture communication board next to a backpack"
+   },
+   {
+    "n": 2,
+    "h": "Pengisi daya",
+    "d": "Untuk perangkat bicara",
+    "gambar": "a tablet with a charging cable and a power bank"
+   },
+   {
+    "n": 3,
+    "h": "Kartu identitas",
+    "d": "Nama dan kontak",
+    "gambar": "a child wearing a lanyard card"
+   },
+   {
+    "n": 4,
+    "h": "Obat sesuai resep",
+    "d": "Dan daftar dosisnya",
+    "gambar": "a small medicine pouch with a written list"
+   }
+  ]
+ },
+ {
+  "id": "liburan-abk-cadangan",
+  "setelah": "apa-isi-rencana-cadangan-2",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Boleh **pulang lebih cepat**",
+  "sumber": "Rencana cadangan",
+  "alt": "Ilustrasi \"Boleh pulang lebih cepat\": Tanda muncul (ucapan \"Dia mulai lelah\"); Ke tempat tenang (ucapan \"Kita istirahat dulu\"); Sampaikan perubahan (ucapan \"Habis ini pulang, ya\").",
+  "caption": "Contoh menjalankan rencana cadangan saat anak mulai kewalahan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanda muncul",
+    "gambar": "a boy covering his ears at a crowded zoo with his parents",
+    "b": "\"Dia mulai **lelah**\""
+   },
+   {
+    "n": 2,
+    "h": "Ke tempat tenang",
+    "gambar": "a father leading his son to a bench under a tree",
+    "b": "\"Kita **istirahat** dulu\""
+   },
+   {
+    "n": 3,
+    "h": "Sampaikan perubahan",
+    "gambar": "a father showing a small picture card of a house to his son",
+    "b": "\"Habis ini **pulang**, ya\""
+   }
+  ]
+ }
+]

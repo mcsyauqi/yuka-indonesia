@@ -1,0 +1,62 @@
+[
+ {
+  "id": "tunalaras-dua",
+  "setelah": "klasifikasi",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Ada yang meledak, ada yang **menghilang**",
+  "sumber": "Dua arah gangguan",
+  "alt": "Ilustrasi \"Ada yang meledak, ada yang menghilang\": Ke luar, Marah meledak, agresif, menentang; Ke dalam, Menarik diri, cemas, murung.",
+  "caption": "Gangguan emosi dan perilaku dapat tampak ke luar atau justru ke dalam.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ke luar",
+    "d": "Marah meledak, agresif, menentang",
+    "gambar": "an angry boy shouting and kicking a chair in a classroom"
+   },
+   {
+    "n": 2,
+    "h": "Ke dalam",
+    "d": "Menarik diri, cemas, murung",
+    "gambar": "a sad girl sitting alone in a corner of a schoolyard"
+   }
+  ]
+ },
+ {
+  "id": "tunalaras-dukung",
+  "setelah": "penanganan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Perilaku baiknya **ditangkap basah** juga",
+  "sumber": "Contoh teknik terapi perilaku",
+  "alt": "Ilustrasi \"Perilaku baiknya ditangkap basah juga\": Penguatan positif, Pujian untuk perilaku baik; Token, Dikumpulkan, lalu ditukar; Perjanjian tertulis, Disepakati bersama; Latihan sosial, Berbagi dan bergiliran.",
+  "caption": "Contoh teknik terapi perilaku yang dipakai bersama profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Penguatan positif",
+    "d": "Pujian untuk perilaku baik",
+    "gambar": "a teacher praising a boy who shares a toy"
+   },
+   {
+    "n": 2,
+    "h": "Token",
+    "d": "Dikumpulkan, lalu ditukar",
+    "gambar": "a boy putting a star token into a jar"
+   },
+   {
+    "n": 3,
+    "h": "Perjanjian tertulis",
+    "d": "Disepakati bersama",
+    "gambar": "a girl and a teacher shaking hands over a paper"
+   },
+   {
+    "n": 4,
+    "h": "Latihan sosial",
+    "d": "Berbagi dan bergiliran",
+    "gambar": "children taking turns in a board game"
+   }
+  ]
+ }
+]

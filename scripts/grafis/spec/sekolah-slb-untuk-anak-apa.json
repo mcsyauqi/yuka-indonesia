@@ -1,0 +1,74 @@
+[
+ {
+  "id": "slb-huruf",
+  "setelah": "jenis",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Hurufnya **ada artinya**",
+  "sumber": "SLB A, B, C, dan D",
+  "alt": "Ilustrasi \"Hurufnya ada artinya\": SLB A, Penglihatan: braille, audio; SLB B, Pendengaran: isyarat, visual; SLB C, Intelektual: materi konkret; SLB D, Fisik: akses dan alat bantu.",
+  "caption": "Istilah SLB A, B, C, dan D yang masih umum dipakai. Sebutan di daerah dapat berbeda, tanyakan ke sekolahnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "SLB A",
+    "d": "Penglihatan: braille, audio",
+    "gambar": "a blind boy reading a braille book at a desk"
+   },
+   {
+    "n": 2,
+    "h": "SLB B",
+    "d": "Pendengaran: isyarat, visual",
+    "gambar": "a deaf girl signing with her teacher"
+   },
+   {
+    "n": 3,
+    "h": "SLB C",
+    "d": "Intelektual: materi konkret",
+    "gambar": "a boy with Down syndrome counting real apples"
+   },
+   {
+    "n": 4,
+    "h": "SLB D",
+    "d": "Fisik: akses dan alat bantu",
+    "gambar": "a girl in a wheelchair writing at an adapted desk"
+   }
+  ]
+ },
+ {
+  "id": "slb-kunjungi",
+  "setelah": "cek",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Jangan pilih dari **brosur** saja",
+  "sumber": "Saat mengunjungi sekolah",
+  "alt": "Ilustrasi \"Jangan pilih dari brosur saja\": Cara guru bicara, Kepada muridnya; Akses fisik, Gerbang, kelas, toilet; Program individual, Minta contohnya; Jarak dan energi, Hitung waktu di jalan.",
+  "caption": "Hal yang dilihat dan ditanyakan saat mengunjungi calon sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cara guru bicara",
+    "d": "Kepada muridnya",
+    "gambar": "a teacher kneeling to talk with a student in a wheelchair"
+   },
+   {
+    "n": 2,
+    "h": "Akses fisik",
+    "d": "Gerbang, kelas, toilet",
+    "gambar": "a ramp and a wide door at a school building"
+   },
+   {
+    "n": 3,
+    "h": "Program individual",
+    "d": "Minta contohnya",
+    "gambar": "a teacher showing a folder to a mother"
+   },
+   {
+    "n": 4,
+    "h": "Jarak dan energi",
+    "d": "Hitung waktu di jalan",
+    "gambar": "a sleepy boy in the back seat of a car on a long road"
+   }
+  ]
+ }
+]

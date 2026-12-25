@@ -1,0 +1,68 @@
+[
+ {
+  "id": "tips-autis-rutinitas",
+  "setelah": "memahami-dunia-anak-autis",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Lima menit lagi, **bukan sekarang juga**",
+  "sumber": "Peringatan sebelum berpindah",
+  "alt": "Ilustrasi \"Lima menit lagi, bukan sekarang juga\": Beri tahu dulu (ucapan \"Lima menit lagi kita makan\"); Tunjukkan gambarnya (ucapan \"Habis main, makan\"); Berpindah (ucapan \"Ayo, sudah waktunya\").",
+  "caption": "Contoh memberi peringatan sebelum berganti kegiatan pada anak autis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Beri tahu dulu",
+    "gambar": "a father kneeling next to his son who plays with blocks",
+    "b": "\"**Lima menit** lagi kita makan\""
+   },
+   {
+    "n": 2,
+    "h": "Tunjukkan gambarnya",
+    "gambar": "a father pointing at a picture card of a plate on a schedule board",
+    "b": "\"Habis main, **makan**\""
+   },
+   {
+    "n": 3,
+    "h": "Berpindah",
+    "gambar": "a boy walking calmly to the dining table with his father",
+    "b": "\"Ayo, **sudah waktunya**\""
+   }
+  ]
+ },
+ {
+  "id": "tips-autis-keluarga",
+  "setelah": "peran-yuka-dalam-mendampingi-keluarga",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Orang tuanya juga **perlu didampingi**",
+  "sumber": "Dukungan untuk keluarga",
+  "alt": "Ilustrasi \"Orang tuanya juga perlu didampingi\": Konsultasi rutin, Perkembangan anak; Pelatihan, Untuk orang tua; Komunitas, Saling mendukung; Konseling, Saat butuh didengar.",
+  "caption": "Bentuk dukungan bagi keluarga yang mendampingi anak autis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konsultasi rutin",
+    "d": "Perkembangan anak",
+    "gambar": "a mother talking with a teacher at a small table"
+   },
+   {
+    "n": 2,
+    "h": "Pelatihan",
+    "d": "Untuk orang tua",
+    "gambar": "parents sitting in a small workshop"
+   },
+   {
+    "n": 3,
+    "h": "Komunitas",
+    "d": "Saling mendukung",
+    "gambar": "a circle of parents talking with tea"
+   },
+   {
+    "n": 4,
+    "h": "Konseling",
+    "d": "Saat butuh didengar",
+    "gambar": "a tired father talking to a counselor"
+   }
+  ]
+ }
+]

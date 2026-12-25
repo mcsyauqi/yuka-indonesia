@@ -1,0 +1,74 @@
+[
+ {
+  "id": "mk-adalah-unsur",
+  "setelah": "pengertian",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Bukan cuma soal **kuat**",
+  "sumber": "Unsur motorik kasar",
+  "alt": "Ilustrasi \"Bukan cuma soal kuat\": Keseimbangan, Diam atau bergerak; Koordinasi, Bagian tubuh bergerak bersama; Kekuatan otot, Mendorong dan memanjat; Kelincahan, Berbelok dengan cepat.",
+  "caption": "Empat dari lima unsur motorik kasar yang dilatih lewat bermain.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keseimbangan",
+    "d": "Diam atau bergerak",
+    "gambar": "a girl standing on one leg on a low beam"
+   },
+   {
+    "n": 2,
+    "h": "Koordinasi",
+    "d": "Bagian tubuh bergerak bersama",
+    "gambar": "a boy crawling through a tunnel"
+   },
+   {
+    "n": 3,
+    "h": "Kekuatan otot",
+    "d": "Mendorong dan memanjat",
+    "gambar": "a boy climbing a small ladder"
+   },
+   {
+    "n": 4,
+    "h": "Kelincahan",
+    "d": "Berbelok dengan cepat",
+    "gambar": "a girl running around cones"
+   }
+  ]
+ },
+ {
+  "id": "mk-adalah-main",
+  "setelah": "permainan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Latihannya **bernama bermain**",
+  "sumber": "Permainan stimulasi",
+  "alt": "Ilustrasi \"Latihannya bernama bermain\": Bola, Lempar, tangkap, tendang; Kejar-kejaran, Berlari dan berhenti; Taman bermain, Memanjat dan berayun; Bersepeda, Mengayuh dan mengarahkan.",
+  "caption": "Contoh permainan yang melatih motorik kasar anak, dengan pengawasan orang dewasa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bola",
+    "d": "Lempar, tangkap, tendang",
+    "gambar": "a father and a toddler with a big soft ball"
+   },
+   {
+    "n": 2,
+    "h": "Kejar-kejaran",
+    "d": "Berlari dan berhenti",
+    "gambar": "three children playing tag on grass"
+   },
+   {
+    "n": 3,
+    "h": "Taman bermain",
+    "d": "Memanjat dan berayun",
+    "gambar": "a girl on a swing in a playground"
+   },
+   {
+    "n": 4,
+    "h": "Bersepeda",
+    "d": "Mengayuh dan mengarahkan",
+    "gambar": "a boy with a helmet riding a small bicycle"
+   }
+  ]
+ }
+]

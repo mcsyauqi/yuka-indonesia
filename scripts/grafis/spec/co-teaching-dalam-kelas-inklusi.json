@@ -1,0 +1,110 @@
+[
+ {
+  "id": "co-teaching-enam",
+  "setelah": "apa-saja-model-co-teaching-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Dua guru, **enam cara** mengajar",
+  "sumber": "Model co-teaching",
+  "alt": "Ilustrasi \"Dua guru, enam cara mengajar\": Satu mengajar, satu mengamati, One teach, one observe; Satu mengajar, satu membantu, One teach, one assist; Pos belajar, Station teaching; Kelas dibagi dua, Parallel teaching; Kelompok kecil, Alternative teaching; Mengajar bersama, Team teaching.",
+  "caption": "Enam model co-teaching yang umum dipakai di kelas inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu mengajar, satu mengamati",
+    "d": "One teach, one observe",
+    "gambar": "a teacher at a whiteboard and another teacher observing from the back with a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Satu mengajar, satu membantu",
+    "d": "One teach, one assist",
+    "gambar": "a teacher at a whiteboard and another teacher helping a student at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Pos belajar",
+    "d": "Station teaching",
+    "gambar": "children in three small table groups with two teachers"
+   },
+   {
+    "n": 4,
+    "h": "Kelas dibagi dua",
+    "d": "Parallel teaching",
+    "gambar": "two teachers each teaching half of a class in the same room"
+   },
+   {
+    "n": 5,
+    "h": "Kelompok kecil",
+    "d": "Alternative teaching",
+    "gambar": "a teacher with three students at a side table while another teaches the class"
+   },
+   {
+    "n": 6,
+    "h": "Mengajar bersama",
+    "d": "Team teaching",
+    "gambar": "two teachers standing together at a whiteboard talking to a class"
+   }
+  ]
+ },
+ {
+  "id": "co-teaching-peran",
+  "setelah": "bagaimana-membagi-peran-dua-guru-2",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Bukan **guru utama** dan pembantunya",
+  "sumber": "Membagi peran",
+  "alt": "Ilustrasi \"Bukan guru utama dan pembantunya\": Keliru, Satu guru hanya menempel ke anak tertentu; Setara, Peran bergantian untuk semua siswa.",
+  "caption": "Perbedaan pembagian peran yang keliru dan yang setara dalam co-teaching.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keliru",
+    "d": "Satu guru hanya menempel ke anak tertentu",
+    "gambar": "a teacher sitting only next to one lonely boy at the back of a class"
+   },
+   {
+    "n": 2,
+    "h": "Setara",
+    "d": "Peran bergantian untuk semua siswa",
+    "gambar": "two teachers walking among students helping different children"
+   }
+  ]
+ },
+ {
+  "id": "co-teaching-rencana",
+  "setelah": "apa-syarat-perencanaan-bersama-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Tanpa **rencana bersama**, jadinya bantuan dadakan",
+  "sumber": "Yang dibahas sebelum masuk kelas",
+  "alt": "Ilustrasi \"Tanpa rencana bersama, jadinya bantuan dadakan\": Tujuan, Apa yang dipelajari hari ini; Hambatan materi, Bagian yang sulit diakses; Kelompok dan alat, Siapa di mana, pakai apa; Sinyal, Tanda selama kelas.",
+  "caption": "Hal yang dibahas kedua guru sebelum mengajar bersama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuan",
+    "d": "Apa yang dipelajari hari ini",
+    "gambar": "two teachers looking at a planning sheet with a star"
+   },
+   {
+    "n": 2,
+    "h": "Hambatan materi",
+    "d": "Bagian yang sulit diakses",
+    "gambar": "two teachers discussing a textbook page"
+   },
+   {
+    "n": 3,
+    "h": "Kelompok dan alat",
+    "d": "Siapa di mana, pakai apa",
+    "gambar": "a teacher arranging colored cards on a table"
+   },
+   {
+    "n": 4,
+    "h": "Sinyal",
+    "d": "Tanda selama kelas",
+    "gambar": "two teachers exchanging a hand signal across a classroom"
+   }
+  ]
+ }
+]

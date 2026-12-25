@@ -1,0 +1,62 @@
+[
+ {
+  "id": "monte-prinsip",
+  "setelah": "prinsip",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Rumahnya yang **menyesuaikan anak**",
+  "sumber": "Prinsip inti Montessori",
+  "alt": "Ilustrasi \"Rumahnya yang menyesuaikan anak\": Pikiran penyerap, Belajar tanpa disuruh; Periode sensitif, Saat minatnya memuncak; Lingkungan disiapkan, Perabot seukuran anak; Bebas dalam batas, Memilih, tetap ada aturan.",
+  "caption": "Empat dari lima prinsip inti metode Montessori.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pikiran penyerap",
+    "d": "Belajar tanpa disuruh",
+    "gambar": "a toddler imitating his mother sweeping"
+   },
+   {
+    "n": 2,
+    "h": "Periode sensitif",
+    "d": "Saat minatnya memuncak",
+    "gambar": "a girl deeply focused on arranging blocks"
+   },
+   {
+    "n": 3,
+    "h": "Lingkungan disiapkan",
+    "d": "Perabot seukuran anak",
+    "gambar": "a low shelf with small chairs and tidy materials"
+   },
+   {
+    "n": 4,
+    "h": "Bebas dalam batas",
+    "d": "Memilih, tetap ada aturan",
+    "gambar": "a boy choosing an activity tray while others work quietly"
+   }
+  ]
+ },
+ {
+  "id": "monte-asli",
+  "setelah": "memilih-layanan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Mainan kayu saja **belum Montessori**",
+  "sumber": "Mengenali kelas yang autentik",
+  "alt": "Ilustrasi \"Mainan kayu saja belum Montessori\": Waspadai, Mainan kayu hanya jadi hiasan, semua diinstruksi; Autentik, Anak memilih sendiri, guru mengamati.",
+  "caption": "Penanda kelas Montessori yang autentik dan yang perlu diwaspadai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Waspadai",
+    "d": "Mainan kayu hanya jadi hiasan, semua diinstruksi",
+    "gambar": "a teacher lecturing children sitting in rows with untouched wooden toys on a high shelf"
+   },
+   {
+    "n": 2,
+    "h": "Autentik",
+    "d": "Anak memilih sendiri, guru mengamati",
+    "gambar": "children of mixed ages working on mats while a teacher quietly observes with a notebook"
+   }
+  ]
+ }
+]

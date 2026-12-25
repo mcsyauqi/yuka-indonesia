@@ -1,0 +1,66 @@
+[
+ {
+  "id": "gangguan-tidur-anak-adhd-jadwal",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Urutan malam yang **selalu sama**",
+  "sumber": "Contoh jadwal visual menjelang tidur",
+  "alt": "Ilustrasi \"Urutan malam yang selalu sama\": Bereskan mainan, Tanda malam dimulai; Mandi atau cuci muka, Lalu baju tidur; Gosok gigi, Sebentar saja; Buku satu saja, Bersama Ayah atau Bunda; Lampu redup, Waktunya tidur.",
+  "caption": "Jadwal visual untuk transisi menjelang tidur. Isi gambarnya disesuaikan dengan kemampuan membaca serta bahasa anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bereskan mainan",
+    "d": "Tanda malam dimulai",
+    "gambar": "a boy putting toys into a box in the evening"
+   },
+   {
+    "n": 2,
+    "h": "Mandi atau cuci muka",
+    "d": "Lalu baju tidur",
+    "gambar": "a boy in pajamas washing his face at a sink"
+   },
+   {
+    "n": 3,
+    "h": "Gosok gigi",
+    "d": "Sebentar saja",
+    "gambar": "a boy brushing his teeth with a small star on the mirror"
+   },
+   {
+    "n": 4,
+    "h": "Buku satu saja",
+    "d": "Bersama Ayah atau Bunda",
+    "gambar": "a mother reading one book to a boy in bed"
+   },
+   {
+    "n": 5,
+    "h": "Lampu redup",
+    "d": "Waktunya tidur",
+    "gambar": "a boy sleeping with a dim warm lamp"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-tidur-anak-adhd-tenang",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Kamar yang sepi **membantu** tubuh ikut tenang",
+  "sumber": "Kurangi rangsangan sebelum tidur",
+  "alt": "Ilustrasi \"Kamar yang sepi membantu tubuh ikut tenang\": Banyak rangsangan, Layar menyala, mainan di mana-mana; Lebih tenang, Lampu redup, tempat tidur rapi.",
+  "caption": "Area tenang dan urutan kegiatan yang jelas dapat membantu sebagian anak mengurangi rangsangan sebelum tidur. Efeknya berbeda pada tiap anak dan bukan pengganti terapi medis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Banyak rangsangan",
+    "d": "Layar menyala, mainan di mana-mana",
+    "gambar": "a boy awake in a bright bedroom with a glowing tablet and toys everywhere"
+   },
+   {
+    "n": 2,
+    "h": "Lebih tenang",
+    "d": "Lampu redup, tempat tidur rapi",
+    "gambar": "a tidy bedroom at night with a dim lamp and a boy lying calmly under a blanket"
+   }
+  ]
+ }
+]

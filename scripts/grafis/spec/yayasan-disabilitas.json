@@ -1,0 +1,104 @@
+[
+ {
+  "id": "yayasan-dis-hak",
+  "setelah": "apa-tanda-program-berbasis-hak-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Yayasan yang baik **tidak menjanjikan sembuh**",
+  "sumber": "Tanda program berbasis hak",
+  "alt": "Ilustrasi \"Yayasan yang baik tidak menjanjikan sembuh\": Memberi pilihan, Peserta ikut memutuskan; Menjaga privasi, Data dan ceritanya; Akses komunikasi, Isyarat, gambar, teks; Menerima umpan balik, Keluhan ditanggapi.",
+  "caption": "Tanda program yayasan disabilitas yang berbasis hak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Memberi pilihan",
+    "d": "Peserta ikut memutuskan",
+    "gambar": "a young woman in a wheelchair choosing an activity card"
+   },
+   {
+    "n": 2,
+    "h": "Menjaga privasi",
+    "d": "Data dan ceritanya",
+    "gambar": "a folder with a padlock on a desk"
+   },
+   {
+    "n": 3,
+    "h": "Akses komunikasi",
+    "d": "Isyarat, gambar, teks",
+    "gambar": "a staff member using sign language with a deaf girl"
+   },
+   {
+    "n": 4,
+    "h": "Menerima umpan balik",
+    "d": "Keluhan ditanggapi",
+    "gambar": "a mother putting a note in a suggestion box"
+   }
+  ]
+ },
+ {
+  "id": "yayasan-dis-periksa",
+  "setelah": "apa-yang-perlu-diperiksa-dari-legalitas-2",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Legal itu **langkah pertama**, bukan terakhir",
+  "sumber": "Memeriksa yayasan",
+  "alt": "Ilustrasi \"Legal itu langkah pertama, bukan terakhir\": Nama badan hukum, Dan keputusan pengesahannya; Pengurus dan alamat, Bisa ditemui; Kegiatannya cocok, Dengan tujuan organisasi; Mutu program, Dinilai terpisah.",
+  "caption": "Urutan memeriksa yayasan disabilitas sebelum mendaftar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Nama badan hukum",
+    "d": "Dan keputusan pengesahannya",
+    "gambar": "a magnifying glass over a paper with a seal"
+   },
+   {
+    "n": 2,
+    "h": "Pengurus dan alamat",
+    "d": "Bisa ditemui",
+    "gambar": "a small foundation office building with a signboard without text"
+   },
+   {
+    "n": 3,
+    "h": "Kegiatannya cocok",
+    "d": "Dengan tujuan organisasi",
+    "gambar": "children with disabilities doing crafts with a teacher"
+   },
+   {
+    "n": 4,
+    "h": "Mutu program",
+    "d": "Dinilai terpisah",
+    "gambar": "a mother observing a class through a window"
+   }
+  ]
+ },
+ {
+  "id": "yayasan-dis-tanya",
+  "setelah": "pertanyaan-apa-yang-perlu-diajukan-sebelum-mendaftar-2",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Datang, lalu **tanyakan ini**",
+  "sumber": "Sebelum mendaftar",
+  "alt": "Ilustrasi \"Datang, lalu tanyakan ini\": Pendamping (ucapan \"Satu pendamping untuk berapa anak?\"); Kebijakan foto (ucapan \"Foto anak saya dipakai di mana?\"); Rujukan (ucapan \"Kalau butuh layanan lain?\").",
+  "caption": "Contoh pertanyaan orang tua sebelum mendaftarkan anak ke yayasan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pendamping",
+    "gambar": "a mother talking to a foundation staff member at a desk",
+    "b": "\"Satu pendamping untuk **berapa anak**?\""
+   },
+   {
+    "n": 2,
+    "h": "Kebijakan foto",
+    "gambar": "a mother pointing at a camera on a shelf",
+    "b": "\"Foto anak saya **dipakai** di mana?\""
+   },
+   {
+    "n": 3,
+    "h": "Rujukan",
+    "gambar": "a staff member explaining with a map to a mother",
+    "b": "\"Kalau butuh **layanan lain**?\""
+   }
+  ]
+ }
+]

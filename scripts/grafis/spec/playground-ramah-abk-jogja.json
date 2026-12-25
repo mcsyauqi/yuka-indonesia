@@ -1,0 +1,74 @@
+[
+ {
+  "id": "playground-kriteria",
+  "setelah": "kriteria",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Ramah anak **belum tentu** ramah ABK",
+  "sumber": "Yang dicari di taman",
+  "alt": "Ilustrasi \"Ramah anak belum tentu ramah ABK\": Jalur menyambung, Dari pintu sampai alat main; Permukaan rata, Roda bisa lewat; Main di tanah, Meja pasir setinggi kursi roda; Zona tenang, Teduh dan tidak bising.",
+  "caption": "Beberapa kriteria playground ramah ABK. Ilustrasi, bukan gambar tempat tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jalur menyambung",
+    "d": "Dari pintu sampai alat main",
+    "gambar": "a smooth path from a gate to a playground with a child in a wheelchair"
+   },
+   {
+    "n": 2,
+    "h": "Permukaan rata",
+    "d": "Roda bisa lewat",
+    "gambar": "a wheelchair wheel on smooth rubber playground tiles"
+   },
+   {
+    "n": 3,
+    "h": "Main di tanah",
+    "d": "Meja pasir setinggi kursi roda",
+    "gambar": "a boy in a wheelchair playing at a raised sand table"
+   },
+   {
+    "n": 4,
+    "h": "Zona tenang",
+    "d": "Teduh dan tidak bising",
+    "gambar": "a girl resting on a shaded bench under a tree away from the playground"
+   }
+  ]
+ },
+ {
+  "id": "playground-kewalahan",
+  "setelah": "kewalahan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Pindah dulu, **bicaranya nanti**",
+  "sumber": "Langkah saat anak kewalahan",
+  "alt": "Ilustrasi \"Pindah dulu, bicaranya nanti\": Pindah ke tempat tenang, Sebelum diajak bicara; Kurangi rangsangan, Air minum, benda penenang; Kalimat pendek, Satu per satu, nada tenang; Boleh pulang, Itu bukan kegagalan.",
+  "caption": "Langkah ketika anak kewalahan di taman bermain.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pindah ke tempat tenang",
+    "d": "Sebelum diajak bicara",
+    "gambar": "a mother walking her son away from a busy playground"
+   },
+   {
+    "n": 2,
+    "h": "Kurangi rangsangan",
+    "d": "Air minum, benda penenang",
+    "gambar": "a boy drinking water holding a soft toy on a bench"
+   },
+   {
+    "n": 3,
+    "h": "Kalimat pendek",
+    "d": "Satu per satu, nada tenang",
+    "gambar": "a mother kneeling and speaking softly to her son"
+   },
+   {
+    "n": 4,
+    "h": "Boleh pulang",
+    "d": "Itu bukan kegagalan",
+    "gambar": "a mother and son walking home hand in hand"
+   }
+  ]
+ }
+]

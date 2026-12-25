@@ -1,0 +1,74 @@
+[
+ {
+  "id": "sensory-toys-jenis",
+  "setelah": "jenis-mainannya",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Mainannya **mengikuti indranya**",
+  "sumber": "Contoh jenis sensory toys",
+  "alt": "Ilustrasi \"Mainannya mengikuti indranya\": Raba, Playdough, spons, kain bertekstur; Gerak, Melompat, berayun; Dengar, Alat musik bersuara lembut; Lihat, Botol berisi kilau.",
+  "caption": "Contoh jenis sensory toys menurut indra yang dirangsang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Raba",
+    "d": "Playdough, spons, kain bertekstur",
+    "gambar": "a girl pressing colorful dough with her fingers"
+   },
+   {
+    "n": 2,
+    "h": "Gerak",
+    "d": "Melompat, berayun",
+    "gambar": "a boy bouncing on a small trampoline with a handle"
+   },
+   {
+    "n": 3,
+    "h": "Dengar",
+    "d": "Alat musik bersuara lembut",
+    "gambar": "a girl shaking a small wooden rattle gently"
+   },
+   {
+    "n": 4,
+    "h": "Lihat",
+    "d": "Botol berisi kilau",
+    "gambar": "a boy watching glitter fall slowly in a clear bottle"
+   }
+  ]
+ },
+ {
+  "id": "sensory-toys-aman",
+  "setelah": "keamanan",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Lucu belum tentu **aman**",
+  "sumber": "Periksa sebelum diberikan",
+  "alt": "Ilustrasi \"Lucu belum tentu aman\": Bagian kecil, Mudah tertelan; Baterai kancing, magnet, Berbahaya bila tertelan; Tali dan ujung tajam, Atau mudah pecah; Tetap diawasi, Selama bermain.",
+  "caption": "Empat hal yang diperiksa sebelum memberi sensory toys kepada anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bagian kecil",
+    "d": "Mudah tertelan",
+    "gambar": "a hand holding a toy with a loose small button eye"
+   },
+   {
+    "n": 2,
+    "h": "Baterai kancing, magnet",
+    "d": "Berbahaya bila tertelan",
+    "gambar": "a parent closing a toy battery cover with a screwdriver"
+   },
+   {
+    "n": 3,
+    "h": "Tali dan ujung tajam",
+    "d": "Atau mudah pecah",
+    "gambar": "a father cutting a long string off a toy"
+   },
+   {
+    "n": 4,
+    "h": "Tetap diawasi",
+    "d": "Selama bermain",
+    "gambar": "a mother sitting near a playing toddler"
+   }
+  ]
+ }
+]

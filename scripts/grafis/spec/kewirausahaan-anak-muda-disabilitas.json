@@ -1,0 +1,68 @@
+[
+ {
+  "id": "wirausaha-disabilitas-ide",
+  "setelah": "ide",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Usahanya tumbuh dari **yang ia sukai**",
+  "sumber": "Contoh ide usaha",
+  "alt": "Ilustrasi \"Usahanya tumbuh dari yang ia sukai\": Makanan ringan, Sistem pre-order; Tanaman dan bibit, Dirawat tiap hari; Kerajinan, Dibuat bertahap; Jasa, Sesuai keahliannya.",
+  "caption": "Contoh ide usaha yang dapat disesuaikan dengan minat dan pasar setempat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Makanan ringan",
+    "d": "Sistem pre-order",
+    "gambar": "a young woman with Down syndrome packing cookies in jars"
+   },
+   {
+    "n": 2,
+    "h": "Tanaman dan bibit",
+    "d": "Dirawat tiap hari",
+    "gambar": "a young man in a wheelchair watering small plants in pots"
+   },
+   {
+    "n": 3,
+    "h": "Kerajinan",
+    "d": "Dibuat bertahap",
+    "gambar": "a young deaf woman weaving a small bag"
+   },
+   {
+    "n": 4,
+    "h": "Jasa",
+    "d": "Sesuai keahliannya",
+    "gambar": "a young man folding laundry neatly in a shop"
+   }
+  ]
+ },
+ {
+  "id": "wirausaha-disabilitas-uang",
+  "setelah": "keuangan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Uang usaha **jangan bercampur**",
+  "sumber": "Mengelola uang dengan sederhana",
+  "alt": "Ilustrasi \"Uang usaha jangan bercampur\": Pisahkan, Uang usaha dan pribadi; Catat, Modal, penjualan, biaya; Hitung saldo, Bersama pendamping.",
+  "caption": "Langkah sederhana mengelola uang usaha anak muda disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pisahkan",
+    "d": "Uang usaha dan pribadi",
+    "gambar": "two different colored jars with coins on a table"
+   },
+   {
+    "n": 2,
+    "h": "Catat",
+    "d": "Modal, penjualan, biaya",
+    "gambar": "a young woman writing in a small ledger"
+   },
+   {
+    "n": 3,
+    "h": "Hitung saldo",
+    "d": "Bersama pendamping",
+    "gambar": "a young man and his mother counting coins"
+   }
+  ]
+ }
+]

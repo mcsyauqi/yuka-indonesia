@@ -1,0 +1,80 @@
+[
+ {
+  "id": "isyarat-lima",
+  "setelah": "lima-komponen-pembentuk-satu-isyarat",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Satu isyarat, **lima bagian** sekaligus",
+  "sumber": "Komponen isyarat",
+  "alt": "Ilustrasi \"Satu isyarat, lima bagian sekaligus\": Bentuk tangan, Jari menekuk atau lurus; Lokasi, Di dahi, dada, atau depan badan; Gerakan, Arah dan ulangannya; Arah telapak, Ke atas, ke bawah, ke luar; Penanda wajah, Alis, mulut, kepala.",
+  "caption": "Lima komponen yang membentuk satu isyarat. Gambar hanya ilustrasi, bukan contoh isyarat kata tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bentuk tangan",
+    "d": "Jari menekuk atau lurus",
+    "gambar": "two hands with different finger shapes"
+   },
+   {
+    "n": 2,
+    "h": "Lokasi",
+    "d": "Di dahi, dada, atau depan badan",
+    "gambar": "a girl with her hand near her forehead"
+   },
+   {
+    "n": 3,
+    "h": "Gerakan",
+    "d": "Arah dan ulangannya",
+    "gambar": "a boy moving his hand in the air with motion lines"
+   },
+   {
+    "n": 4,
+    "h": "Arah telapak",
+    "d": "Ke atas, ke bawah, ke luar",
+    "gambar": "two open palms facing different directions"
+   },
+   {
+    "n": 5,
+    "h": "Penanda wajah",
+    "d": "Alis, mulut, kepala",
+    "gambar": "a girl raising her eyebrows with an expressive face"
+   }
+  ]
+ },
+ {
+  "id": "isyarat-wajah",
+  "setelah": "ekspresi-wajah-bukan-hiasan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Wajahnya **ikut bicara**",
+  "sumber": "Ekspresi wajah bukan hiasan",
+  "alt": "Ilustrasi \"Wajahnya ikut bicara\": Bertanya, Posisi alis berubah; Menyangkal, Menggeleng bersamaan; Seberapa kuat, Sedikit atau sangat; Pengandaian, Alis naik di awal.",
+  "caption": "Contoh tugas ekspresi wajah dalam bahasa isyarat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bertanya",
+    "d": "Posisi alis berubah",
+    "gambar": "a woman with raised eyebrows and tilted head signing"
+   },
+   {
+    "n": 2,
+    "h": "Menyangkal",
+    "d": "Menggeleng bersamaan",
+    "gambar": "a man shaking his head while signing"
+   },
+   {
+    "n": 3,
+    "h": "Seberapa kuat",
+    "d": "Sedikit atau sangat",
+    "gambar": "a girl with a very excited face signing"
+   },
+   {
+    "n": 4,
+    "h": "Pengandaian",
+    "d": "Alis naik di awal",
+    "gambar": "a boy with raised eyebrows looking up while signing"
+   }
+  ]
+ }
+]

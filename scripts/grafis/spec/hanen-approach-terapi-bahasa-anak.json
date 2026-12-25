@@ -1,0 +1,92 @@
+[
+ {
+  "id": "hanen-beda",
+  "setelah": "beda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Terapisnya melatih **orang tuanya**",
+  "sumber": "Beda dengan terapi yang dipimpin klinisi",
+  "alt": "Ilustrasi \"Terapisnya melatih orang tuanya\": Dipimpin klinisi, Di ruang terapi, sesuai jadwal sesi; Hanen Approach, Di rumah, berulang sepanjang hari.",
+  "caption": "Perbedaan terapi yang dipimpin klinisi dan Hanen Approach.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dipimpin klinisi",
+    "d": "Di ruang terapi, sesuai jadwal sesi",
+    "gambar": "a therapist working with a child at a table while the mother waits outside a window"
+   },
+   {
+    "n": 2,
+    "h": "Hanen Approach",
+    "d": "Di rumah, berulang sepanjang hari",
+    "gambar": "a mother playing face to face with her toddler on the living room floor"
+   }
+  ]
+ },
+ {
+  "id": "hanen-owl",
+  "setelah": "strategi",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Diam sebentar, **biar ia yang mulai**",
+  "sumber": "Observe, Wait, Listen",
+  "alt": "Ilustrasi \"Diam sebentar, biar ia yang mulai\": Amati (ucapan \"Dia suka balok\"); Tunggu (ucapan \"...\"); Tanggapi (ucapan \"Balok biru!\").",
+  "caption": "Contoh strategi OWL: mengamati, menunggu tiga sampai lima detik, lalu menanggapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "gambar": "a mother sitting on the floor watching her toddler play with blocks",
+    "b": "\"Dia suka **balok**\""
+   },
+   {
+    "n": 2,
+    "h": "Tunggu",
+    "gambar": "a mother quietly waiting with a soft smile while a toddler looks at her",
+    "b": "\"...\""
+   },
+   {
+    "n": 3,
+    "h": "Tanggapi",
+    "gambar": "a toddler pointing at a blue block and his mother smiling",
+    "b": "\"**Balok biru**!\""
+   }
+  ]
+ },
+ {
+  "id": "hanen-sesi",
+  "setelah": "sesi",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Orang tuanya yang **ikut kelas**",
+  "sumber": "Alur program resmi",
+  "alt": "Ilustrasi \"Orang tuanya yang ikut kelas\": Konsultasi awal, Bersama anak; Orientasi, Memahami alurnya; 8 sesi kelompok, Khusus orang tua, total sekitar 20 jam; 3 kunjungan, Direkam, lalu ditonton bersama.",
+  "caption": "Alur program It Takes Two to Talk menurut The Hanen Centre.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konsultasi awal",
+    "d": "Bersama anak",
+    "gambar": "a therapist meeting a mother and a toddler"
+   },
+   {
+    "n": 2,
+    "h": "Orientasi",
+    "d": "Memahami alurnya",
+    "gambar": "parents listening to a presentation in a small room"
+   },
+   {
+    "n": 3,
+    "h": "8 sesi kelompok",
+    "d": "Khusus orang tua, total sekitar 20 jam",
+    "gambar": "a small group of parents sitting in a circle with a therapist"
+   },
+   {
+    "n": 4,
+    "h": "3 kunjungan",
+    "d": "Direkam, lalu ditonton bersama",
+    "gambar": "a therapist filming a mother playing with her toddler"
+   }
+  ]
+ }
+]

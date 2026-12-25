@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hiperaktif-empat",
+  "setelah": "pola",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Jangan cuma \"anaknya nggak bisa diam\"",
+  "sumber": "Empat hal yang diamati",
+  "alt": "Ilustrasi \"Jangan cuma \"anaknya nggak bisa diam\"\": Frekuensi, Seberapa sering; Durasi, Beberapa hari atau berbulan-bulan; Lintas situasi, Di rumah dan sekolah juga; Dampak, Belajar, teman, keselamatan.",
+  "caption": "Empat unsur untuk mengamati perilaku hiperaktif secara lebih objektif.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Frekuensi",
+    "d": "Seberapa sering",
+    "gambar": "a boy leaving his chair again and again with motion lines"
+   },
+   {
+    "n": 2,
+    "h": "Durasi",
+    "d": "Beberapa hari atau berbulan-bulan",
+    "gambar": "a wall calendar with many marked days"
+   },
+   {
+    "n": 3,
+    "h": "Lintas situasi",
+    "d": "Di rumah dan sekolah juga",
+    "gambar": "a running boy shown in front of a house and a school"
+   },
+   {
+    "n": 4,
+    "h": "Dampak",
+    "d": "Belajar, teman, keselamatan",
+    "gambar": "a boy running toward a street while his father reaches out"
+   }
+  ]
+ },
+ {
+  "id": "hiperaktif-catat",
+  "setelah": "catatan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Catat kejadiannya, **bukan cap-nya**",
+  "sumber": "Catatan perilaku yang berguna",
+  "alt": "Ilustrasi \"Catat kejadiannya, bukan cap-nya\": Sebelum, Tidur, makan, suasana; Perilakunya, Tindakan nyata, bukan tafsir; Sesudahnya, Berapa lama sampai tenang; Bantuannya, Mana yang menolong.",
+  "caption": "Bagian catatan perilaku yang berguna saat konsultasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum",
+    "d": "Tidur, makan, suasana",
+    "gambar": "a sleepy boy at breakfast in the morning"
+   },
+   {
+    "n": 2,
+    "h": "Perilakunya",
+    "d": "Tindakan nyata, bukan tafsir",
+    "gambar": "a boy standing on a chair in a classroom"
+   },
+   {
+    "n": 3,
+    "h": "Sesudahnya",
+    "d": "Berapa lama sampai tenang",
+    "gambar": "a boy calming down next to a teacher with a clock on the wall"
+   },
+   {
+    "n": 4,
+    "h": "Bantuannya",
+    "d": "Mana yang menolong",
+    "gambar": "a boy following a picture schedule card"
+   }
+  ]
+ }
+]

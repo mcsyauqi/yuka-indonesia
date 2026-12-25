@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aplikasi-aac-kriteria",
+  "setelah": "kriteria",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Bukan yang paling terkenal, tapi **paling terpakai**",
+  "sumber": "Kriteria aplikasi AAC yang baik",
+  "alt": "Ilustrasi \"Bukan yang paling terkenal, tapi paling terpakai\": Kata sehari-hari, Mau, berhenti, tolong; Mudah ditekan, Sesuai kemampuan tangan; Mudah dibawa, Selalu di dekat anak; Bisa disesuaikan, Foto dan suara keluarga.",
+  "caption": "Hal yang dilihat saat memilih aplikasi AAC untuk anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kata sehari-hari",
+    "d": "Mau, berhenti, tolong",
+    "gambar": "a child pressing a picture of a hand on a tablet"
+   },
+   {
+    "n": 2,
+    "h": "Mudah ditekan",
+    "d": "Sesuai kemampuan tangan",
+    "gambar": "a small hand touching big square buttons on a tablet"
+   },
+   {
+    "n": 3,
+    "h": "Mudah dibawa",
+    "d": "Selalu di dekat anak",
+    "gambar": "a girl carrying a tablet with a strap on her shoulder"
+   },
+   {
+    "n": 4,
+    "h": "Bisa disesuaikan",
+    "d": "Foto dan suara keluarga",
+    "gambar": "a mother taking a photo of a cup with a tablet"
+   }
+  ]
+ },
+ {
+  "id": "aplikasi-aac-rumah",
+  "setelah": "penerapan",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Orang tua **mencontohkan dulu**",
+  "sumber": "Mengenalkan AAC di rumah",
+  "alt": "Ilustrasi \"Orang tua mencontohkan dulu\": Dicontohkan (ucapan \"Ibu tekan: minum\"); Tunggu (ucapan \"...\"); Anak menekan (ucapan \"Mau minum\"); Langsung dijawab (ucapan \"Oh, mau minum. Ini!\").",
+  "caption": "Contoh mengenalkan AAC saat makan: orang tua memberi contoh, anak mencoba, lalu pesannya dijawab.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dicontohkan",
+    "gambar": "a mother touching a picture on a tablet at the dining table",
+    "b": "\"Ibu tekan: **minum**\""
+   },
+   {
+    "n": 2,
+    "h": "Tunggu",
+    "gambar": "a boy looking at a tablet while his mother waits",
+    "b": "\"...\""
+   },
+   {
+    "n": 3,
+    "h": "Anak menekan",
+    "gambar": "a boy pressing a tablet button happily",
+    "b": "\"**Mau** minum\""
+   },
+   {
+    "n": 4,
+    "h": "Langsung dijawab",
+    "gambar": "a mother giving a cup of water to a boy with a tablet",
+    "b": "\"Oh, mau minum. **Ini!**\""
+   }
+  ]
+ }
+]

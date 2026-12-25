@@ -1,0 +1,74 @@
+[
+ {
+  "id": "abk-ai-terampil",
+  "setelah": "keterampilan-yang-perlu-dikembangkan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "AI makin pintar, **empati tetap milik kita**",
+  "sumber": "Keterampilan yang dikembangkan",
+  "alt": "Ilustrasi \"AI makin pintar, empati tetap milik kita\": Literasi digital, Pakai dengan aman; Beradaptasi, Berani coba hal baru; Sosial emosional, Empati dan kerja sama; Kritis dan kreatif, Bertanya dan mencipta.",
+  "caption": "Contoh keterampilan yang perlu dikembangkan anak berkebutuhan khusus di era AI.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Literasi digital",
+    "d": "Pakai dengan aman",
+    "gambar": "a boy using a tablet with a small shield icon"
+   },
+   {
+    "n": 2,
+    "h": "Beradaptasi",
+    "d": "Berani coba hal baru",
+    "gambar": "a girl trying a new device with her teacher"
+   },
+   {
+    "n": 3,
+    "h": "Sosial emosional",
+    "d": "Empati dan kerja sama",
+    "gambar": "two children comforting a friend"
+   },
+   {
+    "n": 4,
+    "h": "Kritis dan kreatif",
+    "d": "Bertanya dan mencipta",
+    "gambar": "a boy with Down syndrome painting an original picture"
+   }
+  ]
+ },
+ {
+  "id": "abk-ai-rumah",
+  "setelah": "strategi-praktis-untuk-orang-tua-dan-pendidik",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Mulai dari **satu aplikasi**, bersama-sama",
+  "sumber": "Di rumah",
+  "alt": "Ilustrasi \"Mulai dari satu aplikasi, bersama-sama\": Bertahap, Aplikasi sederhana dulu; Teknologi asistif, Teks jadi suara, suara jadi teks; Kurangi layar pasif, Pilih yang interaktif; Etika digital, Aman dan bertanggung jawab.",
+  "caption": "Strategi mengenalkan teknologi kepada anak berkebutuhan khusus di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bertahap",
+    "d": "Aplikasi sederhana dulu",
+    "gambar": "a mother and a girl looking at a tablet together"
+   },
+   {
+    "n": 2,
+    "h": "Teknologi asistif",
+    "d": "Teks jadi suara, suara jadi teks",
+    "gambar": "a boy speaking to a tablet with sound waves"
+   },
+   {
+    "n": 3,
+    "h": "Kurangi layar pasif",
+    "d": "Pilih yang interaktif",
+    "gambar": "a father turning off a television while a child holds blocks"
+   },
+   {
+    "n": 4,
+    "h": "Etika digital",
+    "d": "Aman dan bertanggung jawab",
+    "gambar": "a mother talking with a teenage boy holding a phone"
+   }
+  ]
+ }
+]

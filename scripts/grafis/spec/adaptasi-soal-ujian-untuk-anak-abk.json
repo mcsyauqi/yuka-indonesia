@@ -1,0 +1,62 @@
+[
+ {
+  "id": "adaptasi-ujian-bentuk",
+  "setelah": "bagian-3",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Soalnya sama, **jalannya** dipermudah",
+  "sumber": "Contoh bentuk adaptasi ujian",
+  "alt": "Ilustrasi \"Soalnya sama, jalannya dipermudah\": Bahasa instruksi sederhana, Langsung ke inti; Huruf lebih besar, Kontras jelas; Gambar pendukung, Membantu memahami soal; Waktu tambahan, Dan jeda terencana.",
+  "caption": "Contoh bentuk adaptasi ujian untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa instruksi sederhana",
+    "d": "Langsung ke inti",
+    "gambar": "a teacher pointing at one short line on a paper beside a boy"
+   },
+   {
+    "n": 2,
+    "h": "Huruf lebih besar",
+    "d": "Kontras jelas",
+    "gambar": "a paper with large bold shapes under a boy's hand"
+   },
+   {
+    "n": 3,
+    "h": "Gambar pendukung",
+    "d": "Membantu memahami soal",
+    "gambar": "an exam sheet with pictures of apples and a pencil"
+   },
+   {
+    "n": 4,
+    "h": "Waktu tambahan",
+    "d": "Dan jeda terencana",
+    "gambar": "a girl resting beside a desk clock during a test"
+   }
+  ]
+ },
+ {
+  "id": "adaptasi-ujian-ruang",
+  "setelah": "bagian-5",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tenang, tapi **tidak diasingkan**",
+  "sumber": "Mengatur ruang ujian",
+  "alt": "Ilustrasi \"Tenang, tapi tidak diasingkan\": Mengganggu, Bising, silau, banyak lalu lalang; Membantu, Cahaya nyaman, suara terkendali.",
+  "caption": "Ruang ujian yang membantu anak berkonsentrasi tanpa mengisolasinya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengganggu",
+    "d": "Bising, silau, banyak lalu lalang",
+    "gambar": "a boy covering his ears at a desk near a noisy door and a bright window"
+   },
+   {
+    "n": 2,
+    "h": "Membantu",
+    "d": "Cahaya nyaman, suara terkendali",
+    "gambar": "a boy calmly writing in a quiet bright room with two classmates and a teacher"
+   }
+  ]
+ }
+]

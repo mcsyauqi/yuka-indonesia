@@ -1,0 +1,74 @@
+[
+ {
+  "id": "adhd-inattentive-ciri",
+  "setelah": "9-ciri",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tenang di kelas, **pikirannya** ke mana-mana",
+  "sumber": "Contoh ciri tipe inattentive",
+  "alt": "Ilustrasi \"Tenang di kelas, pikirannya ke mana-mana\": Sering melamun, Saat guru menjelaskan; Salah detail, Padahal paham; Tampak tak mendengar, Perlu diulang; Tugas tak selesai, Lupa di tengah jalan; Berantakan, Meja, tas, jadwal; Menunda tugas panjang, Terasa berat.",
+  "caption": "Enam contoh ciri ADHD tipe inattentive. Satu atau dua tanda sesekali belum tentu ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sering melamun",
+    "d": "Saat guru menjelaskan",
+    "gambar": "a quiet girl looking out of a classroom window"
+   },
+   {
+    "n": 2,
+    "h": "Salah detail",
+    "d": "Padahal paham",
+    "gambar": "a boy surprised at a worksheet with red circles"
+   },
+   {
+    "n": 3,
+    "h": "Tampak tak mendengar",
+    "d": "Perlu diulang",
+    "gambar": "a mother talking to a boy who stares elsewhere"
+   },
+   {
+    "n": 4,
+    "h": "Tugas tak selesai",
+    "d": "Lupa di tengah jalan",
+    "gambar": "a half finished homework page beside an empty chair"
+   },
+   {
+    "n": 5,
+    "h": "Berantakan",
+    "d": "Meja, tas, jadwal",
+    "gambar": "a messy school bag with papers falling out"
+   },
+   {
+    "n": 6,
+    "h": "Menunda tugas panjang",
+    "d": "Terasa berat",
+    "gambar": "a girl looking at a tall pile of books with a sigh"
+   }
+  ]
+ },
+ {
+  "id": "adhd-inattentive-malas",
+  "setelah": "bukan-pemalas",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Bukan malas, ia **kesulitan bertahan fokus**",
+  "sumber": "Cara membedakan",
+  "alt": "Ilustrasi \"Bukan malas, ia kesulitan bertahan fokus\": Lupa biasa, Sesekali, tidak mengganggu fungsi; Perlu diperiksa, Berulang di rumah dan sekolah, berbulan-bulan.",
+  "caption": "Perbedaan lupa yang wajar dengan pola kurang perhatian yang menetap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lupa biasa",
+    "d": "Sesekali, tidak mengganggu fungsi",
+    "gambar": "a boy slapping his forehead with a smile after forgetting a book"
+   },
+   {
+    "n": 2,
+    "h": "Perlu diperiksa",
+    "d": "Berulang di rumah dan sekolah, berbulan-bulan",
+    "gambar": "a worried mother and a teacher looking at a boy's unfinished tasks"
+   }
+  ]
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "macam-terapi-keluhan",
+  "setelah": "memilih-jenis",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Mulai dari **keluhannya**, bukan nama terapinya",
+  "sumber": "Arah rujukan yang umum",
+  "alt": "Ilustrasi \"Mulai dari keluhannya, bukan nama terapinya\": Belum bicara, Terapi wicara, Floortime; Sulit pegang pensil, Terapi okupasi; Terlambat berjalan, Fisioterapi; Sulit mengatur emosi, Terapi bermain, perilaku kognitif.",
+  "caption": "Contoh arah terapi menurut keluhan utama. Keputusan tetap dari asesmen tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belum bicara",
+    "d": "Terapi wicara, Floortime",
+    "gambar": "a toddler pointing silently at a cup next to a speech therapist"
+   },
+   {
+    "n": 2,
+    "h": "Sulit pegang pensil",
+    "d": "Terapi okupasi",
+    "gambar": "a boy struggling to hold a pencil"
+   },
+   {
+    "n": 3,
+    "h": "Terlambat berjalan",
+    "d": "Fisioterapi",
+    "gambar": "a toddler standing holding a physiotherapist's hands"
+   },
+   {
+    "n": 4,
+    "h": "Sulit mengatur emosi",
+    "d": "Terapi bermain, perilaku kognitif",
+    "gambar": "a girl hitting a pillow angrily next to a calm psychologist"
+   }
+  ]
+ }
+]

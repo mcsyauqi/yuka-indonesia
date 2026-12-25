@@ -1,0 +1,74 @@
+[
+ {
+  "id": "dis-rungu-tanda",
+  "setelah": "deteksi-dini-semakin-cepat-semakin-baik",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Dipanggil dari belakang, **tidak menoleh**",
+  "sumber": "Tanda untuk segera memeriksakan",
+  "alt": "Ilustrasi \"Dipanggil dari belakang, tidak menoleh\": Tidak kaget, Pada suara keras mendadak; Belum menoleh, Pada usia sekitar 6 bulan; Belum ada kata sederhana, Pada usia 1 tahun; Minta TV dikeraskan, Atau tidak menyahut.",
+  "caption": "Tanda yang perlu diperiksakan ke tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidak kaget",
+    "d": "Pada suara keras mendadak",
+    "gambar": "a baby sleeping calmly next to a loud ringing bell"
+   },
+   {
+    "n": 2,
+    "h": "Belum menoleh",
+    "d": "Pada usia sekitar 6 bulan",
+    "gambar": "a baby not looking at a rattle beside him"
+   },
+   {
+    "n": 3,
+    "h": "Belum ada kata sederhana",
+    "d": "Pada usia 1 tahun",
+    "gambar": "a one year old looking silently at his mother"
+   },
+   {
+    "n": 4,
+    "h": "Minta TV dikeraskan",
+    "d": "Atau tidak menyahut",
+    "gambar": "a boy sitting very close to a television"
+   }
+  ]
+ },
+ {
+  "id": "dis-rungu-akses",
+  "setelah": "hak-aksesibilitas-dan-juru-bahasa-isyarat",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Yang biasa didengar, **dibuat terlihat**",
+  "sumber": "Akses di ruang publik",
+  "alt": "Ilustrasi \"Yang biasa didengar, dibuat terlihat\": Takarir, Teks di video; Lampu tanda, Pendamping bel dan alarm; Antrean visual, Nomor di layar; Mau menulis, Saat komunikasi macet.",
+  "caption": "Contoh akses informasi bagi penyandang disabilitas rungu di ruang publik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Takarir",
+    "d": "Teks di video",
+    "gambar": "a television screen showing a person with a subtitle bar"
+   },
+   {
+    "n": 2,
+    "h": "Lampu tanda",
+    "d": "Pendamping bel dan alarm",
+    "gambar": "a flashing light next to an alarm bell on a wall"
+   },
+   {
+    "n": 3,
+    "h": "Antrean visual",
+    "d": "Nomor di layar",
+    "gambar": "a screen board at a service counter with people waiting"
+   },
+   {
+    "n": 4,
+    "h": "Mau menulis",
+    "d": "Saat komunikasi macet",
+    "gambar": "an officer writing on paper for a deaf woman at a counter"
+   }
+  ]
+ }
+]

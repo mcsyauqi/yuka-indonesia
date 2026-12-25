@@ -1,0 +1,74 @@
+[
+ {
+  "id": "donasi-alokasi",
+  "setelah": "alokasi-penggunaan-dana",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Setiap rupiah **ada tempatnya**",
+  "sumber": "Alokasi penggunaan dana",
+  "alt": "Ilustrasi \"Setiap rupiah ada tempatnya\": 60%, Program pendidikan; 20%, Operasional; 15%, Sarana prasarana; 5%, Pengembangan SDM.",
+  "caption": "Alokasi penggunaan dana donasi YUKA menurut halaman ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "60%",
+    "d": "Program pendidikan",
+    "gambar": "a stack of books and an abacus on a table"
+   },
+   {
+    "n": 2,
+    "h": "20%",
+    "d": "Operasional",
+    "gambar": "a light bulb, a water tap and a small van"
+   },
+   {
+    "n": 3,
+    "h": "15%",
+    "d": "Sarana prasarana",
+    "gambar": "a small school building with a ramp and tools"
+   },
+   {
+    "n": 4,
+    "h": "5%",
+    "d": "Pengembangan SDM",
+    "gambar": "a certificate and a notebook on a desk"
+   }
+  ]
+ },
+ {
+  "id": "donasi-komitmen",
+  "setelah": "komitmen-transparansi-kami",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Donatur **boleh bertanya**",
+  "sumber": "Komitmen transparansi",
+  "alt": "Ilustrasi \"Donatur boleh bertanya\": Laporan berkala, Di website dan media sosial; Audit internal, Pengelolaan diawasi; Informasi terbuka, Bisa diminta kapan saja; Dokumentasi, Setiap kegiatan.",
+  "caption": "Empat bentuk komitmen transparansi YUKA kepada donatur.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Laporan berkala",
+    "d": "Di website dan media sosial",
+    "gambar": "a laptop showing a simple chart"
+   },
+   {
+    "n": 2,
+    "h": "Audit internal",
+    "d": "Pengelolaan diawasi",
+    "gambar": "a calculator and a magnifying glass on papers"
+   },
+   {
+    "n": 3,
+    "h": "Informasi terbuka",
+    "d": "Bisa diminta kapan saja",
+    "gambar": "an envelope and a speech bubble icon on a desk"
+   },
+   {
+    "n": 4,
+    "h": "Dokumentasi",
+    "d": "Setiap kegiatan",
+    "gambar": "a camera next to a photo album"
+   }
+  ]
+ }
+]

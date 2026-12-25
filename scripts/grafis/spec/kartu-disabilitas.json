@@ -1,0 +1,98 @@
+[
+ {
+  "id": "kartu-dis-lacak",
+  "setelah": "bagaimana-memeriksa-proses-pengajuan-2",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Pulang jangan **tangan kosong**",
+  "sumber": "Memeriksa proses pengajuan",
+  "alt": "Ilustrasi \"Pulang jangan tangan kosong\": Nama unit, Siapa yang menangani; Nomor tanda terima, Bukti pengajuan; Estimasi, Kapan bisa dicek lagi; Kanal pengaduan, Kalau ada kendala.",
+  "caption": "Informasi yang diminta dan dicatat saat mengajukan kartu disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Nama unit",
+    "d": "Siapa yang menangani",
+    "gambar": "a woman asking an officer at an information desk"
+   },
+   {
+    "n": 2,
+    "h": "Nomor tanda terima",
+    "d": "Bukti pengajuan",
+    "gambar": "a hand holding a small receipt slip"
+   },
+   {
+    "n": 3,
+    "h": "Estimasi",
+    "d": "Kapan bisa dicek lagi",
+    "gambar": "a woman marking a date on a wall calendar"
+   },
+   {
+    "n": 4,
+    "h": "Kanal pengaduan",
+    "d": "Kalau ada kendala",
+    "gambar": "a woman making a phone call at home with papers"
+   }
+  ]
+ },
+ {
+  "id": "kartu-dis-fungsi",
+  "setelah": "apa-fungsi-kartu-disabilitas-2",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Belum punya kartu, **haknya tetap ada**",
+  "sumber": "Fungsi kartu disabilitas",
+  "alt": "Ilustrasi \"Belum punya kartu, haknya tetap ada\": Kartunya, Membantu identifikasi untuk program tertentu; Haknya, Tetap ada walau data masih diproses.",
+  "caption": "Kartu membantu identifikasi, tetapi bukan syarat untuk memiliki hak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kartunya",
+    "d": "Membantu identifikasi untuk program tertentu",
+    "gambar": "a hand holding a plain card with a simple person icon in front of a counter"
+   },
+   {
+    "n": 2,
+    "h": "Haknya",
+    "d": "Tetap ada walau data masih diproses",
+    "gambar": "an officer kindly serving a man in a wheelchair at a counter"
+   }
+  ]
+ },
+ {
+  "id": "kartu-dis-aman",
+  "setelah": "bagaimana-menjaga-keamanan-data-2",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Empat hal yang **jangan disebar**",
+  "sumber": "Data sensitif",
+  "alt": "Ilustrasi \"Empat hal yang jangan disebar\": KTP dan KK, Identitas keluarga; Diagnosis, Catatan kesehatan; Nomor telepon, Bisa disalahgunakan; Foto, Termasuk foto anak.",
+  "caption": "Contoh data sensitif yang hanya dikirim lewat kanal resmi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "KTP dan KK",
+    "d": "Identitas keluarga",
+    "gambar": "a plain identity card and a family paper with a padlock"
+   },
+   {
+    "n": 2,
+    "h": "Diagnosis",
+    "d": "Catatan kesehatan",
+    "gambar": "a medical folder with a padlock"
+   },
+   {
+    "n": 3,
+    "h": "Nomor telepon",
+    "d": "Bisa disalahgunakan",
+    "gambar": "a mobile phone with a small shield"
+   },
+   {
+    "n": 4,
+    "h": "Foto",
+    "d": "Termasuk foto anak",
+    "gambar": "a small portrait photo of a child with a padlock"
+   }
+  ]
+ }
+]

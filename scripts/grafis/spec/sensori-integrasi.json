@@ -1,0 +1,32 @@
+[
+ {
+  "id": "si-tantangan",
+  "setelah": "terapi",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Tidak terlalu mudah, **tidak bikin menyerah**",
+  "sumber": "Tantangan yang pas",
+  "alt": "Ilustrasi \"Tidak terlalu mudah, tidak bikin menyerah\": Terlalu mudah, Cepat bosan; Pas, Menantang, masih bisa; Terlalu sulit, Takut dan frustrasi.",
+  "caption": "Prinsip just-right challenge dalam terapi sensori integrasi: tantangan cukup menarik tanpa membuat anak frustrasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu mudah",
+    "d": "Cepat bosan",
+    "gambar": "a bored boy sitting on a flat mat"
+   },
+   {
+    "n": 2,
+    "h": "Pas",
+    "d": "Menantang, masih bisa",
+    "gambar": "a smiling boy balancing on a low wobbly cushion with a therapist nearby"
+   },
+   {
+    "n": 3,
+    "h": "Terlalu sulit",
+    "d": "Takut dan frustrasi",
+    "gambar": "a scared boy in front of a very high climbing frame"
+   }
+  ]
+ }
+]

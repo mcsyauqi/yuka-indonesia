@@ -1,0 +1,62 @@
+[
+ {
+  "id": "okupasi-wicara-beda",
+  "setelah": "section-3",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang satu **melakukan**, yang satu **menyampaikan**",
+  "sumber": "Fokus dua terapi",
+  "alt": "Ilustrasi \"Yang satu melakukan, yang satu menyampaikan\": Terapi okupasi, Makan, berpakaian, menulis, sensori; Terapi wicara, Bahasa, bicara, komunikasi sosial.",
+  "caption": "Perbedaan fokus terapi okupasi dan terapi wicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi okupasi",
+    "d": "Makan, berpakaian, menulis, sensori",
+    "gambar": "an occupational therapist helping a boy hold a spoon"
+   },
+   {
+    "n": 2,
+    "h": "Terapi wicara",
+    "d": "Bahasa, bicara, komunikasi sosial",
+    "gambar": "a speech therapist showing mouth movement to a girl with a mirror"
+   }
+  ]
+ },
+ {
+  "id": "okupasi-wicara-contoh",
+  "setelah": "contoh-kebutuhan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Dari kejadian di rumah, **mulai ke mana**?",
+  "sumber": "Contoh sehari-hari",
+  "alt": "Ilustrasi \"Dari kejadian di rumah, mulai ke mana?\": Sulit pegang sendok, Asesmen okupasi; Tidak betah duduk, Asesmen okupasi; Sulit paham instruksi, Asesmen wicara; Bunyinya belum jelas, Asesmen wicara.",
+  "caption": "Contoh kebutuhan sehari-hari dan asesmen yang mungkin relevan. Satu perilaku bisa punya lebih dari satu penyebab.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sulit pegang sendok",
+    "d": "Asesmen okupasi",
+    "gambar": "a boy spilling rice from a spoon"
+   },
+   {
+    "n": 2,
+    "h": "Tidak betah duduk",
+    "d": "Asesmen okupasi",
+    "gambar": "a girl sliding off her chair at a study desk"
+   },
+   {
+    "n": 3,
+    "h": "Sulit paham instruksi",
+    "d": "Asesmen wicara",
+    "gambar": "a boy looking confused while his mother points to shoes"
+   },
+   {
+    "n": 4,
+    "h": "Bunyinya belum jelas",
+    "d": "Asesmen wicara",
+    "gambar": "a girl talking with a messy scribble speech bubble"
+   }
+  ]
+ }
+]

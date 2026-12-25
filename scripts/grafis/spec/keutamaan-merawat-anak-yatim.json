@@ -1,0 +1,74 @@
+[
+ {
+  "id": "yatim-cara",
+  "setelah": "cara-menyantuni",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Menanggung, **bukan sekali memberi**",
+  "sumber": "Cara menyantuni",
+  "alt": "Ilustrasi \"Menanggung, bukan sekali memberi\": Rutin, Kebutuhan pokok dan sekolah; Jaga hartanya, Dipisahkan untuk anaknya; Jaga martabatnya, Bukan bahan konten; Dukung keluarganya, Ibu atau wali yang merawat.",
+  "caption": "Contoh cara menyantuni anak yatim yang memperbaiki keadaannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rutin",
+    "d": "Kebutuhan pokok dan sekolah",
+    "gambar": "a kind woman giving a school bag to a boy"
+   },
+   {
+    "n": 2,
+    "h": "Jaga hartanya",
+    "d": "Dipisahkan untuk anaknya",
+    "gambar": "a labeled savings box with a padlock on a shelf"
+   },
+   {
+    "n": 3,
+    "h": "Jaga martabatnya",
+    "d": "Bukan bahan konten",
+    "gambar": "a hand lowering a phone camera in front of a smiling boy"
+   },
+   {
+    "n": 4,
+    "h": "Dukung keluarganya",
+    "d": "Ibu atau wali yang merawat",
+    "gambar": "a woman helping a mother with two children carry groceries"
+   }
+  ]
+ },
+ {
+  "id": "yatim-lembaga",
+  "setelah": "lembaga-penyalur",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Boleh minta **nomor SK-nya**",
+  "sumber": "Memilih lembaga penyalur",
+  "alt": "Ilustrasi \"Boleh minta nomor SK-nya\": Badan hukum, Cocokkan nomornya; Izin zakat, Bila menerima zakat; Laporan, Ke mana dananya; Privasi anak, Wajahnya tidak dipajang.",
+  "caption": "Hal yang dicek sebelum menyalurkan santunan lewat lembaga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Badan hukum",
+    "d": "Cocokkan nomornya",
+    "gambar": "a man looking at a paper with a magnifying glass"
+   },
+   {
+    "n": 2,
+    "h": "Izin zakat",
+    "d": "Bila menerima zakat",
+    "gambar": "a zakat box on a table next to an official paper with a seal"
+   },
+   {
+    "n": 3,
+    "h": "Laporan",
+    "d": "Ke mana dananya",
+    "gambar": "a woman reading a simple report with a chart"
+   },
+   {
+    "n": 4,
+    "h": "Privasi anak",
+    "d": "Wajahnya tidak dipajang",
+    "gambar": "a photo frame showing children from behind"
+   }
+  ]
+ }
+]

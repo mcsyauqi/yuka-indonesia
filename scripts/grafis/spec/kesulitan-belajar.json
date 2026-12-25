@@ -1,0 +1,68 @@
+[
+ {
+  "id": "kesulitan-belajar-jenis",
+  "setelah": "jenis",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Cerdas, tapi **satu pintunya macet**",
+  "sumber": "Tiga jenis yang umum",
+  "alt": "Ilustrasi \"Cerdas, tapi satu pintunya macet\": Disleksia, Membaca dan mengeja; Diskalkulia, Angka dan jumlah; Disgrafia, Menulis dengan tangan.",
+  "caption": "Tiga jenis kesulitan belajar yang umum pada anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Disleksia",
+    "d": "Membaca dan mengeja",
+    "gambar": "a boy looking at a book with floating mixed shapes"
+   },
+   {
+    "n": 2,
+    "h": "Diskalkulia",
+    "d": "Angka dan jumlah",
+    "gambar": "a girl confused by blocks and coins"
+   },
+   {
+    "n": 3,
+    "h": "Disgrafia",
+    "d": "Menulis dengan tangan",
+    "gambar": "a boy with messy scribbles on a paper and a tired hand"
+   }
+  ]
+ },
+ {
+  "id": "kesulitan-belajar-multi",
+  "setelah": "cara-mengatasi",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Hurufnya **diraba**, bukan cuma dilihat",
+  "sumber": "Belajar multisensori",
+  "alt": "Ilustrasi \"Hurufnya diraba, bukan cuma dilihat\": Meraba huruf, Dari pasir sambil disebut; Menghitung benda, Kelereng, balok, kacang; Dengar sambil baca, Audiobook dan bukunya; Bergerak, Tepuk untuk menghafal.",
+  "caption": "Contoh pembelajaran multisensori yang membuka lebih dari satu jalur belajar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Meraba huruf",
+    "d": "Dari pasir sambil disebut",
+    "gambar": "a child tracing a line in a sand tray while speaking"
+   },
+   {
+    "n": 2,
+    "h": "Menghitung benda",
+    "d": "Kelereng, balok, kacang",
+    "gambar": "a girl counting marbles into cups"
+   },
+   {
+    "n": 3,
+    "h": "Dengar sambil baca",
+    "d": "Audiobook dan bukunya",
+    "gambar": "a boy with headphones following a book with his finger"
+   },
+   {
+    "n": 4,
+    "h": "Bergerak",
+    "d": "Tepuk untuk menghafal",
+    "gambar": "children clapping in rhythm with a teacher"
+   }
+  ]
+ }
+]

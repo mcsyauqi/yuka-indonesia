@@ -1,0 +1,62 @@
+[
+ {
+  "id": "seni-disabilitas-ide",
+  "setelah": "ide",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Karyanya tidak harus **sama**",
+  "sumber": "Ide kegiatan seni",
+  "alt": "Ilustrasi \"Karyanya tidak harus sama\": Melukis, Spons, rol, atau jari; Kolase tekstur, Kain, daun, kertas; Musik ritme, Tepuk dan tabuh; Gerak dan tari, Dari kursi pun bisa.",
+  "caption": "Contoh kegiatan seni yang dapat disesuaikan untuk anak disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Melukis",
+    "d": "Spons, rol, atau jari",
+    "gambar": "a girl in a wheelchair painting with a sponge"
+   },
+   {
+    "n": 2,
+    "h": "Kolase tekstur",
+    "d": "Kain, daun, kertas",
+    "gambar": "a blind boy gluing leaves and cloth on paper"
+   },
+   {
+    "n": 3,
+    "h": "Musik ritme",
+    "d": "Tepuk dan tabuh",
+    "gambar": "a boy with Down syndrome playing a tambourine"
+   },
+   {
+    "n": 4,
+    "h": "Gerak dan tari",
+    "d": "Dari kursi pun bisa",
+    "gambar": "a girl dancing with ribbons while sitting in a wheelchair"
+   }
+  ]
+ },
+ {
+  "id": "seni-disabilitas-adaptasi",
+  "setelah": "prinsip",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Ubah **alatnya**, bukan anaknya",
+  "sumber": "Prinsip kegiatan yang inklusif",
+  "alt": "Ilustrasi \"Ubah alatnya, bukan anaknya\": Kuas biasa, Sulit digenggam; Alat disesuaikan, Rol atau spons besar.",
+  "caption": "Contoh mengubah alat ketika anak sulit menggenggam kuas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kuas biasa",
+    "d": "Sulit digenggam",
+    "gambar": "a boy with a stiff hand dropping a thin brush, frustrated"
+   },
+   {
+    "n": 2,
+    "h": "Alat disesuaikan",
+    "d": "Rol atau spons besar",
+    "gambar": "the boy happily painting with a big foam roller"
+   }
+  ]
+ }
+]

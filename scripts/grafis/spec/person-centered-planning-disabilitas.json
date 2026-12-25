@@ -1,0 +1,68 @@
+[
+ {
+  "id": "pcp-beda",
+  "setelah": "beda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Mulai dari orangnya, **bukan dari programnya**",
+  "sumber": "Dua cara menyusun rencana",
+  "alt": "Ilustrasi \"Mulai dari orangnya, bukan dari programnya\": Berpusat pada layanan, Ikut jadwal yang tersedia; Berpusat pada individu, Berangkat dari minat dan pilihannya.",
+  "caption": "Perbedaan perencanaan yang berpusat pada layanan dan pada individu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berpusat pada layanan",
+    "d": "Ikut jadwal yang tersedia",
+    "gambar": "a young woman with Down syndrome looking bored in a line facing a timetable board"
+   },
+   {
+    "n": 2,
+    "h": "Berpusat pada individu",
+    "d": "Berangkat dari minat dan pilihannya",
+    "gambar": "a young woman with Down syndrome happily pointing at drawings of plants and food on a table with her family"
+   }
+  ]
+ },
+ {
+  "id": "pcp-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Cukup **dua atau tiga sasaran** dulu",
+  "sumber": "Menyusun rencana",
+  "alt": "Ilustrasi \"Cukup dua atau tiga sasaran dulu\": Hidup yang diinginkan, Tanya dengan cara sederhana; Kondisi saat ini, Kekuatan dan hambatan; 2 sampai 3 sasaran, Yang paling berdampak; Siapa, kapan, pakai apa, Jadi tindakan nyata; Tanggal ulasan, Rencana boleh berubah.",
+  "caption": "Langkah menyusun rencana yang berpusat pada individu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hidup yang diinginkan",
+    "d": "Tanya dengan cara sederhana",
+    "gambar": "a boy choosing between picture cards of activities"
+   },
+   {
+    "n": 2,
+    "h": "Kondisi saat ini",
+    "d": "Kekuatan dan hambatan",
+    "gambar": "a teacher and a mother writing on a big paper"
+   },
+   {
+    "n": 3,
+    "h": "2 sampai 3 sasaran",
+    "d": "Yang paling berdampak",
+    "gambar": "three colored stars on a board"
+   },
+   {
+    "n": 4,
+    "h": "Siapa, kapan, pakai apa",
+    "d": "Jadi tindakan nyata",
+    "gambar": "a mother and a teacher dividing tasks on cards"
+   },
+   {
+    "n": 5,
+    "h": "Tanggal ulasan",
+    "d": "Rencana boleh berubah",
+    "gambar": "a calendar with one circled date"
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "mkh-urutan",
+  "setelah": "kenapa-seimbang",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Badannya tegak dulu, **jarinya menyusul**",
+  "sumber": "Mengapa dilatih seimbang",
+  "alt": "Ilustrasi \"Badannya tegak dulu, jarinya menyusul\": Jari, Menulis dan menggunting; Bahu dan lengan, Menahan dan mendorong; Badan, Duduk tegak tanpa merosot.",
+  "caption": "Kestabilan badan dan bahu menjadi fondasi bagi kontrol tangan dan jari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jari",
+    "d": "Menulis dan menggunting",
+    "gambar": "a child's hand holding a pencil"
+   },
+   {
+    "n": 2,
+    "h": "Bahu dan lengan",
+    "d": "Menahan dan mendorong",
+    "gambar": "a boy pushing a wall"
+   },
+   {
+    "n": 3,
+    "h": "Badan",
+    "d": "Duduk tegak tanpa merosot",
+    "gambar": "a boy sitting upright on a small chair with feet on the floor"
+   }
+  ]
+ },
+ {
+  "id": "mkh-rutinitas",
+  "setelah": "rutinitas",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Menjemur kaus kaki **juga latihan**",
+  "sumber": "Selipkan dalam rutinitas",
+  "alt": "Ilustrasi \"Menjemur kaus kaki juga latihan\": Menjepit jemuran, Jari; Bawa keranjang cucian, Otot besar; Tuang air dari teko kecil, Jari dan pergelangan; Jalan ke warung, Permukaan beragam.",
+  "caption": "Contoh kegiatan rumah yang melatih motorik kasar dan halus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menjepit jemuran",
+    "d": "Jari",
+    "gambar": "a girl clipping a sock on a clothesline"
+   },
+   {
+    "n": 2,
+    "h": "Bawa keranjang cucian",
+    "d": "Otot besar",
+    "gambar": "a boy carrying a light laundry basket"
+   },
+   {
+    "n": 3,
+    "h": "Tuang air dari teko kecil",
+    "d": "Jari dan pergelangan",
+    "gambar": "a child pouring water from a small teapot"
+   },
+   {
+    "n": 4,
+    "h": "Jalan ke warung",
+    "d": "Permukaan beragam",
+    "gambar": "a girl walking with her grandmother on an uneven village path"
+   }
+  ]
+ }
+]

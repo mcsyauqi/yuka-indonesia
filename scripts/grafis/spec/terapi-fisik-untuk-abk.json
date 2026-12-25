@@ -1,0 +1,62 @@
+[
+ {
+  "id": "fisik-abk-target",
+  "setelah": "tujuan-program",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "\"Berjalan lebih baik\" itu **seberapa jauh**?",
+  "sumber": "Membuat tujuan terapi",
+  "alt": "Ilustrasi \"\"Berjalan lebih baik\" itu seberapa jauh?\": Terlalu luas, Berjalan lebih baik; Bisa diamati, Berdiri memakai tas tanpa jatuh.",
+  "caption": "Contoh mengubah tujuan yang terlalu luas menjadi tujuan yang dapat diamati.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu luas",
+    "d": "Berjalan lebih baik",
+    "gambar": "a boy with leg braces standing in front of a very long empty road"
+   },
+   {
+    "n": 2,
+    "h": "Bisa diamati",
+    "d": "Berdiri memakai tas tanpa jatuh",
+    "gambar": "a boy with leg braces standing steadily putting on a school bag"
+   }
+  ]
+ },
+ {
+  "id": "fisik-abk-rumah",
+  "setelah": "latihan-rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Pendek, aman, **setiap hari**",
+  "sumber": "Latihan di rumah",
+  "alt": "Ilustrasi \"Pendek, aman, setiap hari\": Pindah posisi, Dari lantai ke berdiri; Meraih benda, Sambil duduk atau berdiri; Jalan di jalur aman, Lantai rata, tanpa rintangan; Keseimbangan, Dengan dukungan.",
+  "caption": "Contoh bentuk latihan rumah yang sudah diajarkan dan dinilai aman oleh fisioterapis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pindah posisi",
+    "d": "Dari lantai ke berdiri",
+    "gambar": "a girl getting up from the floor with her mother's help"
+   },
+   {
+    "n": 2,
+    "h": "Meraih benda",
+    "d": "Sambil duduk atau berdiri",
+    "gambar": "a boy reaching for a balloon while sitting on a stool"
+   },
+   {
+    "n": 3,
+    "h": "Jalan di jalur aman",
+    "d": "Lantai rata, tanpa rintangan",
+    "gambar": "a boy walking along a clear hallway holding a rail"
+   },
+   {
+    "n": 4,
+    "h": "Keseimbangan",
+    "d": "Dengan dukungan",
+    "gambar": "a girl standing on one foot holding a chair"
+   }
+  ]
+ }
+]

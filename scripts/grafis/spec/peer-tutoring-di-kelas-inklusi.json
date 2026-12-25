@@ -1,0 +1,98 @@
+[
+ {
+  "id": "peer-tutor-model",
+  "setelah": "apa-model-peer-tutoring-yang-dapat-digunakan-2",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Teman sebangku bisa jadi **guru kecil**",
+  "sumber": "Model peer tutoring",
+  "alt": "Ilustrasi \"Teman sebangku bisa jadi guru kecil\": Satu arah, Tutor tetap untuk satu sesi; Bergantian, Reciprocal peer tutoring; Seluruh kelas, Class-wide peer tutoring; Belajar berpasangan, Peer-assisted learning.",
+  "caption": "Empat model peer tutoring yang dapat dipilih sesuai tujuan dan kondisi kelas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu arah",
+    "d": "Tutor tetap untuk satu sesi",
+    "gambar": "a girl explaining a book to a boy at a desk"
+   },
+   {
+    "n": 2,
+    "h": "Bergantian",
+    "d": "Reciprocal peer tutoring",
+    "gambar": "two boys swapping cards with each other"
+   },
+   {
+    "n": 3,
+    "h": "Seluruh kelas",
+    "d": "Class-wide peer tutoring",
+    "gambar": "many pairs of students working together in a classroom"
+   },
+   {
+    "n": 4,
+    "h": "Belajar berpasangan",
+    "d": "Peer-assisted learning",
+    "gambar": "two girls reading one book together"
+   }
+  ]
+ },
+ {
+  "id": "peer-tutor-latih",
+  "setelah": "bagaimana-memilih-dan-melatih-tutor-2",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Jadi tutor pun **perlu dilatih**",
+  "sumber": "Yang diajarkan ke tutor",
+  "alt": "Ilustrasi \"Jadi tutor pun perlu dilatih\": Minta persetujuan, Bukan ditunjuk paksa; Memberi petunjuk, Bukan jawabannya; Menunggu, Beri waktu berpikir; Memuji usaha, Lalu panggil guru bila perlu.",
+  "caption": "Yang dilatihkan kepada siswa sebelum menjadi tutor sebaya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minta persetujuan",
+    "d": "Bukan ditunjuk paksa",
+    "gambar": "a teacher asking a boy who nods happily"
+   },
+   {
+    "n": 2,
+    "h": "Memberi petunjuk",
+    "d": "Bukan jawabannya",
+    "gambar": "a boy pointing at a line in a friend's book"
+   },
+   {
+    "n": 3,
+    "h": "Menunggu",
+    "d": "Beri waktu berpikir",
+    "gambar": "a girl waiting patiently while her friend writes"
+   },
+   {
+    "n": 4,
+    "h": "Memuji usaha",
+    "d": "Lalu panggil guru bila perlu",
+    "gambar": "a girl giving a thumbs up to a boy"
+   }
+  ]
+ },
+ {
+  "id": "peer-tutor-martabat",
+  "setelah": "bagaimana-menjaga-martabat-siswa-2",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Dibantu hari ini, **membantu** besok",
+  "sumber": "Menjaga martabat siswa",
+  "alt": "Ilustrasi \"Dibantu hari ini, membantu besok\": Hindari, Selalu jadi yang ditolong; Upayakan, Punya pilihan dan ikut memberi.",
+  "caption": "Siswa yang menerima dukungan juga perlu punya peran sebagai kontributor.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hindari",
+    "d": "Selalu jadi yang ditolong",
+    "gambar": "a sad boy with Down syndrome being surrounded by classmates doing his work"
+   },
+   {
+    "n": 2,
+    "h": "Upayakan",
+    "d": "Punya pilihan dan ikut memberi",
+    "gambar": "a boy with Down syndrome teaching a drawing to a classmate"
+   }
+  ]
+ }
+]

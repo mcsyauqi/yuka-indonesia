@@ -1,0 +1,62 @@
+[
+ {
+  "id": "ai-bot-pola",
+  "setelah": "praktik",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "AI bikin draf, **manusia yang memeriksa**",
+  "sumber": "Pola buat, periksa, praktikkan, refleksikan",
+  "alt": "Ilustrasi \"AI bikin draf, manusia yang memeriksa\": Buat, Draf tanpa data identitas; Periksa, AI bisa salah; Praktikkan, Bersama orang sungguhan; Refleksikan, Terbantu atau bingung?.",
+  "caption": "Pola memakai chatbot bersama anak: buat, periksa, praktikkan, lalu refleksikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Buat",
+    "d": "Draf tanpa data identitas",
+    "gambar": "a father typing on a laptop while a boy watches"
+   },
+   {
+    "n": 2,
+    "h": "Periksa",
+    "d": "AI bisa salah",
+    "gambar": "a father checking a printed page with a pencil and a book"
+   },
+   {
+    "n": 3,
+    "h": "Praktikkan",
+    "d": "Bersama orang sungguhan",
+    "gambar": "a boy practicing a greeting with his sister"
+   },
+   {
+    "n": 4,
+    "h": "Refleksikan",
+    "d": "Terbantu atau bingung?",
+    "gambar": "a father and a boy talking calmly on a sofa"
+   }
+  ]
+ },
+ {
+  "id": "ai-bot-data",
+  "setelah": "risiko",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Yang **jangan pernah** diketik",
+  "sumber": "Menjaga data anak",
+  "alt": "Ilustrasi \"Yang jangan pernah diketik\": Jangan, Nama lengkap, foto, sekolah, diagnosis rinci; Boleh, \"Buat tiga contoh dialog meminta bantuan\".",
+  "caption": "Contoh permintaan yang aman dan yang membuka data sensitif anak ke chatbot.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jangan",
+    "d": "Nama lengkap, foto, sekolah, diagnosis rinci",
+    "gambar": "a worried mother in front of a laptop with a child's photo and documents flying into the screen"
+   },
+   {
+    "n": 2,
+    "h": "Boleh",
+    "d": "\"Buat tiga contoh dialog meminta bantuan\"",
+    "gambar": "a calm mother typing on a laptop with a simple speech bubble icon"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "di-dukungan",
+  "setelah": "penanganan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tidak disembuhkan, **tetapi berkembang**",
+  "sumber": "Dukungan dan intervensi",
+  "alt": "Ilustrasi \"Tidak disembuhkan, tetapi berkembang\": Terapi wicara, Bahasa dan komunikasi; Terapi okupasi, Kemandirian harian; Fisioterapi, Bila geraknya terlambat; Pelatihan orang tua, Dilanjutkan di rumah.",
+  "caption": "Contoh dukungan bagi anak dengan disabilitas intelektual.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi wicara",
+    "d": "Bahasa dan komunikasi",
+    "gambar": "a boy with Down syndrome practicing sounds with a therapist"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Kemandirian harian",
+    "gambar": "a girl buttoning a shirt with a therapist"
+   },
+   {
+    "n": 3,
+    "h": "Fisioterapi",
+    "d": "Bila geraknya terlambat",
+    "gambar": "a toddler on a therapy ball with a physiotherapist"
+   },
+   {
+    "n": 4,
+    "h": "Pelatihan orang tua",
+    "d": "Dilanjutkan di rumah",
+    "gambar": "a therapist showing a mother how to play with her child"
+   }
+  ]
+ },
+ {
+  "id": "di-sekolah",
+  "setelah": "penanganan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Jalurnya bisa **lebih dari satu**",
+  "sumber": "Pilihan pendidikan",
+  "alt": "Ilustrasi \"Jalurnya bisa lebih dari satu\": Sekolah inklusi, Kurikulum dimodifikasi, ada GPK; SLB C, Fokus kemandirian; Homeschooling, Sangat individual; Program transisi, Menuju kerja dan dewasa.",
+  "caption": "Pilihan jalur pendidikan bagi anak dengan disabilitas intelektual, sesuai kebutuhannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah inklusi",
+    "d": "Kurikulum dimodifikasi, ada GPK",
+    "gambar": "a boy with Down syndrome in class with classmates and a support teacher"
+   },
+   {
+    "n": 2,
+    "h": "SLB C",
+    "d": "Fokus kemandirian",
+    "gambar": "a small class learning to fold clothes"
+   },
+   {
+    "n": 3,
+    "h": "Homeschooling",
+    "d": "Sangat individual",
+    "gambar": "a mother teaching a girl at a home table"
+   },
+   {
+    "n": 4,
+    "h": "Program transisi",
+    "d": "Menuju kerja dan dewasa",
+    "gambar": "a teenage boy with Down syndrome learning to arrange goods in a shop"
+   }
+  ]
+ }
+]

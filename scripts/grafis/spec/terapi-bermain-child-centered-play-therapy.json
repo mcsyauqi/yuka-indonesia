@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ccpt-prinsip",
+  "setelah": "apa-prinsip-utama-ccpt-2",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Mainan itu **kata-katanya**",
+  "sumber": "Prinsip utama CCPT",
+  "alt": "Ilustrasi \"Mainan itu kata-katanya\": Diterima, Tanpa dihakimi; Anak memilih, Bukan disuruh; Emosi dipantulkan, \"Kamu kelihatan marah\"; Batas yang konsisten, Supaya aman.",
+  "caption": "Empat prinsip utama Child-Centered Play Therapy.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Diterima",
+    "d": "Tanpa dihakimi",
+    "gambar": "a therapist sitting on the floor smiling at a shy girl"
+   },
+   {
+    "n": 2,
+    "h": "Anak memilih",
+    "d": "Bukan disuruh",
+    "gambar": "a boy choosing a toy from an open shelf"
+   },
+   {
+    "n": 3,
+    "h": "Emosi dipantulkan",
+    "d": "\"Kamu kelihatan marah\"",
+    "gambar": "a therapist talking softly to a frowning boy with blocks"
+   },
+   {
+    "n": 4,
+    "h": "Batas yang konsisten",
+    "d": "Supaya aman",
+    "gambar": "a therapist gently holding up a hand while a boy holds a toy"
+   }
+  ]
+ },
+ {
+  "id": "ccpt-sesi",
+  "setelah": "apa-yang-terjadi-dalam-sesi-2",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Anak memimpin, **terapis mengikuti**",
+  "sumber": "Yang terjadi dalam sesi",
+  "alt": "Ilustrasi \"Anak memimpin, terapis mengikuti\": Memilih mainan (ucapan \"Aku mau boneka\"); Terapis merespons (ucapan \"Bonekanya lagi sedih, ya\"); Batas tetap ada (ucapan \"Balok bukan untuk dilempar\").",
+  "caption": "Gambaran sesi CCPT: anak memilih mainan, terapis merespons, dan batas keselamatan tetap ada.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Memilih mainan",
+    "gambar": "a girl picking puppets in a playroom while a therapist watches",
+    "b": "\"Aku mau **boneka**\""
+   },
+   {
+    "n": 2,
+    "h": "Terapis merespons",
+    "gambar": "a therapist on the floor listening to a girl playing with a sad puppet",
+    "b": "\"Bonekanya lagi **sedih**, ya\""
+   },
+   {
+    "n": 3,
+    "h": "Batas tetap ada",
+    "gambar": "a therapist calmly stopping a girl from throwing a wooden block",
+    "b": "\"Balok **bukan untuk dilempar**\""
+   }
+  ]
+ },
+ {
+  "id": "ccpt-ortu",
+  "setelah": "apa-peran-orang-tua-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Orang tua ikut, **rahasia anak** tetap dijaga",
+  "sumber": "Peran orang tua",
+  "alt": "Ilustrasi \"Orang tua ikut, rahasia anak tetap dijaga\": Ceritakan riwayat, Dan tujuannya; Kabari perubahan, Di rumah dan sekolah; Dukung di rumah, Beri waktu bermain; Tinjau bersama, Perlu lanjut atau diubah.",
+  "caption": "Peran orang tua dalam proses CCPT.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ceritakan riwayat",
+    "d": "Dan tujuannya",
+    "gambar": "a mother and a father talking to a therapist"
+   },
+   {
+    "n": 2,
+    "h": "Kabari perubahan",
+    "d": "Di rumah dan sekolah",
+    "gambar": "a mother writing notes in a small book"
+   },
+   {
+    "n": 3,
+    "h": "Dukung di rumah",
+    "d": "Beri waktu bermain",
+    "gambar": "a father playing on the floor with his daughter"
+   },
+   {
+    "n": 4,
+    "h": "Tinjau bersama",
+    "d": "Perlu lanjut atau diubah",
+    "gambar": "a therapist and parents looking at a paper together"
+   }
+  ]
+ }
+]

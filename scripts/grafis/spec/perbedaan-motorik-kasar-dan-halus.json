@@ -1,0 +1,62 @@
+[
+ {
+  "id": "beda-motorik-otot",
+  "setelah": "tabel-perbandingan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Badannya bergerak, atau **jarinya bekerja**",
+  "sumber": "Beda motorik kasar dan halus",
+  "alt": "Ilustrasi \"Badannya bergerak, atau jarinya bekerja\": Motorik kasar, Otot besar: memindahkan tubuh; Motorik halus, Otot kecil: mengerjakan benda.",
+  "caption": "Perbedaan utama motorik kasar dan motorik halus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Motorik kasar",
+    "d": "Otot besar: memindahkan tubuh",
+    "gambar": "a boy running and jumping on grass"
+   },
+   {
+    "n": 2,
+    "h": "Motorik halus",
+    "d": "Otot kecil: mengerjakan benda",
+    "gambar": "a girl threading beads with careful fingers"
+   }
+  ]
+ },
+ {
+  "id": "beda-motorik-rutinitas",
+  "setelah": "penerapan-harian",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Satu pagi, **dua-duanya terlatih**",
+  "sumber": "Dalam rutinitas sehari-hari",
+  "alt": "Ilustrasi \"Satu pagi, dua-duanya terlatih\": Kasar: berdiri satu kaki, Saat memakai celana; Halus: mengancing baju, Seragam sekolah; Kasar: angkat wadah, Membantu di dapur; Halus: memetik bayam, Sambil duduk.",
+  "caption": "Contoh latihan motorik kasar dan halus dalam rutinitas yang sama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kasar: berdiri satu kaki",
+    "d": "Saat memakai celana",
+    "gambar": "a boy standing on one leg putting on trousers"
+   },
+   {
+    "n": 2,
+    "h": "Halus: mengancing baju",
+    "d": "Seragam sekolah",
+    "gambar": "a girl buttoning her school shirt"
+   },
+   {
+    "n": 3,
+    "h": "Kasar: angkat wadah",
+    "d": "Membantu di dapur",
+    "gambar": "a boy carrying a big plastic bowl in a kitchen"
+   },
+   {
+    "n": 4,
+    "h": "Halus: memetik bayam",
+    "d": "Sambil duduk",
+    "gambar": "a girl picking spinach leaves at a table"
+   }
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "buat-kartu-dokumen",
+  "setelah": "dokumen-apa-yang-biasanya-disiapkan-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Siapkan ini **sebelum berangkat**",
+  "sumber": "Dokumen yang biasanya diminta",
+  "alt": "Ilustrasi \"Siapkan ini sebelum berangkat\": KTP atau KIA, Identitas anak atau orang tua; Kartu Keluarga, Data keluarga; Foto, Pas foto terbaru; Bukti domisili, Dan asesmen bila diminta.",
+  "caption": "Dokumen yang biasanya disiapkan. Daftar akhirnya dikonfirmasi ke instansi setempat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "KTP atau KIA",
+    "d": "Identitas anak atau orang tua",
+    "gambar": "a hand holding a plain blank card with a simple person silhouette"
+   },
+   {
+    "n": 2,
+    "h": "Kartu Keluarga",
+    "d": "Data keluarga",
+    "gambar": "a paper sheet with a simple table and family icons"
+   },
+   {
+    "n": 3,
+    "h": "Foto",
+    "d": "Pas foto terbaru",
+    "gambar": "two small portrait photos of a smiling boy"
+   },
+   {
+    "n": 4,
+    "h": "Bukti domisili",
+    "d": "Dan asesmen bila diminta",
+    "gambar": "a folder with papers and a small house icon"
+   }
+  ]
+ },
+ {
+  "id": "buat-kartu-alur",
+  "setelah": "bagaimana-proses-verifikasi-dilakukan-2",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Mulainya dari **kelurahan atau desa**",
+  "sumber": "Alur pengajuan",
+  "alt": "Ilustrasi \"Mulainya dari kelurahan atau desa\": Datang ke lurah atau kepala desa, Bisa juga daring lewat Kemensos; Data diperiksa, Identitas dan domisili; Simpan tanda terima, Tanyakan estimasinya; Koreksi bila keliru, Lewat kanal resmi.",
+  "caption": "Gambaran alur pengajuan kartu disabilitas. Alur terkini dicek ke petugas setempat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Datang ke lurah atau kepala desa",
+    "d": "Bisa juga daring lewat Kemensos",
+    "gambar": "a mother and her son in a wheelchair at a village office desk"
+   },
+   {
+    "n": 2,
+    "h": "Data diperiksa",
+    "d": "Identitas dan domisili",
+    "gambar": "an officer checking papers at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Simpan tanda terima",
+    "d": "Tanyakan estimasinya",
+    "gambar": "a mother holding a small receipt paper"
+   },
+   {
+    "n": 4,
+    "h": "Koreksi bila keliru",
+    "d": "Lewat kanal resmi",
+    "gambar": "a mother pointing at a paper while an officer writes"
+   }
+  ]
+ },
+ {
+  "id": "buat-kartu-data",
+  "setelah": "bagaimana-melindungi-data-pribadi-2",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "KTP jangan dikirim ke **sembarang akun**",
+  "sumber": "Melindungi data pribadi",
+  "alt": "Ilustrasi \"KTP jangan dikirim ke sembarang akun\": Berisiko, Akun media sosial tak terverifikasi; Aman, Petugas atau kanal resmi, bukti disimpan.",
+  "caption": "Cara mengirim dokumen yang berisiko dan yang aman.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berisiko",
+    "d": "Akun media sosial tak terverifikasi",
+    "gambar": "a worried woman holding a phone with a suspicious chat and a red warning sign"
+   },
+   {
+    "n": 2,
+    "h": "Aman",
+    "d": "Petugas atau kanal resmi, bukti disimpan",
+    "gambar": "a calm woman handing a folder to an officer at an office counter"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "sensory-diet-jadwal",
+  "setelah": "bagian-4",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Sedikit-sedikit **sepanjang hari**",
+  "sumber": "Contoh jadwal, disusun bersama terapis",
+  "alt": "Ilustrasi \"Sedikit-sedikit sepanjang hari\": Sebelum belajar, Gerak ringan; Di sela tugas, Mendorong benda ringan; Saat ramai, Tempat tenang; Malam, Kegiatan yang menenangkan.",
+  "caption": "Contoh menyebar aktivitas sensori dalam sehari. Susunannya ditentukan bersama terapis okupasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum belajar",
+    "d": "Gerak ringan",
+    "gambar": "a boy walking like a bear on a rug"
+   },
+   {
+    "n": 2,
+    "h": "Di sela tugas",
+    "d": "Mendorong benda ringan",
+    "gambar": "a girl pushing a laundry basket"
+   },
+   {
+    "n": 3,
+    "h": "Saat ramai",
+    "d": "Tempat tenang",
+    "gambar": "a boy sitting in a small tent with a pillow"
+   },
+   {
+    "n": 4,
+    "h": "Malam",
+    "d": "Kegiatan yang menenangkan",
+    "gambar": "a boy hugging a pillow while his mother reads"
+   }
+  ]
+ },
+ {
+  "id": "sensory-diet-catat",
+  "setelah": "bagian-2",
+  "tata": "belah4",
+  "tema": "krem",
+  "judul": "Sebelum memilih kegiatan, **lihat polanya**",
+  "sumber": "Yang dicatat orang tua",
+  "alt": "Ilustrasi \"Sebelum memilih kegiatan, lihat polanya\": Terlalu aktif, Kapan dan setelah apa; Menghindari sentuhan, Kain, pelukan, lengket; Menutup telinga, Suara apa pemicunya; Mencari gerakan, Memutar, melompat.",
+  "caption": "Empat pola respons sensori yang perlu dicatat sebelum menyusun sensory diet.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu aktif",
+    "d": "Kapan dan setelah apa",
+    "gambar": "a boy running in circles in a living room"
+   },
+   {
+    "n": 2,
+    "h": "Menghindari sentuhan",
+    "d": "Kain, pelukan, lengket",
+    "gambar": "a girl pulling her hand away from glue"
+   },
+   {
+    "n": 3,
+    "h": "Menutup telinga",
+    "d": "Suara apa pemicunya",
+    "gambar": "a boy covering his ears near a vacuum cleaner"
+   },
+   {
+    "n": 4,
+    "h": "Mencari gerakan",
+    "d": "Memutar, melompat",
+    "gambar": "a girl spinning with arms open"
+   }
+  ]
+ }
+]

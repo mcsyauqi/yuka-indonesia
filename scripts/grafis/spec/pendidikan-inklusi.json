@@ -1,0 +1,74 @@
+[
+ {
+  "id": "inklusi-prinsip",
+  "setelah": "apa-saja-konsep-dan-prinsip-pendidikan-inklusi",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Sekolahnya yang menyesuaikan, **bukan anaknya**",
+  "sumber": "Prinsip pendidikan inklusi",
+  "alt": "Ilustrasi \"Sekolahnya yang menyesuaikan, bukan anaknya\": Kesetaraan, Tidak ada yang ditolak; Aksesibilitas, Gedung dan kurikulumnya; Partisipasi, Ikut terlibat; Dukungan, Guru pendamping, alat bantu.",
+  "caption": "Empat prinsip pendidikan inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kesetaraan",
+    "d": "Tidak ada yang ditolak",
+    "gambar": "diverse children including a girl in a wheelchair entering a school gate"
+   },
+   {
+    "n": 2,
+    "h": "Aksesibilitas",
+    "d": "Gedung dan kurikulumnya",
+    "gambar": "a ramp into a classroom with a child in a wheelchair"
+   },
+   {
+    "n": 3,
+    "h": "Partisipasi",
+    "d": "Ikut terlibat",
+    "gambar": "a boy with Down syndrome raising his hand in class"
+   },
+   {
+    "n": 4,
+    "h": "Dukungan",
+    "d": "Guru pendamping, alat bantu",
+    "gambar": "a support teacher sitting next to a boy with a tablet"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-pilih",
+  "setelah": "bagaimana-cara-memilih-sekolah-inklusi-yang-tepat",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Minta lihat PPI-nya, **bukan brosurnya**",
+  "sumber": "Memilih sekolah inklusi",
+  "alt": "Ilustrasi \"Minta lihat PPI-nya, bukan brosurnya\": Izinnya, Terdaftar di Dinas Pendidikan; Jumlah GPK, Dan anak yang didampingi; Contoh PPI, Bukti penyesuaian nyata; Amati satu jam pelajaran, Cara guru dan teman merespons.",
+  "caption": "Hal yang dipastikan langsung sebelum memilih sekolah inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Izinnya",
+    "d": "Terdaftar di Dinas Pendidikan",
+    "gambar": "a parent asking an officer at an education office desk"
+   },
+   {
+    "n": 2,
+    "h": "Jumlah GPK",
+    "d": "Dan anak yang didampingi",
+    "gambar": "a support teacher with three children"
+   },
+   {
+    "n": 3,
+    "h": "Contoh PPI",
+    "d": "Bukti penyesuaian nyata",
+    "gambar": "a teacher showing an open folder to a father"
+   },
+   {
+    "n": 4,
+    "h": "Amati satu jam pelajaran",
+    "d": "Cara guru dan teman merespons",
+    "gambar": "a mother watching a lesson from the back of a class"
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "pdd-dokumen",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Ada tulisan \"PDD\"? **Jangan panik dulu**",
+  "sumber": "Membaca dokumen lama",
+  "alt": "Ilustrasi \"Ada tulisan \"PDD\"? Jangan panik dulu\": Salin istilahnya, Tanggal dan pemeriksanya; Kumpulkan laporan terbaru, Dari rumah dan sekolah; Tanyakan ke dokter, Masih relevan atau tidak.",
+  "caption": "Langkah saat menemukan istilah PDD di dokumen lama anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Salin istilahnya",
+    "d": "Tanggal dan pemeriksanya",
+    "gambar": "a mother copying a line from an old document into a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Kumpulkan laporan terbaru",
+    "d": "Dari rumah dan sekolah",
+    "gambar": "a mother putting papers into a folder"
+   },
+   {
+    "n": 3,
+    "h": "Tanyakan ke dokter",
+    "d": "Masih relevan atau tidak",
+    "gambar": "a mother showing a folder to a doctor"
+   }
+  ]
+ },
+ {
+  "id": "pdd-sekolah",
+  "setelah": "sekolah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Dukungannya **tidak perlu menunggu** label",
+  "sumber": "Dukungan di sekolah",
+  "alt": "Ilustrasi \"Dukungannya tidak perlu menunggu label\": Instruksi visual, Dilihat, bukan hanya didengar; Tugas dipecah, Sedikit demi sedikit; Waktu memproses, Tunggu jawabannya; Tempat tenang, Untuk jeda.",
+  "caption": "Dukungan yang dapat langsung diberikan guru sesuai kebutuhan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Instruksi visual",
+    "d": "Dilihat, bukan hanya didengar",
+    "gambar": "a teacher showing picture cards to a boy"
+   },
+   {
+    "n": 2,
+    "h": "Tugas dipecah",
+    "d": "Sedikit demi sedikit",
+    "gambar": "a worksheet cut into three small strips on a desk"
+   },
+   {
+    "n": 3,
+    "h": "Waktu memproses",
+    "d": "Tunggu jawabannya",
+    "gambar": "a teacher waiting patiently for a girl to answer"
+   },
+   {
+    "n": 4,
+    "h": "Tempat tenang",
+    "d": "Untuk jeda",
+    "gambar": "a boy with headphones sitting in a quiet classroom corner"
+   }
+  ]
+ }
+]

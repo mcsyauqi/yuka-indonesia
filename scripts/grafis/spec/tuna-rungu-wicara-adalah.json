@@ -1,0 +1,74 @@
+[
+ {
+  "id": "trw-derajat",
+  "setelah": "derajat-gangguan-dengar-dalam-desibel",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Seberapa keras suara **harus dibuat**",
+  "sumber": "Derajat gangguan dengar (dB HL)",
+  "alt": "Ilustrasi \"Seberapa keras suara harus dibuat\": Ringan, 26 sampai 40 dB; Sedang, 41 sampai 55 dB; Berat, 71 sampai 90 dB; Sangat berat, 91 dB ke atas.",
+  "caption": "Derajat gangguan pendengaran berdasarkan rentang desibel. Hanya audiolog atau dokter yang menentukan hasilnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ringan",
+    "d": "26 sampai 40 dB",
+    "gambar": "a boy straining to hear a whispering friend"
+   },
+   {
+    "n": 2,
+    "h": "Sedang",
+    "d": "41 sampai 55 dB",
+    "gambar": "a boy leaning closer to a talking teacher"
+   },
+   {
+    "n": 3,
+    "h": "Berat",
+    "d": "71 sampai 90 dB",
+    "gambar": "a boy looking calm next to a barking dog"
+   },
+   {
+    "n": 4,
+    "h": "Sangat berat",
+    "d": "91 dB ke atas",
+    "gambar": "a girl signing happily next to a loud passing truck"
+   }
+  ]
+ },
+ {
+  "id": "trw-tanda",
+  "setelah": "tanda-yang-perlu-diwaspadai-orang-tua",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Dikira cuek, **ternyata tidak mendengar**",
+  "sumber": "Tanda yang perlu diwaspadai",
+  "alt": "Ilustrasi \"Dikira cuek, ternyata tidak mendengar\": Tidak menoleh, Saat dipanggil di luar pandangannya; Sering minta diulang, Atau jawabannya tidak nyambung; Volume terlalu keras, Dibanding biasanya; Lelah di keramaian, Setelah tempat bising.",
+  "caption": "Tanda gangguan dengar yang samar dan mudah disalahartikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidak menoleh",
+    "d": "Saat dipanggil di luar pandangannya",
+    "gambar": "a mother calling her son who is facing away playing"
+   },
+   {
+    "n": 2,
+    "h": "Sering minta diulang",
+    "d": "Atau jawabannya tidak nyambung",
+    "gambar": "a girl with a confused face cupping her ear"
+   },
+   {
+    "n": 3,
+    "h": "Volume terlalu keras",
+    "d": "Dibanding biasanya",
+    "gambar": "a boy holding a tablet with big sound waves"
+   },
+   {
+    "n": 4,
+    "h": "Lelah di keramaian",
+    "d": "Setelah tempat bising",
+    "gambar": "a tired girl leaning on her father at a noisy party"
+   }
+  ]
+ }
+]

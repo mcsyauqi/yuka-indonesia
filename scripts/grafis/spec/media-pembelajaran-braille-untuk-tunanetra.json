@@ -1,0 +1,80 @@
+[
+ {
+  "id": "media-braille-tahap",
+  "setelah": "tahap",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dari meraba benda **sampai membaca cerita**",
+  "sumber": "Tahap belajar Braille",
+  "alt": "Ilustrasi \"Dari meraba benda sampai membaca cerita\": Benda bertekstur, Kasar, halus, bulat; Arah meraba, Kiri ke kanan; Huruf dan bunyi, Dengan benda contohnya; Kata bermakna, Nama keluarga, makanan; Cerita pendek, Lalu diceritakan ulang.",
+  "caption": "Tahap belajar Braille dari benda nyata sampai kalimat. Kecepatan tiap anak berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Benda bertekstur",
+    "d": "Kasar, halus, bulat",
+    "gambar": "a blind girl touching a pinecone and a soft cloth"
+   },
+   {
+    "n": 2,
+    "h": "Arah meraba",
+    "d": "Kiri ke kanan",
+    "gambar": "a hand moving along a row of raised dots"
+   },
+   {
+    "n": 3,
+    "h": "Huruf dan bunyi",
+    "d": "Dengan benda contohnya",
+    "gambar": "a blind boy touching a dot card next to a ball"
+   },
+   {
+    "n": 4,
+    "h": "Kata bermakna",
+    "d": "Nama keluarga, makanan",
+    "gambar": "a blind girl reading a dot label on a jar"
+   },
+   {
+    "n": 5,
+    "h": "Cerita pendek",
+    "d": "Lalu diceritakan ulang",
+    "gambar": "a blind boy reading a thick book with his fingers"
+   }
+  ]
+ },
+ {
+  "id": "media-braille-jenis",
+  "setelah": "jenis",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Titik timbul bisa hadir **di mana saja**",
+  "sumber": "Jenis media Braille",
+  "alt": "Ilustrasi \"Titik timbul bisa hadir di mana saja\": Kartu huruf, Satu pola per kartu; Slate dan stylus, Menulis titik; Buku gambar taktil, Gambar yang bisa diraba; Peta taktil, Mengenal ruang.",
+  "caption": "Contoh media pembelajaran Braille untuk anak tunanetra.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kartu huruf",
+    "d": "Satu pola per kartu",
+    "gambar": "small cards with raised dots on a table"
+   },
+   {
+    "n": 2,
+    "h": "Slate dan stylus",
+    "d": "Menulis titik",
+    "gambar": "a hand punching dots with a stylus on a metal slate"
+   },
+   {
+    "n": 3,
+    "h": "Buku gambar taktil",
+    "d": "Gambar yang bisa diraba",
+    "gambar": "a child touching a raised fish shape in a book"
+   },
+   {
+    "n": 4,
+    "h": "Peta taktil",
+    "d": "Mengenal ruang",
+    "gambar": "a teacher guiding a blind girl's hand on a raised map"
+   }
+  ]
+ }
+]

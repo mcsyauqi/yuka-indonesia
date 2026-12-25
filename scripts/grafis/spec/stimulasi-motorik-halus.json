@@ -1,0 +1,80 @@
+[
+ {
+  "id": "stimulasi-halus-usia",
+  "setelah": "tahapan-motorik-halus-usia-4-sampai-6-tahun",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dari menggapai mainan **sampai mengancing baju**",
+  "sumber": "Tahapan motorik halus",
+  "alt": "Ilustrasi \"Dari menggapai mainan sampai mengancing baju\": 6 bulan, Meraih mainan; 12 bulan, Menjumput benda kecil; 18 bulan, Mencoret-coret; 3 tahun, Meronce manik besar; 5 tahun, Mengancingkan baju.",
+  "caption": "Contoh keterampilan motorik halus dari 6 bulan sampai 5 tahun. Tempo tiap anak dapat berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "6 bulan",
+    "d": "Meraih mainan",
+    "gambar": "a baby reaching for a toy"
+   },
+   {
+    "n": 2,
+    "h": "12 bulan",
+    "d": "Menjumput benda kecil",
+    "gambar": "a baby picking up a small biscuit piece with thumb and finger"
+   },
+   {
+    "n": 3,
+    "h": "18 bulan",
+    "d": "Mencoret-coret",
+    "gambar": "a toddler scribbling with a fat crayon"
+   },
+   {
+    "n": 4,
+    "h": "3 tahun",
+    "d": "Meronce manik besar",
+    "gambar": "a preschool girl threading big beads"
+   },
+   {
+    "n": 5,
+    "h": "5 tahun",
+    "d": "Mengancingkan baju",
+    "gambar": "a boy buttoning his shirt"
+   }
+  ]
+ },
+ {
+  "id": "stimulasi-halus-rumah",
+  "setelah": "ide-kegiatan-stimulasi-yang-murah-dan-aman",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Alatnya **sudah ada di dapur**",
+  "sumber": "Ide kegiatan di rumah",
+  "alt": "Ilustrasi \"Alatnya sudah ada di dapur\": Meremas adonan, Kekuatan genggam; Memindahkan pompom, Gerak menjumput; Memasukkan sedotan, Koordinasi mata dan tangan; Melukis di bidang tegak, Kestabilan pergelangan.",
+  "caption": "Contoh kegiatan stimulasi motorik halus dengan bahan yang ada di rumah, selalu dengan pengawasan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Meremas adonan",
+    "d": "Kekuatan genggam",
+    "gambar": "a child kneading dough in a bowl"
+   },
+   {
+    "n": 2,
+    "h": "Memindahkan pompom",
+    "d": "Gerak menjumput",
+    "gambar": "a child moving pompoms between two bowls with tongs"
+   },
+   {
+    "n": 3,
+    "h": "Memasukkan sedotan",
+    "d": "Koordinasi mata dan tangan",
+    "gambar": "a child putting straws into holes on a bottle cap"
+   },
+   {
+    "n": 4,
+    "h": "Melukis di bidang tegak",
+    "d": "Kestabilan pergelangan",
+    "gambar": "a child painting on a big paper taped to a wall"
+   }
+  ]
+ }
+]

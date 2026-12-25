@@ -1,0 +1,74 @@
+[
+ {
+  "id": "piramida-si-lapis",
+  "setelah": "tingkat",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dasarnya dulu, **baru belajarnya**",
+  "sumber": "Empat lapisan piramida",
+  "alt": "Ilustrasi \"Dasarnya dulu, baru belajarnya\": Saraf dan indera, Raba, gerak, suara, cahaya; Sensori motorik, Duduk stabil, kenal tubuhnya; Persepsi motorik, Mata dan tangan bekerja sama; Belajar dan mandiri, Ikut pelajaran, bergaul.",
+  "caption": "Empat lapisan piramida sensori integrasi, dari dasar sampai puncak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Saraf dan indera",
+    "d": "Raba, gerak, suara, cahaya",
+    "gambar": "a child touching sand and listening to a bell"
+   },
+   {
+    "n": 2,
+    "h": "Sensori motorik",
+    "d": "Duduk stabil, kenal tubuhnya",
+    "gambar": "a child balancing on one foot with arms out"
+   },
+   {
+    "n": 3,
+    "h": "Persepsi motorik",
+    "d": "Mata dan tangan bekerja sama",
+    "gambar": "a child cutting paper with scissors"
+   },
+   {
+    "n": 4,
+    "h": "Belajar dan mandiri",
+    "d": "Ikut pelajaran, bergaul",
+    "gambar": "a child raising a hand in class with friends"
+   }
+  ]
+ },
+ {
+  "id": "piramida-si-rumah",
+  "setelah": "rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tempelkan ke **rutinitas**, bukan jadwal baru",
+  "sumber": "Di rumah",
+  "alt": "Ilustrasi \"Tempelkan ke rutinitas, bukan jadwal baru\": Gerak sebelum duduk, Bantu memindahkan kursi; Kegiatan dapur, Meremas, mencium, menuang; Sudut tenang, Untuk saat kewalahan; Jadwal bergambar, Tahu apa berikutnya.",
+  "caption": "Contoh menerapkan prinsip piramida di rumah lewat kegiatan yang sudah ada.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gerak sebelum duduk",
+    "d": "Bantu memindahkan kursi",
+    "gambar": "a boy pushing a wooden chair"
+   },
+   {
+    "n": 2,
+    "h": "Kegiatan dapur",
+    "d": "Meremas, mencium, menuang",
+    "gambar": "a girl kneading dough with her mother"
+   },
+   {
+    "n": 3,
+    "h": "Sudut tenang",
+    "d": "Untuk saat kewalahan",
+    "gambar": "a boy resting in a small cozy corner with cushions"
+   },
+   {
+    "n": 4,
+    "h": "Jadwal bergambar",
+    "d": "Tahu apa berikutnya",
+    "gambar": "a girl pointing at a picture schedule on a wall"
+   }
+  ]
+ }
+]

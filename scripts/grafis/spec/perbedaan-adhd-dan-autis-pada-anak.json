@@ -1,0 +1,74 @@
+[
+ {
+  "id": "adhd-autis-beda",
+  "setelah": "perhatian-dan-impuls",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Sekilas mirip, **alasannya** berbeda",
+  "sumber": "Gambaran umum, bukan alat diagnosis",
+  "alt": "Ilustrasi \"Sekilas mirip, alasannya berbeda\": ADHD: perhatian, Mudah pindah kegiatan, lupa instruksi; Autisme: perhatian, Kuat pada minat tertentu; ADHD: bergaul, Memotong sebelum selesai; Autisme: bergaul, Sulit membaca ekspresi dan kiasan.",
+  "caption": "Gambaran umum perbedaan ADHD dan autisme pada kegiatan sehari-hari. Keduanya bisa muncul bersamaan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "ADHD: perhatian",
+    "d": "Mudah pindah kegiatan, lupa instruksi",
+    "gambar": "a boy leaving a half built tower to chase a ball"
+   },
+   {
+    "n": 2,
+    "h": "Autisme: perhatian",
+    "d": "Kuat pada minat tertentu",
+    "gambar": "a boy deeply focused on arranging train tracks"
+   },
+   {
+    "n": 3,
+    "h": "ADHD: bergaul",
+    "d": "Memotong sebelum selesai",
+    "gambar": "a girl interrupting two friends talking"
+   },
+   {
+    "n": 4,
+    "h": "Autisme: bergaul",
+    "d": "Sulit membaca ekspresi dan kiasan",
+    "gambar": "a boy puzzled by a laughing friend"
+   }
+  ]
+ },
+ {
+  "id": "adhd-autis-evaluasi",
+  "setelah": "evaluasi",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Jangan menebak, **periksakan**",
+  "sumber": "Gambaran proses evaluasi",
+  "alt": "Ilustrasi \"Jangan menebak, periksakan\": Wawancara, Orang tua dan anak; Observasi, Saat bermain; Kuesioner, Rumah dan sekolah; Rencana dukungan, Sesuai kebutuhan anak.",
+  "caption": "Gambaran proses evaluasi ADHD dan autisme oleh dokter atau psikolog.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Wawancara",
+    "d": "Orang tua dan anak",
+    "gambar": "a psychologist listening to parents with a child on a rug"
+   },
+   {
+    "n": 2,
+    "h": "Observasi",
+    "d": "Saat bermain",
+    "gambar": "a doctor watching a boy play with blocks"
+   },
+   {
+    "n": 3,
+    "h": "Kuesioner",
+    "d": "Rumah dan sekolah",
+    "gambar": "a teacher filling a paper form at her desk"
+   },
+   {
+    "n": 4,
+    "h": "Rencana dukungan",
+    "d": "Sesuai kebutuhan anak",
+    "gambar": "a mother, a teacher and a doctor planning together"
+   }
+  ]
+ }
+]

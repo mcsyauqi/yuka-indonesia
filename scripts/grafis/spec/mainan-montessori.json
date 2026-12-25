@@ -1,0 +1,110 @@
+[
+ {
+  "id": "mainan-monte-ciri",
+  "setelah": "ciri",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Mainan yang baik **diam menunggu anak**",
+  "sumber": "Ciri mainan Montessori",
+  "alt": "Ilustrasi \"Mainan yang baik diam menunggu anak\": Satu tujuan, Misalnya urutan ukuran; Anak yang bekerja, Bukan lampu dan tombol; Ketahuan bila keliru, Tidak pas, coba lagi; Bahan yang terasa, Kayu, kain, logam.",
+  "caption": "Empat dari lima ciri mainan Montessori yang dapat dipakai sebagai saringan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu tujuan",
+    "d": "Misalnya urutan ukuran",
+    "gambar": "a wooden stacking ring tower"
+   },
+   {
+    "n": 2,
+    "h": "Anak yang bekerja",
+    "d": "Bukan lampu dan tombol",
+    "gambar": "a child concentrating on a wooden toy"
+   },
+   {
+    "n": 3,
+    "h": "Ketahuan bila keliru",
+    "d": "Tidak pas, coba lagi",
+    "gambar": "a child trying to fit a puzzle piece with a knob"
+   },
+   {
+    "n": 4,
+    "h": "Bahan yang terasa",
+    "d": "Kayu, kain, logam",
+    "gambar": "a basket with wood, cloth and metal objects"
+   }
+  ]
+ },
+ {
+  "id": "mainan-monte-buat",
+  "setelah": "diy",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bikin sendiri dari **kardus dan mangkuk**",
+  "sumber": "Mainan buatan sendiri",
+  "alt": "Ilustrasi \"Bikin sendiri dari kardus dan mangkuk\": Botol sensorik, Tutupnya direkat kuat; Kotak memasukkan, Kardus dilubangi; Nampan menyendok, Dari kiri ke kanan; Papan kancing, Kancing, risleting, perekat.",
+  "caption": "Contoh mainan Montessori buatan sendiri. Benda kecil hanya dengan pengawasan orang dewasa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Botol sensorik",
+    "d": "Tutupnya direkat kuat",
+    "gambar": "a clear bottle with glitter and buttons in water"
+   },
+   {
+    "n": 2,
+    "h": "Kotak memasukkan",
+    "d": "Kardus dilubangi",
+    "gambar": "a toddler dropping bottle caps into a cardboard box slot"
+   },
+   {
+    "n": 3,
+    "h": "Nampan menyendok",
+    "d": "Dari kiri ke kanan",
+    "gambar": "a child spooning red beans between two bowls"
+   },
+   {
+    "n": 4,
+    "h": "Papan kancing",
+    "d": "Kancing, risleting, perekat",
+    "gambar": "a cloth board with big buttons and a zipper"
+   }
+  ]
+ },
+ {
+  "id": "mainan-monte-abk",
+  "setelah": "abk",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Sesuaikan **ukuran dan suaranya**",
+  "sumber": "Untuk anak berkebutuhan khusus",
+  "alt": "Ilustrasi \"Sesuaikan ukuran dan suaranya\": Kenali profil sensorinya, Peka suara atau mencari tekanan; Perbesar pegangannya, Knob, manik, gagang sendok; Pecah langkahnya, Contohkan pelan, sedikit kata; Tanya terapisnya, Samakan dengan target terapi.",
+  "caption": "Penyesuaian mainan Montessori untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kenali profil sensorinya",
+    "d": "Peka suara atau mencari tekanan",
+    "gambar": "a boy covering ears near a noisy toy"
+   },
+   {
+    "n": 2,
+    "h": "Perbesar pegangannya",
+    "d": "Knob, manik, gagang sendok",
+    "gambar": "a hand holding a puzzle piece with a big knob"
+   },
+   {
+    "n": 3,
+    "h": "Pecah langkahnya",
+    "d": "Contohkan pelan, sedikit kata",
+    "gambar": "a mother slowly showing how to pour beans"
+   },
+   {
+    "n": 4,
+    "h": "Tanya terapisnya",
+    "d": "Samakan dengan target terapi",
+    "gambar": "a therapist and a mother choosing a toy from a shelf"
+   }
+  ]
+ }
+]

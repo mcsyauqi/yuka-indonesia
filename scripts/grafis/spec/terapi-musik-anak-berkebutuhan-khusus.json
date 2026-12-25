@@ -1,0 +1,38 @@
+[
+ {
+  "id": "musik-abk-kegiatan",
+  "setelah": "contoh",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Lagu yang berhenti, **biar ia melanjutkan**",
+  "sumber": "Contoh aktivitas musik",
+  "alt": "Ilustrasi \"Lagu yang berhenti, biar ia melanjutkan\": Tepuk pola, Melatih fokus; Lagu berjeda, Memancing komunikasi; Tempo menurun, Membantu tenang; Giliran alat musik, Belajar menunggu.",
+  "caption": "Contoh aktivitas musik di rumah dan kelas beserta tujuannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tepuk pola",
+    "d": "Melatih fokus",
+    "gambar": "a mother clapping and a boy copying her"
+   },
+   {
+    "n": 2,
+    "h": "Lagu berjeda",
+    "d": "Memancing komunikasi",
+    "gambar": "a mother singing then pausing with a girl opening her mouth to continue"
+   },
+   {
+    "n": 3,
+    "h": "Tempo menurun",
+    "d": "Membantu tenang",
+    "gambar": "a boy lying on a rug listening to soft music"
+   },
+   {
+    "n": 4,
+    "h": "Giliran alat musik",
+    "d": "Belajar menunggu",
+    "gambar": "children in a circle passing a shaker"
+   }
+  ]
+ }
+]

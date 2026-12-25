@@ -1,0 +1,104 @@
+[
+ {
+  "id": "speech-sembuh-petunjuk",
+  "setelah": "faktor",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Belum bicara, tapi **sudah mengajak ngobrol**?",
+  "sumber": "Petunjuk anak berpeluang menyusul",
+  "alt": "Ilustrasi \"Belum bicara, tapi sudah mengajak ngobrol?\": Paham instruksi, Sesuai usianya; Banyak gestur, Menunjuk, melambai, mengangguk; Mau menirukan, Suara, gerakan, atau kata; Berbagi perhatian, Bermain bergantian.",
+  "caption": "Beberapa petunjuk yang membedakan anak dengan peluang menyusul lebih besar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Paham instruksi",
+    "d": "Sesuai usianya",
+    "gambar": "a toddler bringing a ball when his mother points at it"
+   },
+   {
+    "n": 2,
+    "h": "Banyak gestur",
+    "d": "Menunjuk, melambai, mengangguk",
+    "gambar": "a toddler girl waving and pointing"
+   },
+   {
+    "n": 3,
+    "h": "Mau menirukan",
+    "d": "Suara, gerakan, atau kata",
+    "gambar": "a toddler copying his father's clapping"
+   },
+   {
+    "n": 4,
+    "h": "Berbagi perhatian",
+    "d": "Bermain bergantian",
+    "gambar": "a toddler and mother rolling a ball to each other"
+   }
+  ]
+ },
+ {
+  "id": "speech-sembuh-penyebab",
+  "setelah": "penyebab",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Pertanyaannya bukan \"sembuh?\", tapi **\"kenapa?\"**",
+  "sumber": "Prognosis menurut penyebabnya",
+  "alt": "Ilustrasi \"Pertanyaannya bukan \"sembuh?\", tapi \"kenapa?\"\": Ekspresif saja, Peluang menyusul paling besar; Gangguan dengar, Tergantung kapan ditangani; Spektrum autisme, Komunikasi bisa berkembang, tetap didampingi; Gangguan bahasa perkembangan, Menetap, dampaknya bisa dikurangi.",
+  "caption": "Prognosis keterlambatan bicara berbeda menurut penyebabnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ekspresif saja",
+    "d": "Peluang menyusul paling besar",
+    "gambar": "a smiling toddler with one small speech bubble"
+   },
+   {
+    "n": 2,
+    "h": "Gangguan dengar",
+    "d": "Tergantung kapan ditangani",
+    "gambar": "a toddler with a small hearing aid"
+   },
+   {
+    "n": 3,
+    "h": "Spektrum autisme",
+    "d": "Komunikasi bisa berkembang, tetap didampingi",
+    "gambar": "a boy showing a picture card to his father"
+   },
+   {
+    "n": 4,
+    "h": "Gangguan bahasa perkembangan",
+    "d": "Menetap, dampaknya bisa dikurangi",
+    "gambar": "a school boy reading with a teacher's help"
+   }
+  ]
+ },
+ {
+  "id": "speech-sembuh-mulai",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Memantau itu **bukan menunggu**",
+  "sumber": "Yang dimulai lebih dulu",
+  "alt": "Ilustrasi \"Memantau itu bukan menunggu\": Tes pendengaran, Walau anak menoleh; Stimulasi di rumah, Setiap hari, sambil bermain; Pantau terjadwal, Ada kata baru atau belum.",
+  "caption": "Langkah pertama yang disarankan adalah tes pendengaran, lalu stimulasi di rumah dan pemantauan terjadwal.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tes pendengaran",
+    "d": "Walau anak menoleh",
+    "gambar": "a toddler having a hearing test with headphones on his mother's lap"
+   },
+   {
+    "n": 2,
+    "h": "Stimulasi di rumah",
+    "d": "Setiap hari, sambil bermain",
+    "gambar": "a father reading a picture book to a toddler"
+   },
+   {
+    "n": 3,
+    "h": "Pantau terjadwal",
+    "d": "Ada kata baru atau belum",
+    "gambar": "a mother writing in a notebook next to a calendar"
+   }
+  ]
+ }
+]

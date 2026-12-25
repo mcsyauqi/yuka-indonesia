@@ -1,0 +1,26 @@
+[
+ {
+  "id": "aba-floortime",
+  "setelah": "perbandingan",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Terapis mengarahkan, atau **anak yang memimpin**",
+  "sumber": "ABA dan Floor Time",
+  "alt": "Ilustrasi \"Terapis mengarahkan, atau anak yang memimpin\": ABA, Terstruktur, targetnya terukur; Floor Time, Bermain, mengikuti minat anak.",
+  "caption": "Perbedaan pendekatan terapi ABA dan Floor Time.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "ABA",
+    "d": "Terstruktur, targetnya terukur",
+    "gambar": "a therapist at a small table with a child, cards and a checklist"
+   },
+   {
+    "n": 2,
+    "h": "Floor Time",
+    "d": "Bermain, mengikuti minat anak",
+    "gambar": "a father lying on the floor playing cars with his son"
+   }
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "telur-asin-proses",
+  "setelah": "dari-nol-proses-belajar-yang-penuh-kesabaran",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Satu butir, **enam langkah**",
+  "sumber": "Proses telur asin",
+  "alt": "Ilustrasi \"Satu butir, enam langkah\": Pilih telur, Cangkang utuh, ukuran seragam; Cuci dan keringkan, Bersih dulu; Adonan garam, Garam, abu gosok, bata halus; Bungkus merata, Satu per satu; Peram, Beberapa hari; Rebus, Cuci lagi, lalu matangkan.",
+  "caption": "Enam tahap pembuatan telur asin yang dipelajari Mas Ilham. Ilustrasi proses, bukan foto kegiatannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih telur",
+    "d": "Cangkang utuh, ukuran seragam",
+    "gambar": "a basket of blue green duck eggs"
+   },
+   {
+    "n": 2,
+    "h": "Cuci dan keringkan",
+    "d": "Bersih dulu",
+    "gambar": "duck eggs in a bowl of water next to a towel"
+   },
+   {
+    "n": 3,
+    "h": "Adonan garam",
+    "d": "Garam, abu gosok, bata halus",
+    "gambar": "a bowl with grey brown paste and a wooden spoon"
+   },
+   {
+    "n": 4,
+    "h": "Bungkus merata",
+    "d": "Satu per satu",
+    "gambar": "two hands covering an egg with thick brown paste"
+   },
+   {
+    "n": 5,
+    "h": "Peram",
+    "d": "Beberapa hari",
+    "gambar": "a clay jar full of coated eggs with a lid"
+   },
+   {
+    "n": 6,
+    "h": "Rebus",
+    "d": "Cuci lagi, lalu matangkan",
+    "gambar": "a pot of eggs boiling on a stove"
+   }
+  ]
+ }
+]

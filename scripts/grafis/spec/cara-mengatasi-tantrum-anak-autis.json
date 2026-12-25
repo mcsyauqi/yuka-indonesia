@@ -45,29 +45,29 @@
   "tema": "kuning",
   "judul": "Ajarkan cara **meminta** saat anak tenang",
   "sumber": "Bisa lewat ucapan, gestur, kartu, atau tulisan",
-  "alt": "Ilustrasi \"Ajarkan cara meminta saat anak tenang\": Terlalu ramai (ucapan Terlalu ramai); Mau minum (ucapan Mau minum); Sakit (ucapan Sakit); Butuh istirahat (ucapan Istirahat).",
+  "alt": "Ilustrasi \"Ajarkan cara meminta saat anak tenang\": Tunjukkan kartu (ucapan Terlalu ramai); Tunjuk bendanya (ucapan Mau minum); Bilang ke Ayah (ucapan Sakit); Beri kartu jeda (ucapan Istirahat).",
   "panel": [
    {
     "n": 1,
-    "h": "Terlalu ramai",
+    "h": "Tunjukkan kartu",
     "gambar": "a boy holding his ears and showing a picture card to his mother",
     "b": "Terlalu ramai"
    },
    {
     "n": 2,
-    "h": "Mau minum",
+    "h": "Tunjuk bendanya",
     "gambar": "a girl pointing at a glass of water",
     "b": "Mau minum"
    },
    {
     "n": 3,
-    "h": "Sakit",
+    "h": "Bilang ke Ayah",
     "gambar": "a boy touching his tummy and looking at his father",
     "b": "Sakit"
    },
    {
     "n": 4,
-    "h": "Butuh istirahat",
+    "h": "Beri kartu jeda",
     "gambar": "a boy showing a card to his teacher, a cushion corner behind",
     "b": "Istirahat"
    }

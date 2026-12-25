@@ -1,0 +1,44 @@
+[
+ {
+  "id": "csr-langkah",
+  "setelah": "kemitraan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Jangan mulai dari **serah terima cek**",
+  "sumber": "Langkah bermitra",
+  "alt": "Ilustrasi \"Jangan mulai dari serah terima cek\": Tujuan dan anggaran, Mau mengubah apa; Pilih mitra, Terdaftar dan terbuka; Rancang bersama, Yayasan tahu kebutuhannya; Ukur hasilnya, Indikator yang jelas; Pantau berkala, Datang ke lapangan.",
+  "caption": "Langkah perusahaan bermitra dengan yayasan pendidikan ABK.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuan dan anggaran",
+    "d": "Mau mengubah apa",
+    "gambar": "office workers around a table with a star card and coins"
+   },
+   {
+    "n": 2,
+    "h": "Pilih mitra",
+    "d": "Terdaftar dan terbuka",
+    "gambar": "a woman in office clothes visiting a small school"
+   },
+   {
+    "n": 3,
+    "h": "Rancang bersama",
+    "d": "Yayasan tahu kebutuhannya",
+    "gambar": "an office worker and a teacher drawing a plan together"
+   },
+   {
+    "n": 4,
+    "h": "Ukur hasilnya",
+    "d": "Indikator yang jelas",
+    "gambar": "a simple chart on a board with a child icon"
+   },
+   {
+    "n": 5,
+    "h": "Pantau berkala",
+    "d": "Datang ke lapangan",
+    "gambar": "office workers sitting with children in a classroom"
+   }
+  ]
+ }
+]

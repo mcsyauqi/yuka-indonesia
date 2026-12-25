@@ -1,0 +1,80 @@
+[
+ {
+  "id": "picky-eater-tahap",
+  "setelah": "bagian-3",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Mencicipi itu **langkah terakhir**, bukan pertama",
+  "sumber": "Tahapan mengenalkan makanan baru",
+  "alt": "Ilustrasi \"Mencicipi itu langkah terakhir, bukan pertama\": Melihat, Cukup ada di meja; Menyentuh, Dengan jari atau garpu; Mencium, Dekat hidung; Ke bibir, Lalu boleh ditaruh; Mencicipi, Sedikit saja.",
+  "caption": "Tahapan mengenalkan makanan baru kepada anak autis. Tidak semua tahap harus selesai dalam sehari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Melihat",
+    "d": "Cukup ada di meja",
+    "gambar": "a boy looking at a broccoli piece on a small plate"
+   },
+   {
+    "n": 2,
+    "h": "Menyentuh",
+    "d": "Dengan jari atau garpu",
+    "gambar": "a girl touching a carrot slice with one finger"
+   },
+   {
+    "n": 3,
+    "h": "Mencium",
+    "d": "Dekat hidung",
+    "gambar": "a boy smelling an orange slice"
+   },
+   {
+    "n": 4,
+    "h": "Ke bibir",
+    "d": "Lalu boleh ditaruh",
+    "gambar": "a girl touching a slice of cucumber to her lips"
+   },
+   {
+    "n": 5,
+    "h": "Mencicipi",
+    "d": "Sedikit saja",
+    "gambar": "a boy taking a tiny bite with a surprised smile"
+   }
+  ]
+ },
+ {
+  "id": "picky-eater-alasan",
+  "setelah": "bagian-1",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Bukan nakal, **sensasinya** terlalu kuat",
+  "sumber": "Alasan anak menolak makanan",
+  "alt": "Ilustrasi \"Bukan nakal, sensasinya terlalu kuat\": Tekstur, Lembek, berserat, renyah; Aroma, Tercium lebih tajam; Warna, Bercampur di piring; Suhu dan suara, Terlalu panas atau berisik.",
+  "caption": "Contoh sensasi makanan yang bisa membuat anak autis menolak makan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tekstur",
+    "d": "Lembek, berserat, renyah",
+    "gambar": "a boy frowning at a spoon of mushy porridge"
+   },
+   {
+    "n": 2,
+    "h": "Aroma",
+    "d": "Tercium lebih tajam",
+    "gambar": "a girl pinching her nose above a steaming bowl"
+   },
+   {
+    "n": 3,
+    "h": "Warna",
+    "d": "Bercampur di piring",
+    "gambar": "a plate with colorful foods mixed together and a worried boy"
+   },
+   {
+    "n": 4,
+    "h": "Suhu dan suara",
+    "d": "Terlalu panas atau berisik",
+    "gambar": "a girl covering her ears at a noisy dining table"
+   }
+  ]
+ }
+]

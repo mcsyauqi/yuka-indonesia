@@ -1,0 +1,104 @@
+[
+ {
+  "id": "intelektual-info",
+  "setelah": "bagaimana-membuat-informasi-mudah-dipahami-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Satu gagasan **untuk satu langkah**",
+  "sumber": "Membuat informasi mudah dipahami",
+  "alt": "Ilustrasi \"Satu gagasan untuk satu langkah\": Kalimat pendek, Satu gagasan saja; Gambar yang pas, Bukan hiasan; Diperagakan, Lihat lalu coba; Waktu memproses, Jangan diburu.",
+  "caption": "Cara membuat informasi lebih mudah dipahami penyandang disabilitas intelektual.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kalimat pendek",
+    "d": "Satu gagasan saja",
+    "gambar": "a teacher speaking with a single small speech bubble to a boy"
+   },
+   {
+    "n": 2,
+    "h": "Gambar yang pas",
+    "d": "Bukan hiasan",
+    "gambar": "a girl looking at a card with a picture of a toothbrush"
+   },
+   {
+    "n": 3,
+    "h": "Diperagakan",
+    "d": "Lihat lalu coba",
+    "gambar": "a teacher showing how to fold a towel to a boy"
+   },
+   {
+    "n": 4,
+    "h": "Waktu memproses",
+    "d": "Jangan diburu",
+    "gambar": "a teacher waiting patiently while a boy with Down syndrome thinks"
+   }
+  ]
+ },
+ {
+  "id": "intelektual-pilihan",
+  "setelah": "apa-itu-dukungan-pengambilan-keputusan-2",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Dibantu memilih, **bukan dipilihkan**",
+  "sumber": "Dukungan pengambilan keputusan",
+  "alt": "Ilustrasi \"Dibantu memilih, bukan dipilihkan\": Tunjukkan pilihan (ucapan \"Mau yang mana?\"); Jelaskan akibatnya (ucapan \"Yang ini panas dipakai siang\"); Ia memutuskan (ucapan \"Aku pilih yang ini\").",
+  "caption": "Contoh dukungan pengambilan keputusan tanpa mengambil alih.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tunjukkan pilihan",
+    "gambar": "a mother showing two shirts to a young woman with Down syndrome",
+    "b": "\"Mau **yang mana**?\""
+   },
+   {
+    "n": 2,
+    "h": "Jelaskan akibatnya",
+    "gambar": "a mother pointing at a sunny window with a jacket in her hand",
+    "b": "\"Yang ini **panas** dipakai siang\""
+   },
+   {
+    "n": 3,
+    "h": "Ia memutuskan",
+    "gambar": "a young woman with Down syndrome happily holding a light shirt",
+    "b": "\"Aku pilih **yang ini**\""
+   }
+  ]
+ },
+ {
+  "id": "intelektual-target",
+  "setelah": "bagaimana-sekolah-dan-keluarga-menentukan-target-2",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Targetnya hidup yang **lebih luas**",
+  "sumber": "Memilih target",
+  "alt": "Ilustrasi \"Targetnya hidup yang lebih luas\": Komunikasi, Menyampaikan maunya; Keselamatan, Menyeberang dengan aman; Perawatan diri, Mandi, berpakaian; Kerja, Punya peran.",
+  "caption": "Contoh bidang target yang memperluas kehidupan, bukan sekadar membuat anak terlihat normal.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Menyampaikan maunya",
+    "gambar": "a boy with Down syndrome talking to a shopkeeper"
+   },
+   {
+    "n": 2,
+    "h": "Keselamatan",
+    "d": "Menyeberang dengan aman",
+    "gambar": "a girl with Down syndrome waiting at a zebra crossing with her father"
+   },
+   {
+    "n": 3,
+    "h": "Perawatan diri",
+    "d": "Mandi, berpakaian",
+    "gambar": "a boy brushing his teeth at a mirror"
+   },
+   {
+    "n": 4,
+    "h": "Kerja",
+    "d": "Punya peran",
+    "gambar": "a young man with Down syndrome arranging bread on a shelf"
+   }
+  ]
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "jenis-dis-fisik",
+  "setelah": "apa-itu-disabilitas-fisik-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Lima menit bagimu, **buntu** baginya",
+  "sumber": "Hambatan disabilitas fisik",
+  "alt": "Ilustrasi \"Lima menit bagimu, buntu baginya\": Tangga, Tanpa jalan lain; Meja, Terlalu tinggi atau rapat; Toilet, Pintu terlalu sempit; Transportasi, Pijakan terlalu tinggi.",
+  "caption": "Contoh hambatan yang dapat muncul bagi penyandang disabilitas fisik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tangga",
+    "d": "Tanpa jalan lain",
+    "gambar": "a woman in a wheelchair in front of stairs"
+   },
+   {
+    "n": 2,
+    "h": "Meja",
+    "d": "Terlalu tinggi atau rapat",
+    "gambar": "a boy in a wheelchair whose knees do not fit under a desk"
+   },
+   {
+    "n": 3,
+    "h": "Toilet",
+    "d": "Pintu terlalu sempit",
+    "gambar": "a wheelchair in front of a very narrow toilet door"
+   },
+   {
+    "n": 4,
+    "h": "Transportasi",
+    "d": "Pijakan terlalu tinggi",
+    "gambar": "a man with crutches in front of a high bus step"
+   }
+  ]
+ },
+ {
+  "id": "jenis-dis-mental",
+  "setelah": "apa-itu-disabilitas-mental-2",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Tidak kelihatan, **tetap nyata**",
+  "sumber": "Kebutuhan disabilitas mental",
+  "alt": "Ilustrasi \"Tidak kelihatan, tetap nyata\": Komunikasi, Dipahami dan memahami; Regulasi, Menenangkan diri; Bisa diprediksi, Tahu apa berikutnya; Dukungan kesehatan mental, Bersama profesional.",
+  "caption": "Kebutuhan yang dapat muncul pada disabilitas mental, sesuai konteks hukum Indonesia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Dipahami dan memahami",
+    "gambar": "a teenage boy showing a card to a teacher"
+   },
+   {
+    "n": 2,
+    "h": "Regulasi",
+    "d": "Menenangkan diri",
+    "gambar": "a girl breathing deeply with a hand on her chest"
+   },
+   {
+    "n": 3,
+    "h": "Bisa diprediksi",
+    "d": "Tahu apa berikutnya",
+    "gambar": "a boy looking at a picture schedule on a wall"
+   },
+   {
+    "n": 4,
+    "h": "Dukungan kesehatan mental",
+    "d": "Bersama profesional",
+    "gambar": "a teenage girl talking with a counselor on a sofa"
+   }
+  ]
+ },
+ {
+  "id": "jenis-dis-sensorik",
+  "setelah": "apa-itu-disabilitas-sensorik-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Informasi yang sama, **pintu** yang berbeda",
+  "sumber": "Akses untuk disabilitas sensorik",
+  "alt": "Ilustrasi \"Informasi yang sama, pintu yang berbeda\": Braille, Dibaca dengan jari; Pembaca layar, Teks jadi suara; Caption, Suara jadi teks; Bahasa isyarat, Bicara dengan tangan.",
+  "caption": "Contoh bentuk akses untuk disabilitas sensorik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Braille",
+    "d": "Dibaca dengan jari",
+    "gambar": "fingers reading raised dots on a book page"
+   },
+   {
+    "n": 2,
+    "h": "Pembaca layar",
+    "d": "Teks jadi suara",
+    "gambar": "a blind woman with earphones using a laptop"
+   },
+   {
+    "n": 3,
+    "h": "Caption",
+    "d": "Suara jadi teks",
+    "gambar": "a deaf boy watching a video with subtitle bars"
+   },
+   {
+    "n": 4,
+    "h": "Bahasa isyarat",
+    "d": "Bicara dengan tangan",
+    "gambar": "two women talking in sign language"
+   }
+  ]
+ }
+]

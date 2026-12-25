@@ -1,0 +1,74 @@
+[
+ {
+  "id": "penuaan-ds-pantau",
+  "setelah": "bagian-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Ia mungkin **tidak bilang** ada yang berubah",
+  "sumber": "Yang dipantau berkala",
+  "alt": "Ilustrasi \"Ia mungkin tidak bilang ada yang berubah\": Pendengaran, Diperiksa rutin; Penglihatan, Diperiksa rutin; Gigi, Diperiksa rutin; Tiroid, Lewat dokter.",
+  "caption": "Empat hal yang perlu dipantau berkala pada penyandang Down syndrome yang bertambah usia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pendengaran",
+    "d": "Diperiksa rutin",
+    "gambar": "a middle aged man with Down syndrome having a hearing check"
+   },
+   {
+    "n": 2,
+    "h": "Penglihatan",
+    "d": "Diperiksa rutin",
+    "gambar": "a middle aged woman with Down syndrome reading an eye chart of shapes"
+   },
+   {
+    "n": 3,
+    "h": "Gigi",
+    "d": "Diperiksa rutin",
+    "gambar": "a dentist checking the teeth of a man with Down syndrome"
+   },
+   {
+    "n": 4,
+    "h": "Tiroid",
+    "d": "Lewat dokter",
+    "gambar": "a doctor gently feeling the neck of a woman with Down syndrome"
+   }
+  ]
+ },
+ {
+  "id": "penuaan-ds-aktif",
+  "setelah": "bagian-3",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tetap bergerak, tetap **punya teman**",
+  "sumber": "Menjaga hari tetap bermakna",
+  "alt": "Ilustrasi \"Tetap bergerak, tetap punya teman\": Jalan santai, Rutin dan menyenangkan; Bertemu teman, Menjaga suasana hati; Kegiatan yang disukai, Tetap punya peran; Perubahan pelan-pelan, Pakai jadwal bergambar.",
+  "caption": "Contoh kegiatan rutin yang menjaga kebugaran dan hubungan sosial.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jalan santai",
+    "d": "Rutin dan menyenangkan",
+    "gambar": "a middle aged man with Down syndrome walking with his sister in a park"
+   },
+   {
+    "n": 2,
+    "h": "Bertemu teman",
+    "d": "Menjaga suasana hati",
+    "gambar": "two older friends with Down syndrome drinking tea together"
+   },
+   {
+    "n": 3,
+    "h": "Kegiatan yang disukai",
+    "d": "Tetap punya peran",
+    "gambar": "a woman with Down syndrome watering plants"
+   },
+   {
+    "n": 4,
+    "h": "Perubahan pelan-pelan",
+    "d": "Pakai jadwal bergambar",
+    "gambar": "a man with Down syndrome looking at a picture schedule with a caregiver"
+   }
+  ]
+ }
+]

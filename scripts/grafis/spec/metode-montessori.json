@@ -1,0 +1,38 @@
+[
+ {
+  "id": "metode-monte-rumah",
+  "setelah": "lingkungan",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Turunkan barangnya **setinggi anak**",
+  "sumber": "Menyiapkan rumah",
+  "alt": "Ilustrasi \"Turunkan barangnya setinggi anak\": Gantungan rendah, Pilih baju sendiri; Rak sepatu pendek, Ambil dan kembalikan; Gelas di rak bawah, Ambil minum sendiri; Bangku kecil, Sampai ke wastafel.",
+  "caption": "Contoh menata rumah agar anak dapat mengambil dan mengembalikan barang sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gantungan rendah",
+    "d": "Pilih baju sendiri",
+    "gambar": "a girl taking a shirt from a low clothes rack"
+   },
+   {
+    "n": 2,
+    "h": "Rak sepatu pendek",
+    "d": "Ambil dan kembalikan",
+    "gambar": "a boy putting shoes on a low shelf"
+   },
+   {
+    "n": 3,
+    "h": "Gelas di rak bawah",
+    "d": "Ambil minum sendiri",
+    "gambar": "a girl taking a plastic cup from a low kitchen shelf"
+   },
+   {
+    "n": 4,
+    "h": "Bangku kecil",
+    "d": "Sampai ke wastafel",
+    "gambar": "a boy standing on a small stool washing his hands"
+   }
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "telat-jalan-latihan",
+  "setelah": "latihan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bukan ditarik berdiri, tapi **diajak meraih**",
+  "sumber": "Contoh latihan di rumah",
+  "alt": "Ilustrasi \"Bukan ditarik berdiri, tapi diajak meraih\": Duduk ke berdiri, Mainan setinggi dada; Merambat, Di sofa yang stabil; Pindah tumpuan, Dua permukaan berdekatan; Meraih, Sambil berpegangan.",
+  "caption": "Contoh latihan yang diperagakan dulu oleh fisioterapis sebelum dilakukan di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk ke berdiri",
+    "d": "Mainan setinggi dada",
+    "gambar": "a toddler standing up from sitting to reach a toy on a low table"
+   },
+   {
+    "n": 2,
+    "h": "Merambat",
+    "d": "Di sofa yang stabil",
+    "gambar": "a toddler cruising along a sofa toward a toy"
+   },
+   {
+    "n": 3,
+    "h": "Pindah tumpuan",
+    "d": "Dua permukaan berdekatan",
+    "gambar": "a toddler reaching from a sofa to a sturdy stool"
+   },
+   {
+    "n": 4,
+    "h": "Meraih",
+    "d": "Sambil berpegangan",
+    "gambar": "a toddler holding a table with one hand reaching up for a ball"
+   }
+  ]
+ },
+ {
+  "id": "telat-jalan-walker",
+  "setelah": "keamanan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Baby walker beroda **tidak mengajarkan jalan**",
+  "sumber": "Keamanan alat",
+  "alt": "Ilustrasi \"Baby walker beroda tidak mengajarkan jalan\": Hindari, Walker beroda bisa meluncur ke tangga; Pilih, Perabot stabil dan diawasi.",
+  "caption": "American Academy of Pediatrics tidak menganjurkan baby walker beroda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hindari",
+    "d": "Walker beroda bisa meluncur ke tangga",
+    "gambar": "a baby in a wheeled baby walker near the top of stairs with a warning sign"
+   },
+   {
+    "n": 2,
+    "h": "Pilih",
+    "d": "Perabot stabil dan diawasi",
+    "gambar": "a toddler standing holding a sturdy sofa with a parent sitting close behind"
+   }
+  ]
+ }
+]

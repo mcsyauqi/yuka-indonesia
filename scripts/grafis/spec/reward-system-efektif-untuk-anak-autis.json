@@ -1,0 +1,86 @@
+[
+ {
+  "id": "reward-autis-beda",
+  "setelah": "apa-beda-reward-dan-suap-2",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Hadiahnya sama, **waktunya** yang beda",
+  "sumber": "Reward bukan suap",
+  "alt": "Ilustrasi \"Hadiahnya sama, waktunya yang beda\": Suap, Muncul mendadak agar konflik berhenti; Penguatan, Disepakati sebelum kegiatan.",
+  "caption": "Perbedaan penguatan yang direncanakan dan suap yang muncul mendadak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Suap",
+    "d": "Muncul mendadak agar konflik berhenti",
+    "gambar": "a stressed father offering candy to a crying boy in a shop"
+   },
+   {
+    "n": 2,
+    "h": "Penguatan",
+    "d": "Disepakati sebelum kegiatan",
+    "gambar": "a father and a boy looking at a small picture chart before going out"
+   }
+  ]
+ },
+ {
+  "id": "reward-autis-target",
+  "setelah": "bagaimana-membuat-target-yang-realistis-2",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "\"Jadi anak baik\" itu **terlalu kabur**",
+  "sumber": "Membuat target yang realistis",
+  "alt": "Ilustrasi \"\"Jadi anak baik\" itu terlalu kabur\": Menunjukkan kartu bantuan, Bisa dilihat, bisa dihitung; Menyelesaikan dua langkah, Kecil tetapi jelas; Usaha yang mendekati, Juga diberi penguatan.",
+  "caption": "Contoh target yang dapat diamati dibanding target yang kabur.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menunjukkan kartu bantuan",
+    "d": "Bisa dilihat, bisa dihitung",
+    "gambar": "a boy raising a help card at his desk"
+   },
+   {
+    "n": 2,
+    "h": "Menyelesaikan dua langkah",
+    "d": "Kecil tetapi jelas",
+    "gambar": "a girl putting toys into a box with two picture steps on the wall"
+   },
+   {
+    "n": 3,
+    "h": "Usaha yang mendekati",
+    "d": "Juga diberi penguatan",
+    "gambar": "a mother cheering a boy who tries to tie his shoe"
+   }
+  ]
+ },
+ {
+  "id": "reward-autis-lepas",
+  "setelah": "kapan-reward-perlu-dikurangi-2",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Hadiahnya dilepas **pelan-pelan**",
+  "sumber": "Beralih ke penguatan alami",
+  "alt": "Ilustrasi \"Hadiahnya dilepas pelan-pelan\": Penguat pilihan anak, Musik, istirahat, aktivitas; Lebih jarang, Saat mulai stabil; Penguatan alami, Rasa berhasil dan ikut kegiatan.",
+  "caption": "Beralih dari penguat tambahan ke penguatan alami dilakukan bertahap, bukan mendadak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Penguat pilihan anak",
+    "d": "Musik, istirahat, aktivitas",
+    "gambar": "a boy choosing between a music toy and a ball"
+   },
+   {
+    "n": 2,
+    "h": "Lebih jarang",
+    "d": "Saat mulai stabil",
+    "gambar": "a boy with a chart having a few stars"
+   },
+   {
+    "n": 3,
+    "h": "Penguatan alami",
+    "d": "Rasa berhasil dan ikut kegiatan",
+    "gambar": "a boy proudly showing his finished drawing to friends"
+   }
+  ]
+ }
+]

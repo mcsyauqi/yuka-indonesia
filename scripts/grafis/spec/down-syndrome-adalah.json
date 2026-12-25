@@ -1,0 +1,56 @@
+[
+ {
+  "id": "ds-kromosom",
+  "setelah": "penyebab",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bedanya **satu salinan** kecil",
+  "sumber": "Trisomi 21",
+  "alt": "Ilustrasi \"Bedanya satu salinan kecil\": Biasanya, 2 salinan kromosom 21; Trisomi 21, 3 salinan kromosom 21.",
+  "caption": "Pada trisomi 21 terdapat tiga salinan kromosom 21, bukan dua. Bukan akibat kesalahan orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Biasanya",
+    "d": "2 salinan kromosom 21",
+    "gambar": "two identical small rounded X shaped chromosomes side by side"
+   },
+   {
+    "n": 2,
+    "h": "Trisomi 21",
+    "d": "3 salinan kromosom 21",
+    "gambar": "three identical small rounded X shaped chromosomes side by side"
+   }
+  ]
+ },
+ {
+  "id": "ds-tumbuh",
+  "setelah": "tumbuh-kembang",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Lebih lama, **tetap sampai**",
+  "sumber": "Perkembangan motorik",
+  "alt": "Ilustrasi \"Lebih lama, tetap sampai\": Duduk: 22 bulan, Separuh anak sudah bisa; Merangkak: 25 bulan, Separuh anak sudah bisa; Berjalan: 38 bulan, Rentang tiap anak sangat lebar.",
+  "caption": "Perkiraan usia saat separuh anak dengan Down syndrome sudah menguasai keterampilan, menurut Lauteslager dkk. (2020).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk: 22 bulan",
+    "d": "Separuh anak sudah bisa",
+    "gambar": "a toddler with Down syndrome sitting on a mat"
+   },
+   {
+    "n": 2,
+    "h": "Merangkak: 25 bulan",
+    "d": "Separuh anak sudah bisa",
+    "gambar": "a toddler with Down syndrome crawling"
+   },
+   {
+    "n": 3,
+    "h": "Berjalan: 38 bulan",
+    "d": "Rentang tiap anak sangat lebar",
+    "gambar": "a small child with Down syndrome walking toward her mother"
+   }
+  ]
+ }
+]

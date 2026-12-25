@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ciri-abk-balita",
+  "setelah": "usia-dini",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Pernah bisa, **lalu hilang**? Segera periksakan",
+  "sumber": "Tanda pada bayi dan balita",
+  "alt": "Ilustrasi \"Pernah bisa, lalu hilang? Segera periksakan\": Jarang memakai gestur, Untuk meminta atau berbagi; Sangat kaku atau lemas, Gerak tubuhnya; Satu sisi saja, Tangan atau kaki yang dipakai; Kemampuan hilang, Tadinya sudah bisa.",
+  "caption": "Tanda pada bayi dan balita yang perlu dicatat dan dibicarakan dengan tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jarang memakai gestur",
+    "d": "Untuk meminta atau berbagi",
+    "gambar": "a toddler sitting silently while his mother waves at him"
+   },
+   {
+    "n": 2,
+    "h": "Sangat kaku atau lemas",
+    "d": "Gerak tubuhnya",
+    "gambar": "a baby with floppy arms held by a mother"
+   },
+   {
+    "n": 3,
+    "h": "Satu sisi saja",
+    "d": "Tangan atau kaki yang dipakai",
+    "gambar": "a baby reaching with only one hand"
+   },
+   {
+    "n": 4,
+    "h": "Kemampuan hilang",
+    "d": "Tadinya sudah bisa",
+    "gambar": "a mother looking sadly at a silent toddler and an old photo of him laughing"
+   }
+  ]
+ },
+ {
+  "id": "ciri-abk-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tidak panik, **tidak menyangkal**",
+  "sumber": "Langkah setelah menemukan tanda",
+  "alt": "Ilustrasi \"Tidak panik, tidak menyangkal\": Tanya guru dan pengasuh, Apakah sama di tempat lain; Cek kebutuhan dasar, Tidur, makan, telinga, mata; Datangi layanan skrining, Posyandu, Puskesmas, dokter; Mulai dukungan, Dari satu sasaran.",
+  "caption": "Langkah aman setelah menemukan ciri ABK pada anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanya guru dan pengasuh",
+    "d": "Apakah sama di tempat lain",
+    "gambar": "a mother talking with a teacher at a school gate"
+   },
+   {
+    "n": 2,
+    "h": "Cek kebutuhan dasar",
+    "d": "Tidur, makan, telinga, mata",
+    "gambar": "a doctor checking a child's ear"
+   },
+   {
+    "n": 3,
+    "h": "Datangi layanan skrining",
+    "d": "Posyandu, Puskesmas, dokter",
+    "gambar": "a mother and a child at a community health post"
+   },
+   {
+    "n": 4,
+    "h": "Mulai dukungan",
+    "d": "Dari satu sasaran",
+    "gambar": "a boy asking for water by pointing at a cup with his mother smiling"
+   }
+  ]
+ }
+]

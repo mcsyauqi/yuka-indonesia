@@ -1,0 +1,44 @@
+[
+ {
+  "id": "iq-anak-rentang",
+  "setelah": "tabel-kategori",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Angka 100 itu **titik tengah**, bukan target",
+  "sumber": "Kategori skor pada tes seperti WISC",
+  "alt": "Ilustrasi \"Angka 100 itu titik tengah, bukan target\": 70 sampai 79, Borderline, perlu evaluasi menyeluruh; 80 sampai 89, Rata-rata bawah; 90 sampai 109, Rata-rata, disebut normal; 110 sampai 129, Rata-rata atas sampai superior; 130 ke atas, Sangat tinggi.",
+  "caption": "Kategori skor IQ anak pada tes modern seperti WISC dengan rata-rata 100 dan simpangan baku 15.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "70 sampai 79",
+    "d": "Borderline, perlu evaluasi menyeluruh",
+    "gambar": "a psychologist kindly talking with a boy and his mother"
+   },
+   {
+    "n": 2,
+    "h": "80 sampai 89",
+    "d": "Rata-rata bawah",
+    "gambar": "a girl working on a simple puzzle"
+   },
+   {
+    "n": 3,
+    "h": "90 sampai 109",
+    "d": "Rata-rata, disebut normal",
+    "gambar": "a group of cheerful children at a table"
+   },
+   {
+    "n": 4,
+    "h": "110 sampai 129",
+    "d": "Rata-rata atas sampai superior",
+    "gambar": "a boy solving a bigger puzzle"
+   },
+   {
+    "n": 5,
+    "h": "130 ke atas",
+    "d": "Sangat tinggi",
+    "gambar": "a girl building a complex block machine"
+   }
+  ]
+ }
+]

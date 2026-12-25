@@ -1,0 +1,104 @@
+[
+ {
+  "id": "tiga-pilar-siapa",
+  "setelah": "apa-peran-keluarga-sebagai-pilar-pendidikan-2",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Anak belajar di **tiga tempat** sekaligus",
+  "sumber": "Tri Pusat Pendidikan",
+  "alt": "Ilustrasi \"Anak belajar di tiga tempat sekaligus\": Keluarga, Kebiasaan, bahasa, nilai; Sekolah, Tujuan, kelas, asesmen; Masyarakat, Perpustakaan, tempat ibadah, komunitas.",
+  "caption": "Tiga pilar pendidikan: keluarga, sekolah, dan masyarakat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keluarga",
+    "d": "Kebiasaan, bahasa, nilai",
+    "gambar": "a family cooking and talking together with a child"
+   },
+   {
+    "n": 2,
+    "h": "Sekolah",
+    "d": "Tujuan, kelas, asesmen",
+    "gambar": "a teacher and students in a classroom"
+   },
+   {
+    "n": 3,
+    "h": "Masyarakat",
+    "d": "Perpustakaan, tempat ibadah, komunitas",
+    "gambar": "children reading at a village library with neighbors"
+   }
+  ]
+ },
+ {
+  "id": "tiga-pilar-kerja",
+  "setelah": "bagaimana-ketiga-pilar-bekerja-sama-2",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Kalau jalan sendiri-sendiri, **anak yang bingung**",
+  "sumber": "Cara ketiga pilar bekerja sama",
+  "alt": "Ilustrasi \"Kalau jalan sendiri-sendiri, anak yang bingung\": Komunikasi dua arah, Saling mendengar; Setara, Tidak ada yang lebih tinggi; Saling percaya, Berbagi informasi; Keputusan tertulis, Mudah ditinjau.",
+  "caption": "Empat hal yang membuat keluarga, sekolah, dan masyarakat bekerja sama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi dua arah",
+    "d": "Saling mendengar",
+    "gambar": "a mother and a teacher talking with speech bubbles"
+   },
+   {
+    "n": 2,
+    "h": "Setara",
+    "d": "Tidak ada yang lebih tinggi",
+    "gambar": "three people sitting around a round table"
+   },
+   {
+    "n": 3,
+    "h": "Saling percaya",
+    "d": "Berbagi informasi",
+    "gambar": "a father and a teacher shaking hands"
+   },
+   {
+    "n": 4,
+    "h": "Keputusan tertulis",
+    "d": "Mudah ditinjau",
+    "gambar": "a hand writing on a shared paper with three people around"
+   }
+  ]
+ },
+ {
+  "id": "tiga-pilar-langkah",
+  "setelah": "bagaimana-menerapkan-panduan-3-pilar-pendidikan-secara-berta",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Mulai dari **satu tujuan kecil**",
+  "sumber": "Menerapkannya bertahap",
+  "alt": "Ilustrasi \"Mulai dari satu tujuan kecil\": Tentukan satu tujuan, Bermakna bagi anak; Amati hambatannya, Di sekitar anak; Pilih satu dukungan, Aman dan bisa dijalankan; Catat dan tinjau, Bersama-sama.",
+  "caption": "Langkah bertahap menerapkan kerja sama tiga pilar pendidikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tentukan satu tujuan",
+    "d": "Bermakna bagi anak",
+    "gambar": "a child pointing at a star on a paper with parents"
+   },
+   {
+    "n": 2,
+    "h": "Amati hambatannya",
+    "d": "Di sekitar anak",
+    "gambar": "a teacher noticing a high shelf a child cannot reach"
+   },
+   {
+    "n": 3,
+    "h": "Pilih satu dukungan",
+    "d": "Aman dan bisa dijalankan",
+    "gambar": "a teacher moving books to a lower shelf"
+   },
+   {
+    "n": 4,
+    "h": "Catat dan tinjau",
+    "d": "Bersama-sama",
+    "gambar": "a mother, a teacher and a child looking at a notebook"
+   }
+  ]
+ }
+]

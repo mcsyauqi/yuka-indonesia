@@ -1,0 +1,26 @@
+[
+ {
+  "id": "anakku-instruksi",
+  "setelah": "langkah-3",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Satu perintah **satu waktu**",
+  "sumber": "Memberi instruksi",
+  "alt": "Ilustrasi \"Satu perintah satu waktu\": Terlalu banyak, \"Beres-beres, simpan sepatu, cuci tangan, ganti baju\"; Cukup satu, \"Simpan sepatu di rak\".",
+  "caption": "Perbandingan instruksi yang terlalu panjang dan yang mudah diikuti anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu banyak",
+    "d": "\"Beres-beres, simpan sepatu, cuci tangan, ganti baju\"",
+    "gambar": "a mother talking with many overlapping speech bubbles to a dizzy boy"
+   },
+   {
+    "n": 2,
+    "h": "Cukup satu",
+    "d": "\"Simpan sepatu di rak\"",
+    "gambar": "a boy putting shoes on a rack while his mother smiles"
+   }
+  ]
+ }
+]

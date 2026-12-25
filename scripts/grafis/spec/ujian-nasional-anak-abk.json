@@ -1,0 +1,68 @@
+[
+ {
+  "id": "ujian-abk-latihan",
+  "setelah": "bagian-3",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Mulai dari **tugas pendek** dulu",
+  "sumber": "Latihan bertahap menuju ujian",
+  "alt": "Ilustrasi \"Mulai dari tugas pendek dulu\": Tugas pendek, Beberapa menit; Contoh soal, Mirip format ujian; Simulasi, Dengan waktu dan jeda.",
+  "caption": "Latihan menuju ujian dimulai dari tugas pendek lalu meningkat secara bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tugas pendek",
+    "d": "Beberapa menit",
+    "gambar": "a boy finishing a small worksheet with a smile"
+   },
+   {
+    "n": 2,
+    "h": "Contoh soal",
+    "d": "Mirip format ujian",
+    "gambar": "a girl looking at a practice paper with a teacher"
+   },
+   {
+    "n": 3,
+    "h": "Simulasi",
+    "d": "Dengan waktu dan jeda",
+    "gambar": "a boy practicing at a desk with a clock"
+   }
+  ]
+ },
+ {
+  "id": "ujian-abk-pekan",
+  "setelah": "bagian-5",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Pekan terakhir, **tubuhnya** juga disiapkan",
+  "sumber": "Mengelola kesehatan dan cemas",
+  "alt": "Ilustrasi \"Pekan terakhir, tubuhnya juga disiapkan\": Tidur cukup, Tidak begadang; Makan teratur, Dan cukup minum; Gerak ringan, Jalan sore; Jadwal longgar, Tidak dipadatkan.",
+  "caption": "Empat hal sederhana yang mendukung konsentrasi anak menjelang ujian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidur cukup",
+    "d": "Tidak begadang",
+    "gambar": "a boy sleeping soundly with a small moon outside"
+   },
+   {
+    "n": 2,
+    "h": "Makan teratur",
+    "d": "Dan cukup minum",
+    "gambar": "a girl eating breakfast with a glass of water"
+   },
+   {
+    "n": 3,
+    "h": "Gerak ringan",
+    "d": "Jalan sore",
+    "gambar": "a father and a boy walking outside"
+   },
+   {
+    "n": 4,
+    "h": "Jadwal longgar",
+    "d": "Tidak dipadatkan",
+    "gambar": "a wall schedule with few cards and a relaxed girl"
+   }
+  ]
+ }
+]

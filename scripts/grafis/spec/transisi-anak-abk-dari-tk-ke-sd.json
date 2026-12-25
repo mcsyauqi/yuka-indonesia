@@ -1,0 +1,38 @@
+[
+ {
+  "id": "transisi-tk-sd-siap",
+  "setelah": "persiapan-di-rumah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dicicil dari rumah, **hari pertama** lebih ringan",
+  "sumber": "Persiapan sebelum masuk SD",
+  "alt": "Ilustrasi \"Dicicil dari rumah, hari pertama lebih ringan\": Kunjungi sekolahnya, Kenali kelas dan toilet; Kenali gurunya, Lewat foto dulu; Latihan mandiri, Buka bekal, pakai sepatu; Coba jadwal pagi, Beberapa pekan sebelumnya.",
+  "caption": "Contoh persiapan yang dicicil keluarga sebelum anak berkebutuhan khusus masuk SD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kunjungi sekolahnya",
+    "d": "Kenali kelas dan toilet",
+    "gambar": "a mother and a boy visiting an empty classroom"
+   },
+   {
+    "n": 2,
+    "h": "Kenali gurunya",
+    "d": "Lewat foto dulu",
+    "gambar": "a boy looking at a photo of a teacher with his father"
+   },
+   {
+    "n": 3,
+    "h": "Latihan mandiri",
+    "d": "Buka bekal, pakai sepatu",
+    "gambar": "a boy opening his lunch box by himself"
+   },
+   {
+    "n": 4,
+    "h": "Coba jadwal pagi",
+    "d": "Beberapa pekan sebelumnya",
+    "gambar": "a boy in a red and white uniform with a backpack looking at a picture schedule"
+   }
+  ]
+ }
+]

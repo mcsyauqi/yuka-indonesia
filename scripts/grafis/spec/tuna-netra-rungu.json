@@ -1,0 +1,68 @@
+[
+ {
+  "id": "netra-rungu-isyarat",
+  "setelah": "komunikasi",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Isyarat yang **dirasakan tangan**",
+  "sumber": "Bahasa isyarat taktil",
+  "alt": "Ilustrasi \"Isyarat yang dirasakan tangan\": Sentuh dulu (ucapan \"Ini Ibu\"); Tangan di atas tangan (ucapan \"Bentuknya terasa\"); Anak menjawab (ucapan \"Aku mau main\").",
+  "caption": "Gambaran bahasa isyarat taktil: tangan anak diletakkan di atas tangan lawan bicara untuk merasakan bentuk isyaratnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sentuh dulu",
+    "gambar": "a woman gently touching the shoulder of a deafblind girl with dark glasses",
+    "b": "\"Ini **Ibu**\""
+   },
+   {
+    "n": 2,
+    "h": "Tangan di atas tangan",
+    "gambar": "close up of a child's hands resting on top of an adult's signing hands",
+    "b": "\"Bentuknya **terasa**\""
+   },
+   {
+    "n": 3,
+    "h": "Anak menjawab",
+    "gambar": "a deafblind girl with dark glasses signing back while her mother feels her hands",
+    "b": "\"Aku **mau** main\""
+   }
+  ]
+ },
+ {
+  "id": "netra-rungu-rutinitas",
+  "setelah": "rutinitas",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Beri tahu **sebelum menyentuh**",
+  "sumber": "Menata rutinitas",
+  "alt": "Ilustrasi \"Beri tahu sebelum menyentuh\": Satu sentuhan pembuka, Selalu sama; Letak benda tetap, Kursi tidak digeser; Kontras yang tegas, Piring beda warna dengan meja; Waktu tunggu, Jangan buru-buru mengambil alih.",
+  "caption": "Contoh rutinitas yang membuat anak tuna netra rungu tahu apa yang akan terjadi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu sentuhan pembuka",
+    "d": "Selalu sama",
+    "gambar": "a father lightly touching the arm of a boy with dark glasses"
+   },
+   {
+    "n": 2,
+    "h": "Letak benda tetap",
+    "d": "Kursi tidak digeser",
+    "gambar": "a boy with dark glasses touching a chair in a tidy room"
+   },
+   {
+    "n": 3,
+    "h": "Kontras yang tegas",
+    "d": "Piring beda warna dengan meja",
+    "gambar": "a white plate on a dark blue table with a child's hands"
+   },
+   {
+    "n": 4,
+    "h": "Waktu tunggu",
+    "d": "Jangan buru-buru mengambil alih",
+    "gambar": "a mother waiting patiently while a boy with dark glasses touches an object"
+   }
+  ]
+ }
+]

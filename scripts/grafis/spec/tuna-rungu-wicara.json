@@ -1,0 +1,32 @@
+[
+ {
+  "id": "tuna-rungu-wicara-beda",
+  "setelah": "perbedaan-istilah",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tiga istilah, **tiga arti** berbeda",
+  "sumber": "Jangan sampai tertukar",
+  "alt": "Ilustrasi \"Tiga istilah, tiga arti berbeda\": Tunarungu, Akses terhadap suara; Tunawicara, Produksi suara atau bicara; Tuna rungu wicara, Gangguan dengar berdampak pada bicara.",
+  "caption": "Perbedaan istilah tunarungu, tunawicara, dan tuna rungu wicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tunarungu",
+    "d": "Akses terhadap suara",
+    "gambar": "a boy with a hearing aid watching a friend speak"
+   },
+   {
+    "n": 2,
+    "h": "Tunawicara",
+    "d": "Produksi suara atau bicara",
+    "gambar": "a girl using a picture board to talk while listening well"
+   },
+   {
+    "n": 3,
+    "h": "Tuna rungu wicara",
+    "d": "Gangguan dengar berdampak pada bicara",
+    "gambar": "a deaf girl using sign language with her mother"
+   }
+  ]
+ }
+]

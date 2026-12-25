@@ -1,0 +1,98 @@
+[
+ {
+  "id": "makanan-adhd-gula",
+  "setelah": "apakah-gula-menyebabkan-adhd-2",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Permen **bukan penyebab** ADHD",
+  "sumber": "Tentang gula",
+  "alt": "Ilustrasi \"Permen bukan penyebab ADHD\": Anggapan, Gula membuat anak menjadi ADHD; Yang didukung bukti, Gula dibatasi demi pola makan sehat.",
+  "caption": "Bukti tidak mendukung gula sebagai penyebab tunggal ADHD, tetapi konsumsi berlebihan tetap dibatasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anggapan",
+    "d": "Gula membuat anak menjadi ADHD",
+    "gambar": "a worried mother looking at a bowl of candies and an active boy"
+   },
+   {
+    "n": 2,
+    "h": "Yang didukung bukti",
+    "d": "Gula dibatasi demi pola makan sehat",
+    "gambar": "a boy eating a balanced meal with rice, fish, vegetables and fruit"
+   }
+  ]
+ },
+ {
+  "id": "makanan-adhd-kafein",
+  "setelah": "bagaimana-dengan-kafein-dan-minuman-energi-2",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Minuman energi **bukan untuk anak**",
+  "sumber": "Yang dapat dipengaruhi kafein",
+  "alt": "Ilustrasi \"Minuman energi bukan untuk anak\": Tidur, Sulit terlelap; Denyut jantung, Terasa berdebar; Kecemasan, Lebih gelisah; Efek obat, Konsultasi bila minum stimulan.",
+  "caption": "Hal yang dapat dipengaruhi kafein pada anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidur",
+    "d": "Sulit terlelap",
+    "gambar": "a boy lying awake in bed at night"
+   },
+   {
+    "n": 2,
+    "h": "Denyut jantung",
+    "d": "Terasa berdebar",
+    "gambar": "a boy holding his chest looking uneasy"
+   },
+   {
+    "n": 3,
+    "h": "Kecemasan",
+    "d": "Lebih gelisah",
+    "gambar": "an anxious girl biting her nails"
+   },
+   {
+    "n": 4,
+    "h": "Efek obat",
+    "d": "Konsultasi bila minum stimulan",
+    "gambar": "a doctor talking to a mother with a medicine bottle on the desk"
+   }
+  ]
+ },
+ {
+  "id": "makanan-adhd-obat",
+  "setelah": "bagaimana-menjaga-makan-saat-memakai-obat-adhd-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Kalau **nafsu makannya turun** karena obat",
+  "sumber": "Menjaga makan saat memakai obat",
+  "alt": "Ilustrasi \"Kalau nafsu makannya turun karena obat\": Jadwal makan, Waktunya teratur; Camilan bernutrisi, Di antara waktu makan; Pantau pertumbuhan, Tinggi dan berat; Tanya ahli gizi, Bersama dokter yang merawat.",
+  "caption": "Hal yang disesuaikan bersama tenaga kesehatan bila obat memengaruhi nafsu makan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jadwal makan",
+    "d": "Waktunya teratur",
+    "gambar": "a boy at breakfast with a clock on the wall"
+   },
+   {
+    "n": 2,
+    "h": "Camilan bernutrisi",
+    "d": "Di antara waktu makan",
+    "gambar": "a plate with banana, egg and nuts"
+   },
+   {
+    "n": 3,
+    "h": "Pantau pertumbuhan",
+    "d": "Tinggi dan berat",
+    "gambar": "a nurse measuring a boy's height"
+   },
+   {
+    "n": 4,
+    "h": "Tanya ahli gizi",
+    "d": "Bersama dokter yang merawat",
+    "gambar": "a nutritionist showing food pictures to a mother and boy"
+   }
+  ]
+ }
+]

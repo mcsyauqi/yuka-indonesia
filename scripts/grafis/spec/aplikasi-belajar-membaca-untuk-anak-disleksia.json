@@ -1,0 +1,112 @@
+[
+ {
+  "id": "disleksia-tangkapan-layar-read-along-bahasa",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Anak membaca nyaring, **aplikasi** mendengarkan",
+  "sumber": "Read Along di Google Classroom",
+  "alt": "Ilustrasi \"Anak membaca nyaring, aplikasi mendengarkan\": Guru memberi bacaan, Lewat Classroom; Anak membaca, Dalam bahasa Indonesia; Butuh internet, Suaranya diproses di server.",
+  "caption": "Read Along di Google Classroom. Halaman Bantuan Google mencantumkan Bahasa Indonesia sebagai salah satu bahasa yang didukung (dicek 21 Oktober 2026).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Guru memberi bacaan",
+    "d": "Lewat Classroom",
+    "gambar": "a teacher at a laptop sending a picture of a book to a tablet"
+   },
+   {
+    "n": 2,
+    "h": "Anak membaca",
+    "d": "Dalam bahasa Indonesia",
+    "gambar": "a boy reading aloud to a tablet with an open book on the screen"
+   },
+   {
+    "n": 3,
+    "h": "Butuh internet",
+    "d": "Suaranya diproses di server",
+    "gambar": "a tablet with a small cloud and a signal symbol above it"
+   }
+  ]
+ },
+ {
+  "id": "disleksia-tangkapan-layar-android-klik-untuk-diucapkan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "HP Android bisa **membacakan** untuknya",
+  "sumber": "Fitur Klik untuk Diucapkan",
+  "alt": "Ilustrasi \"HP Android bisa membacakan untuknya\": Buka Setelan, Di HP atau tablet; Pilih Aksesibilitas, Lalu Klik untuk Diucapkan; Pilih teksnya, Teks dibacakan.",
+  "caption": "Di Android berbahasa Indonesia, Select to Speak bernama Klik untuk Diucapkan. Langkahnya menurut Bantuan Aksesibilitas Android (dicek 21 Oktober 2026).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Buka Setelan",
+    "d": "Di HP atau tablet",
+    "gambar": "a hand holding a phone with a big gear symbol on the screen"
+   },
+   {
+    "n": 2,
+    "h": "Pilih Aksesibilitas",
+    "d": "Lalu Klik untuk Diucapkan",
+    "gambar": "a finger tapping a simple person symbol on a phone screen"
+   },
+   {
+    "n": 3,
+    "h": "Pilih teksnya",
+    "d": "Teks dibacakan",
+    "gambar": "a girl listening happily as sound waves come out of a phone with lines of text"
+   }
+  ]
+ },
+ {
+  "id": "disleksia-tangkapan-layar-iphone-ucapkan-layar",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Di iPhone namanya **Ucapkan Layar**",
+  "sumber": "Pengaturan bawaan, tanpa aplikasi tambahan",
+  "alt": "Ilustrasi \"Di iPhone namanya Ucapkan Layar\": Pengaturan, Buka lebih dulu; Aksesibilitas, Cari di daftarnya; Baca & Ucapkan, Nyalakan Ucapkan Layar.",
+  "caption": "Di iPhone berbahasa Indonesia, Speak Screen bernama Ucapkan Layar. Langkahnya menurut Panduan Pengguna iPhone (dicek 21 Oktober 2026).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pengaturan",
+    "d": "Buka lebih dulu",
+    "gambar": "a phone on a table showing a gear symbol"
+   },
+   {
+    "n": 2,
+    "h": "Aksesibilitas",
+    "d": "Cari di daftarnya",
+    "gambar": "a finger scrolling on a phone screen with simple rounded bars"
+   },
+   {
+    "n": 3,
+    "h": "Baca & Ucapkan",
+    "d": "Nyalakan Ucapkan Layar",
+    "gambar": "a phone with a large switch turned on and sound waves"
+   }
+  ]
+ },
+ {
+  "id": "disleksia-tangkapan-layar-edge-mode-baca",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Halaman ramai jadi **mudah dibaca**",
+  "sumber": "Mode Baca di Microsoft Edge",
+  "alt": "Ilustrasi \"Halaman ramai jadi mudah dibaca\": Halaman biasa, Banyak gangguan; Mode Baca, Rapi, bisa dibacakan.",
+  "caption": "Di Microsoft Edge berbahasa Indonesia, mode Baca menyederhanakan halaman web dan alat Baca dengan lantang membacakan isinya (dicek 21 Oktober 2026).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Halaman biasa",
+    "d": "Banyak gangguan",
+    "gambar": "a laptop screen crowded with colorful boxes and banners and a confused boy"
+   },
+   {
+    "n": 2,
+    "h": "Mode Baca",
+    "d": "Rapi, bisa dibacakan",
+    "gambar": "a laptop screen with a clean page of simple lines and a boy with headphones smiling"
+   }
+  ]
+ }
+]

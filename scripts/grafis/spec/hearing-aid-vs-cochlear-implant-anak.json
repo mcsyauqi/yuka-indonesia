@@ -1,0 +1,68 @@
+[
+ {
+  "id": "alat-dengar-beda",
+  "setelah": "pengertian",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang satu **menguatkan**, yang satu mengirim sinyal",
+  "sumber": "Cara kerja dua alat",
+  "alt": "Ilustrasi \"Yang satu menguatkan, yang satu mengirim sinyal\": Hearing aid, Suara diperkuat, tanpa operasi; Cochlear implant, Sinyal listrik ke saraf dengar, perlu operasi.",
+  "caption": "Perbedaan utama alat bantu dengar dan implan koklea.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hearing aid",
+    "d": "Suara diperkuat, tanpa operasi",
+    "gambar": "a girl wearing a small behind the ear hearing aid smiling"
+   },
+   {
+    "n": 2,
+    "h": "Cochlear implant",
+    "d": "Sinyal listrik ke saraf dengar, perlu operasi",
+    "gambar": "a boy with a round cochlear implant processor on the side of his head"
+   }
+  ]
+ },
+ {
+  "id": "alat-dengar-putuskan",
+  "setelah": "keputusan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Pilihannya diambil **bersama tim**",
+  "sumber": "Cara mengambil keputusan",
+  "alt": "Ilustrasi \"Pilihannya diambil bersama tim\": Pahami hasilnya, Dari audiologi; Tentukan tujuan, Bahasa, belajar, rasa aman; Hitung pendampingan, Kontrol, terapi, perawatan; Tanya risiko, Manfaat dan batasnya; Dengar anaknya, Sesuai usianya.",
+  "caption": "Langkah mengambil keputusan tentang alat dengar anak bersama tim profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pahami hasilnya",
+    "d": "Dari audiologi",
+    "gambar": "an audiologist explaining a simple graph to parents"
+   },
+   {
+    "n": 2,
+    "h": "Tentukan tujuan",
+    "d": "Bahasa, belajar, rasa aman",
+    "gambar": "a mother and a father talking with a small child on their lap"
+   },
+   {
+    "n": 3,
+    "h": "Hitung pendampingan",
+    "d": "Kontrol, terapi, perawatan",
+    "gambar": "a calendar with colored marks and a small hearing device"
+   },
+   {
+    "n": 4,
+    "h": "Tanya risiko",
+    "d": "Manfaat dan batasnya",
+    "gambar": "parents asking a surgeon in a clinic"
+   },
+   {
+    "n": 5,
+    "h": "Dengar anaknya",
+    "d": "Sesuai usianya",
+    "gambar": "a boy telling his mother how a device feels"
+   }
+  ]
+ }
+]

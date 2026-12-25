@@ -1,0 +1,104 @@
+[
+ {
+  "id": "baca-monte-tahap",
+  "setelah": "tahapan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dengar bunyinya dulu, **baru lihat hurufnya**",
+  "sumber": "Lima tahap membaca",
+  "alt": "Ilustrasi \"Dengar bunyinya dulu, baru lihat hurufnya\": Kaya bahasa lisan, Bercakap dan dibacakan buku; Permainan bunyi, Tebak bunyi awal; Huruf raba, Ditelusuri dua jari; Menyusun huruf lepas, Dari bunyi yang didengar; Membaca, Kata, frasa, lalu kalimat.",
+  "caption": "Lima tahap belajar membaca ala Montessori. Tiap tahap boleh berlangsung berminggu-minggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kaya bahasa lisan",
+    "d": "Bercakap dan dibacakan buku",
+    "gambar": "a father reading a book to a girl"
+   },
+   {
+    "n": 2,
+    "h": "Permainan bunyi",
+    "d": "Tebak bunyi awal",
+    "gambar": "a mother and a boy playing a guessing game with a shoe"
+   },
+   {
+    "n": 3,
+    "h": "Huruf raba",
+    "d": "Ditelusuri dua jari",
+    "gambar": "a child tracing a textured shape card with two fingers"
+   },
+   {
+    "n": 4,
+    "h": "Menyusun huruf lepas",
+    "d": "Dari bunyi yang didengar",
+    "gambar": "a child arranging blank wooden tiles on a mat"
+   },
+   {
+    "n": 5,
+    "h": "Membaca",
+    "d": "Kata, frasa, lalu kalimat",
+    "gambar": "a girl reading a small book proudly"
+   }
+  ]
+ },
+ {
+  "id": "baca-monte-rumah",
+  "setelah": "aktivitas-rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Cukup **nampan, tepung, dan karton**",
+  "sumber": "Di rumah tanpa alat mahal",
+  "alt": "Ilustrasi \"Cukup nampan, tepung, dan karton\": Keranjang bunyi, 3 sampai 5 benda berbunyi awal sama; Nampan tepung, Menulis dengan jari; Kartu perintah, Baca lalu lakukan; Label benda, Dipasangkan ke bendanya.",
+  "caption": "Contoh kegiatan membaca ala Montessori dengan bahan rumahan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keranjang bunyi",
+    "d": "3 sampai 5 benda berbunyi awal sama",
+    "gambar": "a small basket with a ball, a book and a doll"
+   },
+   {
+    "n": 2,
+    "h": "Nampan tepung",
+    "d": "Menulis dengan jari",
+    "gambar": "a child drawing a line with a finger in a tray of flour"
+   },
+   {
+    "n": 3,
+    "h": "Kartu perintah",
+    "d": "Baca lalu lakukan",
+    "gambar": "a boy jumping happily while holding a card"
+   },
+   {
+    "n": 4,
+    "h": "Label benda",
+    "d": "Dipasangkan ke bendanya",
+    "gambar": "a girl sticking a blank label on a door"
+   }
+  ]
+ },
+ {
+  "id": "baca-monte-hindari",
+  "setelah": "kesalahan",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Lima menit senang **lebih baik** dari setengah jam tegang",
+  "sumber": "Lama sesi",
+  "alt": "Ilustrasi \"Lima menit senang lebih baik dari setengah jam tegang\": Terlalu lama, 30 menit dengan tegang; Cukup, 5 sampai 10 menit dengan senyum.",
+  "caption": "Sesi membaca yang singkat dan menyenangkan lebih efektif daripada sesi panjang yang membuat anak tertekan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu lama",
+    "d": "30 menit dengan tegang",
+    "gambar": "a crying boy at a desk with an angry clock and a stern parent"
+   },
+   {
+    "n": 2,
+    "h": "Cukup",
+    "d": "5 sampai 10 menit dengan senyum",
+    "gambar": "a smiling boy with letter cards on a mat with his mother"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "pekerjaan-disabilitas-kekuatan",
+  "setelah": "bagian-1",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Mulai dari **kekuatannya**, bukan kekurangannya",
+  "sumber": "Contoh kekuatan yang dipetakan",
+  "alt": "Ilustrasi \"Mulai dari kekuatannya, bukan kekurangannya\": Teliti, Menyusun dan memeriksa; Ramah, Melayani pelanggan; Kreatif, Membuat karya; Terampil teknologi, Kerja dengan komputer.",
+  "caption": "Contoh kekuatan yang dapat menjadi dasar memilih pekerjaan bagi penyandang disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Teliti",
+    "d": "Menyusun dan memeriksa",
+    "gambar": "a young woman with hearing aids carefully checking small products"
+   },
+   {
+    "n": 2,
+    "h": "Ramah",
+    "d": "Melayani pelanggan",
+    "gambar": "a young man with Down syndrome greeting a customer at a cafe"
+   },
+   {
+    "n": 3,
+    "h": "Kreatif",
+    "d": "Membuat karya",
+    "gambar": "a young woman in a wheelchair painting a canvas"
+   },
+   {
+    "n": 4,
+    "h": "Terampil teknologi",
+    "d": "Kerja dengan komputer",
+    "gambar": "a blind young man with dark glasses using a laptop with headphones"
+   }
+  ]
+ },
+ {
+  "id": "pekerjaan-disabilitas-akomodasi",
+  "setelah": "bagian-3",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Perubahan kecil, **kerjanya lancar**",
+  "sumber": "Contoh akomodasi kerja",
+  "alt": "Ilustrasi \"Perubahan kecil, kerjanya lancar\": Instruksi tertulis, Atau jadwal bergambar; Meja lebih tenang, Sedikit gangguan; Alat bantu, Sesuai kebutuhan; Istirahat terencana, Waktunya jelas.",
+  "caption": "Contoh akomodasi kerja yang membantu penyandang disabilitas menjalankan tugas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Instruksi tertulis",
+    "d": "Atau jadwal bergambar",
+    "gambar": "a picture schedule on a workshop wall and a worker reading it"
+   },
+   {
+    "n": 2,
+    "h": "Meja lebih tenang",
+    "d": "Sedikit gangguan",
+    "gambar": "a young man working in a calm corner of an office"
+   },
+   {
+    "n": 3,
+    "h": "Alat bantu",
+    "d": "Sesuai kebutuhan",
+    "gambar": "a woman in a wheelchair at a height adjusted desk"
+   },
+   {
+    "n": 4,
+    "h": "Istirahat terencana",
+    "d": "Waktunya jelas",
+    "gambar": "a young worker resting with a drink under a clock"
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "icd-cp-tipe",
+  "setelah": "daftar-kode",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Angka di belakang G80 **ada artinya**",
+  "sumber": "Kode G80 dan artinya",
+  "alt": "Ilustrasi \"Angka di belakang G80 ada artinya\": G80.0, Spastik, keempat anggota gerak; G80.1, Spastik, terutama kedua tungkai; G80.2, Spastik, satu sisi tubuh; G80.3, Diskinetik, gerak tak terkontrol; G80.4, Ataksik, gangguan keseimbangan.",
+  "caption": "Arti beberapa kode G80 untuk cerebral palsy. Penjelasan untuk anak tetap dari dokternya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "G80.0",
+    "d": "Spastik, keempat anggota gerak",
+    "gambar": "a child in a supportive wheelchair with stiff arms and legs highlighted"
+   },
+   {
+    "n": 2,
+    "h": "G80.1",
+    "d": "Spastik, terutama kedua tungkai",
+    "gambar": "a child with a walker and both legs highlighted"
+   },
+   {
+    "n": 3,
+    "h": "G80.2",
+    "d": "Spastik, satu sisi tubuh",
+    "gambar": "a child walking with one arm and leg on the same side highlighted"
+   },
+   {
+    "n": 4,
+    "h": "G80.3",
+    "d": "Diskinetik, gerak tak terkontrol",
+    "gambar": "a child with wavy motion lines around the arms"
+   },
+   {
+    "n": 5,
+    "h": "G80.4",
+    "d": "Ataksik, gangguan keseimbangan",
+    "gambar": "a child walking unsteadily with arms spread"
+   }
+  ]
+ },
+ {
+  "id": "icd-cp-kode",
+  "setelah": "keterbatasan-kode",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Kodenya sama, **anaknya beda**",
+  "sumber": "Yang tidak diceritakan kode",
+  "alt": "Ilustrasi \"Kodenya sama, anaknya beda\": Anak pertama, G80.1, berjalan mandiri; Anak kedua, G80.1, memakai alat bantu.",
+  "caption": "Dua anak dengan kode G80.1 yang sama bisa memiliki kemampuan yang sangat berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anak pertama",
+    "d": "G80.1, berjalan mandiri",
+    "gambar": "a boy with ankle braces walking by himself with a school bag"
+   },
+   {
+    "n": 2,
+    "h": "Anak kedua",
+    "d": "G80.1, memakai alat bantu",
+    "gambar": "a girl walking with a wheeled walker next to a teacher"
+   }
+  ]
+ }
+]

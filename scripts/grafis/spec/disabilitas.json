@@ -1,0 +1,92 @@
+[
+ {
+  "id": "disabilitas-ragam",
+  "setelah": "apa-saja-jenis-disabilitas-2",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Ada yang terlihat, ada yang **tidak**",
+  "sumber": "Ragam disabilitas menurut UU 8/2016",
+  "alt": "Ilustrasi \"Ada yang terlihat, ada yang tidak\": Fisik, Gerak dan mobilitas; Intelektual, Cara belajar dan memahami; Mental, Emosi, perilaku, perkembangan; Sensorik, Penglihatan atau pendengaran.",
+  "caption": "Ragam disabilitas menurut UU Nomor 8 Tahun 2016. Seseorang dapat mengalami lebih dari satu ragam.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisik",
+    "d": "Gerak dan mobilitas",
+    "gambar": "a girl in a wheelchair in a park"
+   },
+   {
+    "n": 2,
+    "h": "Intelektual",
+    "d": "Cara belajar dan memahami",
+    "gambar": "a boy with Down syndrome reading a picture book"
+   },
+   {
+    "n": 3,
+    "h": "Mental",
+    "d": "Emosi, perilaku, perkembangan",
+    "gambar": "a teenage girl sitting calmly with headphones hugging her knees"
+   },
+   {
+    "n": 4,
+    "h": "Sensorik",
+    "d": "Penglihatan atau pendengaran",
+    "gambar": "a blind boy walking with a white cane"
+   }
+  ]
+ },
+ {
+  "id": "disabilitas-hambatan",
+  "setelah": "apa-yang-dimaksud-hambatan-dan-akomodasi-yang-layak-2",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Yang menghalangi itu **tangganya**",
+  "sumber": "Hambatan dan akomodasi yang layak",
+  "alt": "Ilustrasi \"Yang menghalangi itu tangganya\": Hambatan, Tangga tanpa ramp; Akomodasi, Ramp membuat semua bisa masuk.",
+  "caption": "Contoh hambatan di lingkungan dan akomodasi yang layak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hambatan",
+    "d": "Tangga tanpa ramp",
+    "gambar": "a young man in a wheelchair stuck at the bottom of building stairs"
+   },
+   {
+    "n": 2,
+    "h": "Akomodasi",
+    "d": "Ramp membuat semua bisa masuk",
+    "gambar": "a young man in a wheelchair going up a ramp into the same building"
+   }
+  ]
+ },
+ {
+  "id": "disabilitas-hormat",
+  "setelah": "bagaimana-berbicara-tentang-disabilitas-dengan-hormat-2",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Tanya dulu, **baru bantu**",
+  "sumber": "Berbicara dengan hormat",
+  "alt": "Ilustrasi \"Tanya dulu, baru bantu\": Tawarkan (ucapan \"Boleh saya bantu?\"); Dengarkan (ucapan \"Boleh, saya pegang siku Anda\"); Ikuti caranya (ucapan \"Ada trotoar di depan\").",
+  "caption": "Contoh menawarkan bantuan dengan hormat kepada penyandang disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tawarkan",
+    "gambar": "a woman politely talking to a man with a white cane at a street corner",
+    "b": "\"Boleh saya **bantu**?\""
+   },
+   {
+    "n": 2,
+    "h": "Dengarkan",
+    "gambar": "a man with a white cane smiling and answering a woman",
+    "b": "\"Boleh, saya **pegang siku** Anda\""
+   },
+   {
+    "n": 3,
+    "h": "Ikuti caranya",
+    "gambar": "a man with a white cane holding a woman's elbow while walking",
+    "b": "\"Ada **trotoar** di depan\""
+   }
+  ]
+ }
+]

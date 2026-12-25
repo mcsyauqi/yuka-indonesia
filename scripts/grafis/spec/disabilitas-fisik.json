@@ -1,0 +1,44 @@
+[
+ {
+  "id": "dis-fisik-alat",
+  "setelah": "terapi",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Alat bantu itu **ikut tumbuh** bersama anak",
+  "sumber": "Contoh alat bantu",
+  "alt": "Ilustrasi \"Alat bantu itu ikut tumbuh bersama anak\": Kursi roda, Ukurannya pas badan; Walker dan kruk, Menopang saat berjalan; Ortosis, Menyangga sendi; Prostesis, Kaki atau tangan palsu; Alat tulis dan makan, Dimodifikasi.",
+  "caption": "Contoh alat bantu untuk anak dengan disabilitas fisik. Pemilihannya bersama dokter atau fisioterapis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kursi roda",
+    "d": "Ukurannya pas badan",
+    "gambar": "a girl in a well fitted wheelchair"
+   },
+   {
+    "n": 2,
+    "h": "Walker dan kruk",
+    "d": "Menopang saat berjalan",
+    "gambar": "a boy walking with a wheeled walker"
+   },
+   {
+    "n": 3,
+    "h": "Ortosis",
+    "d": "Menyangga sendi",
+    "gambar": "a child's leg with an ankle foot brace in a shoe"
+   },
+   {
+    "n": 4,
+    "h": "Prostesis",
+    "d": "Kaki atau tangan palsu",
+    "gambar": "a boy with a prosthetic leg kicking a ball"
+   },
+   {
+    "n": 5,
+    "h": "Alat tulis dan makan",
+    "d": "Dimodifikasi",
+    "gambar": "a hand holding a spoon with a thick handle"
+   }
+  ]
+ }
+]

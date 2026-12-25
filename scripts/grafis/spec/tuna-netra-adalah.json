@@ -1,0 +1,74 @@
+[
+ {
+  "id": "tuna-netra-akses",
+  "setelah": "bagian-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Yang dibutuhkan itu **akses**, bukan kasihan",
+  "sumber": "Contoh kebutuhan akses",
+  "alt": "Ilustrasi \"Yang dibutuhkan itu akses, bukan kasihan\": Huruf besar, Kontras tinggi; Braille, Dibaca dengan jari; Audio, Pembaca layar; Tongkat, Berjalan mandiri.",
+  "caption": "Contoh kebutuhan akses anak tuna netra yang bisa berbeda-beda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Huruf besar",
+    "d": "Kontras tinggi",
+    "gambar": "a girl with thick glasses looking at a big bold shape on paper"
+   },
+   {
+    "n": 2,
+    "h": "Braille",
+    "d": "Dibaca dengan jari",
+    "gambar": "a boy reading braille dots with his fingertips"
+   },
+   {
+    "n": 3,
+    "h": "Audio",
+    "d": "Pembaca layar",
+    "gambar": "a girl with headphones and a phone smiling with closed eyes"
+   },
+   {
+    "n": 4,
+    "h": "Tongkat",
+    "d": "Berjalan mandiri",
+    "gambar": "a boy with a white cane walking on a path"
+   }
+  ]
+ },
+ {
+  "id": "tuna-netra-bicara",
+  "setelah": "bagian-4",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Jangan bilang **\"di sana\"**, sebutkan arahnya",
+  "sumber": "Contoh berkomunikasi",
+  "alt": "Ilustrasi \"Jangan bilang \"di sana\", sebutkan arahnya\": Sebut namamu (ucapan \"Hai, ini Sari\"); Tawarkan (ucapan \"Mau dibantu?\"); Jelaskan arah (ucapan \"Gelasmu di sebelah kanan piring\"); Beri tahu perubahan (ucapan \"Kursinya Ibu pindahkan ya\").",
+  "caption": "Contoh cara berkomunikasi dengan anak tuna netra: sebut nama, tawarkan bantuan, dan jelaskan arah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebut namamu",
+    "gambar": "a girl greeting a blind boy with a white cane",
+    "b": "\"Hai, ini **Sari**\""
+   },
+   {
+    "n": 2,
+    "h": "Tawarkan",
+    "gambar": "a man offering his elbow to a blind boy",
+    "b": "\"Mau **dibantu**?\""
+   },
+   {
+    "n": 3,
+    "h": "Jelaskan arah",
+    "gambar": "a teacher talking to a blind girl near a table",
+    "b": "\"Gelasmu di **sebelah kanan** piring\""
+   },
+   {
+    "n": 4,
+    "h": "Beri tahu perubahan",
+    "gambar": "a mother moving a chair while telling a blind boy",
+    "b": "\"Kursinya Ibu **pindahkan** ya\""
+   }
+  ]
+ }
+]

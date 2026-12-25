@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aging-autism-tahap",
+  "setelah": "makna",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Autisme tidak berhenti di **masa kanak-kanak**",
+  "sumber": "Dukungan berubah mengikuti usia",
+  "alt": "Ilustrasi \"Autisme tidak berhenti di masa kanak-kanak\": Remaja, Mengenal diri dan pilihan; Dewasa muda, Belajar kerja, hunian; Dewasa madya, Relasi dan kesehatan; Lanjut usia, Rutinitas dan pendamping.",
+  "caption": "Dukungan bagi individu autistik berubah mengikuti tahap hidupnya, dari remaja sampai lanjut usia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Remaja",
+    "d": "Mengenal diri dan pilihan",
+    "gambar": "an autistic teenage boy with headphones drawing at a desk"
+   },
+   {
+    "n": 2,
+    "h": "Dewasa muda",
+    "d": "Belajar kerja, hunian",
+    "gambar": "a young man stacking boxes in a small shop"
+   },
+   {
+    "n": 3,
+    "h": "Dewasa madya",
+    "d": "Relasi dan kesehatan",
+    "gambar": "a middle aged woman talking with a friend on a bench"
+   },
+   {
+    "n": 4,
+    "h": "Lanjut usia",
+    "d": "Rutinitas dan pendamping",
+    "gambar": "an elderly man with a caregiver looking at a photo album"
+   }
+  ]
+ },
+ {
+  "id": "aging-autism-kesehatan",
+  "setelah": "kesehatan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Satu catatan yang **bicara untuknya**",
+  "sumber": "Isi catatan kesehatan",
+  "alt": "Ilustrasi \"Satu catatan yang bicara untuknya\": Daftar obat, Nama dan waktunya; Alergi, Dan riwayat periksa; Cara menenangkan, Yang biasanya berhasil; Cara berkomunikasi, Kata, gambar, tulisan.",
+  "caption": "Isi catatan kesehatan yang mudah dibaca saat berobat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Daftar obat",
+    "d": "Nama dan waktunya",
+    "gambar": "a simple weekly pill organizer on a table"
+   },
+   {
+    "n": 2,
+    "h": "Alergi",
+    "d": "Dan riwayat periksa",
+    "gambar": "a doctor reading a folder"
+   },
+   {
+    "n": 3,
+    "h": "Cara menenangkan",
+    "d": "Yang biasanya berhasil",
+    "gambar": "a man with headphones holding a soft ball"
+   },
+   {
+    "n": 4,
+    "h": "Cara berkomunikasi",
+    "d": "Kata, gambar, tulisan",
+    "gambar": "a woman pointing at a picture board to a nurse"
+   }
+  ]
+ }
+]

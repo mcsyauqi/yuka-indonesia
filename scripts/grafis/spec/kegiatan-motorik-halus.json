@@ -1,0 +1,104 @@
+[
+ {
+  "id": "kegiatan-halus-sesi",
+  "setelah": "struktur-sesi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "20 menit, dan ditutup dengan **rasa berhasil**",
+  "sumber": "Struktur sesi 20 menit",
+  "alt": "Ilustrasi \"20 menit, dan ditutup dengan rasa berhasil\": 3 menit, Pemanasan: dorong dinding; 6 menit, Inti pertama: menjepit pompom; 2 menit, Jeda bergerak; 6 menit, Inti kedua: menggunting; 3 menit, Penutup: kegiatan yang dikuasai.",
+  "caption": "Struktur sesi kegiatan motorik halus selama 20 menit.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "3 menit",
+    "d": "Pemanasan: dorong dinding",
+    "gambar": "a boy pushing a wall with both hands"
+   },
+   {
+    "n": 2,
+    "h": "6 menit",
+    "d": "Inti pertama: menjepit pompom",
+    "gambar": "a girl picking pompoms with a clothespin"
+   },
+   {
+    "n": 3,
+    "h": "2 menit",
+    "d": "Jeda bergerak",
+    "gambar": "a boy standing and stretching his fingers"
+   },
+   {
+    "n": 4,
+    "h": "6 menit",
+    "d": "Inti kedua: menggunting",
+    "gambar": "a girl cutting a straight line on paper with safety scissors"
+   },
+   {
+    "n": 5,
+    "h": "3 menit",
+    "d": "Penutup: kegiatan yang dikuasai",
+    "gambar": "a boy smiling proudly at a finished sticker picture"
+   }
+  ]
+ },
+ {
+  "id": "kegiatan-halus-duduk",
+  "setelah": "lingkungan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Kakinya menggantung, **tangannya ikut sibuk**",
+  "sumber": "Posisi duduk",
+  "alt": "Ilustrasi \"Kakinya menggantung, tangannya ikut sibuk\": Menyulitkan, Kaki menggantung, meja terlalu tinggi; Membantu, Kaki menapak, punggung tersangga, meja setinggi siku.",
+  "caption": "Posisi duduk yang menyulitkan dan yang membantu tangan anak bekerja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menyulitkan",
+    "d": "Kaki menggantung, meja terlalu tinggi",
+    "gambar": "a small boy on a tall chair with dangling feet reaching up to a high table"
+   },
+   {
+    "n": 2,
+    "h": "Membantu",
+    "d": "Kaki menapak, punggung tersangga, meja setinggi siku",
+    "gambar": "a small boy sitting with feet on a wooden box, back supported, table at elbow height"
+   }
+  ]
+ },
+ {
+  "id": "kegiatan-halus-sulit",
+  "setelah": "grading",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Bukan ganti kegiatan, **ganti tingkatnya**",
+  "sumber": "Menaikkan dan menurunkan kesulitan",
+  "alt": "Ilustrasi \"Bukan ganti kegiatan, ganti tingkatnya\": Lebih mudah, Manik besar; Lebih sulit, Manik kecil; Lebih mudah, Benda ditahan pendamping; Lebih sulit, Ditahan sendiri.",
+  "caption": "Contoh mengubah tingkat kesulitan tanpa mengganti kegiatannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lebih mudah",
+    "d": "Manik besar",
+    "gambar": "a child's hand threading large wooden beads"
+   },
+   {
+    "n": 2,
+    "h": "Lebih sulit",
+    "d": "Manik kecil",
+    "gambar": "a child's hand threading tiny beads"
+   },
+   {
+    "n": 3,
+    "h": "Lebih mudah",
+    "d": "Benda ditahan pendamping",
+    "gambar": "a mother holding a paper while a boy cuts it"
+   },
+   {
+    "n": 4,
+    "h": "Lebih sulit",
+    "d": "Ditahan sendiri",
+    "gambar": "a boy holding and cutting a paper by himself"
+   }
+  ]
+ }
+]

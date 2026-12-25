@@ -1,0 +1,38 @@
+[
+ {
+  "id": "adhd-adalah-kelas",
+  "setelah": "penanganan",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Bukan dihukum, **kursinya dipindah**",
+  "sumber": "Mengubah lingkungan belajar",
+  "alt": "Ilustrasi \"Bukan dihukum, kursinya dipindah\": Duduk di depan, Jauh dari jendela; Tugas dipecah, Satu bagian dulu; Timer dan checklist, Waktunya kelihatan; Boleh bergerak, Dengan bola duduk.",
+  "caption": "Contoh modifikasi lingkungan belajar untuk anak dengan ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk di depan",
+    "d": "Jauh dari jendela",
+    "gambar": "a boy sitting in the front row near the teacher"
+   },
+   {
+    "n": 2,
+    "h": "Tugas dipecah",
+    "d": "Satu bagian dulu",
+    "gambar": "a hand folding a worksheet into small sections"
+   },
+   {
+    "n": 3,
+    "h": "Timer dan checklist",
+    "d": "Waktunya kelihatan",
+    "gambar": "a visual timer and a picture checklist on a desk"
+   },
+   {
+    "n": 4,
+    "h": "Boleh bergerak",
+    "d": "Dengan bola duduk",
+    "gambar": "a girl sitting on a therapy ball at her desk"
+   }
+  ]
+ }
+]

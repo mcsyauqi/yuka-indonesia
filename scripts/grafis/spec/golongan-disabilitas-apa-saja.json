@@ -1,0 +1,56 @@
+[
+ {
+  "id": "golongan-dis-ganda",
+  "setelah": "ganda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Dua ragam sekaligus, **bukan dua paket terpisah**",
+  "sumber": "Disabilitas ganda atau multi",
+  "alt": "Ilustrasi \"Dua ragam sekaligus, bukan dua paket terpisah\": Ditumpuk, Dua layanan berjalan sendiri-sendiri; Dirancang bersama, Satu rencana, semua saling tahu.",
+  "caption": "Disabilitas ganda membutuhkan dukungan yang dirancang bersama, bukan sekadar menumpuk dua layanan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ditumpuk",
+    "d": "Dua layanan berjalan sendiri-sendiri",
+    "gambar": "a girl in a wheelchair with dark glasses between two therapists pulling in different directions"
+   },
+   {
+    "n": 2,
+    "h": "Dirancang bersama",
+    "d": "Satu rencana, semua saling tahu",
+    "gambar": "a girl in a wheelchair with dark glasses with two therapists and her mother around one table"
+   }
+  ]
+ },
+ {
+  "id": "golongan-dis-akomodasi",
+  "setelah": "praktik",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Kategorinya sama, **kebutuhannya bisa beda**",
+  "sumber": "Penerapan di berbagai tempat",
+  "alt": "Ilustrasi \"Kategorinya sama, kebutuhannya bisa beda\": Sekolah, Petakan hambatan belajarnya; Tempat kerja, Fokus pada tugas utamanya; Layanan umum, Informasi lewat beragam cara.",
+  "caption": "Contoh penerapan akomodasi di sekolah, tempat kerja, dan layanan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah",
+    "d": "Petakan hambatan belajarnya",
+    "gambar": "a teacher and a girl with a hearing aid looking at a worksheet"
+   },
+   {
+    "n": 2,
+    "h": "Tempat kerja",
+    "d": "Fokus pada tugas utamanya",
+    "gambar": "a man in a wheelchair working at an adjusted desk"
+   },
+   {
+    "n": 3,
+    "h": "Layanan umum",
+    "d": "Informasi lewat beragam cara",
+    "gambar": "an officer showing a large print form to an old man with thick glasses"
+   }
+  ]
+ }
+]

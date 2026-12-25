@@ -1,0 +1,38 @@
+[
+ {
+  "id": "contoh-mk-adaptasi",
+  "setelah": "abk",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Belum bisa melompat? **Pecah gerakannya**",
+  "sumber": "Adaptasi untuk ABK",
+  "alt": "Ilustrasi \"Belum bisa melompat? Pecah gerakannya\": Jongkok lalu berdiri, Dengan cepat; Lompat, dua tangan dipegang, Oleh pendamping; Lompat, satu tangan, Bantuan dikurangi; Lompat mandiri, Rayakan!.",
+  "caption": "Contoh memecah gerakan melompat menjadi langkah kecil untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jongkok lalu berdiri",
+    "d": "Dengan cepat",
+    "gambar": "a boy squatting on a mat"
+   },
+   {
+    "n": 2,
+    "h": "Lompat, dua tangan dipegang",
+    "d": "Oleh pendamping",
+    "gambar": "a boy jumping while his father holds both his hands"
+   },
+   {
+    "n": 3,
+    "h": "Lompat, satu tangan",
+    "d": "Bantuan dikurangi",
+    "gambar": "a boy jumping holding one hand of his father"
+   },
+   {
+    "n": 4,
+    "h": "Lompat mandiri",
+    "d": "Rayakan!",
+    "gambar": "a boy jumping alone happily"
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "bahasa-rungu-jalur",
+  "setelah": "empat-jalur-komunikasi-yang-dipakai-anak-tuli",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Boleh dipakai **bersamaan**",
+  "sumber": "Empat jalur komunikasi",
+  "alt": "Ilustrasi \"Boleh dipakai bersamaan\": Bahasa isyarat, Bahasa visual yang utuh; Oral dan auditori, Alat bantu dengar dan terapi; Membaca ujaran, Pelengkap, bukan tulang punggung; Komunikasi total, Semua saluran sekaligus.",
+  "caption": "Empat jalur komunikasi anak Tuli yang sering dipakai bersamaan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa isyarat",
+    "d": "Bahasa visual yang utuh",
+    "gambar": "a deaf girl and her father signing to each other"
+   },
+   {
+    "n": 2,
+    "h": "Oral dan auditori",
+    "d": "Alat bantu dengar dan terapi",
+    "gambar": "a boy with a hearing aid practicing with a speech therapist"
+   },
+   {
+    "n": 3,
+    "h": "Membaca ujaran",
+    "d": "Pelengkap, bukan tulang punggung",
+    "gambar": "a girl watching her mother's lips closely"
+   },
+   {
+    "n": 4,
+    "h": "Komunikasi total",
+    "d": "Semua saluran sekaligus",
+    "gambar": "a boy with a drawing, a picture card and hand gestures talking to a teacher"
+   }
+  ]
+ },
+ {
+  "id": "bahasa-rungu-rumah",
+  "setelah": "langkah-praktis-untuk-orang-tua",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tiga momen sehari, **sekeluarga**",
+  "sumber": "Bangun rutinitas bahasa",
+  "alt": "Ilustrasi \"Tiga momen sehari, sekeluarga\": Makan pagi, Semua ikut berisyarat; Mandi sore, Kata yang berulang tiap hari; Sebelum tidur, Cerita kemarin dan besok.",
+  "caption": "Contoh tiga momen tetap untuk membangun bahasa di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Makan pagi",
+    "d": "Semua ikut berisyarat",
+    "gambar": "a family of four signing at breakfast table"
+   },
+   {
+    "n": 2,
+    "h": "Mandi sore",
+    "d": "Kata yang berulang tiap hari",
+    "gambar": "a mother signing to her son next to a bathtub"
+   },
+   {
+    "n": 3,
+    "h": "Sebelum tidur",
+    "d": "Cerita kemarin dan besok",
+    "gambar": "a father telling a story with hand gestures to a girl in bed"
+   }
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "aac-rumah-cara",
+  "setelah": "apa-itu-augmentative-communication-dan-aac-2",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Bicara itu **banyak jalannya**",
+  "sumber": "Bentuk AAC",
+  "alt": "Ilustrasi \"Bicara itu banyak jalannya\": Gestur, Tanpa alat; Kartu gambar, Satu gambar satu pesan; Papan komunikasi, Banyak pilihan sekaligus; Perangkat suara, Ditekan, lalu berbunyi.",
+  "caption": "Contoh cara berkomunikasi yang termasuk AAC, dari yang tanpa alat sampai yang memakai perangkat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gestur",
+    "d": "Tanpa alat",
+    "gambar": "a girl waving and pointing with her hand"
+   },
+   {
+    "n": 2,
+    "h": "Kartu gambar",
+    "d": "Satu gambar satu pesan",
+    "gambar": "a boy holding up a picture card of a cup"
+   },
+   {
+    "n": 3,
+    "h": "Papan komunikasi",
+    "d": "Banyak pilihan sekaligus",
+    "gambar": "a girl pointing at a board with small pictures"
+   },
+   {
+    "n": 4,
+    "h": "Perangkat suara",
+    "d": "Ditekan, lalu berbunyi",
+    "gambar": "a boy pressing a big button device on a table"
+   }
+  ]
+ },
+ {
+  "id": "aac-rumah-contoh",
+  "setelah": "bagaimana-keluarga-memodelkan-aac-di-rumah-2",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Tunjuk simbolnya **sambil bicara**",
+  "sumber": "Memodelkan AAC di rumah",
+  "alt": "Ilustrasi \"Tunjuk simbolnya sambil bicara\": Sentuh sambil bicara (ucapan \"Ayo main lagi\"); Beri waktu (ucapan \"...\"); Tidak harus meniru (ucapan \"Tidak apa-apa, lain kali\").",
+  "caption": "Contoh memodelkan AAC: orang dewasa menyentuh simbol sambil berbicara, menunggu, dan tidak menuntut anak meniru.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sentuh sambil bicara",
+    "gambar": "a father touching a picture board while playing with a toy ball with his son",
+    "b": "\"Ayo **main** lagi\""
+   },
+   {
+    "n": 2,
+    "h": "Beri waktu",
+    "gambar": "a father smiling and waiting quietly while his son looks at the board",
+    "b": "\"...\""
+   },
+   {
+    "n": 3,
+    "h": "Tidak harus meniru",
+    "gambar": "a boy laughing with a ball, his father happy beside him",
+    "b": "\"Tidak apa-apa, **lain kali**\""
+   }
+  ]
+ },
+ {
+  "id": "aac-rumah-kata",
+  "setelah": "kosakata-apa-yang-perlu-tersedia-2",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Sediakan juga kata untuk **menolak**",
+  "sumber": "Kosakata yang perlu ada",
+  "alt": "Ilustrasi \"Sediakan juga kata untuk menolak\": Berhenti, Saat tidak nyaman; Bantuan, Saat kesulitan; Sakit, Saat tubuh tidak enak; Selesai, Saat sudah cukup.",
+  "caption": "Kosakata inti membantu anak menyampaikan lebih dari sekadar permintaan makanan atau mainan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berhenti",
+    "d": "Saat tidak nyaman",
+    "gambar": "a girl holding out her palm to say stop"
+   },
+   {
+    "n": 2,
+    "h": "Bantuan",
+    "d": "Saat kesulitan",
+    "gambar": "a boy struggling with a jar lid looking at his mother"
+   },
+   {
+    "n": 3,
+    "h": "Sakit",
+    "d": "Saat tubuh tidak enak",
+    "gambar": "a boy touching his stomach with a sad face"
+   },
+   {
+    "n": 4,
+    "h": "Selesai",
+    "d": "Saat sudah cukup",
+    "gambar": "a girl pushing her empty plate away with a smile"
+   }
+  ]
+ }
+]

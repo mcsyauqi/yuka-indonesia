@@ -1,0 +1,38 @@
+[
+ {
+  "id": "hafiz-cara",
+  "setelah": "proses-menghafal-yang-unik",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Pendek, berulang, **tenang**",
+  "sumber": "Cara menghafal yang disesuaikan",
+  "alt": "Ilustrasi \"Pendek, berulang, tenang\": 15 sampai 20 menit, Lalu istirahat; Diulang konsisten, Temponya sama; Suasana tenang, Cahaya lembut; Bagian dari rutinitas, Setiap hari.",
+  "caption": "Penyesuaian cara menghafal yang diceritakan dalam artikel ini. Ilustrasi suasana, bukan foto Ilham.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "15 sampai 20 menit",
+    "d": "Lalu istirahat",
+    "gambar": "a small clock next to an open book on a wooden book stand"
+   },
+   {
+    "n": 2,
+    "h": "Diulang konsisten",
+    "d": "Temponya sama",
+    "gambar": "a stack of small cards with a circular arrow"
+   },
+   {
+    "n": 3,
+    "h": "Suasana tenang",
+    "d": "Cahaya lembut",
+    "gambar": "a quiet empty room with a rug and a soft lamp"
+   },
+   {
+    "n": 4,
+    "h": "Bagian dari rutinitas",
+    "d": "Setiap hari",
+    "gambar": "a wall schedule with picture cards"
+   }
+  ]
+ }
+]

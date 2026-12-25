@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ajar-mandiri-pecah",
+  "setelah": "apa-itu-analisis-tugas-2",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Menyiapkan minum itu **banyak langkahnya**",
+  "sumber": "Contoh analisis tugas",
+  "alt": "Ilustrasi \"Menyiapkan minum itu banyak langkahnya\": Ambil gelas, Langkah pertama; Taruh di meja, Di tempat rata; Tuang air, Pelan-pelan; Minum, Lalu kembalikan gelas.",
+  "caption": "Contoh analisis tugas: menyiapkan minum dipecah menjadi langkah kecil yang bisa diamati.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ambil gelas",
+    "d": "Langkah pertama",
+    "gambar": "a boy taking a plastic cup from a low shelf"
+   },
+   {
+    "n": 2,
+    "h": "Taruh di meja",
+    "d": "Di tempat rata",
+    "gambar": "a boy placing a plastic cup on a table"
+   },
+   {
+    "n": 3,
+    "h": "Tuang air",
+    "d": "Pelan-pelan",
+    "gambar": "a boy pouring water from a small jug into a cup"
+   },
+   {
+    "n": 4,
+    "h": "Minum",
+    "d": "Lalu kembalikan gelas",
+    "gambar": "a boy drinking water proudly"
+   }
+  ]
+ },
+ {
+  "id": "ajar-mandiri-bantuan",
+  "setelah": "bagaimana-memberi-dan-mengurangi-bantuan-2",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Bantuannya **dikurangi** pelan-pelan",
+  "sumber": "Memberi dan mengurangi bantuan",
+  "alt": "Ilustrasi \"Bantuannya dikurangi pelan-pelan\": Dibantu tangan, Bila aman dan anak setuju; Diberi contoh, Anak melihat lalu mencoba; Isyarat saja, Tunjuk langkahnya; Sendiri, Bantuan sudah lepas.",
+  "caption": "Contoh bantuan yang dikurangi secara bertahap agar anak tidak bergantung tanpa sengaja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dibantu tangan",
+    "d": "Bila aman dan anak setuju",
+    "gambar": "a mother gently guiding her son's hands to put on a shirt"
+   },
+   {
+    "n": 2,
+    "h": "Diberi contoh",
+    "d": "Anak melihat lalu mencoba",
+    "gambar": "a mother putting on her own cardigan while her son copies"
+   },
+   {
+    "n": 3,
+    "h": "Isyarat saja",
+    "d": "Tunjuk langkahnya",
+    "gambar": "a mother pointing at a shirt while her son puts it on"
+   },
+   {
+    "n": 4,
+    "h": "Sendiri",
+    "d": "Bantuan sudah lepas",
+    "gambar": "a boy buttoning his shirt alone in front of a mirror"
+   }
+  ]
+ },
+ {
+  "id": "ajar-mandiri-tempat",
+  "setelah": "bagaimana-menggeneralisasi-keterampilan-2",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Bisa di rumah, **belum tentu** langsung bisa di luar",
+  "sumber": "Latih di waktu, orang, dan tempat berbeda",
+  "alt": "Ilustrasi \"Bisa di rumah, belum tentu langsung bisa di luar\": Di rumah, Bersama ibu; Di sekolah, Bersama guru; Di rumah nenek, Wastafelnya beda.",
+  "caption": "Keterampilan yang sama dilatih di tempat berbeda secara bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di rumah",
+    "d": "Bersama ibu",
+    "gambar": "a girl washing her hands at a home sink with her mother"
+   },
+   {
+    "n": 2,
+    "h": "Di sekolah",
+    "d": "Bersama guru",
+    "gambar": "a girl washing her hands at a school sink with a teacher"
+   },
+   {
+    "n": 3,
+    "h": "Di rumah nenek",
+    "d": "Wastafelnya beda",
+    "gambar": "a girl washing her hands at an outdoor water tap with her grandmother"
+   }
+  ]
+ }
+]

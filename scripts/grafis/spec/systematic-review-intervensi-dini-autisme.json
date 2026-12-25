@@ -1,0 +1,110 @@
+[
+ {
+  "id": "review-autis-beda",
+  "setelah": "mengapa-hasil-systematic-review-dapat-berbeda-2",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Penelitiannya banyak, kok **hasilnya beda**?",
+  "sumber": "Mengapa hasil review berbeda",
+  "alt": "Ilustrasi \"Penelitiannya banyak, kok hasilnya beda?\": Kriteria studi, Mana yang ikut dihitung; Hasil yang diukur, Bicara, bermain, atau lainnya; Kelompok usia, Bayi beda dengan prasekolah; Cara menganalisis, Rumus dan pendekatannya.",
+  "caption": "Empat hal yang membuat hasil systematic review dapat berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kriteria studi",
+    "d": "Mana yang ikut dihitung",
+    "gambar": "a researcher sorting papers into two boxes"
+   },
+   {
+    "n": 2,
+    "h": "Hasil yang diukur",
+    "d": "Bicara, bermain, atau lainnya",
+    "gambar": "a clipboard with small icons of a speech bubble and a toy"
+   },
+   {
+    "n": 3,
+    "h": "Kelompok usia",
+    "d": "Bayi beda dengan prasekolah",
+    "gambar": "a toddler and a preschool child standing next to each other"
+   },
+   {
+    "n": 4,
+    "h": "Cara menganalisis",
+    "d": "Rumus dan pendekatannya",
+    "gambar": "a researcher looking at a simple chart on a laptop"
+   }
+  ]
+ },
+ {
+  "id": "review-autis-hasil",
+  "setelah": "outcome-apa-yang-sebaiknya-diperhatikan-2",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Jangan cuma lihat **skor gejala**",
+  "sumber": "Hasil yang perlu diperhatikan",
+  "alt": "Ilustrasi \"Jangan cuma lihat skor gejala\": Komunikasi, Pesannya tersampaikan; Kemandirian, Dalam keseharian; Kualitas hidup, Anak dan keluarga; Stres keluarga, Ikut dihitung.",
+  "caption": "Hasil lain yang perlu diperhatikan selain skor gejala.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Pesannya tersampaikan",
+    "gambar": "a boy showing a picture card to his mother"
+   },
+   {
+    "n": 2,
+    "h": "Kemandirian",
+    "d": "Dalam keseharian",
+    "gambar": "a girl putting on her shoes"
+   },
+   {
+    "n": 3,
+    "h": "Kualitas hidup",
+    "d": "Anak dan keluarga",
+    "gambar": "a happy family sitting on grass"
+   },
+   {
+    "n": 4,
+    "h": "Stres keluarga",
+    "d": "Ikut dihitung",
+    "gambar": "a tired mother resting while a father plays with the child"
+   }
+  ]
+ },
+ {
+  "id": "review-autis-tanya",
+  "setelah": "bagaimana-keluarga-menggunakan-bukti-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Boleh bertanya, boleh juga **berhenti**",
+  "sumber": "Memakai bukti saat memilih layanan",
+  "alt": "Ilustrasi \"Boleh bertanya, boleh juga berhenti\": Tujuannya apa, Dan bagaimana dievaluasi; Siapa yang menangani, Kompetensinya; Beban waktu dan biaya, Sanggup dijalani; Bisa berhenti, Dan ada alternatifnya.",
+  "caption": "Pertanyaan keluarga saat memilih layanan intervensi dini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuannya apa",
+    "d": "Dan bagaimana dievaluasi",
+    "gambar": "parents talking with a therapist over a paper with a star"
+   },
+   {
+    "n": 2,
+    "h": "Siapa yang menangani",
+    "d": "Kompetensinya",
+    "gambar": "a therapist showing a certificate on the wall"
+   },
+   {
+    "n": 3,
+    "h": "Beban waktu dan biaya",
+    "d": "Sanggup dijalani",
+    "gambar": "a mother looking at a calendar and coins"
+   },
+   {
+    "n": 4,
+    "h": "Bisa berhenti",
+    "d": "Dan ada alternatifnya",
+    "gambar": "a mother and a boy choosing between two paths"
+   }
+  ]
+ }
+]

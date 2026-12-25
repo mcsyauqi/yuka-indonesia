@@ -1,0 +1,104 @@
+[
+ {
+  "id": "yayasan-sos-kelola",
+  "setelah": "apa-yang-menunjukkan-tata-kelola-yang-sehat-2",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Yang mengurus dan yang mengawasi **jangan sama**",
+  "sumber": "Tata kelola yang sehat",
+  "alt": "Ilustrasi \"Yang mengurus dan yang mengawasi jangan sama\": Pembina, Peran terpisah; Pengurus, Menjalankan kegiatan; Pengawas, Memeriksa jalannya.",
+  "caption": "Pemisahan peran dalam tata kelola yayasan yang sehat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pembina",
+    "d": "Peran terpisah",
+    "gambar": "a senior woman with glasses sitting at a round table"
+   },
+   {
+    "n": 2,
+    "h": "Pengurus",
+    "d": "Menjalankan kegiatan",
+    "gambar": "a young man and woman organizing boxes and papers"
+   },
+   {
+    "n": 3,
+    "h": "Pengawas",
+    "d": "Memeriksa jalannya",
+    "gambar": "a man with a magnifying glass checking a report"
+   }
+  ]
+ },
+ {
+  "id": "yayasan-sos-inklusif",
+  "setelah": "bagaimana-menilai-program-sosial-yang-inklusif-2",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Foto dan kisahnya **bukan milik kita**",
+  "sumber": "Program sosial yang inklusif",
+  "alt": "Ilustrasi \"Foto dan kisahnya bukan milik kita\": Melibatkan peserta, Sejak merancang; Mudah diakses, Fisik dan komunikasi; Melindungi anak, Dan orang rentan; Izin sebelum memotret, Dan sebelum bercerita.",
+  "caption": "Tanda program sosial yang inklusif.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Melibatkan peserta",
+    "d": "Sejak merancang",
+    "gambar": "people with and without disabilities planning together at a table"
+   },
+   {
+    "n": 2,
+    "h": "Mudah diakses",
+    "d": "Fisik dan komunikasi",
+    "gambar": "a woman in a wheelchair entering a hall with a sign language interpreter"
+   },
+   {
+    "n": 3,
+    "h": "Melindungi anak",
+    "d": "Dan orang rentan",
+    "gambar": "a caring adult holding a child's hand under an umbrella"
+   },
+   {
+    "n": 4,
+    "h": "Izin sebelum memotret",
+    "d": "Dan sebelum bercerita",
+    "gambar": "a volunteer with a camera asking permission from a mother and child"
+   }
+  ]
+ },
+ {
+  "id": "yayasan-sos-dampak",
+  "setelah": "bagaimana-menilai-dampak-tanpa-terjebak-angka-besar-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Seribu paket itu **belum tentu** dampak",
+  "sumber": "Menilai dampak",
+  "alt": "Ilustrasi \"Seribu paket itu belum tentu dampak\": Apa yang berubah, Bukan hanya jumlahnya; Siapa yang bilang, Pesertanya sendiri?; Berapa lama bertahan, Setelah program selesai; Siapa yang belum terjangkau, Dan apa rencananya.",
+  "caption": "Pertanyaan untuk menilai dampak yayasan sosial tanpa terjebak angka besar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Apa yang berubah",
+    "d": "Bukan hanya jumlahnya",
+    "gambar": "a girl happily reading a book at home"
+   },
+   {
+    "n": 2,
+    "h": "Siapa yang bilang",
+    "d": "Pesertanya sendiri?",
+    "gambar": "a mother speaking into a recorder held by a staff member"
+   },
+   {
+    "n": 3,
+    "h": "Berapa lama bertahan",
+    "d": "Setelah program selesai",
+    "gambar": "a small plant growing next to a calendar"
+   },
+   {
+    "n": 4,
+    "h": "Siapa yang belum terjangkau",
+    "d": "Dan apa rencananya",
+    "gambar": "a remote small house on a hill far from a village"
+   }
+  ]
+ }
+]

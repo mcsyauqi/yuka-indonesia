@@ -1,0 +1,74 @@
+[
+ {
+  "id": "mk-contoh-hari",
+  "setelah": "pagi-malam",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bangun tidur pun **sudah latihan**",
+  "sumber": "Motorik kasar dari pagi sampai malam",
+  "alt": "Ilustrasi \"Bangun tidur pun sudah latihan\": Pagi, Berdiri satu kaki pakai sandal; Siang, Membawa piring ke meja; Sore, Menendang bola; Malam, Naik tangga ke kamar.",
+  "caption": "Contoh motorik kasar dalam rutinitas anak dari pagi sampai malam.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pagi",
+    "d": "Berdiri satu kaki pakai sandal",
+    "gambar": "a boy balancing on one leg putting on a sandal"
+   },
+   {
+    "n": 2,
+    "h": "Siang",
+    "d": "Membawa piring ke meja",
+    "gambar": "a girl walking carefully with a plate"
+   },
+   {
+    "n": 3,
+    "h": "Sore",
+    "d": "Menendang bola",
+    "gambar": "a boy kicking a plastic ball in a yard"
+   },
+   {
+    "n": 4,
+    "h": "Malam",
+    "d": "Naik tangga ke kamar",
+    "gambar": "a girl climbing stairs holding the rail with her father behind"
+   }
+  ]
+ },
+ {
+  "id": "mk-contoh-tanda",
+  "setelah": "tanda-waspada",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Lebih cepat dicek, **lebih cepat tenang**",
+  "sumber": "Tanda perlu perhatian lebih",
+  "alt": "Ilustrasi \"Lebih cepat dicek, lebih cepat tenang\": Belum duduk sendiri, Sekitar usia 9 bulan; Belum berjalan mandiri, Pada usia 18 bulan; Kanan dan kiri beda, Jelas tidak sama; Kaku atau lemas, Tidak seperti biasanya.",
+  "caption": "Tanda motorik kasar yang perlu didiskusikan dengan dokter anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belum duduk sendiri",
+    "d": "Sekitar usia 9 bulan",
+    "gambar": "a baby leaning on pillows unable to sit"
+   },
+   {
+    "n": 2,
+    "h": "Belum berjalan mandiri",
+    "d": "Pada usia 18 bulan",
+    "gambar": "a toddler sitting on the floor while another child walks"
+   },
+   {
+    "n": 3,
+    "h": "Kanan dan kiri beda",
+    "d": "Jelas tidak sama",
+    "gambar": "a baby moving only one arm"
+   },
+   {
+    "n": 4,
+    "h": "Kaku atau lemas",
+    "d": "Tidak seperti biasanya",
+    "gambar": "a mother holding a baby with stiff legs"
+   }
+  ]
+ }
+]

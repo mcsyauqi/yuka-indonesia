@@ -1,0 +1,68 @@
+[
+ {
+  "id": "main-kasar-durasi",
+  "setelah": "durasi",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Berapa menit sehari **anak perlu bergerak**?",
+  "sumber": "Anjuran WHO dan NHS",
+  "alt": "Ilustrasi \"Berapa menit sehari anak perlu bergerak?\": 180 menit, Usia 1 sampai 4 tahun, disebar seharian; 60 menit, Usia 5 sampai 18 tahun, rata-rata per hari; 20 menit, Usia 5 sampai 18 tahun dengan disabilitas, boleh dipecah.",
+  "caption": "Anjuran durasi aktivitas fisik anak menurut usia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "180 menit",
+    "d": "Usia 1 sampai 4 tahun, disebar seharian",
+    "gambar": "a toddler running and a preschooler climbing pillows"
+   },
+   {
+    "n": 2,
+    "h": "60 menit",
+    "d": "Usia 5 sampai 18 tahun, rata-rata per hari",
+    "gambar": "a school girl riding a bicycle and a boy playing football"
+   },
+   {
+    "n": 3,
+    "h": "20 menit",
+    "d": "Usia 5 sampai 18 tahun dengan disabilitas, boleh dipecah",
+    "gambar": "a boy in a wheelchair throwing a ball"
+   }
+  ]
+ },
+ {
+  "id": "main-kasar-rumah",
+  "setelah": "rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bantal, lakban, **botol bekas**",
+  "sumber": "Permainan di rumah",
+  "alt": "Ilustrasi \"Bantal, lakban, botol bekas\": Meniti lakban, Garis warna di lantai; Rintangan bantal, Rendah dan empuk; Boling botol, Bola dari kaus kaki; Bawa cucian, Gerak yang berguna.",
+  "caption": "Contoh permainan motorik kasar di rumah dengan barang yang ada.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Meniti lakban",
+    "d": "Garis warna di lantai",
+    "gambar": "a girl walking on a colored tape line on the floor"
+   },
+   {
+    "n": 2,
+    "h": "Rintangan bantal",
+    "d": "Rendah dan empuk",
+    "gambar": "a boy crawling over pillows"
+   },
+   {
+    "n": 3,
+    "h": "Boling botol",
+    "d": "Bola dari kaus kaki",
+    "gambar": "a boy rolling a sock ball toward plastic bottles"
+   },
+   {
+    "n": 4,
+    "h": "Bawa cucian",
+    "d": "Gerak yang berguna",
+    "gambar": "a girl carrying a laundry basket"
+   }
+  ]
+ }
+]

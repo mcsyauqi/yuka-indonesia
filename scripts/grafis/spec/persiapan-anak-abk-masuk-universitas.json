@@ -1,0 +1,38 @@
+[
+ {
+  "id": "universitas-dokumen",
+  "setelah": "dokumen",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Kumpulkan di **awal kelas 12**",
+  "sumber": "Dokumen yang disiapkan",
+  "alt": "Ilustrasi \"Kumpulkan di awal kelas 12\": Surat keterangan disabilitas, Dari dokter atau psikolog; Hasil asesmen terbaru, Bila ada; Surat dari sekolah, Ragam disabilitas dan capaian; Catatan akomodasi, Yang pernah membantu.",
+  "caption": "Dokumen untuk mengajukan akomodasi kuliah. Persyaratan akhir mengikuti jalur seleksinya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Surat keterangan disabilitas",
+    "d": "Dari dokter atau psikolog",
+    "gambar": "a doctor handing a paper to a teenage boy in a wheelchair"
+   },
+   {
+    "n": 2,
+    "h": "Hasil asesmen terbaru",
+    "d": "Bila ada",
+    "gambar": "a folder with charts and a pencil"
+   },
+   {
+    "n": 3,
+    "h": "Surat dari sekolah",
+    "d": "Ragam disabilitas dan capaian",
+    "gambar": "a teacher giving an envelope to a teenage girl with a hearing aid"
+   },
+   {
+    "n": 4,
+    "h": "Catatan akomodasi",
+    "d": "Yang pernah membantu",
+    "gambar": "a notebook with a clock icon and a quiet room icon"
+   }
+  ]
+ }
+]

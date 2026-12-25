@@ -1,0 +1,74 @@
+[
+ {
+  "id": "mengajar-disleksia-urutan",
+  "setelah": "bagian-2",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dari **bunyi** dulu, baru kalimat",
+  "sumber": "Urutan latihan membaca",
+  "alt": "Ilustrasi \"Dari bunyi dulu, baru kalimat\": Bunyi, Dengar dan ucapkan; Huruf, Hubungkan dengan bunyinya; Suku kata, Ketuk atau susun; Kata dan kalimat, Satu pola per sesi.",
+  "caption": "Urutan latihan membaca untuk anak disleksia, dari unit kecil ke unit yang lebih kompleks.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bunyi",
+    "d": "Dengar dan ucapkan",
+    "gambar": "a teacher cupping her ear while a boy says a sound"
+   },
+   {
+    "n": 2,
+    "h": "Huruf",
+    "d": "Hubungkan dengan bunyinya",
+    "gambar": "a girl touching a big wooden letter shape"
+   },
+   {
+    "n": 3,
+    "h": "Suku kata",
+    "d": "Ketuk atau susun",
+    "gambar": "a boy tapping two drums with his hands"
+   },
+   {
+    "n": 4,
+    "h": "Kata dan kalimat",
+    "d": "Satu pola per sesi",
+    "gambar": "a girl reading a very short book proudly"
+   }
+  ]
+ },
+ {
+  "id": "mengajar-disleksia-lancar",
+  "setelah": "bagian-3",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Baca bersama dulu, **baru sendiri**",
+  "sumber": "Membangun kelancaran tanpa tekanan",
+  "alt": "Ilustrasi \"Baca bersama dulu, baru sendiri\": Dicontohkan (ucapan \"Dengar Ayah dulu ya\"); Bersama (ucapan \"Sekarang bareng\"); Mencoba (ucapan \"Ku... ra... kura-kura!\"); Dihargai (ucapan \"Kamu berani mencoba\").",
+  "caption": "Contoh urutan latihan kelancaran membaca: dicontohkan, dibaca bersama, lalu anak mencoba bagian pendek.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dicontohkan",
+    "gambar": "a father reading a picture book aloud to a boy",
+    "b": "\"Dengar **Ayah** dulu ya\""
+   },
+   {
+    "n": 2,
+    "h": "Bersama",
+    "gambar": "a father and a boy reading together pointing at a page",
+    "b": "\"Sekarang **bareng**\""
+   },
+   {
+    "n": 3,
+    "h": "Mencoba",
+    "gambar": "a boy reading alone with a finger on the page",
+    "b": "\"Ku... ra... **kura-kura**!\""
+   },
+   {
+    "n": 4,
+    "h": "Dihargai",
+    "gambar": "a father giving a high five to a smiling boy",
+    "b": "\"Kamu **berani mencoba**\""
+   }
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "inklusi-sosial-tiga",
+  "setelah": "apa-beda-inklusi-integrasi-dan-segregasi-2",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Masuk ruangan yang sama **belum tentu** ikut",
+  "sumber": "Segregasi, integrasi, inklusi",
+  "alt": "Ilustrasi \"Masuk ruangan yang sama belum tentu ikut\": Segregasi, Dipisahkan; Integrasi, Dimasukkan, sistemnya tetap; Inklusi, Sistemnya yang diubah.",
+  "caption": "Beda segregasi, integrasi, dan inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Segregasi",
+    "d": "Dipisahkan",
+    "gambar": "a child in a wheelchair alone behind a fence while other children play far away"
+   },
+   {
+    "n": 2,
+    "h": "Integrasi",
+    "d": "Dimasukkan, sistemnya tetap",
+    "gambar": "a child in a wheelchair in the same playground but unable to use the equipment"
+   },
+   {
+    "n": 3,
+    "h": "Inklusi",
+    "d": "Sistemnya yang diubah",
+    "gambar": "a child in a wheelchair playing with friends on an accessible ground carousel"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-sosial-layanan",
+  "setelah": "apa-contoh-konsep-inklusi-dalam-layanan-2",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Layanan yang **terbuka** sejak pintu pertama",
+  "sumber": "Contoh dalam layanan",
+  "alt": "Ilustrasi \"Layanan yang terbuka sejak pintu pertama\": Daftar lewat banyak cara, Datang, telepon, daring; Dokumen mudah dibaca, Singkat dan bergambar; Akses fisik, Ramp dan pintu lebar; Forum peserta, Masukannya mengubah program.",
+  "caption": "Contoh penerapan inklusi sosial dalam layanan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Daftar lewat banyak cara",
+    "d": "Datang, telepon, daring",
+    "gambar": "a man registering by phone and a woman at a counter"
+   },
+   {
+    "n": 2,
+    "h": "Dokumen mudah dibaca",
+    "d": "Singkat dan bergambar",
+    "gambar": "a woman reading a leaflet with simple pictures"
+   },
+   {
+    "n": 3,
+    "h": "Akses fisik",
+    "d": "Ramp dan pintu lebar",
+    "gambar": "a woman in a wheelchair entering through a wide door with a ramp"
+   },
+   {
+    "n": 4,
+    "h": "Forum peserta",
+    "d": "Masukannya mengubah program",
+    "gambar": "people with various disabilities discussing in a circle"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-sosial-ukur",
+  "setelah": "indikator-apa-yang-dapat-digunakan-2",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Hadir itu baru **angka pertama**",
+  "sumber": "Indikator yang dapat dipakai",
+  "alt": "Ilustrasi \"Hadir itu baru angka pertama\": Siapa yang datang, Dan siapa yang tidak; Siapa yang bertahan, Sampai akhir; Siapa yang bicara, Dan didengar; Siapa yang melihat perbaikan, Setelah mengeluh.",
+  "caption": "Pertanyaan bertahap untuk menilai inklusi sosial, dilengkapi pengalaman peserta.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Siapa yang datang",
+    "d": "Dan siapa yang tidak",
+    "gambar": "people entering a community hall with one empty chair"
+   },
+   {
+    "n": 2,
+    "h": "Siapa yang bertahan",
+    "d": "Sampai akhir",
+    "gambar": "a small group still sitting together at a meeting"
+   },
+   {
+    "n": 3,
+    "h": "Siapa yang bicara",
+    "d": "Dan didengar",
+    "gambar": "a man in a wheelchair speaking with a microphone in a meeting"
+   },
+   {
+    "n": 4,
+    "h": "Siapa yang melihat perbaikan",
+    "d": "Setelah mengeluh",
+    "gambar": "a smiling woman with a white cane walking on a new tactile path"
+   }
+  ]
+ }
+]

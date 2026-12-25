@@ -1,0 +1,98 @@
+[
+ {
+  "id": "terapi-abk-jenis",
+  "setelah": "kapan-terapi-wicara-dan-bahasa-dipertimbangkan-2",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tiap terapi punya **tugasnya** sendiri",
+  "sumber": "Empat layanan yang sering disarankan",
+  "alt": "Ilustrasi \"Tiap terapi punya tugasnya sendiri\": Terapi wicara, Bicara, bahasa, makan; Terapi okupasi, Bermain, berpakaian, menulis; Fisioterapi, Gerak, keseimbangan, postur; Psikologi, Asesmen, emosi, perilaku.",
+  "caption": "Empat layanan yang sering disarankan untuk anak berkebutuhan khusus beserta tujuannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi wicara",
+    "d": "Bicara, bahasa, makan",
+    "gambar": "a speech therapist blowing a feather with a boy"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Bermain, berpakaian, menulis",
+    "gambar": "a therapist helping a girl button a doll's dress"
+   },
+   {
+    "n": 3,
+    "h": "Fisioterapi",
+    "d": "Gerak, keseimbangan, postur",
+    "gambar": "a boy walking on a balance beam holding a therapist's hand"
+   },
+   {
+    "n": 4,
+    "h": "Psikologi",
+    "d": "Asesmen, emosi, perilaku",
+    "gambar": "a psychologist and a girl playing with a small dollhouse"
+   }
+  ]
+ },
+ {
+  "id": "terapi-abk-okupasi",
+  "setelah": "apa-fungsi-terapi-okupasi-2",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Terapi yang baik terasa **di kehidupan harian**",
+  "sumber": "Contoh tujuan terapi okupasi",
+  "alt": "Ilustrasi \"Terapi yang baik terasa di kehidupan harian\": Bermain, Bergantian dan mencoba; Belajar, Pegang alat tulis; Berpakaian, Kancing dan ritsleting; Makan, Dengan sendok sendiri.",
+  "caption": "Contoh tujuan terapi okupasi dalam aktivitas sehari-hari anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bermain",
+    "d": "Bergantian dan mencoba",
+    "gambar": "a girl building a block bridge with a friend"
+   },
+   {
+    "n": 2,
+    "h": "Belajar",
+    "d": "Pegang alat tulis",
+    "gambar": "a boy holding a pencil with a rubber grip"
+   },
+   {
+    "n": 3,
+    "h": "Berpakaian",
+    "d": "Kancing dan ritsleting",
+    "gambar": "a girl zipping her own jacket"
+   },
+   {
+    "n": 4,
+    "h": "Makan",
+    "d": "Dengan sendok sendiri",
+    "gambar": "a boy eating rice with a spoon"
+   }
+  ]
+ },
+ {
+  "id": "terapi-abk-gerak",
+  "setelah": "kapan-fisioterapi-dibutuhkan-2",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Bukan sekadar olahraga, **tujuannya** jelas",
+  "sumber": "Fisioterapi untuk anak",
+  "alt": "Ilustrasi \"Bukan sekadar olahraga, tujuannya jelas\": Sebelum, Sulit naik tangga sekolah; Yang dilatih, Kekuatan dan keseimbangan untuk naik dengan aman.",
+  "caption": "Fisioterapi mendukung anak bergerak dan ikut beraktivitas dengan aman.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum",
+    "d": "Sulit naik tangga sekolah",
+    "gambar": "a boy with leg braces looking up at school stairs"
+   },
+   {
+    "n": 2,
+    "h": "Yang dilatih",
+    "d": "Kekuatan dan keseimbangan untuk naik dengan aman",
+    "gambar": "a boy with leg braces climbing small training steps with a physiotherapist"
+   }
+  ]
+ }
+]

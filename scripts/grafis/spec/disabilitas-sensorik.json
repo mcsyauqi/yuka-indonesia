@@ -1,0 +1,26 @@
+[
+ {
+  "id": "dis-sensorik-jalur",
+  "setelah": "dampak",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Bukan tidak mampu, **jalurnya yang tertutup**",
+  "sumber": "Jembatan akses belajar",
+  "alt": "Ilustrasi \"Bukan tidak mampu, jalurnya yang tertutup\": Hambatan pendengaran, Isyarat, gerak bibir, media visual; Hambatan penglihatan, Audio, braille, benda yang diraba.",
+  "caption": "Contoh cara menjembatani akses belajar bagi anak dengan hambatan pendengaran dan penglihatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hambatan pendengaran",
+    "d": "Isyarat, gerak bibir, media visual",
+    "gambar": "a deaf boy watching a teacher sign in front of a picture board"
+   },
+   {
+    "n": 2,
+    "h": "Hambatan penglihatan",
+    "d": "Audio, braille, benda yang diraba",
+    "gambar": "a blind girl with headphones touching a globe with raised shapes"
+   }
+  ]
+ }
+]

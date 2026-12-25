@@ -1,0 +1,74 @@
+[
+ {
+  "id": "nmt-abk-teknik",
+  "setelah": "teknik",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Ketukannya **membantu tubuh** bergerak",
+  "sumber": "Contoh teknik NMT",
+  "alt": "Ilustrasi \"Ketukannya membantu tubuh bergerak\": RAS, Melangkah mengikuti ketukan; TIMP, Main drum untuk melatih gerak; MIT, Kata dinyanyikan; MMT, Lagu untuk mengingat.",
+  "caption": "Empat contoh teknik Neurologic Music Therapy untuk anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "RAS",
+    "d": "Melangkah mengikuti ketukan",
+    "gambar": "a boy walking along a line while a therapist beats a drum"
+   },
+   {
+    "n": 2,
+    "h": "TIMP",
+    "d": "Main drum untuk melatih gerak",
+    "gambar": "a girl playing two drums with both hands"
+   },
+   {
+    "n": 3,
+    "h": "MIT",
+    "d": "Kata dinyanyikan",
+    "gambar": "a therapist and a boy singing face to face"
+   },
+   {
+    "n": 4,
+    "h": "MMT",
+    "d": "Lagu untuk mengingat",
+    "gambar": "a girl singing while packing her school bag"
+   }
+  ]
+ },
+ {
+  "id": "nmt-abk-sesi",
+  "setelah": "sesi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Musiknya dipilih **setelah** anak dinilai",
+  "sumber": "Alur sesi NMT",
+  "alt": "Ilustrasi \"Musiknya dipilih setelah anak dinilai\": Asesmen, Gerak, bicara, perhatian; Pilih teknik, Sesuai kebutuhan; Latihan berulang, Bertahap dan konsisten; Evaluasi, Diukur dari target awal.",
+  "caption": "Alur umum sesi Neurologic Music Therapy dari asesmen sampai evaluasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Gerak, bicara, perhatian",
+    "gambar": "a music therapist observing a boy walking"
+   },
+   {
+    "n": 2,
+    "h": "Pilih teknik",
+    "d": "Sesuai kebutuhan",
+    "gambar": "a therapist choosing between a drum and a keyboard"
+   },
+   {
+    "n": 3,
+    "h": "Latihan berulang",
+    "d": "Bertahap dan konsisten",
+    "gambar": "a girl practicing on a keyboard with a therapist"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi",
+    "d": "Diukur dari target awal",
+    "gambar": "a therapist showing progress to a mother"
+   }
+  ]
+ }
+]

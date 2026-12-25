@@ -1,0 +1,62 @@
+[
+ {
+  "id": "penyebab-autis-fakta",
+  "setelah": "yang-bukan-penyebab",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bukan salah **asuhan** Ayah dan Bunda",
+  "sumber": "Yang diketahui sains sejauh ini",
+  "alt": "Ilustrasi \"Bukan salah asuhan Ayah dan Bunda\": Bukan penyebab, Pola asuh atau kurang kasih sayang; Berperan penting, Faktor genetik dan perkembangan otak.",
+  "caption": "Pola asuh tidak menyebabkan autisme. Riset menunjukkan faktor genetik memiliki peran penting.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bukan penyebab",
+    "d": "Pola asuh atau kurang kasih sayang",
+    "gambar": "a sad mother blaming herself while a father puts a hand on her shoulder"
+   },
+   {
+    "n": 2,
+    "h": "Berperan penting",
+    "d": "Faktor genetik dan perkembangan otak",
+    "gambar": "a friendly picture of a DNA spiral beside a family with a baby"
+   }
+  ]
+ },
+ {
+  "id": "penyebab-autis-evaluasi",
+  "setelah": "dukungan-setelah-evaluasi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Daripada mencari salah, **cari dukungannya**",
+  "sumber": "Langkah orang tua",
+  "alt": "Ilustrasi \"Daripada mencari salah, cari dukungannya\": Amati tandanya, Misalnya jarang merespons nama; Minta evaluasi, Oleh tenaga profesional; Pilih prioritas, Satu atau dua keterampilan; Sepakati caranya, Rumah dan sekolah sama.",
+  "caption": "Langkah orang tua: amati tanda, minta evaluasi, lalu tentukan prioritas dukungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati tandanya",
+    "d": "Misalnya jarang merespons nama",
+    "gambar": "a mother calling a toddler who keeps looking at a toy"
+   },
+   {
+    "n": 2,
+    "h": "Minta evaluasi",
+    "d": "Oleh tenaga profesional",
+    "gambar": "a doctor playing with a toddler on a rug with parents watching"
+   },
+   {
+    "n": 3,
+    "h": "Pilih prioritas",
+    "d": "Satu atau dua keterampilan",
+    "gambar": "a mother and a father choosing two cards on a table"
+   },
+   {
+    "n": 4,
+    "h": "Sepakati caranya",
+    "d": "Rumah dan sekolah sama",
+    "gambar": "a mother and a teacher using the same picture card with a child"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hs-formal-tantangan",
+  "setelah": "tantangan-sekolah",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Dua-duanya **ada beratnya**",
+  "sumber": "Tantangan yang perlu dihitung",
+  "alt": "Ilustrasi \"Dua-duanya ada beratnya\": Homeschooling, Orang tua merangkap banyak peran; Homeschooling, Teman sebaya harus dicarikan; Sekolah formal, Kelas besar dan bising; Sekolah formal, Perpindahan kegiatan cepat.",
+  "caption": "Contoh tantangan homeschooling dan sekolah formal yang perlu dihitung keluarga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Homeschooling",
+    "d": "Orang tua merangkap banyak peran",
+    "gambar": "a tired mother teaching a child while cooking and holding papers"
+   },
+   {
+    "n": 2,
+    "h": "Homeschooling",
+    "d": "Teman sebaya harus dicarikan",
+    "gambar": "a boy looking out of a window at children playing"
+   },
+   {
+    "n": 3,
+    "h": "Sekolah formal",
+    "d": "Kelas besar dan bising",
+    "gambar": "a boy covering his ears in a crowded classroom"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah formal",
+    "d": "Perpindahan kegiatan cepat",
+    "gambar": "a girl rushing to pack her bag while classmates leave"
+   }
+  ]
+ },
+ {
+  "id": "hs-formal-putuskan",
+  "setelah": "keputusan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Bukan mana yang terbaik, tapi **mana yang cocok**",
+  "sumber": "Membuat keputusan",
+  "alt": "Ilustrasi \"Bukan mana yang terbaik, tapi mana yang cocok\": Catat profil anak, Cara belajar dan komunikasinya; Tulis kebutuhan wajib, Mana yang bisa ditawar; Kunjungi pilihan, Tanyakan hal yang sama; Tinjau lagi, Boleh berubah.",
+  "caption": "Langkah membuat dan meninjau keputusan jalur pendidikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat profil anak",
+    "d": "Cara belajar dan komunikasinya",
+    "gambar": "a father writing notes while watching his son play"
+   },
+   {
+    "n": 2,
+    "h": "Tulis kebutuhan wajib",
+    "d": "Mana yang bisa ditawar",
+    "gambar": "a mother sorting colored cards into two piles"
+   },
+   {
+    "n": 3,
+    "h": "Kunjungi pilihan",
+    "d": "Tanyakan hal yang sama",
+    "gambar": "a family visiting a school with a teacher"
+   },
+   {
+    "n": 4,
+    "h": "Tinjau lagi",
+    "d": "Boleh berubah",
+    "gambar": "a family looking at a calendar together"
+   }
+  ]
+ }
+]

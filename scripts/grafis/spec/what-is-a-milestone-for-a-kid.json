@@ -69,7 +69,7 @@
   "tema": "kuning",
   "judul": "Usia 4 bulan, **dinilai** seperti 2 bulan",
   "sumber": "Sumber: AAP HealthyChildren.org",
-  "alt": "Ilustrasi \"Usia 4 bulan, dinilai seperti 2 bulan\": Usia sejak lahir, 4 bulan, Kira-kira 16 minggu; Lahir lebih awal, 8 minggu, Lahir di minggu 32, cukup bulan 40; Usia koreksi, 2 bulan, Dipakai selama dua tahun pertama.",
+  "alt": "Ilustrasi \"Usia 4 bulan, dinilai seperti 2 bulan\": Usia sejak lahir, 4 bulan, Kira-kira 16 minggu; Lahir lebih awal, 8 minggu, Lahir minggu 32, bukan minggu 40; Usia koreksi, 2 bulan, Dipakai selama dua tahun pertama.",
   "panel": [
    {
     "n": 1,
@@ -81,7 +81,7 @@
    {
     "n": 2,
     "h": "Lahir lebih awal",
-    "d": "Lahir di minggu 32, cukup bulan 40",
+    "d": "Lahir minggu 32, bukan minggu 40",
     "gambar": "a mother holding a tiny newborn baby wrapped in a blanket",
     "a": "8 minggu"
    },
@@ -152,7 +152,7 @@
     "n": 3,
     "h": "24 sampai 72 bulan",
     "d": "Tiap 6 bulan",
-    "gambar": "a doctor watching a preschool girl jump on one foot"
+    "gambar": "a preschool girl jumping happily next to a kneeling doctor in a white coat, both fully visible with space around"
    },
    {
     "n": 4,
@@ -164,7 +164,7 @@
     "n": 5,
     "h": "Skrining autisme",
     "d": "Usia 18 dan 24 bulan",
-    "gambar": "a doctor and a toddler looking at a picture book together"
+    "gambar": "a doctor and a small boy looking at toy blocks together on a table"
    }
   ]
  }
