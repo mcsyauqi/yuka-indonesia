@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ciri-adhd-usia-tahap",
+  "setelah": "tabel",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Tanda ADHD **berubah** saat anak bertambah besar",
+  "sumber": "Tanda yang paling sering terlihat",
+  "alt": "Ilustrasi \"Tanda ADHD berubah saat anak bertambah besar\": Di bawah 3 tahun, Belum bisa dibedakan; 3 sampai 5 tahun, Terus berlari dan memanjat; 6 sampai 12 tahun, Tidak teliti, pelupa, sulit duduk; 13 sampai 18 tahun, Gelisah, sulit atur waktu.",
+  "caption": "Tanda ADHD yang paling sering terlihat pada tiap kelompok usia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di bawah 3 tahun",
+    "d": "Belum bisa dibedakan",
+    "gambar": "a playful toddler scattering blocks"
+   },
+   {
+    "n": 2,
+    "h": "3 sampai 5 tahun",
+    "d": "Terus berlari dan memanjat",
+    "gambar": "a small child climbing on a sofa with a big smile"
+   },
+   {
+    "n": 3,
+    "h": "6 sampai 12 tahun",
+    "d": "Tidak teliti, pelupa, sulit duduk",
+    "gambar": "a schoolboy leaving his seat with books scattered"
+   },
+   {
+    "n": 4,
+    "h": "13 sampai 18 tahun",
+    "d": "Gelisah, sulit atur waktu",
+    "gambar": "a teenage boy shaking his leg at a messy desk with a clock"
+   }
+  ]
+ },
+ {
+  "id": "ciri-adhd-usia-kelompok",
+  "setelah": "ciri-umum",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Tiga kelompok ciri, **bukan cuma aktif**",
+  "sumber": "Contoh dari Permenkes 66/2014",
+  "alt": "Ilustrasi \"Tiga kelompok ciri, bukan cuma aktif\": Kurang perhatian, Cepat bosan, tidak teliti; Hiperaktivitas, Tangan dan kaki terus bergerak; Impulsivitas, Sulit menunggu giliran.",
+  "caption": "Tiga kelompok ciri ADHD: kurang perhatian, hiperaktivitas, dan impulsivitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurang perhatian",
+    "d": "Cepat bosan, tidak teliti",
+    "gambar": "a girl leaving an unfinished drawing to look at a toy"
+   },
+   {
+    "n": 2,
+    "h": "Hiperaktivitas",
+    "d": "Tangan dan kaki terus bergerak",
+    "gambar": "a boy spinning on a chair in class"
+   },
+   {
+    "n": 3,
+    "h": "Impulsivitas",
+    "d": "Sulit menunggu giliran",
+    "gambar": "a boy jumping ahead in a queue at a slide"
+   }
+  ]
+ },
+ {
+  "id": "ciri-adhd-usia-periksa",
+  "setelah": "kapan-periksa",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Sebelum ke dokter, **kumpulkan catatannya**",
+  "sumber": "Langkah untuk orang tua",
+  "alt": "Ilustrasi \"Sebelum ke dokter, kumpulkan catatannya\": Catat perilaku, Kapan, di mana, pemicunya; Tanya guru, Terlihat juga di sekolah?; Kumpulkan bukti, Rapor dan contoh tugas; Ke puskesmas, Atau dokter anak.",
+  "caption": "Langkah orang tua sebelum memeriksakan anak yang menunjukkan ciri ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat perilaku",
+    "d": "Kapan, di mana, pemicunya",
+    "gambar": "a mother writing notes while her son plays"
+   },
+   {
+    "n": 2,
+    "h": "Tanya guru",
+    "d": "Terlihat juga di sekolah?",
+    "gambar": "a mother talking to a teacher at a school gate"
+   },
+   {
+    "n": 3,
+    "h": "Kumpulkan bukti",
+    "d": "Rapor dan contoh tugas",
+    "gambar": "school papers and a report book in a folder on a table"
+   },
+   {
+    "n": 4,
+    "h": "Ke puskesmas",
+    "d": "Atau dokter anak",
+    "gambar": "a mother and a boy arriving at a small health center"
+   }
+  ]
+ }
+]

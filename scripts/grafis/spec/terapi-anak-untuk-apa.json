@@ -1,0 +1,110 @@
+[
+ {
+  "id": "terapi-anak-tujuan",
+  "setelah": "tujuan",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Tujuan terapi: anak lebih mudah **menjalani harinya**",
+  "sumber": "Aktivitas nyata menjadi ukuran, bukan lamanya sesi",
+  "alt": "Ilustrasi \"Tujuan terapi: anak lebih mudah menjalani harinya\": Komunikasi, Menyampaikan kebutuhan; Gerak, Duduk, berdiri, berpindah; Kemandirian, Makan dan berpakaian; Partisipasi, Bermain dan menunggu giliran.",
+  "caption": "Empat tujuan terapi anak yang dihubungkan dengan aktivitas sehari-hari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Menyampaikan kebutuhan",
+    "gambar": "a small boy pointing at a cup while his mother listens"
+   },
+   {
+    "n": 2,
+    "h": "Gerak",
+    "d": "Duduk, berdiri, berpindah",
+    "gambar": "a girl standing up from a small bench holding a rail, therapist nearby"
+   },
+   {
+    "n": 3,
+    "h": "Kemandirian",
+    "d": "Makan dan berpakaian",
+    "gambar": "a boy putting on his own socks on a bed"
+   },
+   {
+    "n": 4,
+    "h": "Partisipasi",
+    "d": "Bermain dan menunggu giliran",
+    "gambar": "three children playing a board game, one waiting calmly"
+   }
+  ]
+ },
+ {
+  "id": "terapi-anak-jenis",
+  "setelah": "jenis",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Tiap terapis menjawab **kebutuhan berbeda**",
+  "sumber": "Jenis layanan dipilih setelah penilaian",
+  "alt": "Ilustrasi \"Tiap terapis menjawab kebutuhan berbeda\": Fisioterapi, Gerak, posisi, berpindah; Terapi okupasi, Aktivitas sehari-hari; Terapi wicara, Bicara, bahasa, gambar; Psikologis, Perilaku dan emosi.",
+  "caption": "Empat jenis layanan yang mungkin disarankan setelah anak dinilai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisioterapi",
+    "d": "Gerak, posisi, berpindah",
+    "gambar": "a physiotherapist helping a child balance on a big exercise ball"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Aktivitas sehari-hari",
+    "gambar": "an occupational therapist helping a girl zip a jacket"
+   },
+   {
+    "n": 3,
+    "h": "Terapi wicara",
+    "d": "Bicara, bahasa, gambar",
+    "gambar": "a speech therapist and a boy practicing mouth shapes in front of a mirror"
+   },
+   {
+    "n": 4,
+    "h": "Psikologis",
+    "d": "Perilaku dan emosi",
+    "gambar": "a psychologist and a boy talking with emotion face cards on a rug"
+   }
+  ]
+ },
+ {
+  "id": "terapi-anak-memilih",
+  "setelah": "memilih",
+  "tata": "obrolan",
+  "tema": "lavender",
+  "judul": "Empat pertanyaan sebelum **memilih layanan**",
+  "sumber": "Layanan yang baik mau menjawab dengan jujur",
+  "alt": "Ilustrasi \"Empat pertanyaan sebelum memilih layanan\": Tujuan, Apa tujuan yang bisa kami amati di rumah?; Hak anak, Bolehkah anak saya minta istirahat?; Bukti, Bagaimana kemajuannya diukur?; Kejujuran, Apa batas dan risikonya?.",
+  "caption": "Empat pertanyaan yang dapat diajukan orang tua sebelum memilih layanan terapi anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuan",
+    "gambar": "a mother asking a therapist while pointing at a paper with a star",
+    "a": "Apa tujuan yang bisa kami amati di rumah?"
+   },
+   {
+    "n": 2,
+    "h": "Hak anak",
+    "gambar": "a girl raising her hand to pause a therapy game",
+    "a": "Bolehkah anak saya minta istirahat?"
+   },
+   {
+    "n": 3,
+    "h": "Bukti",
+    "gambar": "a father talking to a therapist who shows an open notebook",
+    "a": "Bagaimana kemajuannya diukur?"
+   },
+   {
+    "n": 4,
+    "h": "Kejujuran",
+    "gambar": "a therapist calmly explaining to two parents at a table",
+    "a": "Apa batas dan risikonya?"
+   }
+  ]
+ }
+]

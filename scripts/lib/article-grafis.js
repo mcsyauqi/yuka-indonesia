@@ -6,12 +6,22 @@
  *   1. foto atau tangkapan layar berkredit ("Foto: ..." / "Tangkapan layar: ..."), atau berkas Dokumentasi/;
  *   2. grafik data halaman statistik (assets/images/statistik/);
  *   3. <figure class="grafis"> keluaran scripts/grafis/kit.js yang tercatat di manifes dengan sidik yang sama.
+ * Dan tiap artikel punya minimal 3 gambar isi (foto berkredit ikut dihitung). Artikel lama yang belum sampai ada di
+ * scripts/grafis/kurang-gambar.json (daftar beku, hanya boleh menyusut).
  */
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..', '..');
 const MANIFES = path.join(ROOT, 'scripts', 'grafis', 'manifes.json');
+
+const KURANG = path.join(ROOT, 'scripts', 'grafis', 'kurang-gambar.json');
+
+function jumlahGambar(html) {
+  const a = html.search(/<article class="article-content"/);
+  const isi = a < 0 ? html : html.slice(a, html.indexOf('</article>', a));
+  return new Set([...isi.matchAll(/<img\b[^>]*?\ssrc="([^"]+)"/g)].map((m) => m[1]).filter((x) => !/\/Logo\/|\/Team\//.test(x))).size;
+}
 
 function periksaGrafis(html) {
   const manifes = fs.existsSync(MANIFES) ? JSON.parse(fs.readFileSync(MANIFES, 'utf8')) : {};
@@ -44,6 +54,10 @@ function periksaGrafis(html) {
     if (sudah.has(m[1]) || /\/Dokumentasi\/|\/images\/statistik\/|\/Team\/|\/Logo\//.test(m[1])) continue;
     s.push(`${m[1].split('/').pop()} di luar <figure>`);
   }
+  const n = jumlahGambar(html);
+  const slug = (html.match(/rel="canonical" href="[^"]*\/artikel\/([^"\/]+)"/) || [])[1];
+  const lama = fs.existsSync(KURANG) ? JSON.parse(fs.readFileSync(KURANG, 'utf8')) : [];
+  if (n < 3 && !lama.includes(slug)) s.push(`baru ${n} gambar isi, minimal 3`);
   return s;
 }
-module.exports = { periksaGrafis };
+module.exports = { periksaGrafis, jumlahGambar };

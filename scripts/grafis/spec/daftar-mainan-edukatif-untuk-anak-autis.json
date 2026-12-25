@@ -1,0 +1,116 @@
+[
+ {
+  "id": "mainan-edukatif-tujuan",
+  "setelah": "prinsip",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Pilih mainan dari **tujuannya**, bukan trennya",
+  "sumber": "Contoh mainan untuk empat tujuan",
+  "alt": "Ilustrasi \"Pilih mainan dari tujuannya, bukan trennya\": Bahasa, Buku gambar, mainan pura-pura; Motorik halus, Puzzle, manik besar, krayon; Sosial, Bola gelinding, ular tangga; Kognitif, Kotak bentuk, kartu memori.",
+  "caption": "Contoh mainan untuk empat tujuan: bahasa, motorik halus, sosial, dan kognitif.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa",
+    "d": "Buku gambar, mainan pura-pura",
+    "gambar": "a boy and his father looking at a picture book, toy phone beside them"
+   },
+   {
+    "n": 2,
+    "h": "Motorik halus",
+    "d": "Puzzle, manik besar, krayon",
+    "gambar": "a girl threading large wooden beads on a string"
+   },
+   {
+    "n": 3,
+    "h": "Sosial",
+    "d": "Bola gelinding, ular tangga",
+    "gambar": "two children rolling a ball back and forth on the floor"
+   },
+   {
+    "n": 4,
+    "h": "Kognitif",
+    "d": "Kotak bentuk, kartu memori",
+    "gambar": "a toddler fitting shapes into a wooden sorting box"
+   }
+  ]
+ },
+ {
+  "id": "mainan-edukatif-giliran",
+  "setelah": "sosial",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Bergiliran dilatih dari **yang paling mudah**",
+  "sumber": "Urutan dari giliran sederhana ke aturan bersama",
+  "alt": "Ilustrasi \"Bergiliran dilatih dari yang paling mudah\": Gelinding bola, \"Giliranmu, giliranku\"; Main berdampingan, Mainan sama, tempat dekat; Permainan papan, Ular tangga, halma; Permainan tradisional, Congklak, engklek; Bermain peran, Warung-warungan.",
+  "caption": "Urutan latihan bergiliran, dari menggelindingkan bola sampai bermain peran.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gelinding bola",
+    "d": "\"Giliranmu, giliranku\"",
+    "gambar": "a father and a small boy sitting on the floor rolling a big ball"
+   },
+   {
+    "n": 2,
+    "h": "Main berdampingan",
+    "d": "Mainan sama, tempat dekat",
+    "gambar": "two children playing side by side each with their own blocks"
+   },
+   {
+    "n": 3,
+    "h": "Permainan papan",
+    "d": "Ular tangga, halma",
+    "gambar": "three children around a colorful board game with dice"
+   },
+   {
+    "n": 4,
+    "h": "Permainan tradisional",
+    "d": "Congklak, engklek",
+    "gambar": "two girls playing congklak on a wooden board, Indonesian traditional game"
+   },
+   {
+    "n": 5,
+    "h": "Bermain peran",
+    "d": "Warung-warungan",
+    "gambar": "children playing pretend food stall with toy vegetables"
+   }
+  ]
+ },
+ {
+  "id": "mainan-edukatif-aman",
+  "setelah": "aman",
+  "tata": "lapis",
+  "tema": "navy",
+  "judul": "Aman dulu, **baru** seru",
+  "sumber": "Pegangan memilih mainan dari AAP",
+  "alt": "Ilustrasi \"Aman dulu, baru seru\": Usia perkembangan, Bukan usia kalender; Bahaya tersedak, Hindari bagian kecil; Sesuaikan mainan, Tambah busa atau tombol besar; Batasi layar, Mainan nyata mengundang bicara.",
+  "caption": "Empat pegangan memilih mainan yang aman menurut American Academy of Pediatrics.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Usia perkembangan",
+    "d": "Bukan usia kalender",
+    "gambar": "a mother choosing between a simple puzzle and a complex one, child beside her"
+   },
+   {
+    "n": 2,
+    "h": "Bahaya tersedak",
+    "d": "Hindari bagian kecil",
+    "gambar": "a hand removing tiny beads from a table away from a toddler"
+   },
+   {
+    "n": 3,
+    "h": "Sesuaikan mainan",
+    "d": "Tambah busa atau tombol besar",
+    "gambar": "a father wrapping foam around a crayon to make it easier to grip"
+   },
+   {
+    "n": 4,
+    "h": "Batasi layar",
+    "d": "Mainan nyata mengundang bicara",
+    "gambar": "a child and a mother building blocks, tablet put aside on a shelf"
+   }
+  ]
+ }
+]

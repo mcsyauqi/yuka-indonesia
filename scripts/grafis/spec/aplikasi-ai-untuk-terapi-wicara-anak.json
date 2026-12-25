@@ -1,0 +1,113 @@
+[
+ {
+  "id": "aplikasi-ai-wicara-cara",
+  "setelah": "cara-kerja",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Aplikasi mendengar, **manusia** tetap mendampingi",
+  "sumber": "Cara kerja aplikasi latihan bicara dengan pengenalan suara",
+  "alt": "Ilustrasi \"Aplikasi mendengar, manusia tetap mendampingi\": Anak bicara, Mengucap kata di layar; Suara direkam, Lewat mikrofon; Sistem menilai, Ucapan dibandingkan; Umpan balik, Ulangi atau lanjut; Orang tua mencatat, Untuk bahan evaluasi terapis.",
+  "caption": "Cara kerja umum aplikasi latihan bicara yang memakai pengenalan suara otomatis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anak bicara",
+    "d": "Mengucap kata di layar",
+    "gambar": "a boy speaking happily toward a tablet showing a picture of a cat"
+   },
+   {
+    "n": 2,
+    "h": "Suara direkam",
+    "d": "Lewat mikrofon",
+    "gambar": "a microphone icon shape with colorful sound waves flowing into a tablet"
+   },
+   {
+    "n": 3,
+    "h": "Sistem menilai",
+    "d": "Ucapan dibandingkan",
+    "gambar": "a friendly small robot listening with big headphones"
+   },
+   {
+    "n": 4,
+    "h": "Umpan balik",
+    "d": "Ulangi atau lanjut",
+    "gambar": "a girl cheering at a tablet showing a big star"
+   },
+   {
+    "n": 5,
+    "h": "Orang tua mencatat",
+    "d": "Untuk bahan evaluasi terapis",
+    "gambar": "a mother writing in a notebook beside her son with a tablet"
+   }
+  ]
+ },
+ {
+  "id": "aplikasi-ai-wicara-riset",
+  "setelah": "penelitian",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Risetnya menjanjikan, tapi **masih kecil**",
+  "sumber": "Jumlah bahan dan peserta di tiga penelitian",
+  "alt": "Ilustrasi \"Risetnya menjanjikan, tapi masih kecil\": artikel ditelaah, 32, McKechnie dkk., 2018; anak bermain gim, 10, Apraxia World, 2021; peserta latihan bunyi /r/, 5, ChainingAI, 2024.",
+  "caption": "Skala tiga penelitian yang dibahas di artikel ini: 32 artikel, 10 anak, dan 5 peserta.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "artikel ditelaah",
+    "d": "McKechnie dkk., 2018",
+    "gambar": "a researcher reading a tall stack of papers",
+    "a": "32"
+   },
+   {
+    "n": 2,
+    "h": "anak bermain gim",
+    "d": "Apraxia World, 2021",
+    "gambar": "a small group of children playing a speech game on tablets",
+    "a": "10"
+   },
+   {
+    "n": 3,
+    "h": "peserta latihan bunyi /r/",
+    "d": "ChainingAI, 2024",
+    "gambar": "a teenager practicing speech in front of a laptop",
+    "a": "5"
+   }
+  ]
+ },
+ {
+  "id": "aplikasi-ai-wicara-periksa",
+  "setelah": "kapan-terapis",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Tanda ini? **Jangan tunggu** aplikasi",
+  "sumber": "Langsung periksakan ke terapis wicara",
+  "alt": "Ilustrasi \"Tanda ini? Jangan tunggu aplikasi\": Tidak menoleh, Saat namanya dipanggil; Kata hilang, Kemampuan yang dulu ada; Tertinggal jauh, Dari anak seusianya; Sulit makan, Atau menelan, kontak sosial.",
+  "caption": "Empat tanda yang perlu segera diperiksa terapis wicara, bukan dicoba dulu dengan aplikasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidak menoleh",
+    "d": "Saat namanya dipanggil",
+    "gambar": "a toddler playing with his back turned while his mother calls him"
+   },
+   {
+    "n": 2,
+    "h": "Kata hilang",
+    "d": "Kemampuan yang dulu ada",
+    "gambar": "a worried father looking at his silent daughter holding a toy phone"
+   },
+   {
+    "n": 3,
+    "h": "Tertinggal jauh",
+    "d": "Dari anak seusianya",
+    "gambar": "two toddlers, one chatting with a woman and one silent pointing at a toy"
+   },
+   {
+    "n": 4,
+    "h": "Sulit makan",
+    "d": "Atau menelan, kontak sosial",
+    "gambar": "a toddler coughing at the dining table while his mother helps"
+   }
+  ]
+ }
+]

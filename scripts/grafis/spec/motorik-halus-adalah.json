@@ -1,0 +1,116 @@
+[
+ {
+  "id": "motorik-halus-komponen",
+  "setelah": "komponen",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tangan yang terampil dimulai dari **bahu**",
+  "sumber": "Komponen motorik halus",
+  "alt": "Ilustrasi \"Tangan yang terampil dimulai dari bahu\": Bahu dan lengan stabil, Pangkal gerakan jari; Genggaman, Dari telapak ke ujung jari; Dua tangan, Satu memegang, satu bekerja; Mata dan tangan, Mata memandu arah.",
+  "caption": "Empat komponen motorik halus yang dapat diamati orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahu dan lengan stabil",
+    "d": "Pangkal gerakan jari",
+    "gambar": "a girl drawing on a paper taped to a wall with arm raised"
+   },
+   {
+    "n": 2,
+    "h": "Genggaman",
+    "d": "Dari telapak ke ujung jari",
+    "gambar": "close view of a child's fingers pinching a bean"
+   },
+   {
+    "n": 3,
+    "h": "Dua tangan",
+    "d": "Satu memegang, satu bekerja",
+    "gambar": "a boy opening a jar with both hands"
+   },
+   {
+    "n": 4,
+    "h": "Mata dan tangan",
+    "d": "Mata memandu arah",
+    "gambar": "a girl putting a coin into a slot of a box"
+   }
+  ]
+ },
+ {
+  "id": "motorik-halus-usia",
+  "setelah": "tahapan",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Dari **membuka genggaman** sampai meronce",
+  "sumber": "Milestone CDC",
+  "alt": "Ilustrasi \"Dari membuka genggaman sampai meronce\": 2 bulan, Membuka genggaman sebentar; 9 bulan, Pindah benda antartangan; 1 tahun, Menjimpit benda kecil; 18 bulan, Mencoret, mencoba sendok; 3 tahun, Meronce, memakai garpu.",
+  "caption": "Contoh milestone motorik halus dari usia 2 bulan sampai 3 tahun menurut CDC.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "2 bulan",
+    "d": "Membuka genggaman sebentar",
+    "gambar": "a baby lying with an open hand"
+   },
+   {
+    "n": 2,
+    "h": "9 bulan",
+    "d": "Pindah benda antartangan",
+    "gambar": "a sitting baby passing a toy between hands"
+   },
+   {
+    "n": 3,
+    "h": "1 tahun",
+    "d": "Menjimpit benda kecil",
+    "gambar": "a toddler picking a small piece of food with thumb and finger"
+   },
+   {
+    "n": 4,
+    "h": "18 bulan",
+    "d": "Mencoret, mencoba sendok",
+    "gambar": "a toddler scribbling with a crayon"
+   },
+   {
+    "n": 5,
+    "h": "3 tahun",
+    "d": "Meronce, memakai garpu",
+    "gambar": "a child threading large beads on a string"
+   }
+  ]
+ },
+ {
+  "id": "motorik-halus-rumah",
+  "setelah": "aktivitas",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Latihannya ada di **sekitar rumah**",
+  "sumber": "Aktivitas sederhana, selalu diawasi",
+  "alt": "Ilustrasi \"Latihannya ada di sekitar rumah\": Gambar di dinding, Kertas ditempel; Jepit jemuran, Di pinggir kardus; Buka tutup wadah, Dua tangan bekerja; Tempel stiker, Tepat di titiknya.",
+  "caption": "Aktivitas rumah sederhana untuk melatih motorik halus, selalu dengan pengawasan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gambar di dinding",
+    "d": "Kertas ditempel",
+    "gambar": "a boy drawing on a big paper on a wall"
+   },
+   {
+    "n": 2,
+    "h": "Jepit jemuran",
+    "d": "Di pinggir kardus",
+    "gambar": "a girl clipping clothespins on a cardboard edge"
+   },
+   {
+    "n": 3,
+    "h": "Buka tutup wadah",
+    "d": "Dua tangan bekerja",
+    "gambar": "a boy twisting the lid of a jar"
+   },
+   {
+    "n": 4,
+    "h": "Tempel stiker",
+    "d": "Tepat di titiknya",
+    "gambar": "a girl sticking round stickers on dots on paper"
+   }
+  ]
+ }
+]

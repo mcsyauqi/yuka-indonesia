@@ -1,0 +1,116 @@
+[
+ {
+  "id": "asesmen-akademik-beda",
+  "setelah": "pengertian",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Beda pertanyaan, **beda pemeriksaannya**",
+  "sumber": "Tiga jenis asesmen yang sering tertukar",
+  "alt": "Ilustrasi \"Beda pertanyaan, beda pemeriksaannya\": Akademik, Apa yang sudah dikuasai?; Kecerdasan, Cara berpikir umum, oleh psikolog; Fungsional, Dukungan apa yang ia butuhkan?; Bukan diagnosis, Hasilnya menjadi titik awal belajar.",
+  "caption": "Tiga jenis asesmen yang sering tertukar: akademik, kecerdasan, dan fungsional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akademik",
+    "d": "Apa yang sudah dikuasai?",
+    "gambar": "a teacher listening to a boy reading letter blocks"
+   },
+   {
+    "n": 2,
+    "h": "Kecerdasan",
+    "d": "Cara berpikir umum, oleh psikolog",
+    "gambar": "a psychologist watching a girl solve a block pattern"
+   },
+   {
+    "n": 3,
+    "h": "Fungsional",
+    "d": "Dukungan apa yang ia butuhkan?",
+    "gambar": "a teacher noting how a boy in a wheelchair reaches a shelf"
+   },
+   {
+    "n": 4,
+    "h": "Bukan diagnosis",
+    "d": "Hasilnya menjadi titik awal belajar",
+    "gambar": "a teacher and a mother looking at a child's work with a smile"
+   }
+  ]
+ },
+ {
+  "id": "asesmen-akademik-aspek",
+  "setelah": "aspek",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Mulai dari **yang sudah bisa**, bukan target kelas",
+  "sumber": "Empat aspek yang diamati guru",
+  "alt": "Ilustrasi \"Mulai dari yang sudah bisa, bukan target kelas\": Prasyarat, Duduk, memperhatikan, pegang pensil; Membaca, Kartu huruf, bacaan pendek; Menulis, Menyalin, dikte lima kata; Berhitung, Menghitung dan mencocokkan benda.",
+  "caption": "Empat aspek asesmen akademik beserta contoh tugasnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Prasyarat",
+    "d": "Duduk, memperhatikan, pegang pensil",
+    "gambar": "a small boy sitting and holding a pencil at a desk"
+   },
+   {
+    "n": 2,
+    "h": "Membaca",
+    "d": "Kartu huruf, bacaan pendek",
+    "gambar": "a girl looking at colorful letter cards with her teacher"
+   },
+   {
+    "n": 3,
+    "h": "Menulis",
+    "d": "Menyalin, dikte lima kata",
+    "gambar": "a boy writing slowly in a notebook"
+   },
+   {
+    "n": 4,
+    "h": "Berhitung",
+    "d": "Menghitung dan mencocokkan benda",
+    "gambar": "a girl counting apples on a table"
+   }
+  ]
+ },
+ {
+  "id": "asesmen-akademik-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Hasil asesmen harus **jadi rencana**",
+  "sumber": "Langkah guru",
+  "alt": "Ilustrasi \"Hasil asesmen harus jadi rencana\": Kumpulkan info, Laporan dan cerita orang tua; Siapkan tugas, Dari mudah ke sulit; Tempat nyaman, Beberapa sesi pendek; Catat, Jawaban, waktu, bantuan; Sepakati prioritas, Bersama orang tua.",
+  "caption": "Langkah pelaksanaan asesmen akademik oleh guru, dari informasi awal sampai kesepakatan dengan orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kumpulkan info",
+    "d": "Laporan dan cerita orang tua",
+    "gambar": "a teacher talking with a mother holding a folder"
+   },
+   {
+    "n": 2,
+    "h": "Siapkan tugas",
+    "d": "Dari mudah ke sulit",
+    "gambar": "a teacher arranging cards from small to big on a table"
+   },
+   {
+    "n": 3,
+    "h": "Tempat nyaman",
+    "d": "Beberapa sesi pendek",
+    "gambar": "a quiet corner with a small table, a boy and a teacher"
+   },
+   {
+    "n": 4,
+    "h": "Catat",
+    "d": "Jawaban, waktu, bantuan",
+    "gambar": "a teacher writing while a boy solves a puzzle"
+   },
+   {
+    "n": 5,
+    "h": "Sepakati prioritas",
+    "d": "Bersama orang tua",
+    "gambar": "a teacher, a father and a mother agreeing at a table"
+   }
+  ]
+ }
+]

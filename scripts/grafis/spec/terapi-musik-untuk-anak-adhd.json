@@ -1,0 +1,95 @@
+[
+ {
+  "id": "terapi-musik-adhd-beda",
+  "setelah": "definisi",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Mendengar lagu itu asyik, **terapi musik** beda lagi",
+  "sumber": "Definisi menurut American Music Therapy Association",
+  "alt": "Ilustrasi \"Mendengar lagu itu asyik, terapi musik beda lagi\": Mendengar lagu, Menyenangkan, tanpa target khusus; Terapi musik, Ada tujuan dan terapis terlatih.",
+  "caption": "Perbedaan mendengarkan lagu dan terapi musik: ada tujuan, terapis berkredensial, dan catatan respons anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mendengar lagu",
+    "d": "Menyenangkan, tanpa target khusus",
+    "gambar": "a boy dancing freely in his room with headphones and a speaker"
+   },
+   {
+    "n": 2,
+    "h": "Terapi musik",
+    "d": "Ada tujuan dan terapis terlatih",
+    "gambar": "a music therapist with a guitar guiding a boy who waits with a drumstick, notebook beside her"
+   }
+  ]
+ },
+ {
+  "id": "terapi-musik-adhd-bukti",
+  "setelah": "bukti",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Buktinya ada, tetapi **masih sedikit**",
+  "sumber": "Meta-analisis Goes dkk., 2025",
+  "alt": "Ilustrasi \"Buktinya ada, tetapi masih sedikit\": studi memenuhi syarat, 3, Dari seluruh pencarian; peserta seluruhnya, 148, Dari semua studi itu; di antaranya ADHD, 79, Sisanya pembanding.",
+  "caption": "Skala bukti dalam meta-analisis Goes dan rekan tahun 2025: 3 studi, 148 peserta, 79 di antaranya dengan ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "studi memenuhi syarat",
+    "d": "Dari seluruh pencarian",
+    "gambar": "a researcher holding three thin folders in a library",
+    "a": "3"
+   },
+   {
+    "n": 2,
+    "h": "peserta seluruhnya",
+    "d": "Dari semua studi itu",
+    "gambar": "a crowd of diverse people standing together in a hall",
+    "a": "148"
+   },
+   {
+    "n": 3,
+    "h": "di antaranya ADHD",
+    "d": "Sisanya pembanding",
+    "gambar": "a group of children with small drums in a circle",
+    "a": "79"
+   }
+  ]
+ },
+ {
+  "id": "terapi-musik-adhd-rumah",
+  "setelah": "di-rumah",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Empat permainan musik untuk **berlatih menunggu**",
+  "sumber": "Permainan keluarga, bukan pengganti terapi",
+  "alt": "Ilustrasi \"Empat permainan musik untuk berlatih menunggu\": Musik berhenti, diam, Menari, lalu mematung; Tepuk tiru, Dengar dulu, baru tiru; Lagu beres-beres, Satu lagu, satu kegiatan; Gantian memukul, Ember atau rebana.",
+  "caption": "Empat permainan musik keluarga yang melatih menahan gerak, menunggu, dan berpindah kegiatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Musik berhenti, diam",
+    "d": "Menari, lalu mematung",
+    "gambar": "children frozen in funny dance poses beside a silent speaker"
+   },
+   {
+    "n": 2,
+    "h": "Tepuk tiru",
+    "d": "Dengar dulu, baru tiru",
+    "gambar": "a mother and a boy clapping hands facing each other"
+   },
+   {
+    "n": 3,
+    "h": "Lagu beres-beres",
+    "d": "Satu lagu, satu kegiatan",
+    "gambar": "a girl putting toys into a box while a small radio plays"
+   },
+   {
+    "n": 4,
+    "h": "Gantian memukul",
+    "d": "Ember atau rebana",
+    "gambar": "two children sharing one upturned bucket drum, one waiting"
+   }
+  ]
+ }
+]

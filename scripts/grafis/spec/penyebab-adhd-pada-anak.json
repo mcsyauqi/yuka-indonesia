@@ -1,0 +1,104 @@
+[
+ {
+  "id": "penyebab-adhd-faktor",
+  "setelah": "faktor-risiko",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Penyebab pastinya **belum diketahui**",
+  "sumber": "Faktor risiko menurut CDC",
+  "alt": "Ilustrasi \"Penyebab pastinya belum diketahui\": Genetik, Cenderung menurun dalam keluarga; Paparan timbal, Saat hamil atau usia dini; Alkohol dan rokok, Selama kehamilan; Cedera kepala, Dan kondisi kesehatan lain.",
+  "caption": "Faktor risiko yang dikaitkan dengan ADHD menurut CDC. Faktor risiko bukan penyebab pasti.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Genetik",
+    "d": "Cenderung menurun dalam keluarga",
+    "gambar": "a grandfather, a father and a son with similar hair laughing together"
+   },
+   {
+    "n": 2,
+    "h": "Paparan timbal",
+    "d": "Saat hamil atau usia dini",
+    "gambar": "a small child near old peeling wall paint"
+   },
+   {
+    "n": 3,
+    "h": "Alkohol dan rokok",
+    "d": "Selama kehamilan",
+    "gambar": "a pregnant woman turning away from cigarette smoke"
+   },
+   {
+    "n": 4,
+    "h": "Cedera kepala",
+    "d": "Dan kondisi kesehatan lain",
+    "gambar": "a boy with a bandage on his forehead sitting with a nurse"
+   }
+  ]
+ },
+ {
+  "id": "penyebab-adhd-mitos",
+  "setelah": "mitos",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Bukan karena orang tua **kurang disiplin**",
+  "sumber": "Yang sering disalahpahami",
+  "alt": "Ilustrasi \"Bukan karena orang tua kurang disiplin\": Anggapan keliru, \"Anaknya kurang dididik\"; Kenyataannya, Pelatihan orang tua menambah keterampilan.",
+  "caption": "Pola asuh bukan penyebab ADHD. Pelatihan orang tua diberikan untuk menambah keterampilan, bukan karena pengasuhannya buruk.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anggapan keliru",
+    "d": "\"Anaknya kurang dididik\"",
+    "gambar": "neighbors whispering while a mother walks with her lively son"
+   },
+   {
+    "n": 2,
+    "h": "Kenyataannya",
+    "d": "Pelatihan orang tua menambah keterampilan",
+    "gambar": "a mother and a father learning together in a class with a kind trainer"
+   }
+  ]
+ },
+ {
+  "id": "penyebab-adhd-kurangi",
+  "setelah": "pencegahan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Tak bisa dijamin dicegah, **risikonya bisa dikurangi**",
+  "sumber": "Yang dapat dilakukan keluarga",
+  "alt": "Ilustrasi \"Tak bisa dijamin dicegah, risikonya bisa dikurangi\": Tanpa rokok dan alkohol, Selama kehamilan; Rutin periksa hamil, Cegah komplikasi; Jauhkan timbal, Dari lingkungan anak; Pakai helm, Cegah cedera kepala; Jaga diri orang tua, Cari bantuan bila kewalahan.",
+  "caption": "Cara mengurangi faktor risiko lingkungan yang dikaitkan dengan ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanpa rokok dan alkohol",
+    "d": "Selama kehamilan",
+    "gambar": "a pregnant woman refusing a cigarette"
+   },
+   {
+    "n": 2,
+    "h": "Rutin periksa hamil",
+    "d": "Cegah komplikasi",
+    "gambar": "a pregnant woman with a midwife"
+   },
+   {
+    "n": 3,
+    "h": "Jauhkan timbal",
+    "d": "Dari lingkungan anak",
+    "gambar": "a father repainting a wall while a child is kept away"
+   },
+   {
+    "n": 4,
+    "h": "Pakai helm",
+    "d": "Cegah cedera kepala",
+    "gambar": "a girl riding a bicycle with a helmet"
+   },
+   {
+    "n": 5,
+    "h": "Jaga diri orang tua",
+    "d": "Cari bantuan bila kewalahan",
+    "gambar": "a mother talking with a counselor"
+   }
+  ]
+ }
+]

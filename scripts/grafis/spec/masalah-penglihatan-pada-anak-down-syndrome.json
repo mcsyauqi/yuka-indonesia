@@ -1,0 +1,116 @@
+[
+ {
+  "id": "mata-down-syndrome-tanda",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Ia mungkin tak bilang **\"mataku kabur\"**",
+  "sumber": "Tanda yang bisa diamati orang dewasa",
+  "alt": "Ilustrasi \"Ia mungkin tak bilang \"mataku kabur\"\": Mata tidak sejajar, Terutama saat lelah; Wajah terlalu dekat, Ke buku atau layar; Sering mengucek mata, Atau menyipitkan mata; Ragu di tangga, Sering tersandung.",
+  "caption": "Empat tanda masalah penglihatan yang dapat diamati pada anak Down syndrome.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mata tidak sejajar",
+    "d": "Terutama saat lelah",
+    "gambar": "a girl with Down syndrome with slightly crossed eyes looking at a toy"
+   },
+   {
+    "n": 2,
+    "h": "Wajah terlalu dekat",
+    "d": "Ke buku atau layar",
+    "gambar": "a boy with Down syndrome holding a book very close to his face"
+   },
+   {
+    "n": 3,
+    "h": "Sering mengucek mata",
+    "d": "Atau menyipitkan mata",
+    "gambar": "a girl with Down syndrome rubbing her eyes"
+   },
+   {
+    "n": 4,
+    "h": "Ragu di tangga",
+    "d": "Sering tersandung",
+    "gambar": "a boy with Down syndrome hesitating at stairs holding the rail"
+   }
+  ]
+ },
+ {
+  "id": "mata-down-syndrome-jadwal",
+  "setelah": "jadwal",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Periksa mata **sejak lahir**, lalu berkala",
+  "sumber": "Pedoman AAP untuk Down syndrome, 2022",
+  "alt": "Ilustrasi \"Periksa mata sejak lahir, lalu berkala\": Setelah lahir, Pantulan merah mata; 6 bulan pertama, Dirujuk ke dokter mata; 1 sampai 5 tahun, Dicek di tiap kunjungan rutin; 5 sampai 12 tahun, Photoscreening tiap kunjungan rutin; 12 sampai 21 tahun, Tes ketajaman penglihatan.",
+  "caption": "Jadwal pemeriksaan mata anak Down syndrome menurut pedoman American Academy of Pediatrics tahun 2022.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Setelah lahir",
+    "d": "Pantulan merah mata",
+    "gambar": "a doctor shining a small light at a newborn's eyes"
+   },
+   {
+    "n": 2,
+    "h": "6 bulan pertama",
+    "d": "Dirujuk ke dokter mata",
+    "gambar": "a mother holding a baby at an eye doctor"
+   },
+   {
+    "n": 3,
+    "h": "1 sampai 5 tahun",
+    "d": "Dicek di tiap kunjungan rutin",
+    "gambar": "a toddler with Down syndrome looking at a picture chart"
+   },
+   {
+    "n": 4,
+    "h": "5 sampai 12 tahun",
+    "d": "Photoscreening tiap kunjungan rutin",
+    "gambar": "a girl with Down syndrome looking into a handheld camera device"
+   },
+   {
+    "n": 5,
+    "h": "12 sampai 21 tahun",
+    "d": "Tes ketajaman penglihatan",
+    "gambar": "a teenage boy with Down syndrome covering one eye"
+   }
+  ]
+ },
+ {
+  "id": "mata-down-syndrome-kelas",
+  "setelah": "kelas",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Kacamatanya terpasang, **kelasnya** ikut disesuaikan",
+  "sumber": "Dukungan di rumah dan kelas",
+  "alt": "Ilustrasi \"Kacamatanya terpasang, kelasnya ikut disesuaikan\": Biasakan kacamata, Mulai sebentar; Huruf lebih besar, Garis lebih tegas; Duduk dekat papan, Cahaya cukup, tidak silau; Catat di program belajar, Supaya semua guru tahu.",
+  "caption": "Dukungan di rumah dan kelas untuk anak Down syndrome dengan masalah penglihatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Biasakan kacamata",
+    "d": "Mulai sebentar",
+    "gambar": "a girl with Down syndrome proudly wearing glasses while playing"
+   },
+   {
+    "n": 2,
+    "h": "Huruf lebih besar",
+    "d": "Garis lebih tegas",
+    "gambar": "a page with one big bold shape and a boy pointing at it"
+   },
+   {
+    "n": 3,
+    "h": "Duduk dekat papan",
+    "d": "Cahaya cukup, tidak silau",
+    "gambar": "a boy with Down syndrome with glasses in the front row"
+   },
+   {
+    "n": 4,
+    "h": "Catat di program belajar",
+    "d": "Supaya semua guru tahu",
+    "gambar": "a teacher writing a note while a mother holds glasses"
+   }
+  ]
+ }
+]

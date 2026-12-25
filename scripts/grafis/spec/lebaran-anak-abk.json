@@ -1,0 +1,74 @@
+[
+ {
+  "id": "lebaran-anak-abk-persiapan",
+  "setelah": "sebelum",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Siapkan **pilihan**, bukan cuma baju baru",
+  "sumber": "Contoh persiapan untuk empat situasi Lebaran",
+  "alt": "Ilustrasi \"Siapkan pilihan, bukan cuma baju baru\": Rumah ramai, Sediakan sudut tenang; Makan bersama, Bawa makanan yang ia kenal; Salam keluarga, Boleh melambaikan tangan; Perjalanan, Atur jeda dan rencana pulang.",
+  "caption": "Empat situasi Lebaran dan persiapan sederhana yang memberi anak pilihan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rumah ramai",
+    "d": "Sediakan sudut tenang",
+    "gambar": "a boy resting on a cushion in a quiet corner while relatives chat far behind"
+   },
+   {
+    "n": 2,
+    "h": "Makan bersama",
+    "d": "Bawa makanan yang ia kenal",
+    "gambar": "a mother opening a lunch box for her daughter beside a table of festive ketupat"
+   },
+   {
+    "n": 3,
+    "h": "Salam keluarga",
+    "d": "Boleh melambaikan tangan",
+    "gambar": "a boy waving at a smiling grandmother instead of hugging, festive Indonesian clothes"
+   },
+   {
+    "n": 4,
+    "h": "Perjalanan",
+    "d": "Atur jeda dan rencana pulang",
+    "gambar": "a family resting beside their car on the roadside, child drinking water"
+   }
+  ]
+ },
+ {
+  "id": "lebaran-anak-abk-komik",
+  "setelah": "silaturahmi",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Bertamu singkat pun **sudah silaturahmi**",
+  "sumber": "Contoh kunjungan dengan rencana yang jelas",
+  "alt": "Ilustrasi \"Bertamu singkat pun sudah silaturahmi\": Sebelum berangkat (ucapan \"Kita ke rumah Nenek, sebentar saja\"); Di depan pintu (ucapan \"Ia menyapa dengan melambaikan tangan ya\"); Mulai lelah (ucapan \"Aku mau istirahat\"); Pulang tenang (ucapan \"Terima kasih, kamu hebat\").",
+  "caption": "Contoh satu kunjungan: durasi disampaikan lebih dulu, anak memilih sapaan, lalu pulang sesuai rencana.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum berangkat",
+    "gambar": "a mother in hijab showing a photo of a house to her son",
+    "b": "\"Kita ke rumah Nenek, **sebentar saja**\""
+   },
+   {
+    "n": 2,
+    "h": "Di depan pintu",
+    "gambar": "a father talking to an old man at a house door, boy standing beside him",
+    "b": "\"Ia menyapa dengan **melambaikan tangan** ya\""
+   },
+   {
+    "n": 3,
+    "h": "Mulai lelah",
+    "gambar": "a boy covering his ears showing a small card to his mother in a busy living room",
+    "b": "\"Aku mau **istirahat**\""
+   },
+   {
+    "n": 4,
+    "h": "Pulang tenang",
+    "gambar": "a family of three walking home at dusk, boy smiling and holding a cookie jar",
+    "b": "\"Terima kasih, kamu **hebat**\""
+   }
+  ]
+ }
+]

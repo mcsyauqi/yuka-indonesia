@@ -1,0 +1,110 @@
+[
+ {
+  "id": "kurikulum-fungsional-ranah",
+  "setelah": "ranah",
+  "tata": "rumah",
+  "tema": "lavender",
+  "judul": "Belajar yang **langsung dipakai** sehari-hari",
+  "sumber": "Contoh kegiatan dari lima ranah keterampilan",
+  "alt": "Ilustrasi \"Belajar yang langsung dipakai sehari-hari\": Minta bantuan, Kata, gestur, atau kartu gambar; Baca jadwal, Label, menu, tanda; Main toko, Pilih barang, serahkan uang; Cuci tangan, Langkah kecil, berurutan; Bergiliran, Main dan menunggu; Rawat tanaman, Tugas kecil yang selesai.",
+  "caption": "Enam contoh kegiatan dari ranah komunikasi, numerasi, bina diri, sosial, dan pra-vokasional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minta bantuan",
+    "d": "Kata, gestur, atau kartu gambar",
+    "gambar": "a girl with Down syndrome handing a small picture card to her teacher"
+   },
+   {
+    "n": 2,
+    "h": "Baca jadwal",
+    "d": "Label, menu, tanda",
+    "gambar": "a boy pointing at a wall schedule made of simple pictures"
+   },
+   {
+    "n": 3,
+    "h": "Main toko",
+    "d": "Pilih barang, serahkan uang",
+    "gambar": "a boy buying a toy apple at a pretend shop from a classmate"
+   },
+   {
+    "n": 4,
+    "h": "Cuci tangan",
+    "d": "Langkah kecil, berurutan",
+    "gambar": "a girl washing her hands with soap at a low sink"
+   },
+   {
+    "n": 5,
+    "h": "Bergiliran",
+    "d": "Main dan menunggu",
+    "gambar": "two children taking turns with a wooden block tower"
+   },
+   {
+    "n": 6,
+    "h": "Rawat tanaman",
+    "d": "Tugas kecil yang selesai",
+    "gambar": "a boy with Down syndrome watering a potted plant"
+   }
+  ]
+ },
+ {
+  "id": "kurikulum-fungsional-tujuan",
+  "setelah": "rancang",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tujuan yang baik **bisa dilihat** hasilnya",
+  "sumber": "Bandingkan dua cara menulis tujuan belajar",
+  "alt": "Ilustrasi \"Tujuan yang baik bisa dilihat hasilnya\": Terlalu luas, \"Meningkatkan kemandirian\"; Bisa diamati, Menyiapkan 3 alat makan dengan kartu urutan.",
+  "caption": "Tujuan yang terlalu luas dibandingkan dengan tujuan yang dapat diamati, diuji, dan direvisi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu luas",
+    "d": "\"Meningkatkan kemandirian\"",
+    "gambar": "a teacher looking puzzled at a big foggy cloud above an empty table"
+   },
+   {
+    "n": 2,
+    "h": "Bisa diamati",
+    "d": "Menyiapkan 3 alat makan dengan kartu urutan",
+    "gambar": "a boy with Down syndrome placing a plate, a spoon and a glass on a table beside three picture cards"
+   }
+  ]
+ },
+ {
+  "id": "kurikulum-fungsional-bantuan",
+  "setelah": "ukur",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Kemajuan terlihat saat **bantuan berkurang**",
+  "sumber": "Catat tingkat bantuan di tiap langkah",
+  "alt": "Ilustrasi \"Kemajuan terlihat saat bantuan berkurang\": Belum dilakukan, Cari tahu hambatannya; Bantuan fisik, Tangan guru menuntun; Dengan isyarat, Cukup ditunjuk; Mandiri, Anak melakukannya sendiri.",
+  "caption": "Empat tingkat yang dicatat guru: belum dilakukan, dengan bantuan fisik, dengan isyarat, lalu mandiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belum dilakukan",
+    "d": "Cari tahu hambatannya",
+    "gambar": "a boy looking at an unbuttoned shirt on the table, unsure"
+   },
+   {
+    "n": 2,
+    "h": "Bantuan fisik",
+    "d": "Tangan guru menuntun",
+    "gambar": "a teacher gently guiding a boy's hands to button his shirt"
+   },
+   {
+    "n": 3,
+    "h": "Dengan isyarat",
+    "d": "Cukup ditunjuk",
+    "gambar": "a teacher pointing at a button while the boy does it himself"
+   },
+   {
+    "n": 4,
+    "h": "Mandiri",
+    "d": "Anak melakukannya sendiri",
+    "gambar": "a proud boy with a neatly buttoned shirt standing alone"
+   }
+  ]
+ }
+]

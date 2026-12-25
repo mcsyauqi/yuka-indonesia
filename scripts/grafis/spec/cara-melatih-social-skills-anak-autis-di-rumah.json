@@ -1,0 +1,86 @@
+[
+ {
+  "id": "social-skills-rumah-prinsip",
+  "setelah": "prinsip",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Latihan terbaik itu **pendek dan sering**",
+  "sumber": "Prinsip sebelum mulai melatih",
+  "alt": "Ilustrasi \"Latihan terbaik itu pendek dan sering\": Ikuti minatnya, Mobil-mobilan pun bisa; Sejajar wajahnya, Duduk atau berlutut; Tunggu 5 sampai 10 detik, Beri ia kesempatan; Puji yang jelas, \"Kamu menunggu giliran!\".",
+  "caption": "Empat prinsip melatih keterampilan sosial anak autis di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ikuti minatnya",
+    "d": "Mobil-mobilan pun bisa",
+    "gambar": "a father and a boy playing with toy cars on the floor"
+   },
+   {
+    "n": 2,
+    "h": "Sejajar wajahnya",
+    "d": "Duduk atau berlutut",
+    "gambar": "a mother kneeling to be at eye level with a small girl"
+   },
+   {
+    "n": 3,
+    "h": "Tunggu 5 sampai 10 detik",
+    "d": "Beri ia kesempatan",
+    "gambar": "a father waiting with a closed snack jar while a boy thinks"
+   },
+   {
+    "n": 4,
+    "h": "Puji yang jelas",
+    "d": "\"Kamu menunggu giliran!\"",
+    "gambar": "a mother clapping for a smiling girl who waits her turn"
+   }
+  ]
+ },
+ {
+  "id": "social-skills-rumah-kegiatan",
+  "setelah": "harian",
+  "tata": "rumah",
+  "tema": "krem",
+  "judul": "Dari pagi sampai malam, **selalu ada kesempatan**",
+  "sumber": "Contoh latihan dalam kegiatan harian",
+  "alt": "Ilustrasi \"Dari pagi sampai malam, selalu ada kesempatan\": Makan bersama, Menawarkan lauk; Berpakaian, Merah atau biru?; Memasak, Peras jeruk, lalu gantian aduk; Beres-beres, \"Kamu mobil, Ibu balok\"; Ke warung, Ucapkan terima kasih; Sebelum tidur, Tebak perasaan tokoh.",
+  "caption": "Enam kegiatan sehari-hari yang bisa menjadi latihan keterampilan sosial.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Makan bersama",
+    "d": "Menawarkan lauk",
+    "gambar": "a boy offering a dish to his father at the dinner table"
+   },
+   {
+    "n": 2,
+    "h": "Berpakaian",
+    "d": "Merah atau biru?",
+    "gambar": "a mother holding a red shirt and a blue shirt in front of a boy"
+   },
+   {
+    "n": 3,
+    "h": "Memasak",
+    "d": "Peras jeruk, lalu gantian aduk",
+    "gambar": "a boy squeezing an orange while his mother pours water"
+   },
+   {
+    "n": 4,
+    "h": "Beres-beres",
+    "d": "\"Kamu mobil, Ibu balok\"",
+    "gambar": "a mother and a girl putting toys into two boxes"
+   },
+   {
+    "n": 5,
+    "h": "Ke warung",
+    "d": "Ucapkan terima kasih",
+    "gambar": "a boy paying at a small Indonesian food stall"
+   },
+   {
+    "n": 6,
+    "h": "Sebelum tidur",
+    "d": "Tebak perasaan tokoh",
+    "gambar": "a father and a girl reading a picture book in bed, smiling face on the page"
+   }
+  ]
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "cp-athetoid-ciri",
+  "setelah": "ciri",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tubuhnya bergerak **tanpa ia minta**",
+  "sumber": "Tanda yang sering dilaporkan dokter dan terapis",
+  "alt": "Ilustrasi \"Tubuhnya bergerak tanpa ia minta\": Gerak menggeliat, Jari, tangan, kaki, wajah; Otot berubah-ubah, Lemas, lalu mendadak kaku; Sulit bicara, Otot wajah ikut terdampak; Mereda saat tidur, Memburuk saat lelah atau emosi.",
+  "caption": "Empat tanda yang sering dilaporkan pada cerebral palsy athetoid. Setiap anak tampil berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gerak menggeliat",
+    "d": "Jari, tangan, kaki, wajah",
+    "gambar": "a girl in a supportive chair with twisting arms reaching for a cup"
+   },
+   {
+    "n": 2,
+    "h": "Otot berubah-ubah",
+    "d": "Lemas, lalu mendadak kaku",
+    "gambar": "a boy being held by a physiotherapist, his arms stiff"
+   },
+   {
+    "n": 3,
+    "h": "Sulit bicara",
+    "d": "Otot wajah ikut terdampak",
+    "gambar": "a boy trying to speak while his mother listens closely"
+   },
+   {
+    "n": 4,
+    "h": "Mereda saat tidur",
+    "d": "Memburuk saat lelah atau emosi",
+    "gambar": "a child sleeping calmly in bed with moonlight"
+   }
+  ]
+ },
+ {
+  "id": "cp-athetoid-berjalan",
+  "setelah": "data",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Banyak anak **perlu kursi roda**, ada yang berjalan",
+  "sumber": "Data Eropa, Himmelmann dkk., 2009",
+  "alt": "Ilustrasi \"Banyak anak perlu kursi roda, ada yang berjalan\": memerlukan kursi roda, 59%; berjalan dengan alat bantu, 24%; berjalan tanpa alat bantu, 16%.",
+  "caption": "Kemampuan berjalan anak dengan cerebral palsy diskinetik di Eropa menurut Himmelmann dan rekan, 2009.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "memerlukan kursi roda",
+    "gambar": "(100 orang)",
+    "a": "59%",
+    "u": 0.59
+   },
+   {
+    "n": 2,
+    "h": "berjalan dengan alat bantu",
+    "gambar": "(100 orang)",
+    "a": "24%",
+    "u": 0.24
+   },
+   {
+    "n": 3,
+    "h": "berjalan tanpa alat bantu",
+    "gambar": "(100 orang)",
+    "a": "16%",
+    "u": 0.16
+   }
+  ]
+ },
+ {
+  "id": "cp-athetoid-dukungan",
+  "setelah": "sekolah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Di kelas, ia butuh **waktu dan posisi**",
+  "sumber": "Dukungan belajar di rumah dan sekolah",
+  "alt": "Ilustrasi \"Di kelas, ia butuh waktu dan posisi\": Sepakati \"ya\" dan \"tidak\", Kedipan atau arah pandang; Tunggu jawabannya, Jangan menyelesaikan kalimatnya; Posisi stabil, Kaki menapak, tubuh tersangga; Alat disesuaikan, Papan miring, alat tulis tebal.",
+  "caption": "Contoh dukungan belajar untuk anak dengan cerebral palsy athetoid di rumah dan sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sepakati \"ya\" dan \"tidak\"",
+    "d": "Kedipan atau arah pandang",
+    "gambar": "a girl in a wheelchair looking at one of two picture cards held by a teacher"
+   },
+   {
+    "n": 2,
+    "h": "Tunggu jawabannya",
+    "d": "Jangan menyelesaikan kalimatnya",
+    "gambar": "a patient teacher waiting while a boy in a wheelchair tries to speak"
+   },
+   {
+    "n": 3,
+    "h": "Posisi stabil",
+    "d": "Kaki menapak, tubuh tersangga",
+    "gambar": "a boy sitting in an adapted chair with footrest at a desk"
+   },
+   {
+    "n": 4,
+    "h": "Alat disesuaikan",
+    "d": "Papan miring, alat tulis tebal",
+    "gambar": "a hand holding a thick pencil on a slanted writing board"
+   }
+  ]
+ }
+]

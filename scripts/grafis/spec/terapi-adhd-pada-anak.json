@@ -1,0 +1,116 @@
+[
+ {
+  "id": "terapi-adhd-usia",
+  "setelah": "sesuai-usia",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Penanganannya **mengikuti usia** anak",
+  "sumber": "Rekomendasi AAP 2019, dirangkum CDC",
+  "alt": "Ilustrasi \"Penanganannya mengikuti usia anak\": Di bawah 6 tahun, Pelatihan orang tua lebih dulu; 6 sampai 12 tahun, Obat bersama terapi perilaku dan dukungan sekolah; Remaja, Obat, terapi yang sesuai, dukungan sekolah.",
+  "caption": "Rekomendasi penanganan ADHD menurut usia dari American Academy of Pediatrics tahun 2019.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di bawah 6 tahun",
+    "d": "Pelatihan orang tua lebih dulu",
+    "gambar": "a mother and a father practicing with a trainer beside a small child"
+   },
+   {
+    "n": 2,
+    "h": "6 sampai 12 tahun",
+    "d": "Obat bersama terapi perilaku dan dukungan sekolah",
+    "gambar": "a boy with his teacher and doctor smiling around him"
+   },
+   {
+    "n": 3,
+    "h": "Remaja",
+    "d": "Obat, terapi yang sesuai, dukungan sekolah",
+    "gambar": "a teenage girl planning her week with a counselor"
+   }
+  ]
+ },
+ {
+  "id": "terapi-adhd-rumah",
+  "setelah": "di-rumah",
+  "tata": "rumah",
+  "tema": "krem",
+  "judul": "Rumah yang rapi jadwalnya **membantu fokus**",
+  "sumber": "Strategi dari CDC dan NHS",
+  "alt": "Ilustrasi \"Rumah yang rapi jadwalnya membantu fokus\": Jadwal tetap, Bangun sampai tidur; Tempat tetap, Tas selalu di sini; Kurangi gangguan, TV mati, meja rapi; Pilihan terbatas, Dua baju saja; Instruksi singkat, Satu per satu; Pecah tugas, Jeda di antaranya.",
+  "caption": "Enam strategi di rumah untuk anak ADHD yang dirangkum dari CDC dan NHS.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jadwal tetap",
+    "d": "Bangun sampai tidur",
+    "gambar": "a boy pointing at a daily picture schedule"
+   },
+   {
+    "n": 2,
+    "h": "Tempat tetap",
+    "d": "Tas selalu di sini",
+    "gambar": "a school bag hanging on a hook by the door"
+   },
+   {
+    "n": 3,
+    "h": "Kurangi gangguan",
+    "d": "TV mati, meja rapi",
+    "gambar": "a girl studying at a tidy desk"
+   },
+   {
+    "n": 4,
+    "h": "Pilihan terbatas",
+    "d": "Dua baju saja",
+    "gambar": "a mother showing two shirts to a boy"
+   },
+   {
+    "n": 5,
+    "h": "Instruksi singkat",
+    "d": "Satu per satu",
+    "gambar": "a father speaking calmly to a boy at eye level"
+   },
+   {
+    "n": 6,
+    "h": "Pecah tugas",
+    "d": "Jeda di antaranya",
+    "gambar": "a boy resting between two small stacks of homework"
+   }
+  ]
+ },
+ {
+  "id": "terapi-adhd-pantau",
+  "setelah": "evaluasi",
+  "tata": "obrolan",
+  "tema": "kuning",
+  "judul": "Terapi jalan, **pertanyaannya** juga jalan",
+  "sumber": "Bahan diskusi dengan dokter",
+  "alt": "Ilustrasi \"Terapi jalan, pertanyaannya juga jalan\": Perubahan, Apa yang sudah berubah di rumah dan sekolah?; Efek samping, Nafsu makan dan tidurnya bagaimana?; Evaluasi, Kapan rencananya ditinjau lagi?; Sekolah, Apa yang perlu disampaikan ke guru?.",
+  "caption": "Empat pertanyaan untuk memantau hasil terapi ADHD bersama dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Perubahan",
+    "gambar": "a mother and a doctor looking at a simple progress drawing",
+    "a": "Apa yang sudah berubah di rumah dan sekolah?"
+   },
+   {
+    "n": 2,
+    "h": "Efek samping",
+    "gambar": "a boy pushing his plate away while his mother notes it",
+    "a": "Nafsu makan dan tidurnya bagaimana?"
+   },
+   {
+    "n": 3,
+    "h": "Evaluasi",
+    "gambar": "a doctor pointing at a calendar",
+    "a": "Kapan rencananya ditinjau lagi?"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah",
+    "gambar": "a father talking with a teacher in a hallway",
+    "a": "Apa yang perlu disampaikan ke guru?"
+   }
+  ]
+ }
+]

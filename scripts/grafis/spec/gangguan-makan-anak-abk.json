@@ -1,0 +1,116 @@
+[
+ {
+  "id": "gangguan-makan-abk-ranah",
+  "setelah": "pengertian",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Anak susah makan? Lihat dari **empat sisi**",
+  "sumber": "Ranah pediatric feeding disorder",
+  "alt": "Ilustrasi \"Anak susah makan? Lihat dari empat sisi\": Medis, Refluks, sembelit, alergi; Gizi, Berat tidak naik; Keterampilan, Mengunyah, menelan, sendok; Psikososial, Cemas dan tegang saat makan.",
+  "caption": "Empat ranah yang diperiksa pada gangguan makan anak: medis, gizi, keterampilan makan, dan psikososial.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Medis",
+    "d": "Refluks, sembelit, alergi",
+    "gambar": "a doctor gently touching a child's tummy on an exam bed"
+   },
+   {
+    "n": 2,
+    "h": "Gizi",
+    "d": "Berat tidak naik",
+    "gambar": "a child standing on a weighing scale beside a nurse"
+   },
+   {
+    "n": 3,
+    "h": "Keterampilan",
+    "d": "Mengunyah, menelan, sendok",
+    "gambar": "a boy trying to hold a spoon with food falling off"
+   },
+   {
+    "n": 4,
+    "h": "Psikososial",
+    "d": "Cemas dan tegang saat makan",
+    "gambar": "a tense family dinner with a girl refusing a plate"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-makan-abk-bahaya",
+  "setelah": "tanda-bahaya",
+  "tata": "papan",
+  "tema": "navy",
+  "judul": "Tanda ini **jangan ditunggu**, segera periksakan",
+  "sumber": "Konsultasikan ke dokter anak",
+  "alt": "Ilustrasi \"Tanda ini jangan ditunggu, segera periksakan\": Berat badan turun, Atau tidak naik; Sering tersedak, Batuk atau sesak saat makan; Makin sedikit jenisnya, Daftar makanan terus berkurang; Lemas dan pucat, Atau sembelit lama.",
+  "caption": "Empat tanda bahaya gangguan makan yang perlu segera dikonsultasikan ke dokter anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berat badan turun",
+    "d": "Atau tidak naik",
+    "gambar": "a mother looking worried at a baby growth book beside a thin child"
+   },
+   {
+    "n": 2,
+    "h": "Sering tersedak",
+    "d": "Batuk atau sesak saat makan",
+    "gambar": "a boy coughing at the table while his father pats his back"
+   },
+   {
+    "n": 3,
+    "h": "Makin sedikit jenisnya",
+    "d": "Daftar makanan terus berkurang",
+    "gambar": "a girl with only one plain bowl of rice, other dishes pushed away"
+   },
+   {
+    "n": 4,
+    "h": "Lemas dan pucat",
+    "d": "Atau sembelit lama",
+    "gambar": "a pale tired boy lying on a sofa under a blanket"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-makan-abk-rumah",
+  "setelah": "rumah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Meja makan yang tenang **membuka selera**",
+  "sumber": "Yang bisa dicoba di rumah",
+  "alt": "Ilustrasi \"Meja makan yang tenang membuka selera\": Jadwal tetap, Jam makan dan camilan jelas; Duduk stabil, Kaki menapak, punggung tegak; Dekatkan yang baru, Porsi kecil di samping kesukaan; Tanpa paksaan, Boleh melihat dan mencium dulu; Tetap tenang, Tanpa ketegangan.",
+  "caption": "Langkah umum di rumah untuk anak dengan gangguan makan, tidak menggantikan rencana dari tim yang menangani.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jadwal tetap",
+    "d": "Jam makan dan camilan jelas",
+    "gambar": "a kitchen wall clock and a mother setting the table with a child"
+   },
+   {
+    "n": 2,
+    "h": "Duduk stabil",
+    "d": "Kaki menapak, punggung tegak",
+    "gambar": "a boy sitting upright on a chair with a footrest eating"
+   },
+   {
+    "n": 3,
+    "h": "Dekatkan yang baru",
+    "d": "Porsi kecil di samping kesukaan",
+    "gambar": "a plate with favorite noodles and one tiny piece of carrot"
+   },
+   {
+    "n": 4,
+    "h": "Tanpa paksaan",
+    "d": "Boleh melihat dan mencium dulu",
+    "gambar": "a girl smelling a slice of papaya while her mother smiles"
+   },
+   {
+    "n": 5,
+    "h": "Tetap tenang",
+    "d": "Tanpa ketegangan",
+    "gambar": "a happy family eating together at a small table"
+   }
+  ]
+ }
+]

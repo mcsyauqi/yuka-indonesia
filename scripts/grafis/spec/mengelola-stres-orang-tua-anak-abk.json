@@ -1,0 +1,116 @@
+[
+ {
+  "id": "stres-orang-tua-tanda",
+  "setelah": "tanda",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Sebelum meledak, tubuh **sudah memberi tanda**",
+  "sumber": "Tanda stres menurut WHO",
+  "alt": "Ilustrasi \"Sebelum meledak, tubuh sudah memberi tanda\": Perasaan, Cemas, mudah marah; Pikiran, Terus berputar, sulit fokus; Tubuh, Sakit kepala, sulit tidur; Kebiasaan, Makan berlebihan atau lupa makan.",
+  "caption": "Empat area tanda stres pada orang tua menurut WHO.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Perasaan",
+    "d": "Cemas, mudah marah",
+    "gambar": "a mother with a tense face and small storm cloud above"
+   },
+   {
+    "n": 2,
+    "h": "Pikiran",
+    "d": "Terus berputar, sulit fokus",
+    "gambar": "a father sitting with swirling lines around his head"
+   },
+   {
+    "n": 3,
+    "h": "Tubuh",
+    "d": "Sakit kepala, sulit tidur",
+    "gambar": "a woman awake at night holding her head"
+   },
+   {
+    "n": 4,
+    "h": "Kebiasaan",
+    "d": "Makan berlebihan atau lupa makan",
+    "gambar": "a mother eating snacks late at night in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "stres-orang-tua-cepat",
+  "setelah": "memanas",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Saat memanas, cukup **beberapa menit**",
+  "sumber": "Teknik singkat di tengah situasi sulit",
+  "alt": "Ilustrasi \"Saat memanas, cukup beberapa menit\": Amankan anak, Jauhkan benda berbahaya; Perlambat napas, Embusan lebih panjang; Rasakan pijakan, Telapak kaki ke lantai; Sebut perasaannya, \"Saya sedang kewalahan\"; Menepi sebentar, Bila ada orang dewasa lain.",
+  "caption": "Teknik singkat untuk orang tua saat situasi memanas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amankan anak",
+    "d": "Jauhkan benda berbahaya",
+    "gambar": "a mother moving a glass away from a crying child"
+   },
+   {
+    "n": 2,
+    "h": "Perlambat napas",
+    "d": "Embusan lebih panjang",
+    "gambar": "a mother closing her eyes and breathing slowly"
+   },
+   {
+    "n": 3,
+    "h": "Rasakan pijakan",
+    "d": "Telapak kaki ke lantai",
+    "gambar": "bare feet standing firmly on a wooden floor"
+   },
+   {
+    "n": 4,
+    "h": "Sebut perasaannya",
+    "d": "\"Saya sedang kewalahan\"",
+    "gambar": "a father talking to himself with a hand on his chest"
+   },
+   {
+    "n": 5,
+    "h": "Menepi sebentar",
+    "d": "Bila ada orang dewasa lain",
+    "gambar": "a mother stepping onto a porch while the father stays with the child"
+   }
+  ]
+ },
+ {
+  "id": "stres-orang-tua-berbagi",
+  "setelah": "berbagi",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Jangan **sendirian** memikulnya",
+  "sumber": "Cara membagi beban",
+  "alt": "Ilustrasi \"Jangan sendirian memikulnya\": Tulis semua tugas, Supaya terlihat; Bagi dengan pasangan, Antar terapi, latihan; Latih pengasuh cadangan, Kakek, nenek, kerabat; Sekolah jadi mitra, Komunikasi rutin.",
+  "caption": "Empat cara membagi beban pengasuhan anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tulis semua tugas",
+    "d": "Supaya terlihat",
+    "gambar": "a big list on a refrigerator with colorful notes"
+   },
+   {
+    "n": 2,
+    "h": "Bagi dengan pasangan",
+    "d": "Antar terapi, latihan",
+    "gambar": "a father driving a scooter with a child wearing helmets"
+   },
+   {
+    "n": 3,
+    "h": "Latih pengasuh cadangan",
+    "d": "Kakek, nenek, kerabat",
+    "gambar": "a mother showing a grandmother how to calm a child"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah jadi mitra",
+    "d": "Komunikasi rutin",
+    "gambar": "a mother and a teacher chatting at a school gate"
+   }
+  ]
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "suplemen-adhd-bukti",
+  "setelah": "tabel-ringkas",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Laris dijual, **buktinya** bagaimana?",
+  "sumber": "Ringkasan bukti per suplemen",
+  "alt": "Ilustrasi \"Laris dijual, buktinya bagaimana?\": Omega-3, Tidak berpengaruh pada total gejala; Zat besi, Periksa darah dulu; Zinc, magnesium, vitamin D, Bukti belum cukup kuat; Melatonin, Bukan obat ADHD.",
+  "caption": "Ringkasan bukti suplemen untuk ADHD. Tidak satu pun menjadi terapi utama dalam pedoman resmi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Omega-3",
+    "d": "Tidak berpengaruh pada total gejala",
+    "gambar": "a plain fish and yellow oil capsules on a plate"
+   },
+   {
+    "n": 2,
+    "h": "Zat besi",
+    "d": "Periksa darah dulu",
+    "gambar": "a nurse taking a small blood sample from a calm boy's arm"
+   },
+   {
+    "n": 3,
+    "h": "Zinc, magnesium, vitamin D",
+    "d": "Bukti belum cukup kuat",
+    "gambar": "three plain unlabeled bottles on a shelf and a doubtful mother"
+   },
+   {
+    "n": 4,
+    "h": "Melatonin",
+    "d": "Bukan obat ADHD",
+    "gambar": "a boy lying awake in bed under a moonlit window"
+   }
+  ]
+ },
+ {
+  "id": "suplemen-adhd-langkah",
+  "setelah": "langkah-aman",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tetap ingin mencoba? **Jangan diam-diam**",
+  "sumber": "Langkah aman bersama dokter",
+  "alt": "Ilustrasi \"Tetap ingin mencoba? Jangan diam-diam\": Bicara dulu, Dengan dokter anak; Obat jangan dihentikan, Terapi juga; Cek BPOM, Nomor izin edar; Ubah satu hal, Lalu catat; Simpan terkunci, Di tempat tinggi.",
+  "caption": "Langkah aman bila orang tua ingin mencoba suplemen untuk anak ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bicara dulu",
+    "d": "Dengan dokter anak",
+    "gambar": "a mother showing a plain bottle to a doctor"
+   },
+   {
+    "n": 2,
+    "h": "Obat jangan dihentikan",
+    "d": "Terapi juga",
+    "gambar": "a father keeping a weekly medicine box on schedule"
+   },
+   {
+    "n": 3,
+    "h": "Cek BPOM",
+    "d": "Nomor izin edar",
+    "gambar": "a mother checking a product on her phone"
+   },
+   {
+    "n": 4,
+    "h": "Ubah satu hal",
+    "d": "Lalu catat",
+    "gambar": "a mother writing one note on a calendar"
+   },
+   {
+    "n": 5,
+    "h": "Simpan terkunci",
+    "d": "Di tempat tinggi",
+    "gambar": "a father locking a high cabinet while a toddler looks up"
+   }
+  ]
+ }
+]

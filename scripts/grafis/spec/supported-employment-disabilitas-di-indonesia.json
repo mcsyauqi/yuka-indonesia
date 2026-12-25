@@ -1,0 +1,104 @@
+[
+ {
+  "id": "supported-employment-beda",
+  "setelah": "beda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bekerja dulu, **dilatih di tempatnya**",
+  "sumber": "Dua cara menyiapkan kerja",
+  "alt": "Ilustrasi \"Bekerja dulu, dilatih di tempatnya\": Latih dulu, Pelatihan panjang di lembaga sebelum mencari kerja; Supported employment, Langsung di tempat kerja umum, dengan pendamping.",
+  "caption": "Perbedaan supported employment dan model latih dulu baru bekerja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Latih dulu",
+    "d": "Pelatihan panjang di lembaga sebelum mencari kerja",
+    "gambar": "young adults with disabilities in a training class with sewing machines"
+   },
+   {
+    "n": 2,
+    "h": "Supported employment",
+    "d": "Langsung di tempat kerja umum, dengan pendamping",
+    "gambar": "a young man with Down syndrome working in a cafe with a job coach beside him"
+   }
+  ]
+ },
+ {
+  "id": "supported-employment-tahap",
+  "setelah": "tahapan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Pendamping mundur **pelan-pelan**",
+  "sumber": "Tahapan supported employment",
+  "alt": "Ilustrasi \"Pendamping mundur pelan-pelan\": Mengenal, Minat dan kekuatan; Profil kerja, Tugas yang cocok; Cari pemberi kerja, Jelaskan kemampuannya; Latihan di tempat, Dengan akomodasi; Terus dipantau, Dukungan dikurangi bertahap.",
+  "caption": "Lima tahap supported employment dari mengenal calon pekerja sampai dukungan berkelanjutan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengenal",
+    "d": "Minat dan kekuatan",
+    "gambar": "a job coach talking with a young woman with Down syndrome over tea"
+   },
+   {
+    "n": 2,
+    "h": "Profil kerja",
+    "d": "Tugas yang cocok",
+    "gambar": "a paper with a drawing of a person sorting boxes and a plant"
+   },
+   {
+    "n": 3,
+    "h": "Cari pemberi kerja",
+    "d": "Jelaskan kemampuannya",
+    "gambar": "a job coach shaking hands with a shop owner"
+   },
+   {
+    "n": 4,
+    "h": "Latihan di tempat",
+    "d": "Dengan akomodasi",
+    "gambar": "a young man learning to arrange shelves with picture instructions"
+   },
+   {
+    "n": 5,
+    "h": "Terus dipantau",
+    "d": "Dukungan dikurangi bertahap",
+    "gambar": "a job coach waving from afar while a young woman works confidently"
+   }
+  ]
+ },
+ {
+  "id": "supported-employment-siap",
+  "setelah": "orang-tua",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bekalnya dimulai **sejak masih sekolah**",
+  "sumber": "Yang bisa dilakukan orang tua",
+  "alt": "Ilustrasi \"Bekalnya dimulai sejak masih sekolah\": Kenali minat, Kegiatan yang ia tekuni; Mandiri sehari-hari, Bangun, berpakaian, naik bus; Magang singkat, Toko tetangga, kantin; Hubungi dinas, Tanya Unit Layanan Disabilitas.",
+  "caption": "Empat bekal kerja yang dapat dilatih sejak anak masih sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kenali minat",
+    "d": "Kegiatan yang ia tekuni",
+    "gambar": "a boy carefully arranging jars on a kitchen shelf"
+   },
+   {
+    "n": 2,
+    "h": "Mandiri sehari-hari",
+    "d": "Bangun, berpakaian, naik bus",
+    "gambar": "a teenage boy boarding a city bus with a backpack"
+   },
+   {
+    "n": 3,
+    "h": "Magang singkat",
+    "d": "Toko tetangga, kantin",
+    "gambar": "a teenage girl helping at a school canteen counter"
+   },
+   {
+    "n": 4,
+    "h": "Hubungi dinas",
+    "d": "Tanya Unit Layanan Disabilitas",
+    "gambar": "a mother and a teenage son at a government service desk"
+   }
+  ]
+ }
+]

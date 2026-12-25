@@ -1,0 +1,116 @@
+[
+ {
+  "id": "homeschooling-autis-bidang",
+  "setelah": "kurikulum",
+  "tata": "rumah",
+  "tema": "lavender",
+  "judul": "Rumah bisa mengajarkan **lima hal sekaligus**",
+  "sumber": "Lima bidang kurikulum individual",
+  "alt": "Ilustrasi \"Rumah bisa mengajarkan lima hal sekaligus\": Komunikasi, Meminta, menolak, menjawab; Kemandirian, Cuci tangan, berpakaian; Akademik fungsional, Baca label, ukur bahan; Sosial-emosional, Mengenali perasaan; Motorik, Dan sensorik; Waktu jeda, Juga bagian dari rencana.",
+  "caption": "Lima bidang kurikulum individual homeschooling untuk anak autis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Meminta, menolak, menjawab",
+    "gambar": "a boy giving a picture card to his mother"
+   },
+   {
+    "n": 2,
+    "h": "Kemandirian",
+    "d": "Cuci tangan, berpakaian",
+    "gambar": "a girl hanging her towel after washing hands"
+   },
+   {
+    "n": 3,
+    "h": "Akademik fungsional",
+    "d": "Baca label, ukur bahan",
+    "gambar": "a boy reading a food box while cooking with his father"
+   },
+   {
+    "n": 4,
+    "h": "Sosial-emosional",
+    "d": "Mengenali perasaan",
+    "gambar": "a girl looking at a mirror making a happy face"
+   },
+   {
+    "n": 5,
+    "h": "Motorik",
+    "d": "Dan sensorik",
+    "gambar": "a boy jumping on a small trampoline at home"
+   },
+   {
+    "n": 6,
+    "h": "Waktu jeda",
+    "d": "Juga bagian dari rencana",
+    "gambar": "a boy lying on a cushion with a book"
+   }
+  ]
+ },
+ {
+  "id": "homeschooling-autis-sesi",
+  "setelah": "rutinitas",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Pola yang sama membuat belajar **terasa aman**",
+  "sumber": "Contoh alur sesi di rumah",
+  "alt": "Ilustrasi \"Pola yang sama membuat belajar terasa aman\": Pembuka, Lihat jadwal bergambar; Aktivitas utama, Tujuan singkat, langkah kecil; Jeda gerak, Lompat, regangkan badan; Latihan mandiri, Bantuan dikurangi; Penutup, Pindahkan kartu selesai.",
+  "caption": "Contoh pola sesi belajar yang konsisten di rumah untuk anak autis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pembuka",
+    "d": "Lihat jadwal bergambar",
+    "gambar": "a mother and a boy looking at a picture schedule"
+   },
+   {
+    "n": 2,
+    "h": "Aktivitas utama",
+    "d": "Tujuan singkat, langkah kecil",
+    "gambar": "a boy sorting blocks by color with his mother"
+   },
+   {
+    "n": 3,
+    "h": "Jeda gerak",
+    "d": "Lompat, regangkan badan",
+    "gambar": "a boy and his mother stretching their arms"
+   },
+   {
+    "n": 4,
+    "h": "Latihan mandiri",
+    "d": "Bantuan dikurangi",
+    "gambar": "a boy working alone at a small table"
+   },
+   {
+    "n": 5,
+    "h": "Penutup",
+    "d": "Pindahkan kartu selesai",
+    "gambar": "a boy moving a card into a small finished box"
+   }
+  ]
+ },
+ {
+  "id": "homeschooling-autis-tujuan",
+  "setelah": "kurikulum",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Tujuan yang jelas membuat **kemajuannya terlihat**",
+  "sumber": "Contoh menulis tujuan",
+  "alt": "Ilustrasi \"Tujuan yang jelas membuat kemajuannya terlihat\": Terlalu umum, \"Belajar matematika\"; Bisa diamati, Cocokkan 1 sampai 5 benda, 4 dari 5 kesempatan.",
+  "caption": "Contoh mengubah tujuan yang terlalu umum menjadi tujuan yang dapat diamati.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu umum",
+    "d": "\"Belajar matematika\"",
+    "gambar": "a mother looking confused at a huge pile of math books"
+   },
+   {
+    "n": 2,
+    "h": "Bisa diamati",
+    "d": "Cocokkan 1 sampai 5 benda, 4 dari 5 kesempatan",
+    "gambar": "a boy matching five apples to five plates on a table"
+   }
+  ]
+ }
+]

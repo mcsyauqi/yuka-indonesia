@@ -1,0 +1,68 @@
+[
+ {
+  "id": "integrasi-sensorik-rumah-amati",
+  "setelah": "amati",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Ia **mencari** atau **menghindari** rangsangan?",
+  "sumber": "Amati selama satu sampai dua minggu",
+  "alt": "Ilustrasi \"Ia mencari atau menghindari rangsangan?\": Menghindari, Menutup telinga, menolak label baju; Mencari, Melompat, memutar badan, menabrak sofa.",
+  "caption": "Dua pola sensori yang perlu diamati sebelum memilih aktivitas di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menghindari",
+    "d": "Menutup telinga, menolak label baju",
+    "gambar": "a girl covering her ears near a blender with a frown"
+   },
+   {
+    "n": 2,
+    "h": "Mencari",
+    "d": "Melompat, memutar badan, menabrak sofa",
+    "gambar": "a boy jumping happily onto a pile of sofa cushions"
+   }
+  ]
+ },
+ {
+  "id": "integrasi-sensorik-rumah-jadwal",
+  "setelah": "rutinitas",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Lima sampai sepuluh menit, **menempel di rutinitas**",
+  "sumber": "Contoh susunan sehari",
+  "alt": "Ilustrasi \"Lima sampai sepuluh menit, menempel di rutinitas\": Pagi, Lompat katak ke kamar mandi; Sebelum PR, Dorong kardus berisi buku; Pulang sekolah, Berayun pelan di taman; Sebelum makan, Aduk adonan bersama; Menjelang tidur, Cahaya redup, suara pelan.",
+  "caption": "Contoh aktivitas sensorik 5 sampai 10 menit yang disisipkan ke rutinitas harian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pagi",
+    "d": "Lompat katak ke kamar mandi",
+    "gambar": "a boy doing a frog jump in a hallway in pajamas"
+   },
+   {
+    "n": 2,
+    "h": "Sebelum PR",
+    "d": "Dorong kardus berisi buku",
+    "gambar": "a girl pushing a cardboard box full of books on the floor"
+   },
+   {
+    "n": 3,
+    "h": "Pulang sekolah",
+    "d": "Berayun pelan di taman",
+    "gambar": "a boy on a swing pushed gently by his father"
+   },
+   {
+    "n": 4,
+    "h": "Sebelum makan",
+    "d": "Aduk adonan bersama",
+    "gambar": "a child mixing dough in a bowl with her mother"
+   },
+   {
+    "n": 5,
+    "h": "Menjelang tidur",
+    "d": "Cahaya redup, suara pelan",
+    "gambar": "a mother gently pressing a child's shoulders on a bed with a dim lamp"
+   }
+  ]
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "sst-autis-dilatih",
+  "setelah": "yang-dilatih",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Berteman pun **bisa dipelajari**",
+  "sumber": "Contoh keterampilan yang dilatih",
+  "alt": "Ilustrasi \"Berteman pun bisa dipelajari\": Menyapa, Dan mengajak bermain; Ngobrol bergantian, Bertanya balik; Menerima kalah, Ikuti aturan main; Membaca wajah, Senang, marah, sedih.",
+  "caption": "Contoh keterampilan yang dilatih dalam social skills training.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menyapa",
+    "d": "Dan mengajak bermain",
+    "gambar": "a boy waving to a friend in a yard"
+   },
+   {
+    "n": 2,
+    "h": "Ngobrol bergantian",
+    "d": "Bertanya balik",
+    "gambar": "two girls talking on a bench"
+   },
+   {
+    "n": 3,
+    "h": "Menerima kalah",
+    "d": "Ikuti aturan main",
+    "gambar": "a boy shaking hands after losing a board game"
+   },
+   {
+    "n": 4,
+    "h": "Membaca wajah",
+    "d": "Senang, marah, sedih",
+    "gambar": "a boy looking at cards with different face expressions"
+   }
+  ]
+ },
+ {
+  "id": "sst-autis-bentuk",
+  "setelah": "bentuk",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Latihannya bisa lewat **banyak jalan**",
+  "sumber": "Bentuk social skills training",
+  "alt": "Ilustrasi \"Latihannya bisa lewat banyak jalan\": Kelompok kecil, Dipandu terapis; Social stories, Cerita situasi sosial; Teman sebaya, Belajar dari teman; Video dan contoh, Lihat, lalu tiru.",
+  "caption": "Empat bentuk latihan keterampilan sosial untuk anak autis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kelompok kecil",
+    "d": "Dipandu terapis",
+    "gambar": "a therapist with four children in a circle"
+   },
+   {
+    "n": 2,
+    "h": "Social stories",
+    "d": "Cerita situasi sosial",
+    "gambar": "a mother reading a small picture story to a boy"
+   },
+   {
+    "n": 3,
+    "h": "Teman sebaya",
+    "d": "Belajar dari teman",
+    "gambar": "a boy showing a friend how to join a game"
+   },
+   {
+    "n": 4,
+    "h": "Video dan contoh",
+    "d": "Lihat, lalu tiru",
+    "gambar": "a boy and a therapist watching a short clip on a tablet"
+   }
+  ]
+ },
+ {
+  "id": "sst-autis-rumah",
+  "setelah": "di-rumah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Satu target seminggu, **latih di tempat nyata**",
+  "sumber": "Melanjutkan latihan di rumah",
+  "alt": "Ilustrasi \"Satu target seminggu, latih di tempat nyata\": Pilih satu target, \"Menyapa Kakek\"; Samakan caranya, Dengan terapis; Latihan singkat, Bayar di warung; Puji spesifik, \"Kamu sabar menunggu\"; Beri istirahat, Waktu sendiri.",
+  "caption": "Cara melanjutkan latihan keterampilan sosial di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih satu target",
+    "d": "\"Menyapa Kakek\"",
+    "gambar": "a boy greeting his grandfather at the door"
+   },
+   {
+    "n": 2,
+    "h": "Samakan caranya",
+    "d": "Dengan terapis",
+    "gambar": "a mother talking to a therapist holding cue cards"
+   },
+   {
+    "n": 3,
+    "h": "Latihan singkat",
+    "d": "Bayar di warung",
+    "gambar": "a girl paying for a snack at a small food stall"
+   },
+   {
+    "n": 4,
+    "h": "Puji spesifik",
+    "d": "\"Kamu sabar menunggu\"",
+    "gambar": "a father giving a thumbs up to a boy waiting in line"
+   },
+   {
+    "n": 5,
+    "h": "Beri istirahat",
+    "d": "Waktu sendiri",
+    "gambar": "a boy resting with headphones in a cozy corner"
+   }
+  ]
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "respite-care-bentuk",
+  "setelah": "jenis",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Jeda untuk orang tua **bisa dari mana saja**",
+  "sumber": "Empat bentuk respite care",
+  "alt": "Ilustrasi \"Jeda untuk orang tua bisa dari mana saja\": Di rumah, Pengasuh pengganti datang; Di lembaga, Pusat harian atau menginap; Komunitas, Keluarga bergantian menjaga; Darurat, Saat orang tua mendadak sakit.",
+  "caption": "Empat bentuk respite care, dikelompokkan dari sembilan model layanan yang diuraikan ARCH.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di rumah",
+    "d": "Pengasuh pengganti datang",
+    "gambar": "a trained caregiver playing with a child at home while the mother leaves waving"
+   },
+   {
+    "n": 2,
+    "h": "Di lembaga",
+    "d": "Pusat harian atau menginap",
+    "gambar": "a bright day care center with a caregiver welcoming a child with a small bag"
+   },
+   {
+    "n": 3,
+    "h": "Komunitas",
+    "d": "Keluarga bergantian menjaga",
+    "gambar": "two families in a yard, one mother watching three children play"
+   },
+   {
+    "n": 4,
+    "h": "Darurat",
+    "d": "Saat orang tua mendadak sakit",
+    "gambar": "a mother in a hospital bed while an aunt hugs the child at home"
+   }
+  ]
+ },
+ {
+  "id": "respite-care-persiapan",
+  "setelah": "persiapan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Jeda pertama dimulai **sebentar dulu**",
+  "sumber": "Persiapan supaya anak dan pengasuh tenang",
+  "alt": "Ilustrasi \"Jeda pertama dimulai sebentar dulu\": Profil 1 halaman, Cara bicara, yang disukai dan dihindari; Satu jam dulu, Orang tua masih di rumah; Jadwal bergambar, Siapa datang, kapan pulang; Benda kesayangan, Mainan, selimut, headphone; Serah terima, Catatan singkat saat pulang.",
+  "caption": "Langkah menyiapkan anak sebelum diasuh pengasuh pengganti untuk pertama kali.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Profil 1 halaman",
+    "d": "Cara bicara, yang disukai dan dihindari",
+    "gambar": "a mother drawing a simple page with a child's face and small icons"
+   },
+   {
+    "n": 2,
+    "h": "Satu jam dulu",
+    "d": "Orang tua masih di rumah",
+    "gambar": "a caregiver and a child drawing together while the father reads in the next room"
+   },
+   {
+    "n": 3,
+    "h": "Jadwal bergambar",
+    "d": "Siapa datang, kapan pulang",
+    "gambar": "a child looking at a wall schedule of pictures with a clock"
+   },
+   {
+    "n": 4,
+    "h": "Benda kesayangan",
+    "d": "Mainan, selimut, headphone",
+    "gambar": "a child hugging a stuffed rabbit and a soft blanket"
+   },
+   {
+    "n": 5,
+    "h": "Serah terima",
+    "d": "Catatan singkat saat pulang",
+    "gambar": "a caregiver giving a small note to a mother at the door"
+   }
+  ]
+ },
+ {
+  "id": "respite-care-rencana",
+  "setelah": "rencana",
+  "tata": "awan",
+  "tema": "kuning",
+  "judul": "Waktu jeda ini **untuk apa**?",
+  "sumber": "Tentukan tujuannya sebelum hari itu tiba",
+  "alt": "Ilustrasi \"Waktu jeda ini untuk apa?\": Tidur, Tanpa terbangun; Periksa kesehatan, Kontrol diri sendiri; Berdua, Waktu dengan pasangan; Kakak dan adik, Mereka juga butuh ditemani.",
+  "caption": "Contoh tujuan jeda yang dapat dipilih keluarga dan ditulis dalam rencana.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidur",
+    "d": "Tanpa terbangun",
+    "gambar": "a tired mother sleeping peacefully on a bed in daylight"
+   },
+   {
+    "n": 2,
+    "h": "Periksa kesehatan",
+    "d": "Kontrol diri sendiri",
+    "gambar": "a woman having her blood pressure checked by a nurse"
+   },
+   {
+    "n": 3,
+    "h": "Berdua",
+    "d": "Waktu dengan pasangan",
+    "gambar": "a husband and wife drinking tea together on a porch"
+   },
+   {
+    "n": 4,
+    "h": "Kakak dan adik",
+    "d": "Mereka juga butuh ditemani",
+    "gambar": "a father flying a kite with an older daughter"
+   }
+  ]
+ }
+]

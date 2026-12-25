@@ -1,0 +1,92 @@
+[
+ {
+  "id": "apa-motorik-halus-momen",
+  "setelah": "rutinitas",
+  "tata": "rumah",
+  "tema": "lavender",
+  "judul": "Dari sarapan sampai main, **jarinya bekerja**",
+  "sumber": "Contoh di kegiatan harian",
+  "alt": "Ilustrasi \"Dari sarapan sampai main, jarinya bekerja\": Makan, Menyendok, menjimpit; Berpakaian, Kancing dan ritsleting; Mandi, Buka tutup sampo, gosok gigi; Bermain, Balok dan puzzle; Belajar, Krayon dan buku; Beres-beres, Masukkan ke wadah.",
+  "caption": "Motorik halus dipakai dalam kegiatan sehari-hari anak di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Makan",
+    "d": "Menyendok, menjimpit",
+    "gambar": "a toddler eating soup with a spoon"
+   },
+   {
+    "n": 2,
+    "h": "Berpakaian",
+    "d": "Kancing dan ritsleting",
+    "gambar": "a boy closing a zipper on his jacket"
+   },
+   {
+    "n": 3,
+    "h": "Mandi",
+    "d": "Buka tutup sampo, gosok gigi",
+    "gambar": "a girl squeezing toothpaste on a brush"
+   },
+   {
+    "n": 4,
+    "h": "Bermain",
+    "d": "Balok dan puzzle",
+    "gambar": "a boy fitting a puzzle piece"
+   },
+   {
+    "n": 5,
+    "h": "Belajar",
+    "d": "Krayon dan buku",
+    "gambar": "a girl turning pages of a picture book"
+   },
+   {
+    "n": 6,
+    "h": "Beres-beres",
+    "d": "Masukkan ke wadah",
+    "gambar": "a boy putting crayons into a box"
+   }
+  ]
+ },
+ {
+  "id": "apa-motorik-halus-peran",
+  "setelah": "peran-orang-tua",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Ia bisa, asal **diberi waktu**",
+  "sumber": "Peran orang tua",
+  "alt": "Ilustrasi \"Ia bisa, asal diberi waktu\": Satu tugas sehari, Misalnya lepas sepatu; Bangun lebih awal, Tidak terburu-buru; Alat seukuran anak, Sendok bergagang tebal; Contohkan, lalu mundur, Bantu seperlunya; Puji usahanya, Bukan kerapiannya.",
+  "caption": "Cara orang tua memberi ruang anak melatih motorik halus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu tugas sehari",
+    "d": "Misalnya lepas sepatu",
+    "gambar": "a small boy taking off his shoes by a door"
+   },
+   {
+    "n": 2,
+    "h": "Bangun lebih awal",
+    "d": "Tidak terburu-buru",
+    "gambar": "a girl dressing herself in morning light"
+   },
+   {
+    "n": 3,
+    "h": "Alat seukuran anak",
+    "d": "Sendok bergagang tebal",
+    "gambar": "a small thick handled spoon, a small cup and a small teapot on a tray"
+   },
+   {
+    "n": 4,
+    "h": "Contohkan, lalu mundur",
+    "d": "Bantu seperlunya",
+    "gambar": "a mother stepping back while a boy pours water"
+   },
+   {
+    "n": 5,
+    "h": "Puji usahanya",
+    "d": "Bukan kerapiannya",
+    "gambar": "a father clapping for a boy with a messy shirt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "fasilitas-pendidikan-beda",
+  "setelah": "sarana-prasarana",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Sarana dipakai, prasarana **ditempati**",
+  "sumber": "Menurut Permendikbudristek 22/2023",
+  "alt": "Ilustrasi \"Sarana dipakai, prasarana ditempati\": Sarana, Buku, alat peraga, meja, papan tulis; Prasarana, Lahan, bangunan, dan ruang.",
+  "caption": "Beda sarana dan prasarana pendidikan menurut Permendikbudristek 22/2023.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sarana",
+    "d": "Buku, alat peraga, meja, papan tulis",
+    "gambar": "a school desk with books, a globe, a small abacus and a blackboard"
+   },
+   {
+    "n": 2,
+    "h": "Prasarana",
+    "d": "Lahan, bangunan, dan ruang",
+    "gambar": "an Indonesian school building with a yard and flagpole seen from the front"
+   }
+  ]
+ },
+ {
+  "id": "fasilitas-pendidikan-luas",
+  "setelah": "jenis-ruang",
+  "tata": "belah4",
+  "tema": "krem",
+  "judul": "Satu anak butuh ruang **minimal segini**",
+  "sumber": "Luas minimal ruang menurut Permendikbudristek 22/2023",
+  "alt": "Ilustrasi \"Satu anak butuh ruang minimal segini\": 2 m² per siswa, SD, SMP, SMA, SMK; 3 m² per siswa, TK, KB, dan SLB; Perpustakaan, Minimal sama dengan satu ruang kelas; Laboratorium, Minimal 1,5 kali ruang kelas.",
+  "caption": "Contoh ketentuan luas ruang menurut Permendikbudristek 22/2023.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "2 m² per siswa",
+    "d": "SD, SMP, SMA, SMK",
+    "gambar": "a boy sitting at a school desk with open space around him, a floor square outlined"
+   },
+   {
+    "n": 2,
+    "h": "3 m² per siswa",
+    "d": "TK, KB, dan SLB",
+    "gambar": "a girl in a wheelchair in a spacious classroom corner with toys, larger floor square outlined"
+   },
+   {
+    "n": 3,
+    "h": "Perpustakaan",
+    "d": "Minimal sama dengan satu ruang kelas",
+    "gambar": "children reading in a small bright school library"
+   },
+   {
+    "n": 4,
+    "h": "Laboratorium",
+    "d": "Minimal 1,5 kali ruang kelas",
+    "gambar": "students doing an experiment in a wide school laboratory"
+   }
+  ]
+ },
+ {
+  "id": "fasilitas-pendidikan-cek",
+  "setelah": "menilai",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Survei sekolah? **Lihat lima hal ini**",
+  "sumber": "Daftar periksa untuk orang tua",
+  "alt": "Ilustrasi \"Survei sekolah? Lihat lima hal ini\": Ruang lengkap, Perpustakaan dan UKS dipakai; Kepadatan kelas, Siswa dibanding luas; Aksesibilitas, Jalan landai, pegangan, toilet; Dukungan ABK, Alat peraga dan guru pendamping; Rasa nyaman, Perhatikan reaksi anak.",
+  "caption": "Lima hal yang dapat diperiksa orang tua saat menilai fasilitas sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ruang lengkap",
+    "d": "Perpustakaan dan UKS dipakai",
+    "gambar": "a mother peeking into a lively school library"
+   },
+   {
+    "n": 2,
+    "h": "Kepadatan kelas",
+    "d": "Siswa dibanding luas",
+    "gambar": "a very crowded classroom seen from the door"
+   },
+   {
+    "n": 3,
+    "h": "Aksesibilitas",
+    "d": "Jalan landai, pegangan, toilet",
+    "gambar": "a boy in a wheelchair going up a ramp with handrails at a school"
+   },
+   {
+    "n": 4,
+    "h": "Dukungan ABK",
+    "d": "Alat peraga dan guru pendamping",
+    "gambar": "an assistant teacher showing tactile teaching blocks to a child"
+   },
+   {
+    "n": 5,
+    "h": "Rasa nyaman",
+    "d": "Perhatikan reaksi anak",
+    "gambar": "a girl smiling and holding her father's hand in a schoolyard"
+   }
+  ]
+ }
+]

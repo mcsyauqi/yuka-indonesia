@@ -4,6 +4,8 @@
  * Render grafis satu atau beberapa artikel dari scripts/grafis/spec/<slug>.json.
  *   node scripts/grafis/buat.js <slug> [slug...]          render saja
  *   node scripts/grafis/buat.js --pasang <slug> [...]     render lalu ganti grafis lama ber-id sama di artikel
+ *                                                        grafis baru: isi `setelah` (id <h2>) dan `caption` di spec,
+ *                                                        dipasang sesudah paragraf pertama bagian itu
  *   node scripts/grafis/buat.js --versi g4 ...            nama berkas baru (jangan menimpa berkas yang sudah tayang)
  */
 const fs = require('fs');
@@ -28,6 +30,15 @@ const ROOT = path.resolve(__dirname, '..', '..');
         spec.forEach((g, i) => {
           const re = new RegExp(`<figure\\b[^>]*>(?:(?!</figure>)[\\s\\S])*?/${g.id}(?:-g\\d+)?\\.(?:webp|png|svg)(?:(?!</figure>)[\\s\\S])*?</figure>`);
           const lama = h.match(re);
+          if (!lama && g.setelah) {
+            const h2 = h.search(new RegExp(`<h2\\b[^>]*\\bid="${g.setelah}"`));
+            const batas = h2 < 0 ? -1 : (h.slice(h2 + 4).search(/<h2\b|<\/article>/) + h2 + 4);
+            const p = h2 < 0 ? -1 : h.indexOf('</p>', h2) + 4;
+            if (h2 < 0 || p < h2 || p > batas) throw new Error(`bagian ${g.setelah} tidak ditemukan di ${slug}`);
+            if (!g.caption) throw new Error(`${g.id} belum punya caption`);
+            h = `${h.slice(0, p)}\n${figure(hasil[i], g.alt, g.caption)}${h.slice(p)}`;
+            return;
+          }
           if (!lama) throw new Error(`figure ${g.id} tidak ditemukan di ${slug}`);
           const cap = g.caption || (lama[0].match(/<figcaption[^>]*>([\s\S]*?)(?:<span class="kredit"|<\/figcaption>)/) || [])[1] || '';
           h = h.replace(lama[0], () => figure(hasil[i], g.alt, cap.trim()));

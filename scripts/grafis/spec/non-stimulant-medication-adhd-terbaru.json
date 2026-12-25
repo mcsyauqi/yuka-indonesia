@@ -1,0 +1,110 @@
+[
+ {
+  "id": "obat-nonstimulan-linimasa",
+  "setelah": "daftar",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "\"Terbaru\" itu zat baru atau **bentuk baru**?",
+  "sumber": "Tanggal persetujuan di Drugs@FDA",
+  "alt": "Ilustrasi \"\"Terbaru\" itu zat baru atau bentuk baru?\": 2002, Atomoxetine, zat aktif baru; 2009, Guanfacine dan clonidine lepas lambat; 2021, Viloxazine, zat aktif baru; 2024, Clonidine cair, bentuk sediaan baru.",
+  "caption": "Tahun persetujuan obat ADHD nonstimulan di Amerika Serikat menurut database resmi Drugs@FDA.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "2002",
+    "d": "Atomoxetine, zat aktif baru",
+    "gambar": "a single plain capsule on a doctor's desk beside a calendar"
+   },
+   {
+    "n": 2,
+    "h": "2009",
+    "d": "Guanfacine dan clonidine lepas lambat",
+    "gambar": "two plain round tablets in a small tray held by a pharmacist"
+   },
+   {
+    "n": 3,
+    "h": "2021",
+    "d": "Viloxazine, zat aktif baru",
+    "gambar": "a pharmacist reaching for a plain white bottle on a shelf"
+   },
+   {
+    "n": 4,
+    "h": "2024",
+    "d": "Clonidine cair, bentuk sediaan baru",
+    "gambar": "a plain bottle of liquid medicine with a measuring cup"
+   }
+  ]
+ },
+ {
+  "id": "obat-nonstimulan-urutan",
+  "setelah": "posisi",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Kapan dokter **beralih** ke nonstimulan?",
+  "sumber": "Gambaran urutan dari pedoman NICE NG87",
+  "alt": "Ilustrasi \"Kapan dokter beralih ke nonstimulan?\": Lini pertama, Methylphenidate, usia 5 tahun ke atas; Dipantau 6 minggu, Untuk tiap obat yang dicoba; Tidak cocok, Atau gejala tidak membaik; Nonstimulan, Atomoxetine atau guanfacine.",
+  "caption": "Gambaran urutan pengobatan menurut pedoman NICE NG87. Keputusan tetap ada pada dokter yang merawat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lini pertama",
+    "d": "Methylphenidate, usia 5 tahun ke atas",
+    "gambar": "a doctor explaining to a mother and a boy at a clinic desk"
+   },
+   {
+    "n": 2,
+    "h": "Dipantau 6 minggu",
+    "d": "Untuk tiap obat yang dicoba",
+    "gambar": "a mother marking a calendar while her son plays"
+   },
+   {
+    "n": 3,
+    "h": "Tidak cocok",
+    "d": "Atau gejala tidak membaik",
+    "gambar": "a boy with no appetite at the table, mother taking notes"
+   },
+   {
+    "n": 4,
+    "h": "Nonstimulan",
+    "d": "Atomoxetine atau guanfacine",
+    "gambar": "a doctor and a father discussing a plain medicine box"
+   }
+  ]
+ },
+ {
+  "id": "obat-nonstimulan-tanya",
+  "setelah": "pertanyaan",
+  "tata": "obrolan",
+  "tema": "kuning",
+  "judul": "Sebelum obat dimulai, **tanyakan ini**",
+  "sumber": "Pertanyaan untuk dokter anak Anda",
+  "alt": "Ilustrasi \"Sebelum obat dimulai, tanyakan ini\": Alasan, Mengapa obat ini yang dipilih?; Waktu, Kapan efeknya bisa dinilai?; Efek samping, Apa yang perlu saya pantau di rumah?; Sekolah, Apa yang perlu diketahui gurunya?.",
+  "caption": "Empat pertanyaan yang dapat dibawa ke dokter saat obat nonstimulan disarankan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Alasan",
+    "gambar": "a mother asking a doctor with an open notebook",
+    "a": "Mengapa obat ini yang dipilih?"
+   },
+   {
+    "n": 2,
+    "h": "Waktu",
+    "gambar": "a father looking at a wall clock and calendar in a clinic",
+    "a": "Kapan efeknya bisa dinilai?"
+   },
+   {
+    "n": 3,
+    "h": "Efek samping",
+    "gambar": "a mother watching her sleepy son on a sofa",
+    "a": "Apa yang perlu saya pantau di rumah?"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah",
+    "gambar": "a mother talking to a teacher at a classroom door",
+    "a": "Apa yang perlu diketahui gurunya?"
+   }
+  ]
+ }
+]

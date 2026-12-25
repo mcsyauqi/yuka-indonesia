@@ -1,0 +1,80 @@
+[
+ {
+  "id": "fisioterapi-rumah-siap",
+  "setelah": "sebelum-mulai",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Sebelum bergerak, **siapkan lima hal**",
+  "sumber": "Persiapan program latihan rumah",
+  "alt": "Ilustrasi \"Sebelum bergerak, siapkan lima hal\": Program tertulis, Dari fisioterapis; Tujuan jelas, Misalnya duduk sendiri saat makan; Tempat aman, Matras, bebas benda tajam; Waktu yang pas, Anak segar, tidak lapar; Buku catatan, Respons dan keluhan.",
+  "caption": "Lima hal yang disiapkan sebelum latihan fisioterapi di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Program tertulis",
+    "d": "Dari fisioterapis",
+    "gambar": "a physiotherapist giving a paper with drawings to a mother"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan jelas",
+    "d": "Misalnya duduk sendiri saat makan",
+    "gambar": "a toddler sitting on his own at a small table eating"
+   },
+   {
+    "n": 3,
+    "h": "Tempat aman",
+    "d": "Matras, bebas benda tajam",
+    "gambar": "a soft mat in a clean living room corner with toys"
+   },
+   {
+    "n": 4,
+    "h": "Waktu yang pas",
+    "d": "Anak segar, tidak lapar",
+    "gambar": "a cheerful toddler ready to play in the morning sun"
+   },
+   {
+    "n": 5,
+    "h": "Buku catatan",
+    "d": "Respons dan keluhan",
+    "gambar": "a mother writing while her child rests on a mat"
+   }
+  ]
+ },
+ {
+  "id": "fisioterapi-rumah-berhenti",
+  "setelah": "tanda-bahaya",
+  "tata": "papan",
+  "tema": "navy",
+  "judul": "Lihat tanda ini? **Hentikan** latihannya",
+  "sumber": "Hubungi fisioterapis atau dokter",
+  "alt": "Ilustrasi \"Lihat tanda ini? Hentikan latihannya\": Menangis kesakitan, Atau nyeri tidak hilang; Sendi bengkak, Merah atau panas; Sesak atau pucat, Atau sangat lemas; Kemampuan menurun, Dari sebelumnya.",
+  "caption": "Empat tanda untuk menghentikan latihan dan menghubungi tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menangis kesakitan",
+    "d": "Atau nyeri tidak hilang",
+    "gambar": "a crying toddler held by his mother on a mat"
+   },
+   {
+    "n": 2,
+    "h": "Sendi bengkak",
+    "d": "Merah atau panas",
+    "gambar": "a mother looking at a child's swollen red knee"
+   },
+   {
+    "n": 3,
+    "h": "Sesak atau pucat",
+    "d": "Atau sangat lemas",
+    "gambar": "a pale child lying in his mother's arms while the father phones"
+   },
+   {
+    "n": 4,
+    "h": "Kemampuan menurun",
+    "d": "Dari sebelumnya",
+    "gambar": "a worried father watching a child who can no longer stand holding a sofa"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "gigi-abk-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Sikat gigi **tanpa drama**, mulai dari tempatnya",
+  "sumber": "Langkah menyikat gigi",
+  "alt": "Ilustrasi \"Sikat gigi tanpa drama, mulai dari tempatnya\": Tempat tenang, Tidak harus di kamar mandi; Stabilkan posisi, Pendamping di belakangnya; Bagian paling mudah, Biasanya gigi depan; Hitung atau bernyanyi, Supaya tahu kapan selesai; Puji yang jelas, \"Mulutmu terbuka lebar!\".",
+  "caption": "Langkah menyikat gigi anak berkebutuhan khusus yang lebih nyaman.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tempat tenang",
+    "d": "Tidak harus di kamar mandi",
+    "gambar": "a mother and a boy sitting on a bright sofa with a toothbrush"
+   },
+   {
+    "n": 2,
+    "h": "Stabilkan posisi",
+    "d": "Pendamping di belakangnya",
+    "gambar": "a father sitting behind a small girl supporting her head while brushing"
+   },
+   {
+    "n": 3,
+    "h": "Bagian paling mudah",
+    "d": "Biasanya gigi depan",
+    "gambar": "a close view of a child's smiling mouth and a small toothbrush"
+   },
+   {
+    "n": 4,
+    "h": "Hitung atau bernyanyi",
+    "d": "Supaya tahu kapan selesai",
+    "gambar": "a mother holding up ten fingers while a boy brushes"
+   },
+   {
+    "n": 5,
+    "h": "Puji yang jelas",
+    "d": "\"Mulutmu terbuka lebar!\"",
+    "gambar": "a boy with a sparkling smile and a cheering father"
+   }
+  ]
+ },
+ {
+  "id": "gigi-abk-bertahap",
+  "setelah": "sensorik",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Menolak sikat? **Naik pelan-pelan**",
+  "sumber": "Untuk anak yang sensitif sensorik",
+  "alt": "Ilustrasi \"Menolak sikat? Naik pelan-pelan\": Pegang dulu, Minggu pertama cukup ini; Sentuh bibir, Minggu berikutnya; Mulai gigi depan, Sebentar saja.",
+  "caption": "Tahapan mengenalkan sikat gigi untuk anak yang sensitif secara sensorik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pegang dulu",
+    "d": "Minggu pertama cukup ini",
+    "gambar": "a boy holding a toothbrush curiously"
+   },
+   {
+    "n": 2,
+    "h": "Sentuh bibir",
+    "d": "Minggu berikutnya",
+    "gambar": "a girl touching her lips with a toothbrush"
+   },
+   {
+    "n": 3,
+    "h": "Mulai gigi depan",
+    "d": "Sebentar saja",
+    "gambar": "a girl brushing her front teeth in front of a mirror"
+   }
+  ]
+ }
+]

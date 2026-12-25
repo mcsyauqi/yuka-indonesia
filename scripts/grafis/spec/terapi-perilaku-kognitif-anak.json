@@ -1,0 +1,80 @@
+[
+ {
+  "id": "cbt-anak-lingkaran",
+  "setelah": "pengertian",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Ubah pikirannya, **lingkarannya** ikut berubah",
+  "sumber": "Cara CBT membantu anak yang cemas",
+  "alt": "Ilustrasi \"Ubah pikirannya, lingkarannya ikut berubah\": Kejadian, Diminta maju ke depan kelas; Pikiran, \"Pasti ditertawakan\"; Perasaan, Takut, deg-degan; Tindakan, Menolak, menghindar; Dilatih, Uji pikiran, coba pelan-pelan.",
+  "caption": "Contoh hubungan pikiran, perasaan, dan tindakan yang dilatih dalam terapi perilaku kognitif anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kejadian",
+    "d": "Diminta maju ke depan kelas",
+    "gambar": "a girl called by her teacher to the front of a classroom"
+   },
+   {
+    "n": 2,
+    "h": "Pikiran",
+    "d": "\"Pasti ditertawakan\"",
+    "gambar": "a girl imagining classmates laughing in a thought bubble"
+   },
+   {
+    "n": 3,
+    "h": "Perasaan",
+    "d": "Takut, deg-degan",
+    "gambar": "a nervous girl holding her chest"
+   },
+   {
+    "n": 4,
+    "h": "Tindakan",
+    "d": "Menolak, menghindar",
+    "gambar": "a girl hiding under her desk"
+   },
+   {
+    "n": 5,
+    "h": "Dilatih",
+    "d": "Uji pikiran, coba pelan-pelan",
+    "gambar": "a brave girl speaking to a small group of smiling friends"
+   }
+  ]
+ },
+ {
+  "id": "cbt-anak-alat",
+  "setelah": "cara-kerja",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Belajar menghadapi takut **selangkah-selangkah**",
+  "sumber": "Contoh teknik di sesi CBT anak",
+  "alt": "Ilustrasi \"Belajar menghadapi takut selangkah-selangkah\": Termometer perasaan, Beri angka 1 sampai 10; Napas perut, Menenangkan tubuh; Detektif pikiran, \"Apa buktinya?\"; Tangga ketakutan, Dari yang paling ringan.",
+  "caption": "Empat contoh teknik CBT untuk anak: termometer perasaan, napas perut, detektif pikiran, dan tangga ketakutan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Termometer perasaan",
+    "d": "Beri angka 1 sampai 10",
+    "gambar": "a boy coloring a big thermometer drawing with a psychologist"
+   },
+   {
+    "n": 2,
+    "h": "Napas perut",
+    "d": "Menenangkan tubuh",
+    "gambar": "a girl lying on a mat breathing with a stuffed bear on her belly"
+   },
+   {
+    "n": 3,
+    "h": "Detektif pikiran",
+    "d": "\"Apa buktinya?\"",
+    "gambar": "a boy with a detective hat and a magnifying glass looking at a thought cloud"
+   },
+   {
+    "n": 4,
+    "h": "Tangga ketakutan",
+    "d": "Dari yang paling ringan",
+    "gambar": "a boy climbing small steps toward a friendly dog at the top"
+   }
+  ]
+ }
+]

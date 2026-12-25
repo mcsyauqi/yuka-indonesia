@@ -100,6 +100,7 @@ YUKA Indonesia adalah static HTML SEO/fundraising site untuk Yayasan Ukhuwah Kaf
 - Data yang memang tabel ditulis sebagai `<table>` HTML. Fakta di grafis sama persis dengan isi dan sumber artikel.
 - LIHAT tiap adegan dan tiap grafis sebelum dipasang. Nama berkas baru untuk tiap perubahan (`-g2`, `-g3`), jangan menimpa.
 - Gerbang: `node scripts/check-grafis.js artikel/<slug>.html`, dipanggil `renderArticlePage()`, `publish-scheduled.yml`, dan `article-skeleton-gate.yml` (artikel sejak 2026-10-10 di luar daftar tunggakan). Jangan dilonggarkan.
+- **Minimal 3 gambar isi per artikel** (Syauqi 2026-12-25), foto berkredit ikut dihitung; gerbang menolak yang kurang. Artikel lama yang belum sampai: `scripts/grafis/kurang-gambar.json`, hanya boleh menyusut, jangan ditambah. Tangkapan layar situs orang (sisa panah atau titik penggeser) dan foto yang sumber lisensinya meragukan ditolak walau ada di Wikimedia Commons.
 - Sisa artikel lama: `node scripts/check-grafis.js --tunggakan` (daftar `scripts/grafis/tunggakan.json`, terbaru dulu).
 - **Daftar isi wajib ada dan menandai bagian yang sedang dibaca** di semua artikel. Penandanya `initDaftarIsiAktif()` di `assets/js/main.js`; artikel tanpa daftar isi mendapatkannya otomatis dari `scripts/redesign/pasang-desain.js`.
 - **Tata letak artikel (layar lebar):** kelompok daftar isi + jarak + artikel di tengah layar; daftar isi 220 sampai 280 px, jarak 40 sampai 72 px, artikel 680 sampai 860 px (sekarang 264 + 56 + 780).

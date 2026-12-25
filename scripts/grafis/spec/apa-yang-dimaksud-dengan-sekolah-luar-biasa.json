@@ -1,0 +1,104 @@
+[
+ {
+  "id": "sekolah-luar-biasa-jenjang",
+  "setelah": "jenjang",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "SLB punya jenjang **lengkap**, dari TK sampai SMA",
+  "sumber": "Bentuk satuan pendidikan khusus, PP 17/2010",
+  "alt": "Ilustrasi \"SLB punya jenjang lengkap, dari TK sampai SMA\": TKLB, Taman kanak-kanak; SDLB, Sekolah dasar; SMPLB, Sekolah menengah pertama; SMALB / SMKLB, Sekolah menengah atas atau kejuruan.",
+  "caption": "Jenjang SLB menurut Pasal 133 PP 17/2010, dari TKLB sampai SMALB atau SMKLB.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "TKLB",
+    "d": "Taman kanak-kanak",
+    "gambar": "small children in a kindergarten playing with blocks, one with hearing aids"
+   },
+   {
+    "n": 2,
+    "h": "SDLB",
+    "d": "Sekolah dasar",
+    "gambar": "a boy in red and white Indonesian elementary school uniform sitting in a wheelchair at a desk"
+   },
+   {
+    "n": 3,
+    "h": "SMPLB",
+    "d": "Sekolah menengah pertama",
+    "gambar": "a girl in white and navy blue Indonesian junior high uniform reading braille with her fingers"
+   },
+   {
+    "n": 4,
+    "h": "SMALB / SMKLB",
+    "d": "Sekolah menengah atas atau kejuruan",
+    "gambar": "a teenage boy in white and grey Indonesian high school uniform sewing with a machine"
+   }
+  ]
+ },
+ {
+  "id": "sekolah-luar-biasa-jalur",
+  "setelah": "khusus-inklusif",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Dua jalur, dua-duanya **hak anak**",
+  "sumber": "SLB dan sekolah inklusi",
+  "alt": "Ilustrasi \"Dua jalur, dua-duanya hak anak\": SLB, Teman sesama disabilitas, kurikulum dan guru khusus; Sekolah inklusi, Belajar bersama semua anak, dengan akomodasi.",
+  "caption": "Perbedaan pendidikan secara khusus di SLB dan pendidikan secara inklusif di sekolah reguler.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "SLB",
+    "d": "Teman sesama disabilitas, kurikulum dan guru khusus",
+    "gambar": "a small class with children with various disabilities and a teacher using sign language"
+   },
+   {
+    "n": 2,
+    "h": "Sekolah inklusi",
+    "d": "Belajar bersama semua anak, dengan akomodasi",
+    "gambar": "a mixed classroom where a boy in a wheelchair studies among other students"
+   }
+  ]
+ },
+ {
+  "id": "sekolah-luar-biasa-langkah",
+  "setelah": "orang-tua",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Memilih sekolah **mulai dari anaknya**",
+  "sumber": "Lima hal yang dicek orang tua",
+  "alt": "Ilustrasi \"Memilih sekolah mulai dari anaknya\": Asesmen dulu, Kebutuhan dan kekuatan anak; Ketahui pilihan, Khusus atau inklusif; Cek jenjangnya, TKLB sampai SMALB; Pertimbangkan jarak, Dekat rumah lebih mudah; Tanya akomodasi, Materi, waktu ujian, pendamping.",
+  "caption": "Lima langkah orang tua sebelum memilih SLB atau sekolah inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen dulu",
+    "d": "Kebutuhan dan kekuatan anak",
+    "gambar": "a psychologist playing a shape puzzle with a boy"
+   },
+   {
+    "n": 2,
+    "h": "Ketahui pilihan",
+    "d": "Khusus atau inklusif",
+    "gambar": "a mother and a father looking at two school buildings on a path that splits"
+   },
+   {
+    "n": 3,
+    "h": "Cek jenjangnya",
+    "d": "TKLB sampai SMALB",
+    "gambar": "a woman reading a school notice board beside her daughter"
+   },
+   {
+    "n": 4,
+    "h": "Pertimbangkan jarak",
+    "d": "Dekat rumah lebih mudah",
+    "gambar": "a father and a boy walking from a house to a nearby school"
+   },
+   {
+    "n": 5,
+    "h": "Tanya akomodasi",
+    "d": "Materi, waktu ujian, pendamping",
+    "gambar": "a mother talking to a school principal at a desk"
+   }
+  ]
+ }
+]

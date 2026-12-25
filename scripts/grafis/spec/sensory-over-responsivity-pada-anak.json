@@ -1,0 +1,116 @@
+[
+ {
+  "id": "sor-indra",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Biasa bagi kita, **terlalu kuat** baginya",
+  "sumber": "Contoh reaksi berlebih di tiap indra",
+  "alt": "Ilustrasi \"Biasa bagi kita, terlalu kuat baginya\": Suara, Menutup telinga, lari; Sentuhan, Keramas, potong kuku; Cahaya, Silau, gelisah; Bau, Mual karena parfum; Tekstur makanan, Hanya mau yang tertentu; Gerak, Takut ayunan, eskalator.",
+  "caption": "Contoh reaksi berlebih pada enam indra. Yang penting adalah polanya, bukan satu tanda saja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Suara",
+    "d": "Menutup telinga, lari",
+    "gambar": "a boy covering his ears near a loud blender"
+   },
+   {
+    "n": 2,
+    "h": "Sentuhan",
+    "d": "Keramas, potong kuku",
+    "gambar": "a girl pulling away while her hair is being washed"
+   },
+   {
+    "n": 3,
+    "h": "Cahaya",
+    "d": "Silau, gelisah",
+    "gambar": "a child squinting under bright flickering ceiling lamps"
+   },
+   {
+    "n": 4,
+    "h": "Bau",
+    "d": "Mual karena parfum",
+    "gambar": "a boy pinching his nose near a woman spraying perfume"
+   },
+   {
+    "n": 5,
+    "h": "Tekstur makanan",
+    "d": "Hanya mau yang tertentu",
+    "gambar": "a girl pushing away a bowl of soft porridge"
+   },
+   {
+    "n": 6,
+    "h": "Gerak",
+    "d": "Takut ayunan, eskalator",
+    "gambar": "a scared child clinging to his father at an escalator"
+   }
+  ]
+ },
+ {
+  "id": "sor-cemas",
+  "setelah": "sor-atau-cemas",
+  "tata": "belah",
+  "tema": "navy",
+  "judul": "Reaksi indra atau cemas? **Lihat waktunya**",
+  "sumber": "Pengamatan ini bukan alat diagnosis",
+  "alt": "Ilustrasi \"Reaksi indra atau cemas? Lihat waktunya\": Mengarah ke sensorik, Muncul saat ada rangsangan, reda setelah berhenti; Mengarah ke cemas, Muncul jauh sebelum kejadian dan bertahan.",
+  "caption": "Petunjuk pengamatan untuk membedakan reaksi sensorik dan kecemasan. Ini bukan alat diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengarah ke sensorik",
+    "d": "Muncul saat ada rangsangan, reda setelah berhenti",
+    "gambar": "a boy covering his ears at a barking dog, then the dog walking away"
+   },
+   {
+    "n": 2,
+    "h": "Mengarah ke cemas",
+    "d": "Muncul jauh sebelum kejadian dan bertahan",
+    "gambar": "a girl awake in bed at night worrying about tomorrow, moon outside"
+   }
+  ]
+ },
+ {
+  "id": "sor-potong-rambut",
+  "setelah": "contoh",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Potong rambut **tanpa tangis** butuh persiapan",
+  "sumber": "Contoh langkah untuk anak yang sensitif",
+  "alt": "Ilustrasi \"Potong rambut tanpa tangis butuh persiapan\": Lihat fotonya dulu, Beberapa hari sebelumnya; Latihan di rumah, Sisir dan gunting mainan; Datang saat sepi, Suara lebih sedikit; Leher terlindung, Handuk lembut; Boleh minta jeda, Sambil pegang cermin.",
+  "caption": "Contoh menyiapkan anak yang sensitif terhadap suara dan sentuhan untuk potong rambut.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lihat fotonya dulu",
+    "d": "Beberapa hari sebelumnya",
+    "gambar": "a mother showing a photo of a barber shop to her son"
+   },
+   {
+    "n": 2,
+    "h": "Latihan di rumah",
+    "d": "Sisir dan gunting mainan",
+    "gambar": "a boy combing a doll's hair with a toy comb while his father watches"
+   },
+   {
+    "n": 3,
+    "h": "Datang saat sepi",
+    "d": "Suara lebih sedikit",
+    "gambar": "a quiet barber shop with one empty chair and a boy entering with his father"
+   },
+   {
+    "n": 4,
+    "h": "Leher terlindung",
+    "d": "Handuk lembut",
+    "gambar": "a boy with a soft towel around his neck in a barber chair"
+   },
+   {
+    "n": 5,
+    "h": "Boleh minta jeda",
+    "d": "Sambil pegang cermin",
+    "gambar": "a boy holding a small mirror raising one hand, barber pausing and smiling"
+   }
+  ]
+ }
+]

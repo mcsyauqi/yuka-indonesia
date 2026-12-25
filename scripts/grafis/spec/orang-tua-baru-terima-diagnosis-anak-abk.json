@@ -1,0 +1,110 @@
+[
+ {
+  "id": "terima-diagnosis-pertanyaan",
+  "setelah": "pahami-diagnosis",
+  "tata": "obrolan",
+  "tema": "lavender",
+  "judul": "Bawa **pertanyaan ini** ke pertemuan berikutnya",
+  "sumber": "Nama diagnosis saja belum cukup untuk membuat rencana",
+  "alt": "Ilustrasi \"Bawa pertanyaan ini ke pertemuan berikutnya\": Dukungan, Kemampuan apa yang paling perlu didukung?; Terapi, Terapi apa, dan berapa kali seminggu?; Di rumah, Apa yang bisa dilatih di rumah?; Laporan, Bolehkah kami minta salinan laporannya?.",
+  "caption": "Empat pertanyaan untuk dokter atau psikolog setelah diagnosis anak keluar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dukungan",
+    "gambar": "a mother asking a doctor, small child on her lap",
+    "a": "Kemampuan apa yang paling perlu didukung?"
+   },
+   {
+    "n": 2,
+    "h": "Terapi",
+    "gambar": "a father with a calendar talking to a doctor",
+    "a": "Terapi apa, dan berapa kali seminggu?"
+   },
+   {
+    "n": 3,
+    "h": "Di rumah",
+    "gambar": "a mother playing blocks with her son on a rug",
+    "a": "Apa yang bisa dilatih di rumah?"
+   },
+   {
+    "n": 4,
+    "h": "Laporan",
+    "gambar": "a doctor handing a folder to two parents",
+    "a": "Bolehkah kami minta salinan laporannya?"
+   }
+  ]
+ },
+ {
+  "id": "terima-diagnosis-jkn",
+  "setelah": "terapi-jkn",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Terapi anak **bisa lewat JKN**, ini jalurnya",
+  "sumber": "Alur rujukan berjenjang",
+  "alt": "Ilustrasi \"Terapi anak bisa lewat JKN, ini jalurnya\": Datang ke FKTP, Puskesmas, klinik, dokter keluarga; Diperiksa, Rujukan terbit bila ada indikasi medis; Dokter spesialis, Di rumah sakit; Sesi terapi, Simpan catatan, cek masa rujukan.",
+  "caption": "Alur mengakses terapi lewat JKN, dari fasilitas tingkat pertama sampai sesi terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Datang ke FKTP",
+    "d": "Puskesmas, klinik, dokter keluarga",
+    "gambar": "a mother and a child entering a small Indonesian community health center"
+   },
+   {
+    "n": 2,
+    "h": "Diperiksa",
+    "d": "Rujukan terbit bila ada indikasi medis",
+    "gambar": "a doctor writing a letter while a child sits on his mother's lap"
+   },
+   {
+    "n": 3,
+    "h": "Dokter spesialis",
+    "d": "Di rumah sakit",
+    "gambar": "a specialist doctor examining a boy's arm movement in a hospital room"
+   },
+   {
+    "n": 4,
+    "h": "Sesi terapi",
+    "d": "Simpan catatan, cek masa rujukan",
+    "gambar": "a boy doing therapy with soft blocks and a therapist, mother holding a folder"
+   }
+  ]
+ },
+ {
+  "id": "terima-diagnosis-90-hari",
+  "setelah": "rencana-90-hari",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "90 hari pertama, **satu langkah** sekali jalan",
+  "sumber": "Kerangka umum, boleh lebih lambat",
+  "alt": "Ilustrasi \"90 hari pertama, satu langkah sekali jalan\": Minggu 1, Jaga rutinitas, catat pertanyaan; Minggu 2 sampai 4, Laporan tertulis dan map dokumen; Bulan 2, Mulai terapi, bertemu sekolah; Bulan 3, Evaluasi kecil, cari dukungan.",
+  "caption": "Kerangka 90 hari pertama setelah diagnosis. Setiap keluarga boleh berjalan dengan kecepatannya sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minggu 1",
+    "d": "Jaga rutinitas, catat pertanyaan",
+    "gambar": "a mother writing a list at the kitchen table while her son eats breakfast"
+   },
+   {
+    "n": 2,
+    "h": "Minggu 2 sampai 4",
+    "d": "Laporan tertulis dan map dokumen",
+    "gambar": "a father arranging papers into one thick folder"
+   },
+   {
+    "n": 3,
+    "h": "Bulan 2",
+    "d": "Mulai terapi, bertemu sekolah",
+    "gambar": "parents and a child meeting a teacher at a school gate"
+   },
+   {
+    "n": 4,
+    "h": "Bulan 3",
+    "d": "Evaluasi kecil, cari dukungan",
+    "gambar": "a circle of parents sharing stories and tea in a living room"
+   }
+  ]
+ }
+]

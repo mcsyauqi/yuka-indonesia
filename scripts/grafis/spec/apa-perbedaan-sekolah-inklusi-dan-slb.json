@@ -1,0 +1,68 @@
+[
+ {
+  "id": "inklusi-slb-teman",
+  "setelah": "pengertian",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Sama-sama sekolah, **teman sekelasnya** berbeda",
+  "sumber": "Perbedaan yang paling terasa",
+  "alt": "Ilustrasi \"Sama-sama sekolah, teman sekelasnya berbeda\": Sekolah inklusi, Belajar bersama teman yang beragam; SLB, Kelas lebih kecil dengan layanan khusus.",
+  "caption": "Perbedaan teman belajar di sekolah inklusi dan SLB.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah inklusi",
+    "d": "Belajar bersama teman yang beragam",
+    "gambar": "a mixed classroom of children, one with a white cane, studying together"
+   },
+   {
+    "n": 2,
+    "h": "SLB",
+    "d": "Kelas lebih kecil dengan layanan khusus",
+    "gambar": "a small class of four children with a teacher helping each with special tools"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-slb-pilih",
+  "setelah": "memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Yang dipilih bukan sekolahnya, tapi **cocoknya**",
+  "sumber": "Langkah untuk orang tua",
+  "alt": "Ilustrasi \"Yang dipilih bukan sekolahnya, tapi cocoknya\": Asesmen, Kenali kebutuhannya; Ukur dukungan, Berapa bantuan tiap hari; Survei sekolah, Tanya guru pendamping; Libatkan anak, Dengar rasanya; Tinjau lagi, Boleh pindah jalur.",
+  "caption": "Langkah memilih antara sekolah inklusi dan SLB sesuai kebutuhan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Kenali kebutuhannya",
+    "gambar": "a psychologist watching a girl draw"
+   },
+   {
+    "n": 2,
+    "h": "Ukur dukungan",
+    "d": "Berapa bantuan tiap hari",
+    "gambar": "a mother helping a boy with lunch and a checklist nearby"
+   },
+   {
+    "n": 3,
+    "h": "Survei sekolah",
+    "d": "Tanya guru pendamping",
+    "gambar": "a father and mother talking to a teacher in a school corridor"
+   },
+   {
+    "n": 4,
+    "h": "Libatkan anak",
+    "d": "Dengar rasanya",
+    "gambar": "a boy telling his mother about a school visit"
+   },
+   {
+    "n": 5,
+    "h": "Tinjau lagi",
+    "d": "Boleh pindah jalur",
+    "gambar": "a family looking at a path that branches, with a calendar"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "mental-remaja-abk-tanda",
+  "setelah": "tanda",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Lihat **pola beberapa minggu**, bukan satu hari",
+  "sumber": "Tanda yang perlu diperhatikan",
+  "alt": "Ilustrasi \"Lihat pola beberapa minggu, bukan satu hari\": Tidur dan makan berubah, Atau energinya; Minat menurun, Lebih sering menyendiri; Emosi meledak, Pemicunya sulit dipahami; Menolak sekolah, Atau takut tempat tertentu.",
+  "caption": "Empat tanda yang perlu diperhatikan pada remaja berkebutuhan khusus bila berlangsung beberapa minggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidur dan makan berubah",
+    "d": "Atau energinya",
+    "gambar": "a tired teenage boy at the table not touching his food"
+   },
+   {
+    "n": 2,
+    "h": "Minat menurun",
+    "d": "Lebih sering menyendiri",
+    "gambar": "a teenage girl sitting alone, guitar left in the corner"
+   },
+   {
+    "n": 3,
+    "h": "Emosi meledak",
+    "d": "Pemicunya sulit dipahami",
+    "gambar": "an upset teenage boy with clenched fists beside his bed"
+   },
+   {
+    "n": 4,
+    "h": "Menolak sekolah",
+    "d": "Atau takut tempat tertentu",
+    "gambar": "a teenage girl in uniform standing hesitant at a gate"
+   }
+  ]
+ },
+ {
+  "id": "mental-remaja-abk-rumah",
+  "setelah": "dukungan-rumah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Duduk di dekatnya, **tanpa menuntut**",
+  "sumber": "Dukungan di rumah dan sekolah",
+  "alt": "Ilustrasi \"Duduk di dekatnya, tanpa menuntut\": Waktu rutin, Singkat, tanpa bahas nilai; Ikuti minatnya, Beri pilihan sederhana; Kerja sama sekolah, Jalur komunikasi jelas; Cari bantuan, Bila perubahan berlangsung.",
+  "caption": "Langkah sederhana mendampingi remaja berkebutuhan khusus yang sedang tertekan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Waktu rutin",
+    "d": "Singkat, tanpa bahas nilai",
+    "gambar": "a father sitting quietly beside his teenage son on a porch"
+   },
+   {
+    "n": 2,
+    "h": "Ikuti minatnya",
+    "d": "Beri pilihan sederhana",
+    "gambar": "a mother and a teenage girl drawing together"
+   },
+   {
+    "n": 3,
+    "h": "Kerja sama sekolah",
+    "d": "Jalur komunikasi jelas",
+    "gambar": "a mother and a teacher talking with a teenage boy"
+   },
+   {
+    "n": 4,
+    "h": "Cari bantuan",
+    "d": "Bila perubahan berlangsung",
+    "gambar": "a teenage girl talking to a psychologist with her mother"
+   }
+  ]
+ }
+]

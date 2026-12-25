@@ -1,0 +1,98 @@
+[
+ {
+  "id": "homeschooling-vs-inklusi-jalur",
+  "setelah": "tabel",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Yang berbeda: **siapa** mengajar dan **siapa** temannya",
+  "sumber": "Dua jalur yang sama-sama sah",
+  "alt": "Ilustrasi \"Yang berbeda: siapa mengajar dan siapa temannya\": Homeschooling: guru, Orang tua pendidik utama; Sekolah inklusi: guru, Guru dan akomodasi sekolah; Homeschooling: teman, Dirancang keluarga; Sekolah inklusi: teman, Bertemu setiap hari.",
+  "caption": "Perbedaan utama homeschooling dan sekolah inklusi dalam hal pengajar dan teman belajar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Homeschooling: guru",
+    "d": "Orang tua pendidik utama",
+    "gambar": "a mother teaching her son at a home dining table"
+   },
+   {
+    "n": 2,
+    "h": "Sekolah inklusi: guru",
+    "d": "Guru dan akomodasi sekolah",
+    "gambar": "a teacher helping a boy with hearing aids in a classroom"
+   },
+   {
+    "n": 3,
+    "h": "Homeschooling: teman",
+    "d": "Dirancang keluarga",
+    "gambar": "children of a home learning community playing in a park"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah inklusi: teman",
+    "d": "Bertemu setiap hari",
+    "gambar": "a group of diverse school friends including a girl in a wheelchair laughing at recess"
+   }
+  ]
+ },
+ {
+  "id": "homeschooling-vs-inklusi-cocok",
+  "setelah": "cocok",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tidak ada jalur terbaik, yang ada **yang cocok**",
+  "sumber": "Gambaran umum, tetap mulai dari asesmen",
+  "alt": "Ilustrasi \"Tidak ada jalur terbaik, yang ada yang cocok\": Cocok homeschooling, Butuh ritme individual, terapi padat, keluarga sanggup mengajar; Cocok sekolah inklusi, Bisa ikut rutinitas kelas dengan dukungan.",
+  "caption": "Gambaran anak dan keluarga yang cocok dengan homeschooling atau sekolah inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cocok homeschooling",
+    "d": "Butuh ritme individual, terapi padat, keluarga sanggup mengajar",
+    "gambar": "a calm boy studying on a rug at home with a flexible timetable and his father"
+   },
+   {
+    "n": 2,
+    "h": "Cocok sekolah inklusi",
+    "d": "Bisa ikut rutinitas kelas dengan dukungan",
+    "gambar": "a boy raising his hand in class with an assistant teacher beside him"
+   }
+  ]
+ },
+ {
+  "id": "homeschooling-vs-inklusi-ijazah",
+  "setelah": "ijazah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Belajar di rumah **tetap bisa** dapat ijazah",
+  "sumber": "Jalur menurut Permendikbud 129/2014",
+  "alt": "Ilustrasi \"Belajar di rumah tetap bisa dapat ijazah\": Daftar ke dinas, Pendidikan kabupaten atau kota; Belajar di rumah, Mengacu kurikulum nasional; Ikut ujian, Di satuan yang ditunjuk; Ijazah Paket, Diakui setara.",
+  "caption": "Jalur ijazah untuk homeschooling: didaftarkan ke dinas pendidikan, belajar, ujian, lalu ijazah kesetaraan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Daftar ke dinas",
+    "d": "Pendidikan kabupaten atau kota",
+    "gambar": "a mother handing documents to an officer at a counter"
+   },
+   {
+    "n": 2,
+    "h": "Belajar di rumah",
+    "d": "Mengacu kurikulum nasional",
+    "gambar": "a girl doing a science experiment at home with her mother"
+   },
+   {
+    "n": 3,
+    "h": "Ikut ujian",
+    "d": "Di satuan yang ditunjuk",
+    "gambar": "students sitting an exam in a quiet hall"
+   },
+   {
+    "n": 4,
+    "h": "Ijazah Paket",
+    "d": "Diakui setara",
+    "gambar": "a smiling teenage girl holding a rolled certificate with a ribbon"
+   }
+  ]
+ }
+]

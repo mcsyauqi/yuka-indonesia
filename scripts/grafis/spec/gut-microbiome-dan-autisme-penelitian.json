@@ -1,0 +1,104 @@
+[
+ {
+  "id": "gut-autisme-bukti",
+  "setelah": "ringkasan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Yang sudah jelas dan yang **belum**",
+  "sumber": "Ringkasan status bukti",
+  "alt": "Ilustrasi \"Yang sudah jelas dan yang belum\": Lebih sering sakit perut?, Bukti cukup kuat; Bakterinya berbeda?, Sebagian besar karena pola makan; Bakteri penyebab autisme?, Tidak terbukti; Probiotik memperbaiki?, Belum pasti.",
+  "caption": "Status bukti tentang usus dan autisme: keluhan pencernaan cukup kuat, penyebab autisme tidak terbukti.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lebih sering sakit perut?",
+    "d": "Bukti cukup kuat",
+    "gambar": "a boy holding his tummy on a sofa with his mother beside him"
+   },
+   {
+    "n": 2,
+    "h": "Bakterinya berbeda?",
+    "d": "Sebagian besar karena pola makan",
+    "gambar": "a magnifying glass over friendly round and rod shaped bacteria"
+   },
+   {
+    "n": 3,
+    "h": "Bakteri penyebab autisme?",
+    "d": "Tidak terbukti",
+    "gambar": "a scientist shaking her head in front of a microscope"
+   },
+   {
+    "n": 4,
+    "h": "Probiotik memperbaiki?",
+    "d": "Belum pasti",
+    "gambar": "a scientist scratching his head holding a small plain bottle"
+   }
+  ]
+ },
+ {
+  "id": "gut-autisme-alur",
+  "setelah": "temuan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Bukan usus dulu, tapi **menu makan** dulu",
+  "sumber": "Penjelasan studi Cell 2021",
+  "alt": "Ilustrasi \"Bukan usus dulu, tapi menu makan dulu\": Minat terbatas, Salah satu ciri autisme; Menu itu-itu saja, Pilihan makanan sempit; Bakteri usus berubah, Mengikuti makanannya.",
+  "caption": "Penjelasan studi Cell 2021: minat terbatas berkaitan dengan pola makan yang kurang beragam, dan itu memengaruhi bakteri usus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minat terbatas",
+    "d": "Salah satu ciri autisme",
+    "gambar": "a boy sitting with only toy trains around him"
+   },
+   {
+    "n": 2,
+    "h": "Menu itu-itu saja",
+    "d": "Pilihan makanan sempit",
+    "gambar": "a boy eating a plate of plain noodles, vegetables pushed aside"
+   },
+   {
+    "n": 3,
+    "h": "Bakteri usus berubah",
+    "d": "Mengikuti makanannya",
+    "gambar": "a friendly cartoon tummy outline with a few colorful bacteria inside"
+   }
+  ]
+ },
+ {
+  "id": "gut-autisme-langkah",
+  "setelah": "orang-tua",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Perutnya sering sakit? **Jangan diabaikan**",
+  "sumber": "Yang bisa dilakukan orang tua",
+  "alt": "Ilustrasi \"Perutnya sering sakit? Jangan diabaikan\": Catat keluhannya, Buang air besar, nyeri, perubahan; Tambah variasi pelan-pelan, Satu makanan baru; Waspadai janji sembuh, Tidak ada yang bisa memastikan; Tanya dokter dulu, Sebelum memberi suplemen.",
+  "caption": "Langkah orang tua: catat keluhan, tambah variasi makanan bertahap, dan tanyakan suplemen ke dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat keluhannya",
+    "d": "Buang air besar, nyeri, perubahan",
+    "gambar": "a mother writing in a notebook while her son rests"
+   },
+   {
+    "n": 2,
+    "h": "Tambah variasi pelan-pelan",
+    "d": "Satu makanan baru",
+    "gambar": "a small piece of mango placed beside a familiar bowl of rice"
+   },
+   {
+    "n": 3,
+    "h": "Waspadai janji sembuh",
+    "d": "Tidak ada yang bisa memastikan",
+    "gambar": "a mother doubtfully looking at an online advertisement on a phone"
+   },
+   {
+    "n": 4,
+    "h": "Tanya dokter dulu",
+    "d": "Sebelum memberi suplemen",
+    "gambar": "a doctor talking with a mother holding a plain bottle"
+   }
+  ]
+ }
+]

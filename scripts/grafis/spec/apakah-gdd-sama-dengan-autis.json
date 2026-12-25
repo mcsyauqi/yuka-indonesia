@@ -1,0 +1,62 @@
+[
+ {
+  "id": "gdd-autis-beda",
+  "setelah": "tabel-perbedaan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Sama-sama terlambat, **polanya** berbeda",
+  "sumber": "GDD dan autisme",
+  "alt": "Ilustrasi \"Sama-sama terlambat, polanya berbeda\": GDD, Tertinggal di dua ranah atau lebih, dipakai untuk usia di bawah 5 tahun; Autisme, Hambatan komunikasi sosial dan perilaku berulang.",
+  "caption": "Perbedaan pokok GDD dan autisme. Keduanya bisa terjadi bersamaan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "GDD",
+    "d": "Tertinggal di dua ranah atau lebih, dipakai untuk usia di bawah 5 tahun",
+    "gambar": "a toddler still crawling and playing with simple blocks while smiling at his mother"
+   },
+   {
+    "n": 2,
+    "h": "Autisme",
+    "d": "Hambatan komunikasi sosial dan perilaku berulang",
+    "gambar": "a toddler lining up toy cars and not looking at a calling mother"
+   }
+  ]
+ },
+ {
+  "id": "gdd-autis-menunggu",
+  "setelah": "sambil-menunggu",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Sambil menunggu hasil, **bantuan tetap jalan**",
+  "sumber": "Yang bisa dilakukan orang tua",
+  "alt": "Ilustrasi \"Sambil menunggu hasil, bantuan tetap jalan\": Catat dan rekam, Video singkat; Tanya terapi, Yang sudah bisa dimulai; Stimulasi harian, Saat makan, mandi, main; Jaga diri, Menunggu itu melelahkan.",
+  "caption": "Hal yang dapat dilakukan orang tua sambil menunggu hasil pemeriksaan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat dan rekam",
+    "d": "Video singkat",
+    "gambar": "a father filming his toddler with a phone"
+   },
+   {
+    "n": 2,
+    "h": "Tanya terapi",
+    "d": "Yang sudah bisa dimulai",
+    "gambar": "a mother talking to a therapist in a play room"
+   },
+   {
+    "n": 3,
+    "h": "Stimulasi harian",
+    "d": "Saat makan, mandi, main",
+    "gambar": "a mother chatting with a toddler during a meal"
+   },
+   {
+    "n": 4,
+    "h": "Jaga diri",
+    "d": "Menunggu itu melelahkan",
+    "gambar": "a mother drinking tea with a friend"
+   }
+  ]
+ }
+]

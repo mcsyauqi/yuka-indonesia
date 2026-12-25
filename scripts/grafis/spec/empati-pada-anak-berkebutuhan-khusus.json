@@ -1,0 +1,74 @@
+[
+ {
+  "id": "empati-abk-bukan-kasihan",
+  "setelah": "bukan-kasihan",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Kasihan menjauhkan, **empati mengajak**",
+  "sumber": "Contoh sikap sehari-hari",
+  "alt": "Ilustrasi \"Kasihan menjauhkan, empati mengajak\": Kasihan: dikerjakan semua, Anak tidak sempat mencoba; Empati: dibantu seperlunya, Anak mencoba sendiri; Kasihan: dijauhkan, \"Supaya aman\"; Empati: disesuaikan, Semua ikut bermain.",
+  "caption": "Contoh perbedaan rasa kasihan dan empati terhadap anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kasihan: dikerjakan semua",
+    "d": "Anak tidak sempat mencoba",
+    "gambar": "an adult tying a boy's shoes while the boy looks bored"
+   },
+   {
+    "n": 2,
+    "h": "Empati: dibantu seperlunya",
+    "d": "Anak mencoba sendiri",
+    "gambar": "a girl tying her own shoes while an adult watches with a smile"
+   },
+   {
+    "n": 3,
+    "h": "Kasihan: dijauhkan",
+    "d": "\"Supaya aman\"",
+    "gambar": "a boy in a wheelchair alone at the edge watching children play"
+   },
+   {
+    "n": 4,
+    "h": "Empati: disesuaikan",
+    "d": "Semua ikut bermain",
+    "gambar": "children playing ball together with a boy in a wheelchair"
+   }
+  ]
+ },
+ {
+  "id": "empati-abk-rumah",
+  "setelah": "rumah",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Empati tumbuh dari **obrolan di rumah**",
+  "sumber": "Contoh jawaban sederhana untuk anak",
+  "alt": "Ilustrasi \"Empati tumbuh dari obrolan di rumah\": Bertanya (ucapan \"Kenapa temanku belum bisa bicara?\"); Jawab jujur (ucapan \"Ia bicara dengan gambar\"); Bahas perasaan (ucapan \"Menurutmu, ia merasa apa?\"); Main bersama (ucapan \"Ayo main bareng!\").",
+  "caption": "Contoh obrolan yang membantu anak memahami perasaan teman berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bertanya",
+    "gambar": "a curious boy asking his mother while walking home from school",
+    "b": "\"Kenapa temanku **belum bisa bicara**?\""
+   },
+   {
+    "n": 2,
+    "h": "Jawab jujur",
+    "gambar": "a mother kneeling and answering her son",
+    "b": "\"Ia bicara **dengan gambar**\""
+   },
+   {
+    "n": 3,
+    "h": "Bahas perasaan",
+    "gambar": "a father and a girl talking on a porch",
+    "b": "\"Menurutmu, ia **merasa apa**?\""
+   },
+   {
+    "n": 4,
+    "h": "Main bersama",
+    "gambar": "two boys playing with blocks, one using a picture card",
+    "b": "\"Ayo **main bareng**!\""
+   }
+  ]
+ }
+]

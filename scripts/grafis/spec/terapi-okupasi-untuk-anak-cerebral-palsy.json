@@ -1,0 +1,116 @@
+[
+ {
+  "id": "okupasi-cp-tujuan",
+  "setelah": "tujuan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Terapinya lewat **kegiatan sehari-hari**",
+  "sumber": "Yang sering dilatih terapis okupasi",
+  "alt": "Ilustrasi \"Terapinya lewat kegiatan sehari-hari\": Fungsi tangan, Meraih dan menggenggam; Merawat diri, Makan dan berpakaian; Duduk stabil, Supaya tangan bebas; Sekolah, Alat tulis, gunting, tablet.",
+  "caption": "Empat area yang sering dikerjakan dalam terapi okupasi anak cerebral palsy.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fungsi tangan",
+    "d": "Meraih dan menggenggam",
+    "gambar": "a girl with a leg brace reaching for a ball held by a therapist"
+   },
+   {
+    "n": 2,
+    "h": "Merawat diri",
+    "d": "Makan dan berpakaian",
+    "gambar": "a boy in a supportive chair eating with a spoon by himself"
+   },
+   {
+    "n": 3,
+    "h": "Duduk stabil",
+    "d": "Supaya tangan bebas",
+    "gambar": "a boy sitting in a chair with side supports playing with blocks"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah",
+    "d": "Alat tulis, gunting, tablet",
+    "gambar": "a girl in a wheelchair cutting paper with scissors at a desk"
+   }
+  ]
+ },
+ {
+  "id": "okupasi-cp-alat",
+  "setelah": "alat",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Ubah alatnya, **anak jadi bisa**",
+  "sumber": "Contoh penyesuaian sederhana",
+  "alt": "Ilustrasi \"Ubah alatnya, anak jadi bisa\": Gagang tebal, Sendok dan pensil; Piring pinggir tinggi, Dengan alas antiselip; Pakaian berperekat, Pengganti kancing; Kursi penyangga, Tubuh stabil, tangan bebas.",
+  "caption": "Contoh alat yang disesuaikan supaya anak cerebral palsy lebih mandiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gagang tebal",
+    "d": "Sendok dan pensil",
+    "gambar": "a child's hand gripping a spoon with a thick foam handle"
+   },
+   {
+    "n": 2,
+    "h": "Piring pinggir tinggi",
+    "d": "Dengan alas antiselip",
+    "gambar": "a plate with a high rim on a rubber mat with food"
+   },
+   {
+    "n": 3,
+    "h": "Pakaian berperekat",
+    "d": "Pengganti kancing",
+    "gambar": "a boy closing his shirt with velcro straps smiling"
+   },
+   {
+    "n": 4,
+    "h": "Kursi penyangga",
+    "d": "Tubuh stabil, tangan bebas",
+    "gambar": "an adapted child chair with side cushions and footrest"
+   }
+  ]
+ },
+ {
+  "id": "okupasi-cp-rumah",
+  "setelah": "rumah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Latihan terselip di **permainan kecil**",
+  "sumber": "Prinsip umum, ikuti program terapis",
+  "alt": "Ilustrasi \"Latihan terselip di permainan kecil\": Remas adonan, Sambil bermain; Dua tangan, Satu menahan, satu bekerja; Tunggu dulu, Bantu seperlunya; Catat, Bawa ke sesi terapi; Berhenti bila sakit, Lalu tanya terapis.",
+  "caption": "Prinsip latihan di rumah yang disusun bersama terapis okupasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Remas adonan",
+    "d": "Sambil bermain",
+    "gambar": "a boy squeezing colorful dough on a table"
+   },
+   {
+    "n": 2,
+    "h": "Dua tangan",
+    "d": "Satu menahan, satu bekerja",
+    "gambar": "a girl holding paper with one hand and drawing with the other"
+   },
+   {
+    "n": 3,
+    "h": "Tunggu dulu",
+    "d": "Bantu seperlunya",
+    "gambar": "a patient father watching his son open a small box"
+   },
+   {
+    "n": 4,
+    "h": "Catat",
+    "d": "Bawa ke sesi terapi",
+    "gambar": "a mother writing in a notebook at a table"
+   },
+   {
+    "n": 5,
+    "h": "Berhenti bila sakit",
+    "d": "Lalu tanya terapis",
+    "gambar": "a mother hugging a tired boy and putting toys away"
+   }
+  ]
+ }
+]

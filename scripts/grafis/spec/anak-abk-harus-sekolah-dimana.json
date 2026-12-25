@@ -1,0 +1,98 @@
+[
+ {
+  "id": "abk-sekolah-pilihan",
+  "setelah": "pilihan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tiga pintu sekolah, **pilih yang cocok**",
+  "sumber": "Pilihan untuk anak berkebutuhan khusus",
+  "alt": "Ilustrasi \"Tiga pintu sekolah, pilih yang cocok\": Sekolah inklusif, Kelas sama, ada penyesuaian; SLB, Kelas kecil, guru khusus; Homeschooling, Belajar bersama keluarga.",
+  "caption": "Tiga pilihan tempat belajar untuk anak berkebutuhan khusus di Indonesia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah inklusif",
+    "d": "Kelas sama, ada penyesuaian",
+    "gambar": "a boy with hearing aids sitting among classmates in a regular class"
+   },
+   {
+    "n": 2,
+    "h": "SLB",
+    "d": "Kelas kecil, guru khusus",
+    "gambar": "a teacher helping a girl with Down syndrome in a small class"
+   },
+   {
+    "n": 3,
+    "h": "Homeschooling",
+    "d": "Belajar bersama keluarga",
+    "gambar": "a girl studying with her father on a porch"
+   }
+  ]
+ },
+ {
+  "id": "abk-sekolah-akomodasi",
+  "setelah": "akomodasi",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Sekolah yang siap **mau menyesuaikan diri**",
+  "sumber": "Contoh akomodasi, Permendikbudristek 48/2023",
+  "alt": "Ilustrasi \"Sekolah yang siap mau menyesuaikan diri\": Ruang relaksasi, Untuk melepas ketegangan; Waktu fleksibel, Tugas dan penilaian; Duduk dan istirahat, Posisi bisa diubah; Keterampilan hidup, Dilatih di sekolah.",
+  "caption": "Contoh akomodasi yang layak di sekolah menurut Lampiran II Permendikbudristek 48/2023.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ruang relaksasi",
+    "d": "Untuk melepas ketegangan",
+    "gambar": "a cozy corner with cushions where a boy calms down at school"
+   },
+   {
+    "n": 2,
+    "h": "Waktu fleksibel",
+    "d": "Tugas dan penilaian",
+    "gambar": "a girl working calmly with a teacher and a large clock"
+   },
+   {
+    "n": 3,
+    "h": "Duduk dan istirahat",
+    "d": "Posisi bisa diubah",
+    "gambar": "a boy standing at his desk while others sit"
+   },
+   {
+    "n": 4,
+    "h": "Keterampilan hidup",
+    "d": "Dilatih di sekolah",
+    "gambar": "a girl learning to fold clothes with a teacher in class"
+   }
+  ]
+ },
+ {
+  "id": "abk-sekolah-ditolak",
+  "setelah": "ditolak",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Ditolak sekolah? **Masih ada langkahnya**",
+  "sumber": "Tempuh dengan tenang",
+  "alt": "Ilustrasi \"Ditolak sekolah? Masih ada langkahnya\": Minta alasannya, Sebaiknya tertulis; Hubungi dinas atau ULD, Minta dibantu mencari jalan; Ajukan pengaduan, Tertulis, bila ada dugaan pelanggaran.",
+  "caption": "Langkah orang tua bila anak berkebutuhan khusus ditolak sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minta alasannya",
+    "d": "Sebaiknya tertulis",
+    "gambar": "a mother receiving a letter from a school staff member"
+   },
+   {
+    "n": 2,
+    "h": "Hubungi dinas atau ULD",
+    "d": "Minta dibantu mencari jalan",
+    "gambar": "a father calling on a phone with a folder on the table"
+   },
+   {
+    "n": 3,
+    "h": "Ajukan pengaduan",
+    "d": "Tertulis, bila ada dugaan pelanggaran",
+    "gambar": "a mother writing a letter at a desk"
+   }
+  ]
+ }
+]

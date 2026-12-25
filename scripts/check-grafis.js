@@ -5,10 +5,11 @@
  *   node scripts/check-grafis.js artikel/<slug>.html     satu artikel, exit 1 kalau ditolak
  *   node scripts/check-grafis.js --since=2026-11-25      semua artikel terbit (dan antrean) sejak tanggal itu
  *   node scripts/check-grafis.js --tunggakan             hitung sisa artikel lama yang grafisnya belum digambar ulang
+ *   node scripts/check-grafis.js --kurang-gambar         susutkan dan hitung daftar artikel dengan kurang dari 3 gambar isi
  */
 const fs = require('fs');
 const path = require('path');
-const { periksaGrafis } = require('./lib/article-grafis');
+const { periksaGrafis, jumlahGambar } = require('./lib/article-grafis');
 const ROOT = path.resolve(__dirname, '..');
 const arg = process.argv.slice(2);
 
@@ -25,6 +26,14 @@ if (arg.includes('--tunggakan')) {
     console.log(`${v.terbit} ${slug}: ${sisa.join(', ')}`);
   }
   console.log(`SISA ${grafis} grafis lama di ${artikel} artikel`);
+  process.exit(0);
+}
+if (arg.includes('--kurang-gambar')) {
+  const p = path.join(ROOT, 'scripts/grafis/kurang-gambar.json');
+  const semua = JSON.parse(fs.readFileSync(p, 'utf8'));
+  const sisa = semua.filter((s) => { const f = path.join(ROOT, 'artikel', `${s}.html`); return fs.existsSync(f) && jumlahGambar(fs.readFileSync(f, 'utf8')) < 3; });
+  if (sisa.length < semua.length) fs.writeFileSync(p, `${JSON.stringify(sisa, null, 1)}\n`);
+  console.log(`SISA ${sisa.length} artikel dengan kurang dari 3 gambar isi`);
   process.exit(0);
 }
 const sejak = (arg.find((a) => a.startsWith('--since=')) || '').split('=')[1];

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "asperger-linimasa",
+  "setelah": "status-sekarang",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Namanya berganti, **anaknya tetap sama**",
+  "sumber": "Perjalanan istilah Asperger di pedoman resmi",
+  "alt": "Ilustrasi \"Namanya berganti, anaknya tetap sama\": 1981, Lorna Wing memperkenalkan istilahnya; 1992 dan 1994, Masuk ICD-10 dan DSM-IV; 2013, DSM-5 menyatukan ke dalam ASD; 2019, ICD-11 disahkan, kode 6A02.",
+  "caption": "Perjalanan istilah Asperger dari makalah Lorna Wing sampai DSM-5 dan ICD-11.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1981",
+    "d": "Lorna Wing memperkenalkan istilahnya",
+    "gambar": "a scholar's desk with an open journal, a pen and a lamp"
+   },
+   {
+    "n": 2,
+    "h": "1992 dan 1994",
+    "d": "Masuk ICD-10 dan DSM-IV",
+    "gambar": "two thick medical books standing side by side on a shelf"
+   },
+   {
+    "n": 3,
+    "h": "2013",
+    "d": "DSM-5 menyatukan ke dalam ASD",
+    "gambar": "several small streams joining into one wide blue river seen from above"
+   },
+   {
+    "n": 4,
+    "h": "2019",
+    "d": "ICD-11 disahkan, kode 6A02",
+    "gambar": "a doctor writing at a desk with a globe behind"
+   }
+  ]
+ },
+ {
+  "id": "asperger-tanda",
+  "setelah": "tanda-sekolah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Pandai bicara, tetapi **bingung bergaul**",
+  "sumber": "Contoh tanda pada anak usia sekolah",
+  "alt": "Ilustrasi \"Pandai bicara, tetapi bingung bergaul\": Obrolan satu arah, Topik favorit terus; Paham harfiah, Sindiran membingungkan; Ingin berteman, Tapi tidak tahu caranya; Lekat rutinitas, Perubahan terasa berat.",
+  "caption": "Empat contoh tanda dalam keseharian anak usia sekolah. Contoh ini bukan alat diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Obrolan satu arah",
+    "d": "Topik favorit terus",
+    "gambar": "a boy talking excitedly about a toy train while a classmate looks away"
+   },
+   {
+    "n": 2,
+    "h": "Paham harfiah",
+    "d": "Sindiran membingungkan",
+    "gambar": "a confused girl looking at a classmate who is joking"
+   },
+   {
+    "n": 3,
+    "h": "Ingin berteman",
+    "d": "Tapi tidak tahu caranya",
+    "gambar": "a boy standing alone watching a group of children playing marbles"
+   },
+   {
+    "n": 4,
+    "h": "Lekat rutinitas",
+    "d": "Perubahan terasa berat",
+    "gambar": "an upset boy at a classroom door seeing a different teacher"
+   }
+  ]
+ },
+ {
+  "id": "asperger-level",
+  "setelah": "level-1",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Level 1 tetap berarti **butuh dukungan**",
+  "sumber": "Kebutuhan bisa berbeda di tiap ranah",
+  "alt": "Ilustrasi \"Level 1 tetap berarti butuh dukungan\": Yang terlihat, Lancar bicara, nilai bagus; Yang dirasakan, Tetap perlu bantuan setiap hari.",
+  "caption": "Level 1 berarti membutuhkan dukungan, dan levelnya bisa berbeda untuk komunikasi sosial dan perilaku berulang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Yang terlihat",
+    "d": "Lancar bicara, nilai bagus",
+    "gambar": "a boy confidently answering a question in class"
+   },
+   {
+    "n": 2,
+    "h": "Yang dirasakan",
+    "d": "Tetap perlu bantuan setiap hari",
+    "gambar": "the same kind of boy sitting tired on his bed after school while his mother sits beside him"
+   }
+  ]
+ }
+]

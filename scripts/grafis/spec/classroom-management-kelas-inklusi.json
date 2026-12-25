@@ -1,0 +1,104 @@
+[
+ {
+  "id": "kelas-inklusi-duduk",
+  "setelah": "tata-ruang",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tempat duduk **bukan** soal rapi, tapi akses",
+  "sumber": "Contoh dari Panduan Pendidikan Inklusif",
+  "alt": "Ilustrasi \"Tempat duduk bukan soal rapi, tapi akses\": Hambatan penglihatan, Dekat papan tulis atau guru; Hambatan pendengaran, Di baris depan; Hambatan gerak, Di pinggir, dekat pintu; ADHD, Dekat guru.",
+  "caption": "Contoh pengaturan tempat duduk menurut Panduan Pendidikan Inklusif Kemendikbudristek.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hambatan penglihatan",
+    "d": "Dekat papan tulis atau guru",
+    "gambar": "a girl with thick glasses sitting right in front of a blackboard"
+   },
+   {
+    "n": 2,
+    "h": "Hambatan pendengaran",
+    "d": "Di baris depan",
+    "gambar": "a boy with a hearing aid sitting at the front facing the teacher"
+   },
+   {
+    "n": 3,
+    "h": "Hambatan gerak",
+    "d": "Di pinggir, dekat pintu",
+    "gambar": "a boy in a wheelchair at a desk beside the classroom door"
+   },
+   {
+    "n": 4,
+    "h": "ADHD",
+    "d": "Dekat guru",
+    "gambar": "a lively boy sitting at a desk next to the teacher's desk"
+   }
+  ]
+ },
+ {
+  "id": "kelas-inklusi-aturan",
+  "setelah": "aturan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Katakan yang **boleh**, bukan yang dilarang",
+  "sumber": "Aturan kelas yang mudah diingat",
+  "alt": "Ilustrasi \"Katakan yang boleh, bukan yang dilarang\": Sulit dipahami, \"Jangan berlari!\"; Mudah dipahami, \"Berjalan di dalam kelas\".",
+  "caption": "Aturan kelas lebih mudah dipahami bila dirumuskan positif dan didampingi gambar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sulit dipahami",
+    "d": "\"Jangan berlari!\"",
+    "gambar": "a teacher scolding a running boy who looks confused"
+   },
+   {
+    "n": 2,
+    "h": "Mudah dipahami",
+    "d": "\"Berjalan di dalam kelas\"",
+    "gambar": "a teacher showing a picture of a walking child while students walk calmly"
+   }
+  ]
+ },
+ {
+  "id": "kelas-inklusi-fase",
+  "setelah": "perilaku",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Ledakan emosi punya **tahapan**, tanggapi sesuai fasenya",
+  "sumber": "Contoh strategi Center on PBIS",
+  "alt": "Ilustrasi \"Ledakan emosi punya tahapan, tanggapi sesuai fasenya\": Tenang, Latih cara menenangkan diri; Mulai gelisah, Beri 2 sampai 3 pilihan; Makin mengganggu, Pengingat singkat, beri ruang; Krisis, Utamakan keselamatan; Pulih, Kembali ke rutinitas.",
+  "caption": "Fase eskalasi perilaku dan contoh tanggapan guru menurut Center on PBIS.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tenang",
+    "d": "Latih cara menenangkan diri",
+    "gambar": "a class practicing deep breaths with a teacher"
+   },
+   {
+    "n": 2,
+    "h": "Mulai gelisah",
+    "d": "Beri 2 sampai 3 pilihan",
+    "gambar": "a teacher offering two picture cards to a restless boy"
+   },
+   {
+    "n": 3,
+    "h": "Makin mengganggu",
+    "d": "Pengingat singkat, beri ruang",
+    "gambar": "a teacher standing at a distance calmly while a boy crumples paper"
+   },
+   {
+    "n": 4,
+    "h": "Krisis",
+    "d": "Utamakan keselamatan",
+    "gambar": "a teacher calmly moving chairs away from an upset child"
+   },
+   {
+    "n": 5,
+    "h": "Pulih",
+    "d": "Kembali ke rutinitas",
+    "gambar": "a teacher offering water to a tired boy sitting on a cushion"
+   }
+  ]
+ }
+]

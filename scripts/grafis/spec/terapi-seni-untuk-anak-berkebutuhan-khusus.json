@@ -1,0 +1,98 @@
+[
+ {
+  "id": "terapi-seni-beda",
+  "setelah": "bukan-sekadar-menggambar",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Menggambar itu seru, **terapi seni** punya tujuan",
+  "sumber": "Perbedaan menurut AATA",
+  "alt": "Ilustrasi \"Menggambar itu seru, terapi seni punya tujuan\": Kegiatan seni, Bersenang-senang, fokus pada karya; Terapi seni, Terapis terlatih, fokus pada proses anak.",
+  "caption": "Perbedaan kegiatan seni dan terapi seni menurut American Art Therapy Association.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kegiatan seni",
+    "d": "Bersenang-senang, fokus pada karya",
+    "gambar": "children painting together with a teacher and hanging pictures"
+   },
+   {
+    "n": 2,
+    "h": "Terapi seni",
+    "d": "Terapis terlatih, fokus pada proses anak",
+    "gambar": "an art therapist quietly sitting beside a boy who paints a stormy sky"
+   }
+  ]
+ },
+ {
+  "id": "terapi-seni-sesi",
+  "setelah": "sesi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Urutannya sama, supaya anak **merasa aman**",
+  "sumber": "Contoh alur satu sesi",
+  "alt": "Ilustrasi \"Urutannya sama, supaya anak merasa aman\": Pembuka, Rutinitas yang sama; Berkarya, Lukis, bentuk, tempel; Refleksi, Bercerita atau menunjuk; Penutup, Bereskan alat bersama.",
+  "caption": "Contoh alur satu sesi terapi seni: pembuka, berkarya, refleksi, dan penutup.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pembuka",
+    "d": "Rutinitas yang sama",
+    "gambar": "a therapist and a girl greeting each other at a small art table"
+   },
+   {
+    "n": 2,
+    "h": "Berkarya",
+    "d": "Lukis, bentuk, tempel",
+    "gambar": "a girl shaping clay with both hands"
+   },
+   {
+    "n": 3,
+    "h": "Refleksi",
+    "d": "Bercerita atau menunjuk",
+    "gambar": "a boy pointing at a part of his painting while a therapist listens"
+   },
+   {
+    "n": 4,
+    "h": "Penutup",
+    "d": "Bereskan alat bersama",
+    "gambar": "a girl and a therapist washing brushes together"
+   }
+  ]
+ },
+ {
+  "id": "terapi-seni-sesuai",
+  "setelah": "per-kondisi",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Bahan seninya **mengikuti anak**",
+  "sumber": "Contoh penyesuaian",
+  "alt": "Ilustrasi \"Bahan seninya mengikuti anak\": Autis, Pilihan bahan terbatas, jadwal gambar; ADHD, Tugas pendek, jeda gerak; Hambatan motorik, Kuas bergagang besar; Hambatan penglihatan, Tanah liat, kolase timbul.",
+  "caption": "Contoh penyesuaian bahan dan cara berkarya untuk kebutuhan anak yang berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Autis",
+    "d": "Pilihan bahan terbatas, jadwal gambar",
+    "gambar": "a boy choosing between two paint jars next to a picture schedule"
+   },
+   {
+    "n": 2,
+    "h": "ADHD",
+    "d": "Tugas pendek, jeda gerak",
+    "gambar": "a boy stretching beside a small unfinished drawing"
+   },
+   {
+    "n": 3,
+    "h": "Hambatan motorik",
+    "d": "Kuas bergagang besar",
+    "gambar": "a girl in a wheelchair painting with a thick handled brush"
+   },
+   {
+    "n": 4,
+    "h": "Hambatan penglihatan",
+    "d": "Tanah liat, kolase timbul",
+    "gambar": "a girl with dark glasses touching a textured collage"
+   }
+  ]
+ }
+]

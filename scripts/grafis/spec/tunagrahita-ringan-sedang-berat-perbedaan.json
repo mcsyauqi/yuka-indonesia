@@ -1,0 +1,110 @@
+[
+ {
+  "id": "tunagrahita-tingkat-proporsi",
+  "setelah": "tabel",
+  "tata": "angka",
+  "tema": "lavender",
+  "judul": "Sebagian besar anak ada di **tingkat ringan**",
+  "sumber": "Proporsi di antara seluruh penyandang",
+  "alt": "Ilustrasi \"Sebagian besar anak ada di tingkat ringan\": ringan, 85%, Umumnya bisa cukup mandiri; sedang, 10%, Butuh dukungan konsisten; berat, 4%, Butuh bantuan harian.",
+  "caption": "Proporsi menurut tinjauan yang dikutip artikel: ringan sekitar 85%, sedang 10%, berat 4%, sangat berat 1%.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "ringan",
+    "d": "Umumnya bisa cukup mandiri",
+    "gambar": "(100 orang)",
+    "a": "85%",
+    "u": 0.85
+   },
+   {
+    "n": 2,
+    "h": "sedang",
+    "d": "Butuh dukungan konsisten",
+    "gambar": "(100 orang)",
+    "a": "10%",
+    "u": 0.1
+   },
+   {
+    "n": 3,
+    "h": "berat",
+    "d": "Butuh bantuan harian",
+    "gambar": "(100 orang)",
+    "a": "4%",
+    "u": 0.04
+   }
+  ]
+ },
+ {
+  "id": "tunagrahita-tingkat-ranah",
+  "setelah": "inti",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Yang dinilai bukan cuma IQ, tapi **tiga ranah**",
+  "sumber": "Fungsi adaptif anak sehari-hari",
+  "alt": "Ilustrasi \"Yang dinilai bukan cuma IQ, tapi tiga ranah\": Konseptual, Bahasa, berhitung, waktu, uang; Sosial, Berkomunikasi, berteman, aturan; Praktis, Merawat diri, makan, keselamatan.",
+  "caption": "Tiga ranah fungsi adaptif yang dinilai: konseptual, sosial, dan praktis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konseptual",
+    "d": "Bahasa, berhitung, waktu, uang",
+    "gambar": "a girl with Down syndrome looking at a clock and some coins on a table"
+   },
+   {
+    "n": 2,
+    "h": "Sosial",
+    "d": "Berkomunikasi, berteman, aturan",
+    "gambar": "a boy with Down syndrome greeting a friend in a schoolyard"
+   },
+   {
+    "n": 3,
+    "h": "Praktis",
+    "d": "Merawat diri, makan, keselamatan",
+    "gambar": "a boy with Down syndrome brushing his teeth at a sink"
+   }
+  ]
+ },
+ {
+  "id": "tunagrahita-tingkat-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Hasil asesmen keluar, **lalu apa**?",
+  "sumber": "Lima langkah untuk orang tua",
+  "alt": "Ilustrasi \"Hasil asesmen keluar, lalu apa?\": Tanya per ranah, Mana yang butuh dukungan; Cek penyerta, Pendengaran, penglihatan, kejang; Bawa ke sekolah, Susun program individual; Asesmen ulang, Hasil anak kecil bisa berubah; Urus hak, Misalnya kartu disabilitas.",
+  "caption": "Lima langkah orang tua setelah menerima hasil asesmen tunagrahita.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanya per ranah",
+    "d": "Mana yang butuh dukungan",
+    "gambar": "a mother asking a psychologist across a desk"
+   },
+   {
+    "n": 2,
+    "h": "Cek penyerta",
+    "d": "Pendengaran, penglihatan, kejang",
+    "gambar": "a doctor checking a child's ear with a small light"
+   },
+   {
+    "n": 3,
+    "h": "Bawa ke sekolah",
+    "d": "Susun program individual",
+    "gambar": "a mother showing a folder to a teacher in a classroom"
+   },
+   {
+    "n": 4,
+    "h": "Asesmen ulang",
+    "d": "Hasil anak kecil bisa berubah",
+    "gambar": "a calendar with a star and a growing child beside a height chart"
+   },
+   {
+    "n": 5,
+    "h": "Urus hak",
+    "d": "Misalnya kartu disabilitas",
+    "gambar": "a father at a service counter receiving a card for his child"
+   }
+  ]
+ }
+]

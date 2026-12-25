@@ -1,0 +1,74 @@
+[
+ {
+  "id": "permainan-halus-usia",
+  "setelah": "tabel-usia",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Permainan yang pas **sedikit menantang**",
+  "sumber": "Contoh dari tiap kelompok usia",
+  "alt": "Ilustrasi \"Permainan yang pas sedikit menantang\": 1 sampai 2 tahun, Isi dan keluarkan benda; 2 sampai 3 tahun, Adonan tepung; 3 sampai 4 tahun, Menuang air antar gelas; 4 sampai 6 tahun, Menggunting jalur.",
+  "caption": "Satu contoh permainan motorik halus untuk tiap kelompok usia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1 sampai 2 tahun",
+    "d": "Isi dan keluarkan benda",
+    "gambar": "a toddler taking soft balls out of a wide box"
+   },
+   {
+    "n": 2,
+    "h": "2 sampai 3 tahun",
+    "d": "Adonan tepung",
+    "gambar": "a small child pressing dough with a cookie cutter"
+   },
+   {
+    "n": 3,
+    "h": "3 sampai 4 tahun",
+    "d": "Menuang air antar gelas",
+    "gambar": "a child pouring water between two cups on a tray"
+   },
+   {
+    "n": 4,
+    "h": "4 sampai 6 tahun",
+    "d": "Menggunting jalur",
+    "gambar": "a child cutting along a curved line on paper"
+   }
+  ]
+ },
+ {
+  "id": "permainan-halus-aman",
+  "setelah": "keamanan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Benda kecil, **mata orang dewasa** ikut bermain",
+  "sumber": "Catatan keamanan",
+  "alt": "Ilustrasi \"Benda kecil, mata orang dewasa ikut bermain\": Dampingi, Selama ada benda kecil; Pakai yang besar, Bila masih suka dimasukkan mulut; Gunting tumpul, Khusus anak; Bereskan bersama, Latihan juga.",
+  "caption": "Catatan keamanan saat anak bermain dengan benda kecil.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dampingi",
+    "d": "Selama ada benda kecil",
+    "gambar": "a mother sitting beside a child playing with pompoms"
+   },
+   {
+    "n": 2,
+    "h": "Pakai yang besar",
+    "d": "Bila masih suka dimasukkan mulut",
+    "gambar": "a father giving large blocks to a toddler and removing small beads"
+   },
+   {
+    "n": 3,
+    "h": "Gunting tumpul",
+    "d": "Khusus anak",
+    "gambar": "a pair of round tip child scissors on a table with paper"
+   },
+   {
+    "n": 4,
+    "h": "Bereskan bersama",
+    "d": "Latihan juga",
+    "gambar": "a mother and a child putting pompoms into a jar"
+   }
+  ]
+ }
+]

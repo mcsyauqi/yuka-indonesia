@@ -1,0 +1,68 @@
+[
+ {
+  "id": "alat-disleksia-dua-fungsi",
+  "setelah": "dua-jenis",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Ada alat untuk **melatih**, ada untuk membantu",
+  "sumber": "Keduanya dibutuhkan",
+  "alt": "Ilustrasi \"Ada alat untuk melatih, ada untuk membantu\": Melatih, Kartu huruf, huruf timbul, nampan pasir; Mengakomodasi, Text-to-speech, buku audio, dikte.",
+  "caption": "Dua fungsi alat bantu belajar anak disleksia: melatih kemampuan membaca dan mengakomodasi kesulitan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Melatih",
+    "d": "Kartu huruf, huruf timbul, nampan pasir",
+    "gambar": "a girl tracing a curve in a sand tray with her finger beside colorful letter blocks"
+   },
+   {
+    "n": 2,
+    "h": "Mengakomodasi",
+    "d": "Text-to-speech, buku audio, dikte",
+    "gambar": "a boy with headphones listening while a tablet shows an open book"
+   }
+  ]
+ },
+ {
+  "id": "alat-disleksia-memilih",
+  "setelah": "memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Alat terbaik adalah yang **cocok dengan anaknya**",
+  "sumber": "Cara memilih alat bantu",
+  "alt": "Ilustrasi \"Alat terbaik adalah yang cocok dengan anaknya\": Asesmen dulu, Di mana sulitnya; Cocokkan, Alat dengan kesulitannya; Mulai yang gratis, Fitur di perangkat, kartu buatan; Coba beberapa minggu, Catat perubahannya; Dengar pendapat anak, Nyaman atau malu?.",
+  "caption": "Lima langkah memilih alat bantu belajar untuk anak disleksia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen dulu",
+    "d": "Di mana sulitnya",
+    "gambar": "a psychologist and a boy looking at picture cards"
+   },
+   {
+    "n": 2,
+    "h": "Cocokkan",
+    "d": "Alat dengan kesulitannya",
+    "gambar": "a mother comparing headphones and letter cards on a table"
+   },
+   {
+    "n": 3,
+    "h": "Mulai yang gratis",
+    "d": "Fitur di perangkat, kartu buatan",
+    "gambar": "a father cutting homemade cards from colored paper with his daughter"
+   },
+   {
+    "n": 4,
+    "h": "Coba beberapa minggu",
+    "d": "Catat perubahannya",
+    "gambar": "a boy reading with a ruler under the line, calendar on the wall"
+   },
+   {
+    "n": 5,
+    "h": "Dengar pendapat anak",
+    "d": "Nyaman atau malu?",
+    "gambar": "a mother listening to her son talking on a sofa"
+   }
+  ]
+ }
+]

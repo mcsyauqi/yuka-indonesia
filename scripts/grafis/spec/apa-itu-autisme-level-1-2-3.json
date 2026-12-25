@@ -1,0 +1,56 @@
+[
+ {
+  "id": "autisme-level-dukungan",
+  "setelah": "tabel",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Levelnya bicara soal **dukungan**, bukan kepintaran",
+  "sumber": "Arti level dalam DSM-5",
+  "alt": "Ilustrasi \"Levelnya bicara soal dukungan, bukan kepintaran\": Level 1, Membutuhkan dukungan; Level 2, Dukungan substansial; Level 3, Dukungan sangat substansial.",
+  "caption": "Arti level 1, 2, dan 3 dalam DSM-5: semakin tinggi levelnya, semakin besar dukungan yang dibutuhkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Level 1",
+    "d": "Membutuhkan dukungan",
+    "gambar": "a boy talking with a friend at school while a teacher stands nearby"
+   },
+   {
+    "n": 2,
+    "h": "Level 2",
+    "d": "Dukungan substansial",
+    "gambar": "a girl using short words and a picture card with an aide sitting beside her"
+   },
+   {
+    "n": 3,
+    "h": "Level 3",
+    "d": "Dukungan sangat substansial",
+    "gambar": "a boy with a communication board and two caring adults close to him"
+   }
+  ]
+ },
+ {
+  "id": "autisme-level-dua-area",
+  "setelah": "dua-area",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Satu anak bisa punya **dua level** berbeda",
+  "sumber": "Dua area dinilai terpisah",
+  "alt": "Ilustrasi \"Satu anak bisa punya dua level berbeda\": Komunikasi sosial, Memulai dan membalas interaksi; Perilaku berulang, Rutinitas, gerakan, minat, sensori.",
+  "caption": "Dua area yang dinilai terpisah saat menentukan level autisme.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi sosial",
+    "d": "Memulai dan membalas interaksi",
+    "gambar": "two children facing each other, one waving and the other looking unsure"
+   },
+   {
+    "n": 2,
+    "h": "Perilaku berulang",
+    "d": "Rutinitas, gerakan, minat, sensori",
+    "gambar": "a boy carefully lining up colorful toy cars in a perfect row"
+   }
+  ]
+ }
+]

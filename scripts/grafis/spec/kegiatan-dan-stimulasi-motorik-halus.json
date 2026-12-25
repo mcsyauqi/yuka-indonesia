@@ -1,0 +1,74 @@
+[
+ {
+  "id": "stimulasi-halus-minggu",
+  "setelah": "rencana",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Empat minggu, tangan **makin kuat dan tepat**",
+  "sumber": "Rencana 4 minggu",
+  "alt": "Ilustrasi \"Empat minggu, tangan makin kuat dan tepat\": Minggu 1, Kekuatan: remas adonan; Minggu 2, Jimpitan: jepit jemuran; Minggu 3, Dua tangan: meronce, menggunting; Minggu 4, Mata dan tangan: jiplak, lipat.",
+  "caption": "Fokus latihan motorik halus selama empat minggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minggu 1",
+    "d": "Kekuatan: remas adonan",
+    "gambar": "a child squeezing dough with both hands"
+   },
+   {
+    "n": 2,
+    "h": "Minggu 2",
+    "d": "Jimpitan: jepit jemuran",
+    "gambar": "a child pinching a clothespin"
+   },
+   {
+    "n": 3,
+    "h": "Minggu 3",
+    "d": "Dua tangan: meronce, menggunting",
+    "gambar": "a child cutting paper with safe scissors"
+   },
+   {
+    "n": 4,
+    "h": "Minggu 4",
+    "d": "Mata dan tangan: jiplak, lipat",
+    "gambar": "a child folding a colorful paper in half"
+   }
+  ]
+ },
+ {
+  "id": "stimulasi-halus-prinsip",
+  "setelah": "prinsip",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Sebentar tapi sering, **itu kuncinya**",
+  "sumber": "Empat prinsip stimulasi",
+  "alt": "Ilustrasi \"Sebentar tapi sering, itu kuncinya\": Besar ke kecil, Mulai dari gerakan lengan; Stabil dulu, Kaki menapak, meja pas; Sebentar tapi sering, Beberapa menit tiap hari; Naik satu hal, Lebih kecil atau lebih banyak.",
+  "caption": "Empat prinsip stimulasi motorik halus di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Besar ke kecil",
+    "d": "Mulai dari gerakan lengan",
+    "gambar": "a toddler painting big strokes on a wide paper"
+   },
+   {
+    "n": 2,
+    "h": "Stabil dulu",
+    "d": "Kaki menapak, meja pas",
+    "gambar": "a boy sitting properly at a small table with feet on a stool"
+   },
+   {
+    "n": 3,
+    "h": "Sebentar tapi sering",
+    "d": "Beberapa menit tiap hari",
+    "gambar": "a small timer beside a child playing with beads"
+   },
+   {
+    "n": 4,
+    "h": "Naik satu hal",
+    "d": "Lebih kecil atau lebih banyak",
+    "gambar": "two bowls, one with big balls and one with small beads"
+   }
+  ]
+ }
+]

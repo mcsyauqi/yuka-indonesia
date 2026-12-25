@@ -1,0 +1,116 @@
+[
+ {
+  "id": "babbling-cooing-tahap",
+  "setelah": "tabel",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dari \"aah\" ke \"mamama\", **sampai kata pertama**",
+  "sumber": "Yang dilakukan sebagian besar bayi, CDC",
+  "alt": "Ilustrasi \"Dari \"aah\" ke \"mamama\", sampai kata pertama\": 2 bulan, Bunyi selain menangis; 4 bulan, Cooing: \"oooo\", \"aahh\"; 6 bulan, Bergantian bunyi, \"prrr\"; 9 bulan, Mengoceh \"mamama\"; 12 bulan, Melambai, memanggil \"mama\".",
+  "caption": "Tahap bunyi bayi usia 2 sampai 12 bulan menurut daftar milestone CDC.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "2 bulan",
+    "d": "Bunyi selain menangis",
+    "gambar": "a small baby lying on a blanket making a sound"
+   },
+   {
+    "n": 2,
+    "h": "4 bulan",
+    "d": "Cooing: \"oooo\", \"aahh\"",
+    "gambar": "a baby smiling with a round open mouth at his mother"
+   },
+   {
+    "n": 3,
+    "h": "6 bulan",
+    "d": "Bergantian bunyi, \"prrr\"",
+    "gambar": "a baby blowing raspberries at his father"
+   },
+   {
+    "n": 4,
+    "h": "9 bulan",
+    "d": "Mengoceh \"mamama\"",
+    "gambar": "a sitting baby babbling happily with arms raised"
+   },
+   {
+    "n": 5,
+    "h": "12 bulan",
+    "d": "Melambai, memanggil \"mama\"",
+    "gambar": "a baby standing with support waving goodbye"
+   }
+  ]
+ },
+ {
+  "id": "babbling-cooing-stimulasi",
+  "setelah": "stimulasi",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Balas ocehannya, itu **obrolan pertama**",
+  "sumber": "Cara menanggapi bunyi bayi",
+  "alt": "Ilustrasi \"Balas ocehannya, itu obrolan pertama\": Bayi memulai (ucapan \"Aaah!\"); Ibu membalas (ucapan \"Aaah! Iya, Nak\"); Beri nama (ucapan \"Itu pohon\"); Bernyanyi (ucapan \"Cicak di dinding...\").",
+  "caption": "Contoh membalas ocehan bayi secara bergantian di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bayi memulai",
+    "gambar": "a baby on a mat looking up making a sound",
+    "b": "\"Aaah!\""
+   },
+   {
+    "n": 2,
+    "h": "Ibu membalas",
+    "gambar": "a mother leaning close smiling to the baby",
+    "b": "\"**Aaah!** Iya, Nak\""
+   },
+   {
+    "n": 3,
+    "h": "Beri nama",
+    "gambar": "a father carrying a baby and pointing to a tree",
+    "b": "\"Itu **pohon**\""
+   },
+   {
+    "n": 4,
+    "h": "Bernyanyi",
+    "gambar": "a grandmother singing to a baby on her lap",
+    "b": "\"**Cicak** di dinding...\""
+   }
+  ]
+ },
+ {
+  "id": "babbling-cooing-waspada",
+  "setelah": "waspada",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Terlalu sepi? **Periksakan** lebih awal",
+  "sumber": "Tanda waspada menurut IDAI",
+  "alt": "Ilustrasi \"Terlalu sepi? Periksakan lebih awal\": Mendekati 6 bulan, Tidak menoleh atau tidak mengoceh; 12 bulan, Tidak menunjuk dengan jari; Usia berapa pun, Kemampuan yang ada hilang; Ke dokter, Termasuk cek pendengaran.",
+  "caption": "Tanda waspada pada tahun pertama menurut IDAI yang perlu dibawa ke dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mendekati 6 bulan",
+    "d": "Tidak menoleh atau tidak mengoceh",
+    "gambar": "a baby looking away while a mother calls from behind"
+   },
+   {
+    "n": 2,
+    "h": "12 bulan",
+    "d": "Tidak menunjuk dengan jari",
+    "gambar": "a baby sitting silently near toys without pointing"
+   },
+   {
+    "n": 3,
+    "h": "Usia berapa pun",
+    "d": "Kemampuan yang ada hilang",
+    "gambar": "a worried mother holding a silent toddler"
+   },
+   {
+    "n": 4,
+    "h": "Ke dokter",
+    "d": "Termasuk cek pendengaran",
+    "gambar": "a doctor testing a baby's hearing with a small sound device"
+   }
+  ]
+ }
+]

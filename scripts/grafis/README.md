@@ -30,6 +30,7 @@ Data yang memang tabel ditulis sebagai `<table>` HTML di artikel.
 | `awan` | perasaan atau fungsi |
 | `obrolan` | pertanyaan dan jawaban |
 | `angka` | persentase dengan 100 orang, atau angka besar |
+| `rentang` | rentang usia dalam bulan, `r: [dari, sampai]` per panel |
 | `skor`, `boleh`, `jantung`, `kaki` | bentuk khusus, lihat `tata.js` dan `gambar-kode.js` |
 
 ## Yang ditolak skrip
@@ -43,7 +44,15 @@ poin, teks panel lebih dari 95 huruf, huruf di bawah 28 px pada kanvas 800 px (1
 - Orang, tempat, dan kegiatan nyata YUKA memakai foto asli berkredit. Tokoh nyata tidak digambar wajahnya.
 - Anak digambar berpakaian lengkap; di kolam memakai baju renang berlengan.
 
+## Menambah grafis baru ke artikel lama
+
+Isi `setelah` (id `<h2>`) dan `caption` di spec, lalu `buat.js --pasang <slug>`: grafis dipasang sesudah paragraf pertama
+bagian itu. Tiap artikel minimal 3 gambar isi, foto berkredit ikut dihitung. Pasang di tempat yang butuh penjelasan.
+
 ## Tunggakan
+
+`node scripts/check-grafis.js --kurang-gambar` menghitung artikel lama yang gambar isinya belum sampai 3
+(`kurang-gambar.json`, terbaru dulu, daftarnya beku).
 
 `node scripts/check-grafis.js --tunggakan` menghitung artikel lama yang grafisnya belum digambar ulang (`tunggakan.json`,
 terbaru dulu, daftarnya beku). Id grafis baru = nama berkas lama tanpa akhiran.

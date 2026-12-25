@@ -1,0 +1,122 @@
+[
+ {
+  "id": "speech-delay-latihan-teknik",
+  "setelah": "teknik",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Mainnya sama, **cara ngobrolnya** yang beda",
+  "sumber": "Empat teknik yang bisa dicoba hari ini",
+  "alt": "Ilustrasi \"Mainnya sama, cara ngobrolnya yang beda\": Ceritakan (ucapan \"Ibu cuci mobil. Mobil basah\"); Tambah satu kata (ucapan \"Bola. Bola merah\"); Beri pilihan (ucapan \"Mau pisang atau jeruk?\"); Beri jeda (ucapan \"Hmm... mau lagi?\").",
+  "caption": "Empat teknik melatih bicara: ceritakan kegiatan, tambahkan kata, beri pilihan, lalu tunggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ceritakan",
+    "gambar": "a mother washing a toy car with her toddler",
+    "b": "\"Ibu cuci mobil. **Mobil basah**\""
+   },
+   {
+    "n": 2,
+    "h": "Tambah satu kata",
+    "gambar": "a toddler pointing at a red ball, father smiling",
+    "b": "\"Bola. **Bola merah**\""
+   },
+   {
+    "n": 3,
+    "h": "Beri pilihan",
+    "gambar": "a mother holding a banana and an orange in front of a toddler",
+    "b": "\"Mau **pisang** atau jeruk?\""
+   },
+   {
+    "n": 4,
+    "h": "Beri jeda",
+    "gambar": "a father waiting patiently with bubble wand while a toddler looks at him",
+    "b": "\"Hmm... **mau lagi**?\""
+   }
+  ]
+ },
+ {
+  "id": "speech-delay-latihan-rutinitas",
+  "setelah": "rutinitas",
+  "tata": "rumah",
+  "tema": "krem",
+  "judul": "Tidak perlu jam khusus, **selipkan saja**",
+  "sumber": "Latihan di kegiatan yang memang berulang",
+  "alt": "Ilustrasi \"Tidak perlu jam khusus, selipkan saja\": Mandi, \"Cuci tangan. Cuci kaki.\"; Makan, \"Manis. Pisang manis.\"; Berpakaian, \"Kaos dulu, lalu celana.\"; Di jalan, \"Ada motor. Cepat.\"; Di pasar, Hitung belanjaan bersama; Sebelum tidur, Satu buku bergambar.",
+  "caption": "Contoh menyelipkan latihan bicara ke rutinitas harian di rumah dan di jalan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mandi",
+    "d": "\"Cuci tangan. Cuci kaki.\"",
+    "gambar": "a toddler wearing swimsuit in a small tub washing his hands with bubbles"
+   },
+   {
+    "n": 2,
+    "h": "Makan",
+    "d": "\"Manis. Pisang manis.\"",
+    "gambar": "a toddler eating a banana in a high chair with his mother"
+   },
+   {
+    "n": 3,
+    "h": "Berpakaian",
+    "d": "\"Kaos dulu, lalu celana.\"",
+    "gambar": "a mother holding up a t shirt for a small boy"
+   },
+   {
+    "n": 4,
+    "h": "Di jalan",
+    "d": "\"Ada motor. Cepat.\"",
+    "gambar": "a father carrying a toddler who points at a passing motorbike"
+   },
+   {
+    "n": 5,
+    "h": "Di pasar",
+    "d": "Hitung belanjaan bersama",
+    "gambar": "a mother and a toddler counting tomatoes at a market stall"
+   },
+   {
+    "n": 6,
+    "h": "Sebelum tidur",
+    "d": "Satu buku bergambar",
+    "gambar": "a mother reading a picture book to a toddler in bed"
+   }
+  ]
+ },
+ {
+  "id": "speech-delay-latihan-hindari",
+  "setelah": "hindari",
+  "tata": "belah4",
+  "tema": "navy",
+  "judul": "Niatnya membantu, **malah menekan**",
+  "sumber": "Empat kebiasaan yang sebaiknya diganti",
+  "alt": "Ilustrasi \"Niatnya membantu, malah menekan\": Memaksa mengulang, \"Ayo bilang mama!\"; Menyalahkan ucapan, Cukup ulangi dengan benar; Selalu menebak, Beri waktu ia meminta; Mengandalkan video, Layar tidak membalas.",
+  "caption": "Empat kebiasaan yang sebaiknya dihindari saat melatih anak bicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Memaksa mengulang",
+    "d": "\"Ayo bilang mama!\"",
+    "gambar": "a toddler turning away from a woman urging him to speak"
+   },
+   {
+    "n": 2,
+    "h": "Menyalahkan ucapan",
+    "d": "Cukup ulangi dengan benar",
+    "gambar": "a sad toddler holding a milk cup while an adult wags a finger"
+   },
+   {
+    "n": 3,
+    "h": "Selalu menebak",
+    "d": "Beri waktu ia meminta",
+    "gambar": "a mother rushing to give many toys at once to a surprised toddler"
+   },
+   {
+    "n": 4,
+    "h": "Mengandalkan video",
+    "d": "Layar tidak membalas",
+    "gambar": "a toddler alone staring at a tablet on the sofa"
+   }
+  ]
+ }
+]

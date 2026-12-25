@@ -1,0 +1,104 @@
+[
+ {
+  "id": "metode-prompt-dua-arti",
+  "setelah": "dua-arti",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Namanya mirip, **artinya berbeda**",
+  "sumber": "PROMPT dan prompting",
+  "alt": "Ilustrasi \"Namanya mirip, artinya berbeda\": PROMPT, Terapi sentuhan di wajah dan rahang oleh terapis terlatih; Prompting, Bantuan apa saja yang lalu dikurangi.",
+  "caption": "Dua arti prompt: PROMPT sebagai terapi berbasis sentuhan dan prompting sebagai bantuan bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "PROMPT",
+    "d": "Terapi sentuhan di wajah dan rahang oleh terapis terlatih",
+    "gambar": "a speech therapist gently touching a child's chin to guide a mouth movement"
+   },
+   {
+    "n": 2,
+    "h": "Prompting",
+    "d": "Bantuan apa saja yang lalu dikurangi",
+    "gambar": "a teacher pointing at a picture card to remind a child"
+   }
+  ]
+ },
+ {
+  "id": "metode-prompt-tingkat",
+  "setelah": "hierarki",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Bantuan naik **seperlunya**, lalu turun lagi",
+  "sumber": "Dari yang paling ringan",
+  "alt": "Ilustrasi \"Bantuan naik seperlunya, lalu turun lagi\": Visual, Gambar atau simbol; Gestur, Menunjuk, mengangguk; Verbal, \"Bilang apa kalau mau minum?\"; Model, Diucapkan utuh, lalu ditiru; Fisik, Sentuhan yang menuntun.",
+  "caption": "Jenis prompt dari bantuan ringan sampai penuh, yang kemudian dikurangi bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Visual",
+    "d": "Gambar atau simbol",
+    "gambar": "a hand holding a card with a picture of a glass of water"
+   },
+   {
+    "n": 2,
+    "h": "Gestur",
+    "d": "Menunjuk, mengangguk",
+    "gambar": "a mother pointing at a glass of water"
+   },
+   {
+    "n": 3,
+    "h": "Verbal",
+    "d": "\"Bilang apa kalau mau minum?\"",
+    "gambar": "a mother speaking to a thinking toddler near a table"
+   },
+   {
+    "n": 4,
+    "h": "Model",
+    "d": "Diucapkan utuh, lalu ditiru",
+    "gambar": "a therapist and a child facing each other opening their mouths"
+   },
+   {
+    "n": 5,
+    "h": "Fisik",
+    "d": "Sentuhan yang menuntun",
+    "gambar": "a therapist softly guiding a child's hand toward a cup"
+   }
+  ]
+ },
+ {
+  "id": "metode-prompt-rumah",
+  "setelah": "orang-tua",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Tunggu sebentar, **ia sedang mencoba**",
+  "sumber": "Contoh memberi jeda di rumah",
+  "alt": "Ilustrasi \"Tunggu sebentar, ia sedang mencoba\": Haus (ucapan \"Mmm...\"); Menunggu (ucapan \"(tunggu) Mau apa?\"); Berusaha (ucapan \"Mi... minum!\"); Dihargai (ucapan \"Iya, minum. Ini\").",
+  "caption": "Contoh memberi kesempatan anak mencoba dulu sebelum dibantu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Haus",
+    "gambar": "a toddler looking at a jug on a high shelf, mother nearby",
+    "b": "\"Mmm...\""
+   },
+   {
+    "n": 2,
+    "h": "Menunggu",
+    "gambar": "a mother waiting patiently with a smile and an empty cup",
+    "b": "\"(tunggu) Mau **apa**?\""
+   },
+   {
+    "n": 3,
+    "h": "Berusaha",
+    "gambar": "a toddler reaching and speaking excitedly",
+    "b": "\"Mi... **minum**!\""
+   },
+   {
+    "n": 4,
+    "h": "Dihargai",
+    "gambar": "a mother giving a cup of water to a happy toddler",
+    "b": "\"Iya, **minum**. Ini\""
+   }
+  ]
+ }
+]

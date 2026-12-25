@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ptsd-anak-gejala",
+  "setelah": "pengertian",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Ketakutannya **belum pergi** walau kejadiannya selesai",
+  "sumber": "Empat kelompok gejala PTSD",
+  "alt": "Ilustrasi \"Ketakutannya belum pergi walau kejadiannya selesai\": Ingatan mengganggu, Mimpi buruk, teringat lagi; Menghindar, Tempat atau orang tertentu; Suasana hati berubah, Murung, hilang minat; Terlalu waspada, Mudah terkejut dan marah.",
+  "caption": "Empat kelompok gejala PTSD pada anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ingatan mengganggu",
+    "d": "Mimpi buruk, teringat lagi",
+    "gambar": "a boy waking up at night from a bad dream"
+   },
+   {
+    "n": 2,
+    "h": "Menghindar",
+    "d": "Tempat atau orang tertentu",
+    "gambar": "a girl hiding behind her mother near a street"
+   },
+   {
+    "n": 3,
+    "h": "Suasana hati berubah",
+    "d": "Murung, hilang minat",
+    "gambar": "a sad boy ignoring his favorite ball"
+   },
+   {
+    "n": 4,
+    "h": "Terlalu waspada",
+    "d": "Mudah terkejut dan marah",
+    "gambar": "a startled girl reacting to a falling plate"
+   }
+  ]
+ },
+ {
+  "id": "ptsd-anak-rumah",
+  "setelah": "di-rumah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Rasa aman kembali lewat **hal-hal kecil**",
+  "sumber": "Yang bisa dilakukan di rumah",
+  "alt": "Ilustrasi \"Rasa aman kembali lewat hal-hal kecil\": Pastikan aman, Makan, tidur, tempat aman; Boleh menangis, Tidak perlu buru-buru dihentikan; Boleh menggambar, Saat ia siap bercerita; Batasi berita, Jangan terus diulang; Jaga rutinitas, Dongeng, makan bersama.",
+  "caption": "Langkah orang tua di rumah untuk membantu anak setelah kejadian traumatis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pastikan aman",
+    "d": "Makan, tidur, tempat aman",
+    "gambar": "a mother serving warm soup to a child wrapped in a blanket"
+   },
+   {
+    "n": 2,
+    "h": "Boleh menangis",
+    "d": "Tidak perlu buru-buru dihentikan",
+    "gambar": "a father hugging a crying boy"
+   },
+   {
+    "n": 3,
+    "h": "Boleh menggambar",
+    "d": "Saat ia siap bercerita",
+    "gambar": "a girl drawing with crayons at a table"
+   },
+   {
+    "n": 4,
+    "h": "Batasi berita",
+    "d": "Jangan terus diulang",
+    "gambar": "a mother turning off a television"
+   },
+   {
+    "n": 5,
+    "h": "Jaga rutinitas",
+    "d": "Dongeng, makan bersama",
+    "gambar": "a father reading a bedtime story with a soft lamp on"
+   }
+  ]
+ },
+ {
+  "id": "ptsd-anak-kapan",
+  "setelah": "kapan-periksa",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Lewat dari **sebulan**? Cari bantuan",
+  "sumber": "Anjuran NIMH",
+  "alt": "Ilustrasi \"Lewat dari sebulan? Cari bantuan\": Masih wajar, Cemas dan sulit tidur setelah kejadian, lalu mereda; Perlu diperiksa, Berlangsung lebih dari sebulan.",
+  "caption": "Reaksi stres yang wajar biasanya mereda. Bila berlangsung lebih dari sebulan, hubungi tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Masih wajar",
+    "d": "Cemas dan sulit tidur setelah kejadian, lalu mereda",
+    "gambar": "a child slowly smiling again while playing with a friend"
+   },
+   {
+    "n": 2,
+    "h": "Perlu diperiksa",
+    "d": "Berlangsung lebih dari sebulan",
+    "gambar": "a sad child with a psychologist and mother, calendar on the wall"
+   }
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "gangguan-emosional-angka",
+  "setelah": "seberapa-sering",
+  "tata": "angka",
+  "tema": "kuning",
+  "judul": "Satu dari tujuh remaja, **bukan kasus langka**",
+  "sumber": "Usia 10 sampai 19 tahun di dunia, WHO",
+  "alt": "Ilustrasi \"Satu dari tujuh remaja, bukan kasus langka\": anak dan remaja 10 sampai 19 tahun, 14,3%, Mengalami gangguan kesehatan mental; remaja 10 sampai 14 tahun, 4,1%, Mengalami gangguan kecemasan; remaja 15 sampai 19 tahun, 5,3%, Mengalami gangguan kecemasan.",
+  "caption": "Menurut WHO, 14,3% anak dan remaja usia 10 sampai 19 tahun mengalami gangguan kesehatan mental.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "anak dan remaja 10 sampai 19 tahun",
+    "d": "Mengalami gangguan kesehatan mental",
+    "gambar": "(100 orang)",
+    "a": "14,3%",
+    "u": 0.143
+   },
+   {
+    "n": 2,
+    "h": "remaja 10 sampai 14 tahun",
+    "d": "Mengalami gangguan kecemasan",
+    "gambar": "(100 orang)",
+    "a": "4,1%",
+    "u": 0.041
+   },
+   {
+    "n": 3,
+    "h": "remaja 15 sampai 19 tahun",
+    "d": "Mengalami gangguan kecemasan",
+    "gambar": "(100 orang)",
+    "a": "5,3%",
+    "u": 0.053
+   }
+  ]
+ },
+ {
+  "id": "gangguan-emosional-batas",
+  "setelah": "wajar",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Sedih itu wajar, **sampai kapan** perlu dibantu?",
+  "sumber": "Tiga pertanda menurut NIMH",
+  "alt": "Ilustrasi \"Sedih itu wajar, sampai kapan perlu dibantu?\": Berminggu-minggu, Tidak kunjung reda; Membuat tertekan, Anak atau keluarganya; Mengganggu fungsi, Di sekolah, rumah, pertemanan; Cari bantuan, Mulai dari guru atau dokter.",
+  "caption": "Tiga pertanda untuk mencari bantuan: berlangsung berminggu-minggu, membuat tertekan, dan mengganggu fungsi anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berminggu-minggu",
+    "d": "Tidak kunjung reda",
+    "gambar": "a sad boy sitting by a rainy window with a calendar on the wall"
+   },
+   {
+    "n": 2,
+    "h": "Membuat tertekan",
+    "d": "Anak atau keluarganya",
+    "gambar": "a mother hugging a crying girl on a sofa"
+   },
+   {
+    "n": 3,
+    "h": "Mengganggu fungsi",
+    "d": "Di sekolah, rumah, pertemanan",
+    "gambar": "a boy sitting alone at a school bench while others play"
+   },
+   {
+    "n": 4,
+    "h": "Cari bantuan",
+    "d": "Mulai dari guru atau dokter",
+    "gambar": "a mother and a boy talking with a kind school counselor"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-emosional-kalimat",
+  "setelah": "orang-tua",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Satu kalimat bisa **membuka** atau menutup cerita",
+  "sumber": "Contoh saat anak merasa takut",
+  "alt": "Ilustrasi \"Satu kalimat bisa membuka atau menutup cerita\": Menutup (ucapan \"Begitu saja kok takut\"); Membuka (ucapan \"Kamu kelihatan khawatir. Mau cerita?\").",
+  "caption": "Contoh mengganti kalimat yang meremehkan dengan kalimat yang mengajak anak bercerita.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menutup",
+    "gambar": "a father with crossed arms standing before a shy boy",
+    "b": "\"Begitu saja kok **takut**\""
+   },
+   {
+    "n": 2,
+    "h": "Membuka",
+    "gambar": "a father kneeling at eye level with a boy, hand on his shoulder",
+    "b": "\"Kamu kelihatan **khawatir**. Mau cerita?\""
+   }
+  ]
+ }
+]

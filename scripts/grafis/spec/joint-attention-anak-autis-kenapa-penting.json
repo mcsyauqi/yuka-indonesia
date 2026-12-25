@@ -1,0 +1,92 @@
+[
+ {
+  "id": "joint-attention-jenis",
+  "setelah": "jenis",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "\"Lihat itu!\" Ajakan kecil yang **besar artinya**",
+  "sumber": "Dua jenis joint attention",
+  "alt": "Ilustrasi \"\"Lihat itu!\" Ajakan kecil yang besar artinya\": Merespons, Ayah menunjuk, anak ikut melihat; Memulai, Anak menunjuk, lalu menoleh.",
+  "caption": "Dua jenis joint attention: merespons ajakan orang lain dan memulai ajakan sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Merespons",
+    "d": "Ayah menunjuk, anak ikut melihat",
+    "gambar": "a father pointing at an airplane in the sky and a toddler looking up"
+   },
+   {
+    "n": 2,
+    "h": "Memulai",
+    "d": "Anak menunjuk, lalu menoleh",
+    "gambar": "a toddler pointing at a bus while turning to look at his mother"
+   }
+  ]
+ },
+ {
+  "id": "joint-attention-tanda",
+  "setelah": "tanda",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Usia berapa anak mulai **berbagi perhatian**?",
+  "sumber": "Tanda dari CDC, bukan alat diagnosis",
+  "alt": "Ilustrasi \"Usia berapa anak mulai berbagi perhatian?\": 15 bulan, Belum berbagi minat, misalnya memperlihatkan benda; 18 bulan, Belum menunjuk hal yang menarik; Konsultasi, Sampaikan ke dokter anak.",
+  "caption": "Tanda dari CDC yang berkaitan dengan joint attention pada usia 15 dan 18 bulan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "15 bulan",
+    "d": "Belum berbagi minat, misalnya memperlihatkan benda",
+    "gambar": "a toddler playing with a toy alone with his back to his mother"
+   },
+   {
+    "n": 2,
+    "h": "18 bulan",
+    "d": "Belum menunjuk hal yang menarik",
+    "gambar": "a toddler looking at a butterfly without pointing while his father watches"
+   },
+   {
+    "n": 3,
+    "h": "Konsultasi",
+    "d": "Sampaikan ke dokter anak",
+    "gambar": "a mother and a toddler talking to a pediatrician"
+   }
+  ]
+ },
+ {
+  "id": "joint-attention-latihan",
+  "setelah": "di-rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Latihannya singkat, sering, dan **menyenangkan**",
+  "sumber": "Cara di rumah sesuai arahan terapis",
+  "alt": "Ilustrasi \"Latihannya singkat, sering, dan menyenangkan\": Ikuti minatnya, Main dengan benda yang ia pegang; Buat jeda, Tiup gelembung, lalu tunggu; Tunjuk dan namai, Mulai dari yang dekat; Sambut usahanya, Antusias saat ia menunjuk.",
+  "caption": "Empat cara melatih joint attention di rumah, dengan mengikuti minat anak dan tanpa memaksa kontak mata.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ikuti minatnya",
+    "d": "Main dengan benda yang ia pegang",
+    "gambar": "a father lying on the floor beside a toddler playing with toy trains"
+   },
+   {
+    "n": 2,
+    "h": "Buat jeda",
+    "d": "Tiup gelembung, lalu tunggu",
+    "gambar": "a mother pausing with a bubble wand while a toddler looks at her"
+   },
+   {
+    "n": 3,
+    "h": "Tunjuk dan namai",
+    "d": "Mulai dari yang dekat",
+    "gambar": "a mother pointing at a cat in a yard with her toddler"
+   },
+   {
+    "n": 4,
+    "h": "Sambut usahanya",
+    "d": "Antusias saat ia menunjuk",
+    "gambar": "a cheering father as a toddler shows him a leaf"
+   }
+  ]
+ }
+]

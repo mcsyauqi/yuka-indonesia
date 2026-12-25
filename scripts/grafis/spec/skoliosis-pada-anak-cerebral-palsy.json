@@ -1,0 +1,102 @@
+[
+ {
+  "id": "skoliosis-cp-tanda",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Selalu **miring** saat duduk? Perhatikan punggungnya",
+  "sumber": "Tanda awal untuk orang tua dan guru",
+  "alt": "Ilustrasi \"Selalu miring saat duduk? Perhatikan punggungnya\": Miring ke satu sisi, Terus perlu dibetulkan; Bahu tidak sama tinggi, Atau pinggang; Sulit duduk lama, Cepat lelah; Sabuk tidak lagi pas, Di satu sisi kursi roda.",
+  "caption": "Empat tanda awal skoliosis yang dapat diamati orang tua dan guru pada anak cerebral palsy.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Miring ke satu sisi",
+    "d": "Terus perlu dibetulkan",
+    "gambar": "a boy in a wheelchair leaning to one side while his mother straightens him"
+   },
+   {
+    "n": 2,
+    "h": "Bahu tidak sama tinggi",
+    "d": "Atau pinggang",
+    "gambar": "a girl seen from behind wearing a t shirt with one shoulder higher"
+   },
+   {
+    "n": 3,
+    "h": "Sulit duduk lama",
+    "d": "Cepat lelah",
+    "gambar": "a tired boy slumping on a chair at a desk"
+   },
+   {
+    "n": 4,
+    "h": "Sabuk tidak lagi pas",
+    "d": "Di satu sisi kursi roda",
+    "gambar": "a hand adjusting a wheelchair seat belt on a child"
+   }
+  ]
+ },
+ {
+  "id": "skoliosis-cp-angka",
+  "setelah": "seberapa-sering",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Empat dari sepuluh dewasa muda CP **mengalaminya**",
+  "sumber": "Willoughby dkk., 2022, 292 dewasa muda di Australia",
+  "alt": "Ilustrasi \"Empat dari sepuluh dewasa muda CP mengalaminya\": mengalami skoliosis, 41%, Sudut lebih dari 10 derajat; memiliki kurva berat, 13%, Di atas 40 derajat.",
+  "caption": "Skoliosis pada 292 dewasa muda dengan cerebral palsy di Australia menurut Willoughby dan rekan, 2022.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "mengalami skoliosis",
+    "d": "Sudut lebih dari 10 derajat",
+    "gambar": "(100 orang)",
+    "a": "41%",
+    "u": 0.41
+   },
+   {
+    "n": 2,
+    "h": "memiliki kurva berat",
+    "d": "Di atas 40 derajat",
+    "gambar": "(100 orang)",
+    "a": "13%",
+    "u": 0.13
+   }
+  ]
+ },
+ {
+  "id": "skoliosis-cp-dukungan",
+  "setelah": "sehari-hari",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Setiap hari, **posisi nyaman** itu penting",
+  "sumber": "Dukungan di rumah dan sekolah",
+  "alt": "Ilustrasi \"Setiap hari, posisi nyaman itu penting\": Ganti posisi, Jangan terlalu lama diam; Cek kursi, Anak terus tumbuh; Jaga kulit, Laporkan kemerahan; Simpan catatan, Bawa saat kontrol.",
+  "caption": "Empat dukungan sehari-hari untuk anak cerebral palsy dengan skoliosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ganti posisi",
+    "d": "Jangan terlalu lama diam",
+    "gambar": "a father helping his son move from a wheelchair to a soft mat"
+   },
+   {
+    "n": 2,
+    "h": "Cek kursi",
+    "d": "Anak terus tumbuh",
+    "gambar": "a therapist measuring a child's seat in a wheelchair with a tape"
+   },
+   {
+    "n": 3,
+    "h": "Jaga kulit",
+    "d": "Laporkan kemerahan",
+    "gambar": "a mother applying cream on a child's forearm"
+   },
+   {
+    "n": 4,
+    "h": "Simpan catatan",
+    "d": "Bawa saat kontrol",
+    "gambar": "a mother holding a folder with an X ray picture in a clinic corridor"
+   }
+  ]
+ }
+]

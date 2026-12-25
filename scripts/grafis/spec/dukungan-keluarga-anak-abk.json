@@ -1,0 +1,50 @@
+[
+ {
+  "id": "dukungan-keluarga-peran",
+  "setelah": "pembagian-peran",
+  "tata": "rumah",
+  "tema": "lavender",
+  "judul": "Satu anak, **satu rumah** yang bergerak",
+  "sumber": "Contoh pembagian peran",
+  "alt": "Ilustrasi \"Satu anak, satu rumah yang bergerak\": Ibu, Jadwal terapi dan sekolah; Ayah, Mandi sore, rutinitas tidur; Kakak atau adik, Teman bermain; Kakek dan nenek, Menjaga beberapa jam; Kerabat, Belanja, antar jemput; Semuanya, Memakai aturan yang sama.",
+  "caption": "Contoh pembagian peran anggota keluarga dalam mendukung anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ibu",
+    "d": "Jadwal terapi dan sekolah",
+    "gambar": "a mother updating a wall calendar"
+   },
+   {
+    "n": 2,
+    "h": "Ayah",
+    "d": "Mandi sore, rutinitas tidur",
+    "gambar": "a father drying a boy's hair with a towel"
+   },
+   {
+    "n": 3,
+    "h": "Kakak atau adik",
+    "d": "Teman bermain",
+    "gambar": "a sister and a brother with Down syndrome playing with blocks"
+   },
+   {
+    "n": 4,
+    "h": "Kakek dan nenek",
+    "d": "Menjaga beberapa jam",
+    "gambar": "a grandmother telling a story to a child"
+   },
+   {
+    "n": 5,
+    "h": "Kerabat",
+    "d": "Belanja, antar jemput",
+    "gambar": "an uncle carrying groceries to the door"
+   },
+   {
+    "n": 6,
+    "h": "Semuanya",
+    "d": "Memakai aturan yang sama",
+    "gambar": "a family sitting together around a table talking"
+   }
+  ]
+ }
+]

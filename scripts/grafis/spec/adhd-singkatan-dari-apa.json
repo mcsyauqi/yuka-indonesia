@@ -1,0 +1,94 @@
+[
+ {
+  "id": "adhd-singkatan-huruf",
+  "setelah": "singkatan",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Empat huruf, **satu kondisi**",
+  "sumber": "Attention-Deficit/Hyperactivity Disorder",
+  "alt": "Ilustrasi \"Empat huruf, satu kondisi\": A: Attention, Perhatian; D: Deficit, Kekurangan; H: Hyperactivity, Aktivitas berlebihan; D: Disorder, Gangguan.",
+  "caption": "Arti tiap huruf dalam singkatan ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "A: Attention",
+    "d": "Perhatian",
+    "gambar": "a boy looking at a butterfly outside a classroom window"
+   },
+   {
+    "n": 2,
+    "h": "D: Deficit",
+    "d": "Kekurangan",
+    "gambar": "a boy with a half finished puzzle looking elsewhere"
+   },
+   {
+    "n": 3,
+    "h": "H: Hyperactivity",
+    "d": "Aktivitas berlebihan",
+    "gambar": "a boy running and jumping in a living room"
+   },
+   {
+    "n": 4,
+    "h": "D: Disorder",
+    "d": "Gangguan",
+    "gambar": "a simple friendly drawing of a child's head with colorful tangled threads inside"
+   }
+  ]
+ },
+ {
+  "id": "adhd-singkatan-tipe",
+  "setelah": "tipe",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "ADHD tidak selalu **lari-lari**",
+  "sumber": "Tiga presentasi menurut CDC dan Kemenkes",
+  "alt": "Ilustrasi \"ADHD tidak selalu lari-lari\": Kurang perhatian, Mudah terlewat; Hiperaktif-impulsif, Sulit duduk, sering menyela; Gabungan, Dua-duanya sama kuat; Sering pada anak perempuan, Tipe kurang perhatian.",
+  "caption": "Tiga presentasi ADHD: dominan kurang perhatian, dominan hiperaktif-impulsif, dan gabungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurang perhatian",
+    "d": "Mudah terlewat",
+    "gambar": "a quiet girl daydreaming at her desk"
+   },
+   {
+    "n": 2,
+    "h": "Hiperaktif-impulsif",
+    "d": "Sulit duduk, sering menyela",
+    "gambar": "a boy standing on his chair with a raised hand"
+   },
+   {
+    "n": 3,
+    "h": "Gabungan",
+    "d": "Dua-duanya sama kuat",
+    "gambar": "a boy leaving scattered homework while running to a ball"
+   },
+   {
+    "n": 4,
+    "h": "Sering pada anak perempuan",
+    "d": "Tipe kurang perhatian",
+    "gambar": "a quiet schoolgirl staring at clouds holding a pencil"
+   }
+  ]
+ },
+ {
+  "id": "adhd-singkatan-angka",
+  "setelah": "seberapa-umum",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Kira-kira tiga dari seratus anak di dunia **mengalaminya**",
+  "sumber": "Polanczyk dkk., 2015, 41 studi dari 27 negara",
+  "alt": "Ilustrasi \"Kira-kira tiga dari seratus anak di dunia mengalaminya\": anak dan remaja, 3,4%, Perkiraan di seluruh dunia.",
+  "caption": "Perkiraan prevalensi ADHD pada anak dan remaja di dunia menurut Polanczyk dan rekan, 2015.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "anak dan remaja",
+    "d": "Perkiraan di seluruh dunia",
+    "gambar": "(100 orang)",
+    "a": "3,4%",
+    "u": 0.034
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "digital-therapeutics-adhd-beda",
+  "setelah": "berbeda",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Sama-sama di layar, **tidak sama** isinya",
+  "sumber": "Terapi digital dan game biasa",
+  "alt": "Ilustrasi \"Sama-sama di layar, tidak sama isinya\": Diuji klinis, Dibandingkan kelompok kontrol; Klaimnya dibatasi, Regulator menetapkan untuk siapa; Diawasi tenaga kesehatan, Berstatus perangkat resep di AS; Dosisnya diatur, Bukan main bebas.",
+  "caption": "Hal yang membedakan digital therapeutics dari game biasa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Diuji klinis",
+    "d": "Dibandingkan kelompok kontrol",
+    "gambar": "two groups of children with tablets observed by a researcher"
+   },
+   {
+    "n": 2,
+    "h": "Klaimnya dibatasi",
+    "d": "Regulator menetapkan untuk siapa",
+    "gambar": "an officer stamping a document beside a tablet"
+   },
+   {
+    "n": 3,
+    "h": "Diawasi tenaga kesehatan",
+    "d": "Berstatus perangkat resep di AS",
+    "gambar": "a doctor handing a tablet to a boy and his mother"
+   },
+   {
+    "n": 4,
+    "h": "Dosisnya diatur",
+    "d": "Bukan main bebas",
+    "gambar": "a boy closing a tablet as a timer rings, mother smiling"
+   }
+  ]
+ },
+ {
+  "id": "digital-therapeutics-adhd-posisi",
+  "setelah": "posisi",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Layar hanya **pelengkap**, bukan pengganti",
+  "sumber": "Bagian dari penanganan ADHD",
+  "alt": "Ilustrasi \"Layar hanya pelengkap, bukan pengganti\": Diagnosis tepat, Oleh tenaga profesional; Terapi perilaku, Orang tua ikut dilatih; Obat bila disarankan, Keputusan dokter; Dukungan sekolah, Posisi duduk, cara memberi tugas.",
+  "caption": "Digital therapeutics melengkapi penanganan ADHD yang utama: diagnosis, terapi perilaku, obat bila perlu, dan dukungan sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Diagnosis tepat",
+    "d": "Oleh tenaga profesional",
+    "gambar": "a psychologist talking to a lively boy and his mother"
+   },
+   {
+    "n": 2,
+    "h": "Terapi perilaku",
+    "d": "Orang tua ikut dilatih",
+    "gambar": "parents in a small training session with a counselor"
+   },
+   {
+    "n": 3,
+    "h": "Obat bila disarankan",
+    "d": "Keputusan dokter",
+    "gambar": "a doctor writing a note at a desk with a boy listening"
+   },
+   {
+    "n": 4,
+    "h": "Dukungan sekolah",
+    "d": "Posisi duduk, cara memberi tugas",
+    "gambar": "a boy at the front desk near a teacher with short task cards"
+   }
+  ]
+ }
+]

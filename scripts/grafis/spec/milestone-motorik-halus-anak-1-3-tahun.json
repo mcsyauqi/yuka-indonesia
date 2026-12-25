@@ -1,0 +1,56 @@
+[
+ {
+  "id": "milestone-halus-usia",
+  "setelah": "jawaban",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Tangan kecilnya makin **terampil tiap tahun**",
+  "sumber": "Contoh kemampuan per rentang usia",
+  "alt": "Ilustrasi \"Tangan kecilnya makin terampil tiap tahun\": 12 sampai 18 bulan, Meraih dan memasukkan benda; 18 sampai 24 bulan, Mencoret, menumpuk balok; 24 sampai 36 bulan, Lingkaran, menara, sendok garpu.",
+  "caption": "Contoh perkembangan motorik halus pada usia 12 sampai 36 bulan. Kecepatan tiap anak berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "12 sampai 18 bulan",
+    "d": "Meraih dan memasukkan benda",
+    "gambar": "a toddler putting a block into a container"
+   },
+   {
+    "n": 2,
+    "h": "18 sampai 24 bulan",
+    "d": "Mencoret, menumpuk balok",
+    "gambar": "a toddler scribbling on a big paper with a thick crayon, small block stack beside"
+   },
+   {
+    "n": 3,
+    "h": "24 sampai 36 bulan",
+    "d": "Lingkaran, menara, sendok garpu",
+    "gambar": "a small child drawing a circle at a low table with a block tower"
+   }
+  ]
+ },
+ {
+  "id": "milestone-halus-catat",
+  "setelah": "catatan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Catatan yang jelas **lebih berguna** dari \"bagus\"",
+  "sumber": "Contoh catatan perkembangan",
+  "alt": "Ilustrasi \"Catatan yang jelas lebih berguna dari \"bagus\"\": Kurang membantu, \"Motoriknya bagus\"; Lebih berguna, Balok ke wadah, 1 bantuan verbal, 5 menit, mau mengulang.",
+  "caption": "Catatan yang berguna menyebut kegiatan, bantuan, durasi, dan respons anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurang membantu",
+    "d": "\"Motoriknya bagus\"",
+    "gambar": "a mother shrugging with an almost empty notebook"
+   },
+   {
+    "n": 2,
+    "h": "Lebih berguna",
+    "d": "Balok ke wadah, 1 bantuan verbal, 5 menit, mau mengulang",
+    "gambar": "a mother writing a detailed note while a toddler drops blocks into a box, small clock beside"
+   }
+  ]
+ }
+]

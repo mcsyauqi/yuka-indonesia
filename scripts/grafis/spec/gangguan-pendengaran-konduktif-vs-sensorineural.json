@@ -1,0 +1,98 @@
+[
+ {
+  "id": "pendengaran-konduktif-beda",
+  "setelah": "beda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Suaranya **pelan** atau suaranya **pecah**?",
+  "sumber": "Letak masalahnya berbeda",
+  "alt": "Ilustrasi \"Suaranya pelan atau suaranya pecah?\": Konduktif, Telinga luar atau tengah, suara lebih pelan; Sensorineural, Telinga dalam atau saraf, suara sulit dibedakan.",
+  "caption": "Perbedaan gangguan pendengaran konduktif dan sensorineural pada letak masalah dan kesan suaranya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konduktif",
+    "d": "Telinga luar atau tengah, suara lebih pelan",
+    "gambar": "a child cupping a hand behind the ear with tiny small sound waves"
+   },
+   {
+    "n": 2,
+    "h": "Sensorineural",
+    "d": "Telinga dalam atau saraf, suara sulit dibedakan",
+    "gambar": "a puzzled child with broken jagged sound waves near the ear"
+   }
+  ]
+ },
+ {
+  "id": "pendengaran-konduktif-tanda",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Dikira melamun, **ternyata tidak dengar**",
+  "sumber": "Tanda yang perlu diperhatikan",
+  "alt": "Ilustrasi \"Dikira melamun, ternyata tidak dengar\": Tidak menoleh, Saat ada suara; Minta diulang, Atau jawabannya tidak nyambung; Volume dinaikkan, Televisi atau perangkat; Tampak melamun, Sulit ikuti instruksi lisan.",
+  "caption": "Empat tanda pada anak yang perlu diperiksakan bila berulang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidak menoleh",
+    "d": "Saat ada suara",
+    "gambar": "a toddler playing while a door bell rings behind him"
+   },
+   {
+    "n": 2,
+    "h": "Minta diulang",
+    "d": "Atau jawabannya tidak nyambung",
+    "gambar": "a girl leaning forward with a questioning face to her friend"
+   },
+   {
+    "n": 3,
+    "h": "Volume dinaikkan",
+    "d": "Televisi atau perangkat",
+    "gambar": "a boy pressing a TV remote very close to the television"
+   },
+   {
+    "n": 4,
+    "h": "Tampak melamun",
+    "d": "Sulit ikuti instruksi lisan",
+    "gambar": "a boy looking lost while classmates open their books"
+   }
+  ]
+ },
+ {
+  "id": "pendengaran-konduktif-dukung",
+  "setelah": "sekolah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Bicara menghadapnya, **bukan** berteriak",
+  "sumber": "Dukungan di rumah dan sekolah",
+  "alt": "Ilustrasi \"Bicara menghadapnya, bukan berteriak\": Hadap wajahnya, Cahaya cukup; Kurangi bising, Matikan suara latar; Instruksi singkat, Satu per satu; Minta diulang intinya, Pastikan ia paham.",
+  "caption": "Cara berbicara dengan anak yang mengalami gangguan pendengaran di rumah dan sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hadap wajahnya",
+    "d": "Cahaya cukup",
+    "gambar": "a mother talking face to face with a boy near a bright window"
+   },
+   {
+    "n": 2,
+    "h": "Kurangi bising",
+    "d": "Matikan suara latar",
+    "gambar": "a father turning off a television beside his daughter"
+   },
+   {
+    "n": 3,
+    "h": "Instruksi singkat",
+    "d": "Satu per satu",
+    "gambar": "a teacher speaking to a girl with a hearing aid holding up one finger"
+   },
+   {
+    "n": 4,
+    "h": "Minta diulang intinya",
+    "d": "Pastikan ia paham",
+    "gambar": "a girl with a hearing aid telling back to her teacher"
+   }
+  ]
+ }
+]

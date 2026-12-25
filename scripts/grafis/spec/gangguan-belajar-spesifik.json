@@ -1,0 +1,92 @@
+[
+ {
+  "id": "gangguan-belajar-spesifik-subtipe",
+  "setelah": "subtipe",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Satu diagnosis, **tiga hambatan** berbeda",
+  "sumber": "Seorang anak bisa punya lebih dari satu",
+  "alt": "Ilustrasi \"Satu diagnosis, tiga hambatan berbeda\": Membaca, Disleksia: kata, kelancaran, pemahaman; Menulis, Disgrafia: ejaan dan susunan tulisan; Berhitung, Diskalkulia: memahami bilangan.",
+  "caption": "Tiga penanda gangguan belajar spesifik: hambatan membaca, ekspresi tulis, dan matematika.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Membaca",
+    "d": "Disleksia: kata, kelancaran, pemahaman",
+    "gambar": "a boy frowning at a book with blurry wavy lines"
+   },
+   {
+    "n": 2,
+    "h": "Menulis",
+    "d": "Disgrafia: ejaan dan susunan tulisan",
+    "gambar": "a girl erasing a messy page with crumpled papers around her"
+   },
+   {
+    "n": 3,
+    "h": "Berhitung",
+    "d": "Diskalkulia: memahami bilangan",
+    "gambar": "a boy counting on his fingers beside an abacus"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-belajar-spesifik-syarat",
+  "setelah": "kriteria",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Diagnosis baru tegak bila **empat syarat** lengkap",
+  "sumber": "Ringkasan kriteria DSM-5 menurut APA",
+  "alt": "Ilustrasi \"Diagnosis baru tegak bila empat syarat lengkap\": Menetap 6 bulan, Walau sudah dibantu terarah; Jauh dari harapan usia, Dan mengganggu; Mulai usia sekolah, Dampaknya bisa baru terasa nanti; Bukan sebab lain, Misalnya penglihatan.",
+  "caption": "Empat syarat diagnosis gangguan belajar spesifik yang dirangkum APA dari DSM-5.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menetap 6 bulan",
+    "d": "Walau sudah dibantu terarah",
+    "gambar": "a calendar with six pages flying and a boy studying with a tutor"
+   },
+   {
+    "n": 2,
+    "h": "Jauh dari harapan usia",
+    "d": "Dan mengganggu",
+    "gambar": "a boy looking at classmates who have finished while his page is half empty"
+   },
+   {
+    "n": 3,
+    "h": "Mulai usia sekolah",
+    "d": "Dampaknya bisa baru terasa nanti",
+    "gambar": "a small child with a school bag walking to an Indonesian elementary school"
+   },
+   {
+    "n": 4,
+    "h": "Bukan sebab lain",
+    "d": "Misalnya penglihatan",
+    "gambar": "an eye doctor testing a child's vision with a lens frame"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-belajar-spesifik-dukungan",
+  "setelah": "sekolah",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Akomodasi atau modifikasi? **Beda sasarannya**",
+  "sumber": "Contoh yang disebutkan dr. Farid",
+  "alt": "Ilustrasi \"Akomodasi atau modifikasi? Beda sasarannya\": Akomodasi, Target sama, waktu ujian ditambah 50 sampai 100%; Modifikasi, Soal dikurangi, misalnya 5 dari 10.",
+  "caption": "Akomodasi mengubah cara anak mengakses pelajaran, modifikasi menyesuaikan beban atau targetnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akomodasi",
+    "d": "Target sama, waktu ujian ditambah 50 sampai 100%",
+    "gambar": "a boy calmly writing an exam with a big clock and a teacher smiling"
+   },
+   {
+    "n": 2,
+    "h": "Modifikasi",
+    "d": "Soal dikurangi, misalnya 5 dari 10",
+    "gambar": "a teacher giving a shorter worksheet to a girl who smiles"
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "pijat-cp-posisi",
+  "setelah": "tujuan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Pijat **menemani** terapi, bukan menggantikan",
+  "sumber": "Harapan yang realistis",
+  "alt": "Ilustrasi \"Pijat menemani terapi, bukan menggantikan\": Tujuan realistis, Lebih nyaman, tenang sebelum tidur; Janji berlebihan, \"Pasti sembuh dan bisa berjalan\".",
+  "caption": "Tujuan pijat yang realistis untuk anak cerebral palsy dan janji yang perlu diwaspadai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuan realistis",
+    "d": "Lebih nyaman, tenang sebelum tidur",
+    "gambar": "a mother gently massaging a relaxed child's hand on a sofa"
+   },
+   {
+    "n": 2,
+    "h": "Janji berlebihan",
+    "d": "\"Pasti sembuh dan bisa berjalan\"",
+    "gambar": "a salesman with big gestures promising in front of a doubtful mother with a child in a wheelchair"
+   }
+  ]
+ },
+ {
+  "id": "pijat-cp-rutinitas",
+  "setelah": "rumah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Anak yang **memegang kendali** saat dipijat",
+  "sumber": "Contoh rutinitas di rumah",
+  "alt": "Ilustrasi \"Anak yang memegang kendali saat dipijat\": Beri pilihan, Tangan atau kaki?; Minta izin, Sebelum menyentuh; Sentuh lembut, Sesuai arahan terapis; Perhatikan wajahnya, Berhenti bila tidak nyaman; Beri tanda selesai, Supaya bisa ditebak.",
+  "caption": "Contoh rutinitas pijat yang memberi anak pilihan dan kendali.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Beri pilihan",
+    "d": "Tangan atau kaki?",
+    "gambar": "a mother showing two picture cards to a girl in a supportive chair"
+   },
+   {
+    "n": 2,
+    "h": "Minta izin",
+    "d": "Sebelum menyentuh",
+    "gambar": "a mother holding out her open palm toward a smiling child"
+   },
+   {
+    "n": 3,
+    "h": "Sentuh lembut",
+    "d": "Sesuai arahan terapis",
+    "gambar": "a mother softly holding a child's forearm on a towel"
+   },
+   {
+    "n": 4,
+    "h": "Perhatikan wajahnya",
+    "d": "Berhenti bila tidak nyaman",
+    "gambar": "a father looking closely at a child's facial expression"
+   },
+   {
+    "n": 5,
+    "h": "Beri tanda selesai",
+    "d": "Supaya bisa ditebak",
+    "gambar": "a mother waving goodbye gesture and folding a towel beside a calm child"
+   }
+  ]
+ }
+]

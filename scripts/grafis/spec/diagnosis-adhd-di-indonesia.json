@@ -1,0 +1,104 @@
+[
+ {
+  "id": "diagnosis-adhd-proses",
+  "setelah": "cara-diagnosis",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tidak ada **satu tes** untuk memastikan ADHD",
+  "sumber": "Prosesnya bertahap",
+  "alt": "Ilustrasi \"Tidak ada satu tes untuk memastikan ADHD\": Periksa kesehatan, Pendengaran dan penglihatan; Tanya banyak pihak, Rumah dan sekolah; Kuesioner, Skala perilaku terstandar; Tes psikologis, Bila diperlukan.",
+  "caption": "Tahap diagnosis ADHD: pemeriksaan medis, informasi dari rumah dan sekolah, kuesioner, dan tes psikologis bila perlu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Periksa kesehatan",
+    "d": "Pendengaran dan penglihatan",
+    "gambar": "a doctor checking a boy's ear"
+   },
+   {
+    "n": 2,
+    "h": "Tanya banyak pihak",
+    "d": "Rumah dan sekolah",
+    "gambar": "a doctor listening to a mother and a teacher"
+   },
+   {
+    "n": 3,
+    "h": "Kuesioner",
+    "d": "Skala perilaku terstandar",
+    "gambar": "a mother filling a form at a clinic table"
+   },
+   {
+    "n": 4,
+    "h": "Tes psikologis",
+    "d": "Bila diperlukan",
+    "gambar": "a psychologist and a boy with a puzzle test"
+   }
+  ]
+ },
+ {
+  "id": "diagnosis-adhd-siapa",
+  "setelah": "siapa",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Siapa yang bisa **menegakkan diagnosis**?",
+  "sumber": "Tenaga profesional di Indonesia",
+  "alt": "Ilustrasi \"Siapa yang bisa menegakkan diagnosis?\": Dokter spesialis anak, Terutama tumbuh kembang; Psikiater, Terutama anak dan remaja; Psikolog klinis, Asesmen psikologis.",
+  "caption": "Tiga tenaga profesional yang dapat menegakkan diagnosis ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dokter spesialis anak",
+    "d": "Terutama tumbuh kembang",
+    "gambar": "a friendly pediatrician with a stethoscope and a child"
+   },
+   {
+    "n": 2,
+    "h": "Psikiater",
+    "d": "Terutama anak dan remaja",
+    "gambar": "a psychiatrist in a calm office talking with a teenager"
+   },
+   {
+    "n": 3,
+    "h": "Psikolog klinis",
+    "d": "Asesmen psikologis",
+    "gambar": "a psychologist with a boy arranging cards at a table"
+   }
+  ]
+ },
+ {
+  "id": "diagnosis-adhd-kriteria",
+  "setelah": "kriteria",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Ramai di satu tempat **belum tentu** ADHD",
+  "sumber": "Kriteria menurut American Academy of Pediatrics",
+  "alt": "Ilustrasi \"Ramai di satu tempat belum tentu ADHD\": 6 gejala atau lebih, Usia 4 sampai 17 tahun; Dua tempat atau lebih, Misalnya rumah dan sekolah; Mengganggu kegiatan, Belajar dan berteman; Mulai sebelum 12 tahun, Walau baru dikenali kemudian.",
+  "caption": "Ringkasan kriteria diagnosis ADHD menurut American Academy of Pediatrics.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "6 gejala atau lebih",
+    "d": "Usia 4 sampai 17 tahun",
+    "gambar": "a doctor counting on fingers with a small checklist"
+   },
+   {
+    "n": 2,
+    "h": "Dua tempat atau lebih",
+    "d": "Misalnya rumah dan sekolah",
+    "gambar": "a split view of a house and a school with the same boy running"
+   },
+   {
+    "n": 3,
+    "h": "Mengganggu kegiatan",
+    "d": "Belajar dan berteman",
+    "gambar": "a boy sitting alone while friends move away"
+   },
+   {
+    "n": 4,
+    "h": "Mulai sebelum 12 tahun",
+    "d": "Walau baru dikenali kemudian",
+    "gambar": "a growth chart on a wall with a small boy beside it"
+   }
+  ]
+ }
+]

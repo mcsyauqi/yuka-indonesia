@@ -1,0 +1,98 @@
+[
+ {
+  "id": "prt-empat-area",
+  "setelah": "area-kunci",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Kuatkan porosnya, **yang lain ikut**",
+  "sumber": "Empat area kunci dalam PRT",
+  "alt": "Ilustrasi \"Kuatkan porosnya, yang lain ikut\": Motivasi, Anak mau terlibat; Berbagai isyarat, Tidak hanya melihat warna; Pengelolaan diri, Mencatat perilaku sendiri; Inisiatif sosial, Memulai bertanya.",
+  "caption": "Empat area kunci dalam Pivotal Response Training.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Motivasi",
+    "d": "Anak mau terlibat",
+    "gambar": "an excited boy choosing a toy from a shelf"
+   },
+   {
+    "n": 2,
+    "h": "Berbagai isyarat",
+    "d": "Tidak hanya melihat warna",
+    "gambar": "a girl choosing a big red ball among small red and big blue balls"
+   },
+   {
+    "n": 3,
+    "h": "Pengelolaan diri",
+    "d": "Mencatat perilaku sendiri",
+    "gambar": "a boy putting a star sticker on his own chart"
+   },
+   {
+    "n": 4,
+    "h": "Inisiatif sosial",
+    "d": "Memulai bertanya",
+    "gambar": "a boy pointing at a box and asking his father"
+   }
+  ]
+ },
+ {
+  "id": "prt-satu-putaran",
+  "setelah": "contoh",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Satu tiupan gelembung, **satu latihan bicara**",
+  "sumber": "Contoh satu putaran PRT, disederhanakan",
+  "alt": "Ilustrasi \"Satu tiupan gelembung, satu latihan bicara\": Ikuti pilihannya (ucapan \"Oh, mau gelembung?\"); Beri contoh (ucapan \"Tiup!\"); Hargai usaha (ucapan \"Ti...\"); Hadiah alami (ucapan \"Tiup! Hebat\").",
+  "caption": "Gambaran sederhana satu putaran PRT dengan gelembung sabun. Ini bukan protokol terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ikuti pilihannya",
+    "gambar": "a small boy reaching for a bubble bottle held by his mother",
+    "b": "\"Oh, mau **gelembung**?\""
+   },
+   {
+    "n": 2,
+    "h": "Beri contoh",
+    "gambar": "a mother with a bubble wand near her mouth looking at a boy",
+    "b": "\"**Tiup!**\""
+   },
+   {
+    "n": 3,
+    "h": "Hargai usaha",
+    "gambar": "a boy trying to say a word with an open mouth",
+    "b": "\"Ti...\""
+   },
+   {
+    "n": 4,
+    "h": "Hadiah alami",
+    "gambar": "many bubbles floating around a laughing boy and his mother",
+    "b": "\"**Tiup!** Hebat\""
+   }
+  ]
+ },
+ {
+  "id": "prt-beda-aba",
+  "setelah": "tabel",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Siapa yang **memilih mainannya**?",
+  "sumber": "PRT dan ABA terstruktur",
+  "alt": "Ilustrasi \"Siapa yang memilih mainannya?\": PRT, Anak memilih, belajar sambil bermain; ABA terstruktur, Terapis memilih, umumnya di meja.",
+  "caption": "Perbedaan PRT dan ABA terstruktur. Banyak program menggabungkan keduanya sesuai kebutuhan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "PRT",
+    "d": "Anak memilih, belajar sambil bermain",
+    "gambar": "a boy leading his therapist to toy blocks on the floor"
+   },
+   {
+    "n": 2,
+    "h": "ABA terstruktur",
+    "d": "Terapis memilih, umumnya di meja",
+    "gambar": "a therapist and a boy at a small table with picture cards"
+   }
+  ]
+ }
+]
