@@ -42,7 +42,7 @@
   "tema": "lavender",
   "judul": "Bertamu singkat pun **sudah silaturahmi**",
   "sumber": "Contoh kunjungan dengan rencana yang jelas",
-  "alt": "Ilustrasi \"Bertamu singkat pun sudah silaturahmi\": Sebelum berangkat (ucapan \"Kita ke rumah Nenek, sebentar saja\"); Di depan pintu (ucapan \"Ia menyapa dengan melambaikan tangan ya\"); Mulai lelah (ucapan \"Aku mau istirahat\"); Pulang tenang (ucapan \"Terima kasih, kamu hebat\").",
+  "alt": "Ilustrasi \"Bertamu singkat pun sudah silaturahmi\": Sebelum berangkat (ucapan \"Kita ke rumah Nenek, sebentar saja\"); Di depan pintu (ucapan \"Ia salam dadah saja, ya\"); Mulai lelah (ucapan \"Aku mau istirahat\"); Pulang tenang (ucapan \"Terima kasih, kamu hebat\").",
   "caption": "Contoh satu kunjungan: durasi disampaikan lebih dulu, anak memilih sapaan, lalu pulang sesuai rencana.",
   "panel": [
    {
@@ -55,7 +55,7 @@
     "n": 2,
     "h": "Di depan pintu",
     "gambar": "a father talking to an old man at a house door, boy standing beside him",
-    "b": "\"Ia menyapa dengan **melambaikan tangan** ya\""
+    "b": "\"Ia **salam dadah** saja, ya\""
    },
    {
     "n": 3,
