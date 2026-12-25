@@ -1,0 +1,48 @@
+[
+ {
+  "id": "bi-abk-tahapan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Dari memegang pensil sampai **bercerita**",
+  "sumber": "Mengacu CP Pendidikan Khusus Bahasa Indonesia Fase A sampai C",
+  "alt": "Ilustrasi \"Dari memegang pensil sampai bercerita\": Pramembaca, Memegang buku, menebalkan huruf; Mengenal huruf, Mengeja di suku kata; Suku kata jadi kata, Kata sehari-hari; Kata jadi kalimat, Dua sampai tiga kata; Kalimat sederhana, Menulis sendiri; Teks pendek, Memahami, lalu bercerita.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pramembaca",
+    "d": "Memegang buku, menebalkan huruf",
+    "gambar": "a small child holding a thick pencil tracing a dotted curved line"
+   },
+   {
+    "n": 2,
+    "h": "Mengenal huruf",
+    "d": "Mengeja di suku kata",
+    "gambar": "a girl touching colorful blank letter blocks with a teacher"
+   },
+   {
+    "n": 3,
+    "h": "Suku kata jadi kata",
+    "d": "Kata sehari-hari",
+    "gambar": "hands joining two blank cards beside a picture of a ball"
+   },
+   {
+    "n": 4,
+    "h": "Kata jadi kalimat",
+    "d": "Dua sampai tiga kata",
+    "gambar": "a boy placing three blank cards in a row under a picture of a cat drinking milk"
+   },
+   {
+    "n": 5,
+    "h": "Kalimat sederhana",
+    "d": "Menulis sendiri",
+    "gambar": "a girl writing in a notebook with a small drawing beside"
+   },
+   {
+    "n": 6,
+    "h": "Teks pendek",
+    "d": "Memahami, lalu bercerita",
+    "gambar": "a boy telling a story to his friends holding a book"
+   }
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "jadwal-adhd-prinsip",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Jadwal yang **tetap** dan mudah dilihat",
+  "sumber": "Sumber: CDC, NHS, dan AAP",
+  "alt": "Ilustrasi \"Jadwal yang tetap dan mudah dilihat\": Konsisten, Sama dari bangun sampai tidur; Terlihat, Daftar atau gambar di dinding; Bertahap, Slot 15 sampai 20 menit, ada jeda; Seimbang, Gerak, makan teratur, cukup tidur.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konsisten",
+    "d": "Sama dari bangun sampai tidur",
+    "gambar": "a boy waking up and stretching in bed, morning sun in the window"
+   },
+   {
+    "n": 2,
+    "h": "Terlihat",
+    "d": "Daftar atau gambar di dinding",
+    "gambar": "a picture schedule stuck on a wall at a child's eye level, boy pointing at it"
+   },
+   {
+    "n": 3,
+    "h": "Bertahap",
+    "d": "Slot 15 sampai 20 menit, ada jeda",
+    "gambar": "a large block split into small blocks with a sand timer"
+   },
+   {
+    "n": 4,
+    "h": "Seimbang",
+    "d": "Gerak, makan teratur, cukup tidur",
+    "gambar": "a boy kicking a football, a plate of healthy food on a small table beside"
+   }
+  ]
+ },
+ {
+  "id": "jadwal-adhd-belajar",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "PR selesai lewat **potongan kecil**",
+  "sumber": "Sumber: contoh penerapan anjuran NHS dan CDC",
+  "alt": "Ilustrasi \"PR selesai lewat potongan kecil\": Siapkan meja, TV dan gawai dimatikan; Pecah tugas, Tulis urutannya; Kerja 15 sampai 20 menit, Satu bagian dulu; Istirahat dan pujian, Bergerak, lalu lanjut.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Siapkan meja",
+    "d": "TV dan gawai dimatikan",
+    "gambar": "a clean study desk with a lamp, a television turned off in the background"
+   },
+   {
+    "n": 2,
+    "h": "Pecah tugas",
+    "d": "Tulis urutannya",
+    "gambar": "a boy sticking small task notes in order on a board"
+   },
+   {
+    "n": 3,
+    "h": "Kerja 15 sampai 20 menit",
+    "d": "Satu bagian dulu",
+    "gambar": "a boy writing at a desk with a sand timer beside"
+   },
+   {
+    "n": 4,
+    "h": "Istirahat dan pujian",
+    "d": "Bergerak, lalu lanjut",
+    "gambar": "a boy stretching and jumping, father giving a high five"
+   }
+  ]
+ }
+]

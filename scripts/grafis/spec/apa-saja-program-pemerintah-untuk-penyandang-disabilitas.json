@@ -1,0 +1,110 @@
+[
+ {
+  "id": "programs-map-20261009",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Program berbeda untuk **kebutuhan** berbeda",
+  "sumber": "Ketentuan layanan dapat berbeda menurut program",
+  "alt": "Ilustrasi \"Program berbeda untuk kebutuhan berbeda\": ATENSI, Bentuknya sesuai asesmen; PKH, Bukan otomatis karena disabilitas; JKN dan PBI, Cek status kepesertaan; Akomodasi pendidikan, Sesuai kebutuhan belajar; Pelatihan kerja, Dicocokkan dengan individu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "ATENSI",
+    "d": "Bentuknya sesuai asesmen",
+    "gambar": "a social worker visiting a man in a wheelchair at home"
+   },
+   {
+    "n": 2,
+    "h": "PKH",
+    "d": "Bukan otomatis karena disabilitas",
+    "gambar": "a mother with two children receiving a card from an officer"
+   },
+   {
+    "n": 3,
+    "h": "JKN dan PBI",
+    "d": "Cek status kepesertaan",
+    "gambar": "a nurse helping a woman with crutches at a clinic counter"
+   },
+   {
+    "n": 4,
+    "h": "Akomodasi pendidikan",
+    "d": "Sesuai kebutuhan belajar",
+    "gambar": "a deaf student with a hearing aid learning with a teacher"
+   },
+   {
+    "n": 5,
+    "h": "Pelatihan kerja",
+    "d": "Dicocokkan dengan individu",
+    "gambar": "a young man in a wheelchair learning carpentry"
+   }
+  ]
+ },
+ {
+  "id": "programs-match-20261009",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Mulai dari **kebutuhan**, bukan nama bantuan",
+  "sumber": "Layanan dapat saling melengkapi, tidak otomatis bersamaan",
+  "alt": "Ilustrasi \"Mulai dari kebutuhan, bukan nama bantuan\": Mandiri, Rehabilitasi atau alat bantu; Berobat, JKN dan fasilitas kesehatan; Belajar, Akomodasi sekolah, kampus; Bekerja, Pelatihan dan penempatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mandiri",
+    "d": "Rehabilitasi atau alat bantu",
+    "gambar": "a man receiving a new wheelchair from a technician"
+   },
+   {
+    "n": 2,
+    "h": "Berobat",
+    "d": "JKN dan fasilitas kesehatan",
+    "gambar": "a mother and a child in a clinic waiting room"
+   },
+   {
+    "n": 3,
+    "h": "Belajar",
+    "d": "Akomodasi sekolah, kampus",
+    "gambar": "a university student with a white cane on campus stairs with a handrail"
+   },
+   {
+    "n": 4,
+    "h": "Bekerja",
+    "d": "Pelatihan dan penempatan",
+    "gambar": "a woman with a prosthetic arm working on a laptop"
+   }
+  ]
+ },
+ {
+  "id": "programs-check-20261009",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Butuh belum tentu **memenuhi** kriteria",
+  "sumber": "Hindari pihak yang menjanjikan kelulusan atau meminta OTP",
+  "alt": "Ilustrasi \"Butuh belum tentu memenuhi kriteria\": Hak, Akses tanpa diskriminasi; Program, Tanya kriteria dan pelaksana; Status, Lewat petugas atau portal resmi; Tindak lanjut, Catat nomor dan kanal aduan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hak",
+    "d": "Akses tanpa diskriminasi",
+    "gambar": "a woman in a wheelchair at an accessible service counter"
+   },
+   {
+    "n": 2,
+    "h": "Program",
+    "d": "Tanya kriteria dan pelaksana",
+    "gambar": "a man asking questions to an officer at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Status",
+    "d": "Lewat petugas atau portal resmi",
+    "gambar": "a woman checking her status on a laptop"
+   },
+   {
+    "n": 4,
+    "h": "Tindak lanjut",
+    "d": "Catat nomor dan kanal aduan",
+    "gambar": "a hand writing a number in a notebook next to a phone"
+   }
+  ]
+ }
+]

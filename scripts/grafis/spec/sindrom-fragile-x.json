@@ -1,0 +1,64 @@
+[
+ {
+  "id": "fragile-x-cgg",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Ulangan gen yang **terlalu panjang**",
+  "sumber": "Sumber: MedlinePlus. Ulangan CGG pada gen FMR1",
+  "alt": "Ilustrasi \"Ulangan gen yang terlalu panjang\": Normal, Sekitar 5 sampai 40 kali; Premutasi, 55 sampai 200 kali, pembawa; Sindrom fragile X, Lebih dari 200 kali.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Normal",
+    "d": "Sekitar 5 sampai 40 kali",
+    "gambar": "a short DNA double helix strand with a tiny yellow part"
+   },
+   {
+    "n": 2,
+    "h": "Premutasi",
+    "d": "55 sampai 200 kali, pembawa",
+    "gambar": "a medium long DNA double helix strand, half of it yellow"
+   },
+   {
+    "n": 3,
+    "h": "Sindrom fragile X",
+    "d": "Lebih dari 200 kali",
+    "gambar": "a very long curly DNA double helix strand that is almost entirely yellow"
+   }
+  ]
+ },
+ {
+  "id": "fragile-x-dukungan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Dukungan **menyesuaikan** tiap anak",
+  "sumber": "Disusun setelah asesmen tiap anak",
+  "alt": "Ilustrasi \"Dukungan menyesuaikan tiap anak\": Bicara, Terapi wicara dan bantuan visual; Belajar, Rutinitas, tugas dipecah kecil; Sensorik, Terapi okupasi, tempat tidak ramai; Keluarga, Konseling genetik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bicara",
+    "d": "Terapi wicara dan bantuan visual",
+    "gambar": "a therapist and a boy using picture cards to talk"
+   },
+   {
+    "n": 2,
+    "h": "Belajar",
+    "d": "Rutinitas, tugas dipecah kecil",
+    "gambar": "a boy pointing at a picture schedule in a classroom"
+   },
+   {
+    "n": 3,
+    "h": "Sensorik",
+    "d": "Terapi okupasi, tempat tidak ramai",
+    "gambar": "a boy on a therapy swing in a calm room with a therapist"
+   },
+   {
+    "n": 4,
+    "h": "Keluarga",
+    "d": "Konseling genetik",
+    "gambar": "two parents talking with a genetic counselor"
+   }
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "udl-tiga-prinsip",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Satu tujuan, **banyak jalan** belajar",
+  "sumber": "Sumber: CAST UDL Guidelines 3.0 (2024)",
+  "alt": "Ilustrasi \"Satu tujuan, banyak jalan belajar\": Keterlibatan, Pilihan yang dekat dengan minat anak; Representasi, Materi lewat lebih dari satu indra; Aksi dan ekspresi, Boleh menjawab dengan banyak cara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keterlibatan",
+    "d": "Pilihan yang dekat dengan minat anak",
+    "gambar": "a girl choosing between a book about animals and a toy rocket, teacher smiling"
+   },
+   {
+    "n": 2,
+    "h": "Representasi",
+    "d": "Materi lewat lebih dari satu indra",
+    "gambar": "a teacher with a globe, a picture poster and a small speaker, students listening"
+   },
+   {
+    "n": 3,
+    "h": "Aksi dan ekspresi",
+    "d": "Boleh menjawab dengan banyak cara",
+    "gambar": "a boy drawing his answer, a girl speaking hers, side by side at a table"
+   }
+  ]
+ }
+]

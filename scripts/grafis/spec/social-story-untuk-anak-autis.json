@@ -1,0 +1,88 @@
+[
+ {
+  "id": "social-story-kalimat",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Lima **kalimat** yang membentuk ceritanya",
+  "sumber": "Sumber: format Social Stories dari Carol Gray",
+  "alt": "Ilustrasi \"Lima kalimat yang membentuk ceritanya\": Deskriptif, Setiap pagi, kelas dimulai pukul tujuh.; Perspektif, Bu guru senang kalau kami datang tepat waktu.; Direktif, Aku bisa menunggu giliran sambil duduk.; Afirmatif, Ini cara yang baik dan aman.; Kooperatif, Bu guru akan membantu kalau aku bingung..",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Deskriptif",
+    "gambar": "a classroom in the morning with children sitting at desks",
+    "a": "Setiap pagi, kelas dimulai pukul tujuh."
+   },
+   {
+    "n": 2,
+    "h": "Perspektif",
+    "gambar": "a happy teacher greeting children at the classroom door",
+    "a": "Bu guru senang kalau kami datang tepat waktu."
+   },
+   {
+    "n": 3,
+    "h": "Direktif",
+    "gambar": "a boy sitting on a bench waiting for his turn at a slide",
+    "a": "Aku bisa menunggu giliran sambil duduk."
+   },
+   {
+    "n": 4,
+    "h": "Afirmatif",
+    "gambar": "a boy giving a thumbs up",
+    "a": "Ini cara yang baik dan aman."
+   },
+   {
+    "n": 5,
+    "h": "Kooperatif",
+    "gambar": "a teacher kneeling to help a confused boy",
+    "a": "Bu guru akan membantu kalau aku bingung."
+   }
+  ]
+ },
+ {
+  "id": "social-story-langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tulis dari sudut pandang **aku**",
+  "sumber": "Dari pengamatan sampai evaluasi",
+  "alt": "Ilustrasi \"Tulis dari sudut pandang aku\": Amati situasi, Bagian mana yang sulit; Tentukan tujuan, Membagi informasi, bukan memerintah; Sudut pandang anak, Pakai kata \"aku\"; Utamakan fakta, Lebih banyak dari arahan; Tambah gambar, Foto atau gambar sederhana; Baca dan evaluasi, Saat tenang, lalu revisi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati situasi",
+    "d": "Bagian mana yang sulit",
+    "gambar": "a mother watching her son at a noisy playground, holding a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Tentukan tujuan",
+    "d": "Membagi informasi, bukan memerintah",
+    "gambar": "a mother thinking with a light bulb above her head"
+   },
+   {
+    "n": 3,
+    "h": "Sudut pandang anak",
+    "d": "Pakai kata \"aku\"",
+    "gambar": "a boy pointing at himself, smiling"
+   },
+   {
+    "n": 4,
+    "h": "Utamakan fakta",
+    "d": "Lebih banyak dari arahan",
+    "gambar": "a hand writing lines in an open notebook with a pencil"
+   },
+   {
+    "n": 5,
+    "h": "Tambah gambar",
+    "d": "Foto atau gambar sederhana",
+    "gambar": "a hand sticking a photo of a school onto a homemade story book page"
+   },
+   {
+    "n": 6,
+    "h": "Baca dan evaluasi",
+    "d": "Saat tenang, lalu revisi",
+    "gambar": "a mother reading a small book to her calm son on a sofa"
+   }
+  ]
+ }
+]

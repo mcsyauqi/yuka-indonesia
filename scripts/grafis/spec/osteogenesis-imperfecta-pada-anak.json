@@ -1,0 +1,132 @@
+[
+ {
+  "id": "oi-apa",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tulang rapuh, dukungannya **harus kuat**",
+  "sumber": "Kenali kondisi, variasi gejala, dan kebutuhan perlindungan",
+  "alt": "Ilustrasi \"Tulang rapuh, dukungannya harus kuat\": Kondisi genetik, Pembentukan tulang dan jaringan; Variasi, Keparahan berbeda tiap orang; Evaluasi, Riwayat, pemeriksaan, tes; Dukungan, Fungsi, aman, kualitas hidup.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kondisi genetik",
+    "d": "Pembentukan tulang dan jaringan",
+    "gambar": "a doctor showing a bone model to a mother and a child"
+   },
+   {
+    "n": 2,
+    "h": "Variasi",
+    "d": "Keparahan berbeda tiap orang",
+    "gambar": "two smiling children, one standing with a walker and one in a wheelchair"
+   },
+   {
+    "n": 3,
+    "h": "Evaluasi",
+    "d": "Riwayat, pemeriksaan, tes",
+    "gambar": "a doctor looking at an X ray picture of an arm bone"
+   },
+   {
+    "n": 4,
+    "h": "Dukungan",
+    "d": "Fungsi, aman, kualitas hidup",
+    "gambar": "a girl in a wheelchair painting happily with her father"
+   }
+  ]
+ },
+ {
+  "id": "oi-tanda",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Empat **pertanyaan** untuk tim perawatan",
+  "sumber": "Catatan keluarga membantu komunikasi",
+  "alt": "Ilustrasi \"Empat pertanyaan untuk tim perawatan\": Gerak, Bagaimana posisi dan transfer yang aman?; Nyeri, Kapan nyeri muncul dan berapa lama?; Sekolah, Akomodasi apa yang diperlukan?; Perawatan, Apa tujuan setiap intervensi?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gerak",
+    "gambar": "a physiotherapist gently supporting a child moving from a chair",
+    "a": "Bagaimana posisi dan transfer yang aman?"
+   },
+   {
+    "n": 2,
+    "h": "Nyeri",
+    "gambar": "a mother writing notes beside her resting child",
+    "a": "Kapan nyeri muncul dan berapa lama?"
+   },
+   {
+    "n": 3,
+    "h": "Sekolah",
+    "gambar": "a girl in a wheelchair at a school desk",
+    "a": "Akomodasi apa yang diperlukan?"
+   },
+   {
+    "n": 4,
+    "h": "Perawatan",
+    "gambar": "a doctor and parents talking at a desk",
+    "a": "Apa tujuan setiap intervensi?"
+   }
+  ]
+ },
+ {
+  "id": "oi-keamanan",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Aman bukan berarti **berhenti bergerak**",
+  "sumber": "Rencana harus mengikuti arahan tim kesehatan",
+  "alt": "Ilustrasi \"Aman bukan berarti berhenti bergerak\": Gerak, Posisi aman, hindari tarikan; Sekolah, Akses ruang, rencana darurat, jeda; Fungsi, Alat bantu, fisioterapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gerak",
+    "d": "Posisi aman, hindari tarikan",
+    "gambar": "a mother supporting her child's back and hips with both hands while lifting"
+   },
+   {
+    "n": 2,
+    "h": "Sekolah",
+    "d": "Akses ruang, rencana darurat, jeda",
+    "gambar": "a wide classroom aisle with a girl in a wheelchair passing easily"
+   },
+   {
+    "n": 3,
+    "h": "Fungsi",
+    "d": "Alat bantu, fisioterapi",
+    "gambar": "a boy walking with a small walker beside a physiotherapist"
+   }
+  ]
+ },
+ {
+  "id": "oi-sekolah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Sekolah disesuaikan, belajar **tetap jalan**",
+  "sumber": "Akses bukan berarti menghapus kesempatan belajar",
+  "alt": "Ilustrasi \"Sekolah disesuaikan, belajar tetap jalan\": Pahami kebutuhan, Anak, keluarga, sekolah, tim; Atur lingkungan, Kurangi risiko jatuh; Atur tugas, Cara, waktu, dan alat; Evaluasi, Saat kondisi atau jenjang berubah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pahami kebutuhan",
+    "d": "Anak, keluarga, sekolah, tim",
+    "gambar": "a girl in a wheelchair, her mother and a teacher talking"
+   },
+   {
+    "n": 2,
+    "h": "Atur lingkungan",
+    "d": "Kurangi risiko jatuh",
+    "gambar": "a man removing a rug and a box from a hallway floor"
+   },
+   {
+    "n": 3,
+    "h": "Atur tugas",
+    "d": "Cara, waktu, dan alat",
+    "gambar": "a boy writing with a slanted desk and a thick pencil"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi",
+    "d": "Saat kondisi atau jenjang berubah",
+    "gambar": "a teacher and a mother looking at a calendar"
+   }
+  ]
+ }
+]

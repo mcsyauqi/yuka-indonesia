@@ -1,0 +1,82 @@
+[
+ {
+  "id": "hari-disabilitas-internasional-linimasa",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dari satu tahun PBB sampai **undang-undang** kita",
+  "sumber": "Dari tahun internasional PBB sampai UU di Indonesia",
+  "alt": "Ilustrasi \"Dari satu tahun PBB sampai undang-undang kita\": 1981, Tahun Internasional Penyandang Disabilitas; 1983 sampai 1992, Dekade PBB; 1992, PBB mulai memperingati 3 Desember; 2006, CRPD diadopsi Majelis Umum; 2011, Indonesia mengesahkan CRPD; 2016, UU 8/2016 lahir.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1981",
+    "d": "Tahun Internasional Penyandang Disabilitas",
+    "gambar": "a globe surrounded by diverse people, one in a wheelchair"
+   },
+   {
+    "n": 2,
+    "h": "1983 sampai 1992",
+    "d": "Dekade PBB",
+    "gambar": "people with disabilities marching together with blank banners"
+   },
+   {
+    "n": 3,
+    "h": "1992",
+    "d": "PBB mulai memperingati 3 Desember",
+    "gambar": "a calendar page with a yellow star and confetti"
+   },
+   {
+    "n": 4,
+    "h": "2006",
+    "d": "CRPD diadopsi Majelis Umum",
+    "gambar": "a big assembly hall with delegates raising hands"
+   },
+   {
+    "n": 5,
+    "h": "2011",
+    "d": "Indonesia mengesahkan CRPD",
+    "gambar": "a hand signing a document, a red and white flag beside"
+   },
+   {
+    "n": 6,
+    "h": "2016",
+    "d": "UU 8/2016 lahir",
+    "gambar": "an open law book on a table with a balance scale"
+   }
+  ]
+ },
+ {
+  "id": "hari-disabilitas-internasional-ide-kegiatan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Siswa disabilitas jadi **pelaku**, bukan tontonan",
+  "sumber": "Ide kegiatan Hari Disabilitas Internasional di sekolah",
+  "alt": "Ilustrasi \"Siswa disabilitas jadi pelaku, bukan tontonan\": Belajar bersama, Isyarat, braille, memandu teman; Audit aksesibilitas, Petakan tangga dan toilet; Pentas karya, Gambar, musik, tari; Olahraga inklusif, Aturan disesuaikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belajar bersama",
+    "d": "Isyarat, braille, memandu teman",
+    "gambar": "a deaf girl teaching sign language to her classmates"
+   },
+   {
+    "n": 2,
+    "h": "Audit aksesibilitas",
+    "d": "Petakan tangga dan toilet",
+    "gambar": "students with a clipboard checking a school ramp"
+   },
+   {
+    "n": 3,
+    "h": "Pentas karya",
+    "d": "Gambar, musik, tari",
+    "gambar": "a boy in a wheelchair playing drums on a school stage with friends"
+   },
+   {
+    "n": 4,
+    "h": "Olahraga inklusif",
+    "d": "Aturan disesuaikan",
+    "gambar": "children sitting on the floor playing sitting volleyball"
+   }
+  ]
+ }
+]

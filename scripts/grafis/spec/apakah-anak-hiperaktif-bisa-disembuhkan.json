@@ -1,0 +1,132 @@
+[
+ {
+  "id": "hyperaktif-jawaban",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Lihat **polanya** dulu, baru cari dukungan",
+  "sumber": "Pisahkan istilah sehari-hari dari evaluasi",
+  "alt": "Ilustrasi \"Lihat polanya dulu, baru cari dukungan\": Amati pola, Kapan muncul, apa sebelumnya; Periksa dampak, Belajar, relasi, tidur, aman; Evaluasi, Oleh tenaga kesehatan; Rencanakan, Bersama keluarga dan sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati pola",
+    "d": "Kapan muncul, apa sebelumnya",
+    "gambar": "a mother watching her energetic son jump on a sofa, notebook in hand"
+   },
+   {
+    "n": 2,
+    "h": "Periksa dampak",
+    "d": "Belajar, relasi, tidur, aman",
+    "gambar": "a restless boy at a school desk while others write"
+   },
+   {
+    "n": 3,
+    "h": "Evaluasi",
+    "d": "Oleh tenaga kesehatan",
+    "gambar": "a doctor talking with a boy and his mother"
+   },
+   {
+    "n": 4,
+    "h": "Rencanakan",
+    "d": "Bersama keluarga dan sekolah",
+    "gambar": "a mother, a teacher and a boy planning with picture cards"
+   }
+  ]
+ },
+ {
+  "id": "hyperaktif-rencana",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Catatan singkat **memperlihatkan** perubahan",
+  "sumber": "Yang dicatat dan kapan ditinjau",
+  "alt": "Ilustrasi \"Catatan singkat memperlihatkan perubahan\": Perhatian, Tugas, durasi. Tinjau mingguan; Gerak, Situasi sulit, jeda, keselamatan; Tidur, Jam tidur dan bangun; Belajar, Bersama guru dan keluarga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Perhatian",
+    "d": "Tugas, durasi. Tinjau mingguan",
+    "gambar": "a boy distracted by a bird outside while doing homework"
+   },
+   {
+    "n": 2,
+    "h": "Gerak",
+    "d": "Situasi sulit, jeda, keselamatan",
+    "gambar": "a boy running in a yard, father near him"
+   },
+   {
+    "n": 3,
+    "h": "Tidur",
+    "d": "Jam tidur dan bangun",
+    "gambar": "a boy sleeping peacefully in bed, moon in the window"
+   },
+   {
+    "n": 4,
+    "h": "Belajar",
+    "d": "Bersama guru dan keluarga",
+    "gambar": "a teacher and a mother reviewing a boy's notebook"
+   }
+  ]
+ },
+ {
+  "id": "hyperaktif-dukungan",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Dukungan dipilih dari **kebutuhan**, bukan label",
+  "sumber": "Strategi dipilih dari kebutuhan anak",
+  "alt": "Ilustrasi \"Dukungan dipilih dari kebutuhan, bukan label\": Rumah, Rutinitas singkat, instruksi jelas; Sekolah, Jeda terencana, tempat duduk sesuai; Kesehatan, Evaluasi dan pantau efek terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rumah",
+    "d": "Rutinitas singkat, instruksi jelas",
+    "gambar": "a father giving a high five to a boy next to a picture schedule"
+   },
+   {
+    "n": 2,
+    "h": "Sekolah",
+    "d": "Jeda terencana, tempat duduk sesuai",
+    "gambar": "a boy stretching beside his desk at the front of the class"
+   },
+   {
+    "n": 3,
+    "h": "Kesehatan",
+    "d": "Evaluasi dan pantau efek terapi",
+    "gambar": "a doctor writing notes while a boy sits calmly with his mother"
+   }
+  ]
+ },
+ {
+  "id": "hyperaktif-tanda-bantuan",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Khawatir? **Catat**, lalu konsultasi",
+  "sumber": "Kekhawatiran yang terdokumentasi membantu",
+  "alt": "Ilustrasi \"Khawatir? Catat, lalu konsultasi\": Khawatir, Pola yang mengganggu fungsi; Catat, Contoh di berbagai situasi; Konsultasi, Perkembangan, tidur, belajar; Tindak lanjut, Manfaat dan efek samping.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Khawatir",
+    "d": "Pola yang mengganggu fungsi",
+    "gambar": "a worried mother and a teacher looking at a boy playing"
+   },
+   {
+    "n": 2,
+    "h": "Catat",
+    "d": "Contoh di berbagai situasi",
+    "gambar": "a hand writing in a small notebook with a pencil"
+   },
+   {
+    "n": 3,
+    "h": "Konsultasi",
+    "d": "Perkembangan, tidur, belajar",
+    "gambar": "a mother speaking with a psychologist in a bright room"
+   },
+   {
+    "n": 4,
+    "h": "Tindak lanjut",
+    "d": "Manfaat dan efek samping",
+    "gambar": "a doctor and a father looking at a small progress chart"
+   }
+  ]
+ }
+]

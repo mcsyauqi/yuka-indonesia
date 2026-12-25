@@ -1,0 +1,68 @@
+[
+ {
+  "id": "kuota-disabilitas-hitung",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Dari 100 pekerja, **minimal** satu",
+  "sumber": "Sumber: UU 8/2016 Pasal 53, sebelum pembulatan",
+  "alt": "Ilustrasi \"Dari 100 pekerja, minimal satu\": Perusahaan swasta, 1%, 1.000 pekerja berarti 10 orang; Pemerintah, BUMN, BUMD, 2%, 1.000 pekerja berarti 20 orang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Perusahaan swasta",
+    "d": "1.000 pekerja berarti 10 orang",
+    "gambar": "(100 orang)",
+    "a": "1%",
+    "u": 0.01
+   },
+   {
+    "n": 2,
+    "h": "Pemerintah, BUMN, BUMD",
+    "d": "1.000 pekerja berarti 20 orang",
+    "gambar": "(100 orang)",
+    "a": "2%",
+    "u": 0.02
+   }
+  ]
+ },
+ {
+  "id": "kuota-disabilitas-alur",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Jalan ke dunia kerja **dimulai** di sekolah",
+  "sumber": "Gambaran persiapan dari sekolah sampai bekerja",
+  "alt": "Ilustrasi \"Jalan ke dunia kerja dimulai di sekolah\": Sekolah, Kenali minat, latih mandiri; Vokasional, Sekolah, BLK, atau balai; Magang, Dengan pendampingan; Melamar, Hubungi ULD ketenagakerjaan; Bekerja, Akomodasi layak, upah yang sama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah",
+    "d": "Kenali minat, latih mandiri",
+    "gambar": "a student in a wheelchair painting at school"
+   },
+   {
+    "n": 2,
+    "h": "Vokasional",
+    "d": "Sekolah, BLK, atau balai",
+    "gambar": "a young man with a hearing aid learning to sew at a sewing machine"
+   },
+   {
+    "n": 3,
+    "h": "Magang",
+    "d": "Dengan pendampingan",
+    "gambar": "a young woman with Down syndrome working in a cafe with a mentor beside"
+   },
+   {
+    "n": 4,
+    "h": "Melamar",
+    "d": "Hubungi ULD ketenagakerjaan",
+    "gambar": "a young man using crutches handing a folder to an officer"
+   },
+   {
+    "n": 5,
+    "h": "Bekerja",
+    "d": "Akomodasi layak, upah yang sama",
+    "gambar": "a woman in a wheelchair working at an office desk with colleagues"
+   }
+  ]
+ }
+]

@@ -20,7 +20,7 @@ const ADEGAN = path.join(__dirname, 'adegan');
 const OUT = path.join(ROOT, 'assets', 'images', 'artikel');
 const MANIFES = path.join(__dirname, 'manifes.json');
 const LEBAR = 800; // tampil 350 px di HP 390, jadi huruf terkecil 28 px = 12,25 px
-const TANPA_ADEGAN = (g, i) => g.tata === 'jantung' || (g.tata === 'kaki' && i < 4);
+const TANPA_ADEGAN = (g, i) => g.tata === 'jantung' || (g.tata === 'angka' && g.panel[i].u) || (g.tata === 'kaki' && i < 4);
 const TEMA = {
   lavender: { bg: '#E8EAF6', fg: '#1A2544', mark: '#FFD700', bulat: ['#fff', '#FFE966'] },
   krem: { bg: '#FFF8E6', fg: '#1A2544', mark: '#FFD700', bulat: ['#E8EAF6', '#FFE966'] },
@@ -50,7 +50,7 @@ function periksa(daftar) {
     if ((g.judul || '').replace(/\*/g, '').length > 62) x('judul lebih dari 62 huruf');
     if (!g.alt || g.alt.length < 40) x('alt wajib menggambarkan isi gambar (>= 40 huruf)');
     if (/[\u2013\u2014]/.test(JSON.stringify(g))) x('ada em/en dash');
-    if (!g.panel || g.panel.length < 2 || g.panel.length > 6) x('panel 2 sampai 6');
+    if (!g.panel || g.panel.length < 2 || g.panel.length > (['jalan', 'papan'].includes(g.tata) ? 7 : 6)) x('panel 2 sampai 6 (jalan dan papan 7)');
     (g.panel || []).forEach((p, i) => {
       if (!TANPA_ADEGAN(g, i) && !fs.existsSync(berkasAdegan(g, p, i))) x(`panel ${i + 1} tanpa adegan ${path.basename(berkasAdegan(g, p, i))}`);
       if (p.butir || p.label) x(`panel ${i + 1} memakai daftar poin`);

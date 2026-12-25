@@ -1,0 +1,64 @@
+[
+ {
+  "id": "twice-exceptional-profil",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Bakat dan kesulitan bisa **saling menutupi**",
+  "sumber": "Bagaimana kelebihan dan kesulitan terlihat oleh guru",
+  "alt": "Ilustrasi \"Bakat dan kesulitan bisa saling menutupi\": Bakat menonjol, Dikira kurang berusaha; Kesulitan menonjol, Bakatnya tidak dikembangkan; Saling menutupi, Tampak rata-rata, keduanya terlewat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bakat menonjol",
+    "d": "Dikira kurang berusaha",
+    "gambar": "a proud boy with a robot he built, a crumpled messy worksheet beside him"
+   },
+   {
+    "n": 2,
+    "h": "Kesulitan menonjol",
+    "d": "Bakatnya tidak dikembangkan",
+    "gambar": "a girl frowning at a book, a beautiful painting half hidden behind her chair"
+   },
+   {
+    "n": 3,
+    "h": "Saling menutupi",
+    "d": "Tampak rata-rata, keduanya terlewat",
+    "gambar": "a boy sitting quietly in the middle of a classroom row, looking ordinary"
+   }
+  ]
+ },
+ {
+  "id": "twice-exceptional-dukungan",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Kembangkan bakat, **sekaligus** bantu kesulitan",
+  "sumber": "Diberikan bersamaan, bukan bergantian",
+  "alt": "Ilustrasi \"Kembangkan bakat, sekaligus bantu kesulitan\": Pengayaan, Proyek di bidang minat; Mentor atau klub, Sesuai bakat; Akomodasi, Seperti tambahan waktu; Kenal diri, Belajar menyuarakan kebutuhan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pengayaan",
+    "d": "Proyek di bidang minat",
+    "gambar": "a girl building a small rocket model with a teacher"
+   },
+   {
+    "n": 2,
+    "h": "Mentor atau klub",
+    "d": "Sesuai bakat",
+    "gambar": "children around a chess board with a coach"
+   },
+   {
+    "n": 3,
+    "h": "Akomodasi",
+    "d": "Seperti tambahan waktu",
+    "gambar": "a boy writing calmly at a desk with a sand timer, teacher smiling beside"
+   },
+   {
+    "n": 4,
+    "h": "Kenal diri",
+    "d": "Belajar menyuarakan kebutuhan",
+    "gambar": "a boy speaking confidently to his teacher with a hand on his chest"
+   }
+  ]
+ }
+]

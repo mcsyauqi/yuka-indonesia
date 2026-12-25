@@ -1,0 +1,76 @@
+[
+ {
+  "id": "belajar-memasak-untuk-anak-berkebutuhan-khusus-diagram",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Kompor datang **paling akhir**",
+  "sumber": "Mulai tanpa panas dan benda tajam, naik bertahap",
+  "alt": "Ilustrasi \"Kompor datang paling akhir\": Mencuci, Buah dan sayur, saringan; Menakar, Gelas ukur, sendok takar; Mengaduk, Mangkuk besar, spatula; Memotong, Pisau aman, bahan lunak; Memasak di kompor, Selalu dengan pendamping.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mencuci",
+    "d": "Buah dan sayur, saringan",
+    "gambar": "a girl washing vegetables in a bowl at a sink"
+   },
+   {
+    "n": 2,
+    "h": "Menakar",
+    "d": "Gelas ukur, sendok takar",
+    "gambar": "a boy pouring flour into a measuring cup"
+   },
+   {
+    "n": 3,
+    "h": "Mengaduk",
+    "d": "Mangkuk besar, spatula",
+    "gambar": "a girl with Down syndrome stirring batter in a big bowl"
+   },
+   {
+    "n": 4,
+    "h": "Memotong",
+    "d": "Pisau aman, bahan lunak",
+    "gambar": "a boy cutting a banana with a plastic knife on a board, father beside"
+   },
+   {
+    "n": 5,
+    "h": "Memasak di kompor",
+    "d": "Selalu dengan pendamping",
+    "gambar": "a mother and a girl cooking together at a stove"
+   }
+  ]
+ },
+ {
+  "id": "belajar-memasak-untuk-anak-berkebutuhan-khusus-aturan-dapur",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Empat aturan yang **ditempel** di dapur",
+  "sumber": "Singkat dan bergambar, tempel di dinding",
+  "alt": "Ilustrasi \"Empat aturan yang ditempel di dapur\": Cuci tangan dulu, Sebelum menyentuh bahan; Pisau ke bawah, Selalu menghadap ke bawah; Gagang ke dalam, Tidak menjorok keluar; Kompor bersama dewasa, Bukan dinyalakan sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cuci tangan dulu",
+    "d": "Sebelum menyentuh bahan",
+    "gambar": "a child washing hands with soap at a kitchen sink"
+   },
+   {
+    "n": 2,
+    "h": "Pisau ke bawah",
+    "d": "Selalu menghadap ke bawah",
+    "gambar": "a small kitchen knife lying flat on a cutting board beside a carrot"
+   },
+   {
+    "n": 3,
+    "h": "Gagang ke dalam",
+    "d": "Tidak menjorok keluar",
+    "gambar": "a pot on a stove with its handle turned inward"
+   },
+   {
+    "n": 4,
+    "h": "Kompor bersama dewasa",
+    "d": "Bukan dinyalakan sendiri",
+    "gambar": "a father turning a stove knob while a boy watches at a distance"
+   }
+  ]
+ }
+]

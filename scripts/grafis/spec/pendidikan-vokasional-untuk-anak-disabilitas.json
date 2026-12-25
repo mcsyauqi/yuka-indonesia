@@ -1,0 +1,42 @@
+[
+ {
+  "id": "vokasional-tahapan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dari tugas rumah sampai **punya kerja**",
+  "sumber": "Contoh urutan dari mengenal minat sampai bekerja",
+  "alt": "Ilustrasi \"Dari tugas rumah sampai punya kerja\": Kenali minat, Lewat tugas rumah sejak SD; Jelajahi bidang, Coba singkat di SMP atau SMPLB; Latih keterampilan, SMK, SMALB, BLK, atau kursus; Magang, Tempat kerja nyata, didampingi; Bekerja atau usaha, Dengan dukungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kenali minat",
+    "d": "Lewat tugas rumah sejak SD",
+    "gambar": "a boy with Down syndrome watering plants at home with his mother"
+   },
+   {
+    "n": 2,
+    "h": "Jelajahi bidang",
+    "d": "Coba singkat di SMP atau SMPLB",
+    "gambar": "a girl trying pottery at a school workshop table"
+   },
+   {
+    "n": 3,
+    "h": "Latih keterampilan",
+    "d": "SMK, SMALB, BLK, atau kursus",
+    "gambar": "a teenage boy in a wheelchair learning to repair a computer"
+   },
+   {
+    "n": 4,
+    "h": "Magang",
+    "d": "Tempat kerja nyata, didampingi",
+    "gambar": "a young woman with a hijab baking bread with a mentor"
+   },
+   {
+    "n": 5,
+    "h": "Bekerja atau usaha",
+    "d": "Dengan dukungan",
+    "gambar": "a young man with Down syndrome behind his small snack stall, smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,171 @@
+[
+ {
+  "id": "milestone-anak-jendela-motorik-who",
+  "tata": "rentang",
+  "tema": "lavender",
+  "judul": "Rentang usianya **lebar**, dan itu wajar",
+  "sumber": "Sumber: WHO 2006, persentil ke-1 sampai ke-99",
+  "alt": "Ilustrasi \"Rentang usianya lebar, dan itu wajar\": Duduk tanpa bantuan, 3,8 sampai 9,2 bulan; Berdiri dengan bantuan, 4,8 sampai 11,4 bulan; Merangkak, 5,2 sampai 13,5 bulan; Berjalan dengan bantuan, 6,0 sampai 13,7 bulan; Berdiri sendiri, 6,9 sampai 16,9 bulan; Berjalan sendiri, 8,2 sampai 17,6 bulan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk tanpa bantuan",
+    "gambar": "a baby sitting alone on a mat",
+    "r": [
+     3.8,
+     9.2
+    ]
+   },
+   {
+    "n": 2,
+    "h": "Berdiri dengan bantuan",
+    "gambar": "a baby standing while holding a sofa",
+    "r": [
+     4.8,
+     11.4
+    ]
+   },
+   {
+    "n": 3,
+    "h": "Merangkak",
+    "gambar": "a baby crawling on hands and knees",
+    "r": [
+     5.2,
+     13.5
+    ]
+   },
+   {
+    "n": 4,
+    "h": "Berjalan dengan bantuan",
+    "gambar": "a baby walking while holding his mother's hands",
+    "r": [
+     6,
+     13.7
+    ]
+   },
+   {
+    "n": 5,
+    "h": "Berdiri sendiri",
+    "gambar": "a toddler standing alone with arms out",
+    "r": [
+     6.9,
+     16.9
+    ]
+   },
+   {
+    "n": 6,
+    "h": "Berjalan sendiri",
+    "gambar": "a toddler walking alone happily",
+    "r": [
+     8.2,
+     17.6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "milestone-anak-usia-koreksi-prematur",
+  "tata": "angka",
+  "tema": "kuning",
+  "judul": "Usia 4 bulan, **dinilai** seperti 2 bulan",
+  "sumber": "Sumber: AAP HealthyChildren.org",
+  "alt": "Ilustrasi \"Usia 4 bulan, dinilai seperti 2 bulan\": Usia sejak lahir, 4 bulan, Kira-kira 16 minggu; Lahir lebih awal, 8 minggu, Lahir di minggu 32, cukup bulan 40; Usia koreksi, 2 bulan, Dipakai selama dua tahun pertama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Usia sejak lahir",
+    "d": "Kira-kira 16 minggu",
+    "gambar": "a four month old baby lying on tummy smiling",
+    "a": "4 bulan"
+   },
+   {
+    "n": 2,
+    "h": "Lahir lebih awal",
+    "d": "Lahir di minggu 32, cukup bulan 40",
+    "gambar": "a mother holding a tiny newborn baby wrapped in a blanket",
+    "a": "8 minggu"
+   },
+   {
+    "n": 3,
+    "h": "Usia koreksi",
+    "d": "Dipakai selama dua tahun pertama",
+    "gambar": "a father playing with a small baby on a mat",
+    "a": "2 bulan"
+   }
+  ]
+ },
+ {
+  "id": "milestone-anak-kapan-bertindak",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Ada tanda? **Jangan menunggu**",
+  "sumber": "Sumber: CDC Learn the Signs. Act Early. dan IDAI",
+  "alt": "Ilustrasi \"Ada tanda? Jangan menunggu\": Amati, Saat makan, mandi, bermain; Catat tanggal, Video pendek membantu; Cek tanda, Belum tercapai, atau hilang; Bicarakan, Dokter anak, bidan, puskesmas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "d": "Saat makan, mandi, bermain",
+    "gambar": "a mother watching her toddler eat with a spoon"
+   },
+   {
+    "n": 2,
+    "h": "Catat tanggal",
+    "d": "Video pendek membantu",
+    "gambar": "a father recording his toddler playing with a phone"
+   },
+   {
+    "n": 3,
+    "h": "Cek tanda",
+    "d": "Belum tercapai, atau hilang",
+    "gambar": "a mother looking thoughtful beside her toddler"
+   },
+   {
+    "n": 4,
+    "h": "Bicarakan",
+    "d": "Dokter anak, bidan, puskesmas",
+    "gambar": "a midwife talking with a mother and a toddler"
+   }
+  ]
+ },
+ {
+  "id": "milestone-anak-jadwal-pemantauan",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Makin kecil anak, makin **sering** dipantau",
+  "sumber": "Sumber: IDAI (SDIDTK Kemenkes) dan AAP via CDC",
+  "alt": "Ilustrasi \"Makin kecil anak, makin sering dipantau\": 0 sampai 12 bulan, Dipantau tiap bulan; 12 sampai 24 bulan, Tiap 3 bulan; 24 sampai 72 bulan, Tiap 6 bulan; Skrining perkembangan, Usia 9, 18, dan 30 bulan; Skrining autisme, Usia 18 dan 24 bulan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "0 sampai 12 bulan",
+    "d": "Dipantau tiap bulan",
+    "gambar": "a nurse weighing a baby in a clothed suit on a baby scale"
+   },
+   {
+    "n": 2,
+    "h": "12 sampai 24 bulan",
+    "d": "Tiap 3 bulan",
+    "gambar": "a nurse measuring the height of a toddler"
+   },
+   {
+    "n": 3,
+    "h": "24 sampai 72 bulan",
+    "d": "Tiap 6 bulan",
+    "gambar": "a doctor watching a preschool girl jump on one foot"
+   },
+   {
+    "n": 4,
+    "h": "Skrining perkembangan",
+    "d": "Usia 9, 18, dan 30 bulan",
+    "gambar": "a doctor showing blocks to a toddler on his mother's lap"
+   },
+   {
+    "n": 5,
+    "h": "Skrining autisme",
+    "d": "Usia 18 dan 24 bulan",
+    "gambar": "a doctor and a toddler looking at a picture book together"
+   }
+  ]
+ }
+]

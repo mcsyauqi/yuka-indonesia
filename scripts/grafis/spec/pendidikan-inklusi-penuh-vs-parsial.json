@@ -1,0 +1,76 @@
+[
+ {
+  "id": "inklusi-penuh-parsial-spektrum",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Bukan ya atau tidak, tapi **berapa porsinya**",
+  "sumber": "Dari kelas reguler penuh sampai layanan terpisah",
+  "alt": "Ilustrasi \"Bukan ya atau tidak, tapi berapa porsinya\": Inklusi penuh, Hampir selalu di kelas reguler; Inklusi parsial, Sebagian waktu di ruang sumber; Layanan terpisah, Bila kebutuhan sangat intensif.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Inklusi penuh",
+    "d": "Hampir selalu di kelas reguler",
+    "gambar": "a classroom with mixed students, one in a wheelchair, a helper teacher beside"
+   },
+   {
+    "n": 2,
+    "h": "Inklusi parsial",
+    "d": "Sebagian waktu di ruang sumber",
+    "gambar": "a student walking with a teacher from a classroom door to a small resource room"
+   },
+   {
+    "n": 3,
+    "h": "Layanan terpisah",
+    "d": "Bila kebutuhan sangat intensif",
+    "gambar": "a small class of three students with one teacher at a round table"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-penuh-parsial-keputusan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Porsinya **ditinjau** terus bersama",
+  "sumber": "Keputusan tim bersama orang tua",
+  "alt": "Ilustrasi \"Porsinya ditinjau terus bersama\": Asesmen anak, Akademik, komunikasi, perilaku; Tujuan belajar, Untuk semester ini; Cek dukungan, Guru pendamping, ruang sumber; Rancang jadwal, Reguler dan terpisah; Tulis di PPI, Disepakati bersama; Tinjau berkala, Mengikuti kemajuan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen anak",
+    "d": "Akademik, komunikasi, perilaku",
+    "gambar": "a psychologist and a child doing a puzzle at a table"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan belajar",
+    "d": "Untuk semester ini",
+    "gambar": "a teacher and a mother looking at a flag on top of a small hill drawing"
+   },
+   {
+    "n": 3,
+    "h": "Cek dukungan",
+    "d": "Guru pendamping, ruang sumber",
+    "gambar": "a helper teacher beside a shelf of learning tools"
+   },
+   {
+    "n": 4,
+    "h": "Rancang jadwal",
+    "d": "Reguler dan terpisah",
+    "gambar": "hands arranging colored blocks on a weekly planner board"
+   },
+   {
+    "n": 5,
+    "h": "Tulis di PPI",
+    "d": "Disepakati bersama",
+    "gambar": "a father and a teacher signing a paper at a desk"
+   },
+   {
+    "n": 6,
+    "h": "Tinjau berkala",
+    "d": "Mengikuti kemajuan",
+    "gambar": "a teacher and parents smiling at a simple growing bar chart without text"
+   }
+  ]
+ }
+]

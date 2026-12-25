@@ -1,0 +1,132 @@
+[
+ {
+  "id": "inklusi-penting-makna",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Hadir di kelas **belum tentu** inklusi",
+  "sumber": "Hadir saja belum memenuhi ketiganya",
+  "alt": "Ilustrasi \"Hadir di kelas belum tentu inklusi\": Akses, Diterima, bangunan terjangkau; Partisipasi, Ikut belajar, punya teman; Hasil belajar, Kemajuan dicatat dan ditinjau.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akses",
+    "d": "Diterima, bangunan terjangkau",
+    "gambar": "a girl in a wheelchair entering a school through a ramp, gate open"
+   },
+   {
+    "n": 2,
+    "h": "Partisipasi",
+    "d": "Ikut belajar, punya teman",
+    "gambar": "children working together on a poster, one boy with a hearing aid"
+   },
+   {
+    "n": 3,
+    "h": "Hasil belajar",
+    "d": "Kemajuan dicatat dan ditinjau",
+    "gambar": "a teacher and a student looking happily at a completed work"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-penting-syarat",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Hilang satu, yang lain **ikut goyah**",
+  "sumber": "Empat syarat agar inklusi bekerja",
+  "alt": "Ilustrasi \"Hilang satu, yang lain ikut goyah\": Guru dilatih, Cara menyesuaikan pembelajaran; Dukungan di kelas, GPK dan bahan ajar alternatif; Data dipakai, Asesmen dan catatan kemajuan; Lingkungan aman, Aturan antiperundungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Guru dilatih",
+    "d": "Cara menyesuaikan pembelajaran",
+    "gambar": "teachers in a workshop, one raising a hand"
+   },
+   {
+    "n": 2,
+    "h": "Dukungan di kelas",
+    "d": "GPK dan bahan ajar alternatif",
+    "gambar": "a special needs teacher sitting beside a student with learning tools"
+   },
+   {
+    "n": 3,
+    "h": "Data dipakai",
+    "d": "Asesmen dan catatan kemajuan",
+    "gambar": "a teacher looking at notes and planning with colored cards"
+   },
+   {
+    "n": 4,
+    "h": "Lingkungan aman",
+    "d": "Aturan antiperundungan",
+    "gambar": "children holding hands in a school yard, a teacher watching kindly"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-penting-hambatan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Setiap hambatan punya **langkah pertama**",
+  "sumber": "Sumber: tantangan inklusi menurut UNESCO",
+  "alt": "Ilustrasi \"Setiap hambatan punya langkah pertama\": Beda pemahaman, Sepakati definisi bersama; Guru kurang didukung, Dahulukan pelatihan dan GPK; Data tidak ada, Mulai asesmen sederhana; Sarana terbatas, Perbaiki bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Beda pemahaman",
+    "d": "Sepakati definisi bersama",
+    "gambar": "a school meeting where teachers and parents talk around a table"
+   },
+   {
+    "n": 2,
+    "h": "Guru kurang didukung",
+    "d": "Dahulukan pelatihan dan GPK",
+    "gambar": "a tired teacher at a desk, a colleague putting a hand on her shoulder"
+   },
+   {
+    "n": 3,
+    "h": "Data tidak ada",
+    "d": "Mulai asesmen sederhana",
+    "gambar": "a teacher observing a child stacking blocks and writing notes"
+   },
+   {
+    "n": 4,
+    "h": "Sarana terbatas",
+    "d": "Perbaiki bertahap",
+    "gambar": "two workers building a small wooden ramp at school stairs"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-penting-peran",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Inklusi butuh **semua pihak**",
+  "sumber": "Tidak bisa dikerjakan satu pihak saja",
+  "alt": "Ilustrasi \"Inklusi butuh semua pihak\": Orang tua, Sampaikan kebutuhan anak; Guru, Sesuaikan cara mengajar; Sekolah, Tegakkan aturan antiperundungan; Masyarakat, Buka kegiatan untuk semua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Orang tua",
+    "d": "Sampaikan kebutuhan anak",
+    "gambar": "a mother talking to a teacher while holding her son's hand"
+   },
+   {
+    "n": 2,
+    "h": "Guru",
+    "d": "Sesuaikan cara mengajar",
+    "gambar": "a teacher kneeling beside a student's desk with picture cards"
+   },
+   {
+    "n": 3,
+    "h": "Sekolah",
+    "d": "Tegakkan aturan antiperundungan",
+    "gambar": "a school principal talking with students in a hallway"
+   },
+   {
+    "n": 4,
+    "h": "Masyarakat",
+    "d": "Buka kegiatan untuk semua",
+    "gambar": "neighbors and children, one in a wheelchair, at an outdoor event"
+   }
+  ]
+ }
+]

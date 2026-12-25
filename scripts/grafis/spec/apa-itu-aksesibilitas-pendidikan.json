@@ -1,0 +1,76 @@
+[
+ {
+  "id": "aksesibilitas-pendidikan-ragam",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Akomodasi **berbeda** untuk kebutuhan berbeda",
+  "sumber": "Sumber: contoh dalam PP 13/2020 Pasal 11 sampai 15",
+  "alt": "Ilustrasi \"Akomodasi berbeda untuk kebutuhan berbeda\": Fisik, Bidang miring atau lift; Netra, Denah timbul, materi braille; Rungu dan wicara, Juru bahasa isyarat atau juru catat; Intelektual, Capaian sesuai kemampuan; Mental, Ruang relaksasi, materi lebih awal.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisik",
+    "d": "Bidang miring atau lift",
+    "gambar": "a student in a wheelchair going up a ramp into a school building"
+   },
+   {
+    "n": 2,
+    "h": "Netra",
+    "d": "Denah timbul, materi braille",
+    "gambar": "a blind student with a white cane touching a raised map on a wall"
+   },
+   {
+    "n": 3,
+    "h": "Rungu dan wicara",
+    "d": "Juru bahasa isyarat atau juru catat",
+    "gambar": "a sign language interpreter in front of a smiling student at a desk"
+   },
+   {
+    "n": 4,
+    "h": "Intelektual",
+    "d": "Capaian sesuai kemampuan",
+    "gambar": "a girl arranging picture cards at a desk with a teacher beside"
+   },
+   {
+    "n": 5,
+    "h": "Mental",
+    "d": "Ruang relaksasi, materi lebih awal",
+    "gambar": "a quiet school corner with cushions, a plant and a boy reading calmly"
+   }
+  ]
+ },
+ {
+  "id": "aksesibilitas-pendidikan-alur",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Semua bermula saat sekolah **melapor**",
+  "sumber": "Sumber: PP 13/2020 Pasal 18 sampai 21",
+  "alt": "Ilustrasi \"Semua bermula saat sekolah melapor\": Sekolah melapor, Data peserta didik disabilitas; Pemerintah menetapkan, Lembaga penerima fasilitasi; Fasilitasi diberikan, Anggaran, sarana, pendidik, bertahap; Sekolah menyediakan, Akomodasi, dibantu ULD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah melapor",
+    "d": "Data peserta didik disabilitas",
+    "gambar": "a school principal handing a folder of data to an officer"
+   },
+   {
+    "n": 2,
+    "h": "Pemerintah menetapkan",
+    "d": "Lembaga penerima fasilitasi",
+    "gambar": "an officer stamping a document at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Fasilitasi diberikan",
+    "d": "Anggaran, sarana, pendidik, bertahap",
+    "gambar": "a truck delivering books, a ramp and learning tools to a school"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah menyediakan",
+    "d": "Akomodasi, dibantu ULD",
+    "gambar": "a teacher and a student in a wheelchair in an accessible classroom"
+   }
+  ]
+ }
+]

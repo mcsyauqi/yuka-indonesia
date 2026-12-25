@@ -1,0 +1,82 @@
+[
+ {
+  "id": "mutisme-selektif-tangga",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Berani bicara, **satu anak tangga** tiap kali",
+  "sumber": "Langkah bertahap, prinsip shaping",
+  "alt": "Ilustrasi \"Berani bicara, satu anak tangga tiap kali\": Merasa aman, Tanpa tuntutan bicara; Nonverbal, Mengangguk, menunjuk, melambai; Bunyi dan tulisan, Suara hewan, menulis; Satu kata, Kepada orang yang ia percaya; Kalimat, Dengan orang yang sama; Banyak orang, Di lebih banyak tempat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Merasa aman",
+    "d": "Tanpa tuntutan bicara",
+    "gambar": "a quiet girl drawing comfortably beside a smiling teacher"
+   },
+   {
+    "n": 2,
+    "h": "Nonverbal",
+    "d": "Mengangguk, menunjuk, melambai",
+    "gambar": "a girl waving her hand to a friend, mouth closed"
+   },
+   {
+    "n": 3,
+    "h": "Bunyi dan tulisan",
+    "d": "Suara hewan, menulis",
+    "gambar": "a girl playing with an animal hand puppet and a small notebook"
+   },
+   {
+    "n": 4,
+    "h": "Satu kata",
+    "d": "Kepada orang yang ia percaya",
+    "gambar": "a girl whispering to her teacher's ear"
+   },
+   {
+    "n": 5,
+    "h": "Kalimat",
+    "d": "Dengan orang yang sama",
+    "gambar": "a girl talking to her teacher at a small table"
+   },
+   {
+    "n": 6,
+    "h": "Banyak orang",
+    "d": "Di lebih banyak tempat",
+    "gambar": "a girl chatting with several children in a playground"
+   }
+  ]
+ },
+ {
+  "id": "mutisme-selektif-lakukan",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Beri **waktu**, jangan mendesak",
+  "sumber": "Sikap orang dewasa yang membantu",
+  "alt": "Ilustrasi \"Beri waktu, jangan mendesak\": Beri pilihan, Boleh menunjuk atau mengangguk; Tanggapi hangat, Tenang, tanpa heboh; Jangan mendesak, Mengulang pertanyaan; Jangan memaksa maju, Sediakan cara lain menjawab.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Beri pilihan",
+    "d": "Boleh menunjuk atau mengangguk",
+    "gambar": "a teacher offering two picture cards to a silent girl who points at one"
+   },
+   {
+    "n": 2,
+    "h": "Tanggapi hangat",
+    "d": "Tenang, tanpa heboh",
+    "gambar": "a father smiling calmly while his daughter whispers to him"
+   },
+   {
+    "n": 3,
+    "h": "Jangan mendesak",
+    "d": "Mengulang pertanyaan",
+    "gambar": "a woman leaning forward asking a shy girl who looks down"
+   },
+   {
+    "n": 4,
+    "h": "Jangan memaksa maju",
+    "d": "Sediakan cara lain menjawab",
+    "gambar": "a shy girl standing in front of a class looking at the floor"
+   }
+  ]
+ }
+]

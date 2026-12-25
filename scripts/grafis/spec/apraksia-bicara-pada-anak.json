@@ -1,0 +1,64 @@
+[
+ {
+  "id": "apraksia-beda",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Terdengar mirip, **sumber** masalahnya berbeda",
+  "sumber": "Sumber: NIDCD dan ASHA",
+  "alt": "Ilustrasi \"Terdengar mirip, sumber masalahnya berbeda\": Apraksia bicara, Otak sulit merencanakan gerak bicara; Keterlambatan bicara, Tahapan biasa, hanya lebih lambat; Disartria, Otot bicara lemah atau lumpuh.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Apraksia bicara",
+    "d": "Otak sulit merencanakan gerak bicara",
+    "gambar": "simple side view of a child's head with a visible brain and a tangled line going from the brain to the mouth"
+   },
+   {
+    "n": 2,
+    "h": "Keterlambatan bicara",
+    "d": "Tahapan biasa, hanya lebih lambat",
+    "gambar": "a small child walking on a path with stepping stones behind other children"
+   },
+   {
+    "n": 3,
+    "h": "Disartria",
+    "d": "Otot bicara lemah atau lumpuh",
+    "gambar": "a boy touching his own jaw while looking in a small hand mirror"
+   }
+  ]
+ },
+ {
+  "id": "apraksia-isyarat",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Mulut belajar lewat **sentuh** dan **lihat**",
+  "sumber": "Sumber: ASHA. Detail latihan dari terapis anak",
+  "alt": "Ilustrasi \"Mulut belajar lewat sentuh dan lihat\": Isyarat sentuhan, Jari di bibir saat bunyi \"p\"; Isyarat visual, Melihat cermin saat berkata; Bertahap, Suku kata, kata, lalu kalimat; Di rumah, Singkat dan menyenangkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Isyarat sentuhan",
+    "d": "Jari di bibir saat bunyi \"p\"",
+    "gambar": "a therapist touching her own lips with a finger while a child copies"
+   },
+   {
+    "n": 2,
+    "h": "Isyarat visual",
+    "d": "Melihat cermin saat berkata",
+    "gambar": "a child and a therapist looking at their mouths in a mirror"
+   },
+   {
+    "n": 3,
+    "h": "Bertahap",
+    "d": "Suku kata, kata, lalu kalimat",
+    "gambar": "a child climbing small steps made of blocks"
+   },
+   {
+    "n": 4,
+    "h": "Di rumah",
+    "d": "Singkat dan menyenangkan",
+    "gambar": "a mother and a child playing a short card game on a sofa"
+   }
+  ]
+ }
+]

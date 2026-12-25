@@ -1,0 +1,68 @@
+[
+ {
+  "id": "usia-koreksi-kategori",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Makin dini lahir, makin besar **selisihnya**",
+  "sumber": "Sumber: kategori WHO, selisih dari 40 minggu",
+  "alt": "Ilustrasi \"Makin dini lahir, makin besar selisihnya\": 32 sampai 37 minggu, Sedang sampai akhir. Selisih 3 sampai 8 minggu; 28 sampai kurang dari 32, Sangat prematur. Selisih 8 sampai 12 minggu; Kurang dari 28 minggu, Sangat sangat prematur. Lebih dari 12 minggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "32 sampai 37 minggu",
+    "d": "Sedang sampai akhir. Selisih 3 sampai 8 minggu",
+    "gambar": "a smiling mother in a long sleeved blouse and hijab holding a small sleeping baby wrapped in a blanket"
+   },
+   {
+    "n": 2,
+    "h": "28 sampai kurang dari 32",
+    "d": "Sangat prematur. Selisih 8 sampai 12 minggu",
+    "gambar": "a small baby in a knitted hat lying in an incubator, a nurse's hand beside"
+   },
+   {
+    "n": 3,
+    "h": "Kurang dari 28 minggu",
+    "d": "Sangat sangat prematur. Lebih dari 12 minggu",
+    "gambar": "a tiny baby in a knitted hat and blanket inside a closed incubator"
+   }
+  ]
+ },
+ {
+  "id": "usia-koreksi-rumus",
+  "tata": "angka",
+  "tema": "lavender",
+  "judul": "Usia 4 bulan, **dinilai** seperti 2 bulan",
+  "sumber": "Sumber: langkah AAP, contoh bayi lahir 32 minggu",
+  "alt": "Ilustrasi \"Usia 4 bulan, dinilai seperti 2 bulan\": Usia kehamilan saat lahir, 32 minggu, Contoh bayi; Lebih awal, 8 minggu, 40 dikurangi 32; Usia sejak lahir, 16 minggu, Sekitar 4 bulan; Usia koreksi, 8 minggu, 16 dikurangi 8, sekitar 2 bulan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Usia kehamilan saat lahir",
+    "d": "Contoh bayi",
+    "gambar": "a mother holding her newborn baby in a blanket",
+    "a": "32 minggu"
+   },
+   {
+    "n": 2,
+    "h": "Lebih awal",
+    "d": "40 dikurangi 32",
+    "gambar": "a wall calendar with a page being turned by a hand",
+    "a": "8 minggu"
+   },
+   {
+    "n": 3,
+    "h": "Usia sejak lahir",
+    "d": "Sekitar 4 bulan",
+    "gambar": "a four month old baby lying on tummy on a mat",
+    "a": "16 minggu"
+   },
+   {
+    "n": 4,
+    "h": "Usia koreksi",
+    "d": "16 dikurangi 8, sekitar 2 bulan",
+    "gambar": "a father smiling at a baby lying on a soft mat",
+    "a": "8 minggu"
+   }
+  ]
+ }
+]

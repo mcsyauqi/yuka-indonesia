@@ -1,0 +1,70 @@
+[
+ {
+  "id": "sindrom-rett-tahap",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Empat tahap yang datang **perlahan**",
+  "sumber": "Sumber: rentang usia dari NHS. Tiap anak bisa berbeda",
+  "alt": "Ilustrasi \"Empat tahap yang datang perlahan\": 1. Stagnasi, Mulai 6 sampai 18 bulan, melambat; 2. Kemunduran, Usia 1 sampai 4, tangan dan bicara; 3. Plateau, Mulai 2 sampai 10, kontak membaik; 4. Gerak menurun, Bertahun-tahun, otot kaku, skoliosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1. Stagnasi",
+    "d": "Mulai 6 sampai 18 bulan, melambat",
+    "gambar": "a baby girl sitting still on a mat with toys untouched beside her"
+   },
+   {
+    "n": 2,
+    "h": "2. Kemunduran",
+    "d": "Usia 1 sampai 4, tangan dan bicara",
+    "gambar": "a little girl with both hands clasped together, a toy cup lying in front of her"
+   },
+   {
+    "n": 3,
+    "h": "3. Plateau",
+    "d": "Mulai 2 sampai 10, kontak membaik",
+    "gambar": "a girl sitting and smiling at her mother, looking at each other"
+   },
+   {
+    "n": 4,
+    "h": "4. Gerak menurun",
+    "d": "Bertahun-tahun, otot kaku, skoliosis",
+    "gambar": "an older girl in a supportive wheelchair with her father beside"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-rett-tim",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Suaranya bisa lewat **tatapan** mata",
+  "sumber": "Sumber: NHS",
+  "alt": "Ilustrasi \"Suaranya bisa lewat tatapan mata\": Komunikasi, Papan gambar, teknologi tatapan; Gerak dan postur, Fisioterapi, posisi duduk; Kesehatan, Kejang, jantung, napas, gizi; Keseharian, Terapi musik dan air.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Papan gambar, teknologi tatapan",
+    "gambar": "a girl in a chair looking at a tablet screen with picture symbols on a stand"
+   },
+   {
+    "n": 2,
+    "h": "Gerak dan postur",
+    "d": "Fisioterapi, posisi duduk",
+    "gambar": "a physiotherapist supporting a girl sitting upright on a therapy bench"
+   },
+   {
+    "n": 3,
+    "h": "Kesehatan",
+    "d": "Kejang, jantung, napas, gizi",
+    "gambar": "a doctor checking a girl with a stethoscope over her shirt, mother beside"
+   },
+   {
+    "n": 4,
+    "h": "Keseharian",
+    "d": "Terapi musik dan air",
+    "gambar": "a girl listening to a woman playing guitar"
+   }
+  ]
+ }
+]

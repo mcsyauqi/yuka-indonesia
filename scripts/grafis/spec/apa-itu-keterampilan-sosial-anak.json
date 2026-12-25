@@ -1,0 +1,64 @@
+[
+ {
+  "id": "keterampilan-sosial-anak-enam",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Enam keterampilan, semua soal **orang lain**",
+  "sumber": "Rumusan Employment and Training Administration via Wikipedia",
+  "alt": "Ilustrasi \"Enam keterampilan, semua soal orang lain\": Koordinasi dan bimbingan, Menyesuaikan diri, membantu belajar; Negosiasi dan bujukan, Berdiskusi, mengajak dengan baik; Layanan dan kepekaan, Mencari cara membantu, peka reaksi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Koordinasi dan bimbingan",
+    "d": "Menyesuaikan diri, membantu belajar",
+    "gambar": "two children carrying a table together, one guiding the other"
+   },
+   {
+    "n": 2,
+    "h": "Negosiasi dan bujukan",
+    "d": "Berdiskusi, mengajak dengan baik",
+    "gambar": "two children agreeing with a handshake over a shared toy"
+   },
+   {
+    "n": 3,
+    "h": "Layanan dan kepekaan",
+    "d": "Mencari cara membantu, peka reaksi",
+    "gambar": "a girl comforting a sad friend with a hand on the shoulder"
+   }
+  ]
+ },
+ {
+  "id": "keterampilan-sosial-anak-langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Satu keterampilan, **latih** sampai mandiri",
+  "sumber": "Pilih satu situasi, latih bertahap, kurangi bantuan",
+  "alt": "Ilustrasi \"Satu keterampilan, latih sampai mandiri\": Pilih satu, Misalnya menunggu giliran; Contohkan, Kalimat pendek, gerakan jelas; Latih bersama, Permainan kecil dengan satu teman; Puji, Lalu kurangi bantuan pelan-pelan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih satu",
+    "d": "Misalnya menunggu giliran",
+    "gambar": "children waiting in line for a playground slide"
+   },
+   {
+    "n": 2,
+    "h": "Contohkan",
+    "d": "Kalimat pendek, gerakan jelas",
+    "gambar": "a mother showing how to give a toy to another child"
+   },
+   {
+    "n": 3,
+    "h": "Latih bersama",
+    "d": "Permainan kecil dengan satu teman",
+    "gambar": "two children playing a board game with a teacher beside"
+   },
+   {
+    "n": 4,
+    "h": "Puji",
+    "d": "Lalu kurangi bantuan pelan-pelan",
+    "gambar": "a teacher giving a thumbs up from a distance while children play by themselves"
+   }
+  ]
+ }
+]

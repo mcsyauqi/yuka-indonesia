@@ -1,0 +1,128 @@
+[
+ {
+  "id": "anak-autis-dokter-gigi-tujuh-langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Kunjungan lancar **disiapkan** dari rumah",
+  "sumber": "Sumber: NIDCR dan pedoman AAPD",
+  "alt": "Ilustrasi \"Kunjungan lancar disiapkan dari rumah\": Profil singkat, Komunikasi, pemicu, obat rutin; Cerita bergambar, Urutan sampai pulang; Latihan bermain, Hitung gigi, senter kecil; Kunjungan perkenalan, Tanpa tindakan; Jadwal yang sama, Petugas, ruang, jam; Tas kunjungan, Penutup telinga, benda kesayangan; Tutup dengan senang, Hadiah bukan makanan manis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Profil singkat",
+    "d": "Komunikasi, pemicu, obat rutin",
+    "gambar": "a mother filling a sheet with a small photo of her son"
+   },
+   {
+    "n": 2,
+    "h": "Cerita bergambar",
+    "d": "Urutan sampai pulang",
+    "gambar": "a mother and a boy reading a picture story about a dentist"
+   },
+   {
+    "n": 3,
+    "h": "Latihan bermain",
+    "d": "Hitung gigi, senter kecil",
+    "gambar": "a boy playing dentist with a teddy bear and a small flashlight"
+   },
+   {
+    "n": 4,
+    "h": "Kunjungan perkenalan",
+    "d": "Tanpa tindakan",
+    "gambar": "a boy meeting a friendly dentist in a clinic room"
+   },
+   {
+    "n": 5,
+    "h": "Jadwal yang sama",
+    "d": "Petugas, ruang, jam",
+    "gambar": "a wall calendar and a dentist waving at a door"
+   },
+   {
+    "n": 6,
+    "h": "Tas kunjungan",
+    "d": "Penutup telinga, benda kesayangan",
+    "gambar": "a bag with headphones, sunglasses and a teddy bear"
+   },
+   {
+    "n": 7,
+    "h": "Tutup dengan senang",
+    "d": "Hadiah bukan makanan manis",
+    "gambar": "a boy receiving a small toy car from a dentist"
+   }
+  ]
+ },
+ {
+  "id": "anak-autis-dokter-gigi-tahap-desensitisasi",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Naik satu tahap bila sudah **nyaman**",
+  "sumber": "Sumber: NIDCR; Star dkk., Pediatric Dentistry 2023",
+  "alt": "Ilustrasi \"Naik satu tahap bila sudah nyaman\": 1. Ruang tunggu; 2. Ruang periksa; 3. Duduk di kursi; 4. Kursi digerakkan; 5. Lampu dinyalakan; 6. Membuka mulut; 7. Kaca mulut, Gigi disentuh pelan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1. Ruang tunggu",
+    "gambar": "a boy and his mother sitting in a dental waiting room"
+   },
+   {
+    "n": 2,
+    "h": "2. Ruang periksa",
+    "gambar": "a boy standing at the door of a dental room looking in"
+   },
+   {
+    "n": 3,
+    "h": "3. Duduk di kursi",
+    "gambar": "a boy sitting on a dental chair with his teddy bear"
+   },
+   {
+    "n": 4,
+    "h": "4. Kursi digerakkan",
+    "gambar": "a dental chair leaning back slowly with a boy smiling"
+   },
+   {
+    "n": 5,
+    "h": "5. Lampu dinyalakan",
+    "gambar": "a boy with sunglasses under a dental lamp"
+   },
+   {
+    "n": 6,
+    "h": "6. Membuka mulut",
+    "gambar": "a boy opening his mouth wide, dentist smiling"
+   },
+   {
+    "n": 7,
+    "h": "7. Kaca mulut",
+    "d": "Gigi disentuh pelan",
+    "gambar": "a dentist holding a small mouth mirror near a boy's teeth"
+   }
+  ]
+ },
+ {
+  "id": "anak-autis-dokter-gigi-tell-show-do",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Jelaskan, perlihatkan, **baru** lakukan",
+  "sumber": "Sumber: AAPD dan NIDCR",
+  "alt": "Ilustrasi \"Jelaskan, perlihatkan, baru lakukan\": Tell, jelaskan, \"Gigimu dihitung pakai kaca kecil.\"; Show, perlihatkan, Anak menyentuh alatnya; Do, lakukan, Sama persis, tanpa kejutan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tell, jelaskan",
+    "d": "\"Gigimu dihitung pakai kaca kecil.\"",
+    "gambar": "a dentist talking to a boy with friendly hand gestures"
+   },
+   {
+    "n": 2,
+    "h": "Show, perlihatkan",
+    "d": "Anak menyentuh alatnya",
+    "gambar": "a boy touching a small mouth mirror held by a dentist"
+   },
+   {
+    "n": 3,
+    "h": "Do, lakukan",
+    "d": "Sama persis, tanpa kejutan",
+    "gambar": "a dentist gently counting a boy's teeth"
+   }
+  ]
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "rapor-abk-alur",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Rapor yang **menceritakan** kemajuan",
+  "sumber": "Dari tujuan belajar sampai pertemuan orang tua",
+  "alt": "Ilustrasi \"Rapor yang menceritakan kemajuan\": Ambil tujuan PPI, Untuk semester ini; Kumpulkan bukti, Portofolio dan observasi; Diskusi tim, Samakan penilaian; Tulis deskripsi, Capaian dan tingkat bantuan; Periksa ulang, Tanpa label negatif; Bahas bersama, Bukan hanya diserahkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ambil tujuan PPI",
+    "d": "Untuk semester ini",
+    "gambar": "a teacher taking a paper from a folder at her desk"
+   },
+   {
+    "n": 2,
+    "h": "Kumpulkan bukti",
+    "d": "Portofolio dan observasi",
+    "gambar": "drawings, worksheets and photos spread on a table"
+   },
+   {
+    "n": 3,
+    "h": "Diskusi tim",
+    "d": "Samakan penilaian",
+    "gambar": "three teachers talking around a table"
+   },
+   {
+    "n": 4,
+    "h": "Tulis deskripsi",
+    "d": "Capaian dan tingkat bantuan",
+    "gambar": "a teacher typing on a laptop, a pen and notes beside"
+   },
+   {
+    "n": 5,
+    "h": "Periksa ulang",
+    "d": "Tanpa label negatif",
+    "gambar": "a teacher checking a paper with a magnifying glass"
+   },
+   {
+    "n": 6,
+    "h": "Bahas bersama",
+    "d": "Bukan hanya diserahkan",
+    "gambar": "a teacher talking warmly with a mother and a father at a school desk"
+   }
+  ]
+ }
+]

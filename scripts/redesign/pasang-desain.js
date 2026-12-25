@@ -19,8 +19,9 @@ const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const cssFile = path.join(ROOT, 'assets', 'css', 'style.min.css');
-const VER = crypto.createHash('md5').update(fs.readFileSync(cssFile)).digest('hex').slice(0, 8);
-const jsVer = crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'assets', 'js', 'main.min.js'))).digest('hex').slice(0, 8);
+const lf = (f) => fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n'); // sidik sama di Windows dan Linux
+const VER = crypto.createHash('md5').update(lf(cssFile)).digest('hex').slice(0, 8);
+const jsVer = crypto.createHash('md5').update(lf(path.join(ROOT, 'assets', 'js', 'main.min.js'))).digest('hex').slice(0, 8);
 
 const GAYA = `<link data-gaya rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link data-gaya rel="preload" href="/assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>

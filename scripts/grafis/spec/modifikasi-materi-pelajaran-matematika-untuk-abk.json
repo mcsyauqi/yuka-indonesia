@@ -1,0 +1,48 @@
+[
+ {
+  "id": "matematika-abk-kpa",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Benda dulu, **angka** belakangan",
+  "sumber": "Contoh untuk penjumlahan 3 + 2",
+  "alt": "Ilustrasi \"Benda dulu, angka belakangan\": Konkret, Gabungkan 3 dan 2 tutup botol; Gambar, 3 lingkaran dan 2 lingkaran; Simbol, Menulis 3 + 2 = 5; Benda dikurangi, Hanya memeriksa jawaban; Gambar dikurangi, Cukup tanda garis; Mandiri, Simbol saja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konkret",
+    "d": "Gabungkan 3 dan 2 tutup botol",
+    "gambar": "a boy counting five bottle caps on a table, three yellow and two navy"
+   },
+   {
+    "n": 2,
+    "h": "Gambar",
+    "d": "3 lingkaran dan 2 lingkaran",
+    "gambar": "a girl drawing five circles on a sheet of paper"
+   },
+   {
+    "n": 3,
+    "h": "Simbol",
+    "d": "Menulis 3 + 2 = 5",
+    "gambar": "a boy writing on a small whiteboard, seen from behind"
+   },
+   {
+    "n": 4,
+    "h": "Benda dikurangi",
+    "d": "Hanya memeriksa jawaban",
+    "gambar": "a boy pushing a small jar of bottle caps aside while writing"
+   },
+   {
+    "n": 5,
+    "h": "Gambar dikurangi",
+    "d": "Cukup tanda garis",
+    "gambar": "a hand drawing five short tally lines on paper"
+   },
+   {
+    "n": 6,
+    "h": "Mandiri",
+    "d": "Simbol saja",
+    "gambar": "a proud girl finishing a worksheet alone"
+   }
+  ]
+ }
+]

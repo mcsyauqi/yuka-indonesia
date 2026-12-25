@@ -1,0 +1,42 @@
+[
+ {
+  "id": "melatih-anak-abk-naik-transportasi-umum-diagram",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Pendamping **mundur** selangkah demi selangkah",
+  "sumber": "Naik tahap bila langkah sebelumnya sudah lancar",
+  "alt": "Ilustrasi \"Pendamping mundur selangkah demi selangkah\": Didampingi penuh, Duduk di samping; Menjaga jarak, Duduk di bangku lain; Bertemu di titik, Halte awal dan tujuan; Kabar lewat telepon, Saat berangkat dan tiba; Mandiri, Kartu identitas, nomor penting.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Didampingi penuh",
+    "d": "Duduk di samping",
+    "gambar": "a mother and a teenage boy sitting side by side in a bus"
+   },
+   {
+    "n": 2,
+    "h": "Menjaga jarak",
+    "d": "Duduk di bangku lain",
+    "gambar": "a teenage boy sitting in a bus, his mother two rows behind"
+   },
+   {
+    "n": 3,
+    "h": "Bertemu di titik",
+    "d": "Halte awal dan tujuan",
+    "gambar": "a mother waiting at a bus stop while a boy gets off the bus"
+   },
+   {
+    "n": 4,
+    "h": "Kabar lewat telepon",
+    "d": "Saat berangkat dan tiba",
+    "gambar": "a teenage boy at a bus stop sending a message on his phone"
+   },
+   {
+    "n": 5,
+    "h": "Mandiri",
+    "d": "Kartu identitas, nomor penting",
+    "gambar": "a confident teenage boy with a lanyard card stepping into a bus"
+   }
+  ]
+ }
+]

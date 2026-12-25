@@ -1,0 +1,122 @@
+[
+ {
+  "id": "mengukur-kemajuan-belajar-anak-disabilitas-intelektual-ranah",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Kemajuan bukan hanya **nilai** pelajaran",
+  "sumber": "Pembagian umum perilaku adaptif",
+  "alt": "Ilustrasi \"Kemajuan bukan hanya nilai pelajaran\": Konseptual, Bahasa, uang, dan waktu; Sosial, Berteman, aturan, emosi; Praktis, Merawat diri, bepergian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konseptual",
+    "d": "Bahasa, uang, dan waktu",
+    "gambar": "a girl with Down syndrome counting coins beside a clock without numbers"
+   },
+   {
+    "n": 2,
+    "h": "Sosial",
+    "d": "Berteman, aturan, emosi",
+    "gambar": "a boy with Down syndrome playing a board game with two friends"
+   },
+   {
+    "n": 3,
+    "h": "Praktis",
+    "d": "Merawat diri, bepergian",
+    "gambar": "a girl with Down syndrome tying her shoes near a school bag"
+   }
+  ]
+ },
+ {
+  "id": "mengukur-kemajuan-belajar-anak-disabilitas-intelektual-langkah",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Mengisi air pun terdiri dari **enam langkah**",
+  "sumber": "Contoh analisis tugas, dicatat satu per satu",
+  "alt": "Ilustrasi \"Mengisi air pun terdiri dari enam langkah\": Ambil wadah, Bawa ke dispenser; Letakkan, Tepat di bawah keran; Tekan keran, Air dingin, tahan; Amati batas, Lepas saat sampai garis; Bawa wadah, Dengan dua tangan; Rapikan, Lap tetesan air.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ambil wadah",
+    "d": "Bawa ke dispenser",
+    "gambar": "a boy taking a yellow cup from a shelf"
+   },
+   {
+    "n": 2,
+    "h": "Letakkan",
+    "d": "Tepat di bawah keran",
+    "gambar": "a yellow cup standing under the tap of a water dispenser"
+   },
+   {
+    "n": 3,
+    "h": "Tekan keran",
+    "d": "Air dingin, tahan",
+    "gambar": "a hand pressing a blue tap, water flowing into a yellow cup"
+   },
+   {
+    "n": 4,
+    "h": "Amati batas",
+    "d": "Lepas saat sampai garis",
+    "gambar": "a cup filled with water up to a line, a boy looking closely"
+   },
+   {
+    "n": 5,
+    "h": "Bawa wadah",
+    "d": "Dengan dua tangan",
+    "gambar": "a boy carrying a cup carefully with both hands"
+   },
+   {
+    "n": 6,
+    "h": "Rapikan",
+    "d": "Lap tetesan air",
+    "gambar": "a boy wiping a table with a cloth"
+   }
+  ]
+ },
+ {
+  "id": "mengukur-kemajuan-belajar-anak-disabilitas-intelektual-bantuan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Makin sedikit **bantuan**, makin mandiri",
+  "sumber": "Contoh saat mengisi air",
+  "alt": "Ilustrasi \"Makin sedikit bantuan, makin mandiri\": Fisik penuh, Tangan anak dituntun; Fisik sebagian, Sentuhan ringan di siku; Contoh, Diperagakan lebih dulu; Lisan, \"Tekan keran biru\"; Isyarat, Menunjuk keran; Mandiri, Sendiri sampai selesai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisik penuh",
+    "d": "Tangan anak dituntun",
+    "gambar": "a teacher guiding a boy's hand on a water dispenser tap"
+   },
+   {
+    "n": 2,
+    "h": "Fisik sebagian",
+    "d": "Sentuhan ringan di siku",
+    "gambar": "a teacher lightly touching a boy's elbow near a water dispenser"
+   },
+   {
+    "n": 3,
+    "h": "Contoh",
+    "d": "Diperagakan lebih dulu",
+    "gambar": "a teacher pressing a dispenser tap while a boy watches"
+   },
+   {
+    "n": 4,
+    "h": "Lisan",
+    "d": "\"Tekan keran biru\"",
+    "gambar": "a teacher speaking to a boy who stands at a water dispenser"
+   },
+   {
+    "n": 5,
+    "h": "Isyarat",
+    "d": "Menunjuk keran",
+    "gambar": "a teacher pointing at a water dispenser from a distance"
+   },
+   {
+    "n": 6,
+    "h": "Mandiri",
+    "d": "Sendiri sampai selesai",
+    "gambar": "a proud boy holding a full cup alone beside a water dispenser"
+   }
+  ]
+ }
+]

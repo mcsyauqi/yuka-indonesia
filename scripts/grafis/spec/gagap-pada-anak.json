@@ -1,0 +1,79 @@
+[
+ {
+  "id": "gagap-jenis",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Gagap tidak hanya **mengulang** kata",
+  "sumber": "Sumber: contoh dari NHS dan MedlinePlus",
+  "alt": "Ilustrasi \"Gagap tidak hanya mengulang kata\": Pengulangan, Bunyi atau suku kata diulang (ucapan ma-ma-mau); Pemanjangan, Bunyi dibuat lebih panjang (ucapan mmmmau); Blok, Tersangkut, tanpa suara (ucapan ...); Perilaku penyerta, Mata berkedip, bibir gemetar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pengulangan",
+    "d": "Bunyi atau suku kata diulang",
+    "gambar": "a boy talking happily with his mouth open",
+    "b": "**ma-ma**-mau"
+   },
+   {
+    "n": 2,
+    "h": "Pemanjangan",
+    "d": "Bunyi dibuat lebih panjang",
+    "gambar": "a girl talking with her lips pressed together",
+    "b": "**mmmm**au"
+   },
+   {
+    "n": 3,
+    "h": "Blok",
+    "d": "Tersangkut, tanpa suara",
+    "gambar": "a boy with his mouth open, one hand on his chest, looking puzzled",
+    "b": "**...**"
+   },
+   {
+    "n": 4,
+    "h": "Perilaku penyerta",
+    "d": "Mata berkedip, bibir gemetar",
+    "gambar": "a boy blinking tightly, small motion lines beside his head"
+   }
+  ]
+ },
+ {
+  "id": "gagap-kapan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Lima tanda untuk **memeriksakan** gagap",
+  "sumber": "Sumber: NIDCD, MedlinePlus, dan NHS",
+  "alt": "Ilustrasi \"Lima tanda untuk memeriksakan gagap\": 3 sampai 6 bulan lebih, Tidak kunjung membaik; Tampak bergulat, Tegang atau malu saat bicara; Riwayat keluarga, Ada yang juga gagap; Blok beberapa detik, Kata tersangkut cukup lama; Lewat usia 6 tahun, Lebih mungkin menetap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "3 sampai 6 bulan lebih",
+    "d": "Tidak kunjung membaik",
+    "gambar": "a mother turning pages of a calendar while her son talks"
+   },
+   {
+    "n": 2,
+    "h": "Tampak bergulat",
+    "d": "Tegang atau malu saat bicara",
+    "gambar": "a shy boy talking to his mother, holding his shirt"
+   },
+   {
+    "n": 3,
+    "h": "Riwayat keluarga",
+    "d": "Ada yang juga gagap",
+    "gambar": "a grandfather, a father and a son sitting together on a sofa"
+   },
+   {
+    "n": 4,
+    "h": "Blok beberapa detik",
+    "d": "Kata tersangkut cukup lama",
+    "gambar": "a boy pausing in the middle of talking, a stopwatch without numbers beside him"
+   },
+   {
+    "n": 5,
+    "h": "Lewat usia 6 tahun",
+    "d": "Lebih mungkin menetap",
+    "gambar": "a school boy talking in front of his class"
+   }
+  ]
+ }
+]

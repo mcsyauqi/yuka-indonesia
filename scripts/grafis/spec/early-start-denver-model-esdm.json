@@ -1,0 +1,76 @@
+[
+ {
+  "id": "esdm-rutinitas",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Belajar terselip di dalam **permainan**",
+  "sumber": "Pola kegiatan bersama dalam ESDM",
+  "alt": "Ilustrasi \"Belajar terselip di dalam permainan\": Ikuti minat anak, Mainan yang ia pilih; Bangun permainan, Orang dewasa ikut bermain; Sisipkan tujuan, Meniru, menunjuk, bergantian; Variasikan, Belajar hal baru; Tutup dan pindah, Anak memilih berikutnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ikuti minat anak",
+    "d": "Mainan yang ia pilih",
+    "gambar": "a therapist watching a toddler who reaches for a toy drum"
+   },
+   {
+    "n": 2,
+    "h": "Bangun permainan",
+    "d": "Orang dewasa ikut bermain",
+    "gambar": "a therapist and a toddler drumming together on the floor"
+   },
+   {
+    "n": 3,
+    "h": "Sisipkan tujuan",
+    "d": "Meniru, menunjuk, bergantian",
+    "gambar": "a toddler pointing at a drum stick held by a therapist"
+   },
+   {
+    "n": 4,
+    "h": "Variasikan",
+    "d": "Belajar hal baru",
+    "gambar": "a toddler and a therapist drumming on pots and a box"
+   },
+   {
+    "n": 5,
+    "h": "Tutup dan pindah",
+    "d": "Anak memilih berikutnya",
+    "gambar": "a toddler putting a drum into a toy box and looking at a ball"
+   }
+  ]
+ },
+ {
+  "id": "esdm-ranah",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Yang dilatih saat **bermain** bersama",
+  "sumber": "Ranah sasaran ESDM, sosial dan bermain digabung",
+  "alt": "Ilustrasi \"Yang dilatih saat bermain bersama\": Meniru, Gerakan, bunyi, cara bermain; Nonverbal, Menunjuk dan menatap; Verbal, Kata pertama, meminta; Sosial, Berbagi emosi, bergantian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Meniru",
+    "d": "Gerakan, bunyi, cara bermain",
+    "gambar": "a toddler and a woman both raising their arms, mirroring each other"
+   },
+   {
+    "n": 2,
+    "h": "Nonverbal",
+    "d": "Menunjuk dan menatap",
+    "gambar": "a toddler pointing at a bird while looking at his father"
+   },
+   {
+    "n": 3,
+    "h": "Verbal",
+    "d": "Kata pertama, meminta",
+    "gambar": "a toddler asking for an apple held by his mother"
+   },
+   {
+    "n": 4,
+    "h": "Sosial",
+    "d": "Berbagi emosi, bergantian",
+    "gambar": "a toddler rolling a ball to a laughing woman"
+   }
+  ]
+ }
+]

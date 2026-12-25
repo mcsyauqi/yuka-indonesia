@@ -1,0 +1,58 @@
+[
+ {
+  "id": "gangguan-bahasa-beda",
+  "tata": "belah",
+  "tema": "navy",
+  "judul": "Yang satu sulit **paham**, yang satu sulit **menyampaikan**",
+  "sumber": "Sumber: MedlinePlus dan ASHA",
+  "alt": "Ilustrasi \"Yang satu sulit paham, yang satu sulit menyampaikan\": Reseptif, Sulit mengerti ucapan dan mengikuti perintah; Ekspresif, Sering lupa kata, sulit merangkai kalimat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Reseptif",
+    "d": "Sulit mengerti ucapan dan mengikuti perintah",
+    "gambar": "a puzzled boy listening to a teacher who points at a shelf"
+   },
+   {
+    "n": 2,
+    "h": "Ekspresif",
+    "d": "Sering lupa kata, sulit merangkai kalimat",
+    "gambar": "a girl trying to say something with a thought cloud containing a ball and a cat, hand on chin"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-bahasa-evaluasi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Cek **pendengaran** sebelum tes bahasa",
+  "sumber": "Sumber: NIDCD dan MedlinePlus",
+  "alt": "Ilustrasi \"Cek pendengaran sebelum tes bahasa\": Catat kekhawatiran, Kata dan perintah yang belum dipahami; Dokter anak, Minta rujukan terapis wicara; Tes pendengaran, Audiometri; Evaluasi bahasa, Pengamatan, wawancara, tes.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat kekhawatiran",
+    "d": "Kata dan perintah yang belum dipahami",
+    "gambar": "a mother writing notes while her child plays with blocks"
+   },
+   {
+    "n": 2,
+    "h": "Dokter anak",
+    "d": "Minta rujukan terapis wicara",
+    "gambar": "a pediatrician talking with a father and a daughter"
+   },
+   {
+    "n": 3,
+    "h": "Tes pendengaran",
+    "d": "Audiometri",
+    "gambar": "a child with headphones raising a hand during a hearing test"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi bahasa",
+    "d": "Pengamatan, wawancara, tes",
+    "gambar": "a therapist showing a picture book to a child at a small table"
+   }
+  ]
+ }
+]

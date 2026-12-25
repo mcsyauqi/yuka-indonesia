@@ -1,0 +1,132 @@
+[
+ {
+  "id": "toilet-kesiapan",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Siap dilihat dari **tanda**, bukan umur",
+  "sumber": "Sumber: American Academy of Pediatrics",
+  "alt": "Ilustrasi \"Siap dilihat dari tanda, bukan umur\": Tubuh, Kering minimal dua jam; Pemahaman, Mengikuti instruksi sederhana; Kemauan, Mau mencoba tanpa ditekan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tubuh",
+    "d": "Kering minimal dua jam",
+    "gambar": "a dressed toddler walking by himself toward a bathroom door"
+   },
+   {
+    "n": 2,
+    "h": "Pemahaman",
+    "d": "Mengikuti instruksi sederhana",
+    "gambar": "a toddler listening to his mother who points to a bathroom door"
+   },
+   {
+    "n": 3,
+    "h": "Kemauan",
+    "d": "Mau mencoba tanpa ditekan",
+    "gambar": "a dressed toddler happily pointing at a small yellow potty chair"
+   }
+  ]
+ },
+ {
+  "id": "toilet-jadwal",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Catatan kecil **membuka** polanya",
+  "sumber": "Untuk melihat pola, bukan menilai anak",
+  "alt": "Ilustrasi \"Catatan kecil membuka polanya\": Bangun tidur, Kering atau basah?; Tiap dua jam, Hasil saat diajak ke toilet; Setelah makan, Pola waktu buang air; Sore hari, Jumlah kejadian basah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bangun tidur",
+    "d": "Kering atau basah?",
+    "gambar": "a toddler in pajamas sitting up in bed, morning sun"
+   },
+   {
+    "n": 2,
+    "h": "Tiap dua jam",
+    "d": "Hasil saat diajak ke toilet",
+    "gambar": "a wall clock without numbers beside a bathroom door"
+   },
+   {
+    "n": 3,
+    "h": "Setelah makan",
+    "d": "Pola waktu buang air",
+    "gambar": "an empty plate and a glass of water on a dining table"
+   },
+   {
+    "n": 4,
+    "h": "Sore hari",
+    "d": "Jumlah kejadian basah",
+    "gambar": "a mother writing in a small notebook in the evening"
+   }
+  ]
+ },
+ {
+  "id": "toilet-tahapan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Ulangi sampai **stabil**, baru naik tahap",
+  "sumber": "Tiap tahap diulang sampai stabil",
+  "alt": "Ilustrasi \"Ulangi sampai stabil, baru naik tahap\": Mengenalkan, Kamar mandi dan isyaratnya; Menjadwalkan, Pada jam yang tetap; Mengenali sinyal, Menyampaikan sebelum terjadi; Kurangi bantuan, Sampai bisa sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengenalkan",
+    "d": "Kamar mandi dan isyaratnya",
+    "gambar": "a father showing a clean bathroom to his dressed toddler"
+   },
+   {
+    "n": 2,
+    "h": "Menjadwalkan",
+    "d": "Pada jam yang tetap",
+    "gambar": "a mother holding her toddler's hand walking to the bathroom, a clock on the wall"
+   },
+   {
+    "n": 3,
+    "h": "Mengenali sinyal",
+    "d": "Menyampaikan sebelum terjadi",
+    "gambar": "a dressed toddler tugging his mother's sleeve and pointing at a door"
+   },
+   {
+    "n": 4,
+    "h": "Kurangi bantuan",
+    "d": "Sampai bisa sendiri",
+    "gambar": "a dressed child washing his hands alone at a sink on a step stool"
+   }
+  ]
+ },
+ {
+  "id": "toilet-hambatan",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Mundur itu **biasa**, cari sebabnya",
+  "sumber": "Hentikan dan hubungi tenaga kesehatan bila ada nyeri atau darah",
+  "alt": "Ilustrasi \"Mundur itu biasa, cari sebabnya\": Menolak masuk, Kurangi pemicu, mulai dari pintu; Duduk, tidak keluar, Pakai pijakan kaki; Berhasil, lalu mundur, Kembali ke tahap sebelumnya; Hanya bisa di rumah, Samakan langkah dengan guru.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menolak masuk",
+    "d": "Kurangi pemicu, mulai dari pintu",
+    "gambar": "a child standing at a bathroom door covering his ears"
+   },
+   {
+    "n": 2,
+    "h": "Duduk, tidak keluar",
+    "d": "Pakai pijakan kaki",
+    "gambar": "a small step stool in front of a toilet with a child seat"
+   },
+   {
+    "n": 3,
+    "h": "Berhasil, lalu mundur",
+    "d": "Kembali ke tahap sebelumnya",
+    "gambar": "a mother hugging her sad dressed toddler"
+   },
+   {
+    "n": 4,
+    "h": "Hanya bisa di rumah",
+    "d": "Samakan langkah dengan guru",
+    "gambar": "a mother and a teacher sharing a picture card at a school door"
+   }
+  ]
+ }
+]

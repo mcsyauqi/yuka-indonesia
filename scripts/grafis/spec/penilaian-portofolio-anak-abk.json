@@ -1,0 +1,48 @@
+[
+ {
+  "id": "portofolio-siklus",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Karya anak jadi **bukti** kemajuannya",
+  "sumber": "Dari tujuan belajar sampai rencana berikutnya",
+  "alt": "Ilustrasi \"Karya anak jadi bukti kemajuannya\": Tentukan tujuan, Dua sampai empat saja; Kumpulkan bukti, Karya, foto, rekaman; Beri keterangan, Tanggal dan tingkat bantuan; Nilai bukti, Skala yang sama terus; Bahas bersama, Dengan orang tua; Sesuaikan, Untuk periode berikutnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tentukan tujuan",
+    "d": "Dua sampai empat saja",
+    "gambar": "a teacher sticking three blank star cards on a board"
+   },
+   {
+    "n": 2,
+    "h": "Kumpulkan bukti",
+    "d": "Karya, foto, rekaman",
+    "gambar": "a girl putting her painting into a big folder"
+   },
+   {
+    "n": 3,
+    "h": "Beri keterangan",
+    "d": "Tanggal dan tingkat bantuan",
+    "gambar": "a hand writing a small label on the back of a drawing"
+   },
+   {
+    "n": 4,
+    "h": "Nilai bukti",
+    "d": "Skala yang sama terus",
+    "gambar": "a teacher comparing two drawings of a house, one simple and one detailed"
+   },
+   {
+    "n": 5,
+    "h": "Bahas bersama",
+    "d": "Dengan orang tua",
+    "gambar": "parents and a teacher looking at an open album of drawings"
+   },
+   {
+    "n": 6,
+    "h": "Sesuaikan",
+    "d": "Untuk periode berikutnya",
+    "gambar": "a teacher moving a small flag on a path drawing on the wall"
+   }
+  ]
+ }
+]

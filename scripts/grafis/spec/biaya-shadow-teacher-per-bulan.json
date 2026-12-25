@@ -1,0 +1,110 @@
+[
+ {
+  "id": "biaya-shadow-teacher-per-bulan-model",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Siapa yang merekrut, **menentukan** biayanya",
+  "sumber": "Model kerja menentukan apa saja yang termasuk",
+  "alt": "Ilustrasi \"Siapa yang merekrut, menentukan biayanya\": Melalui lembaga, Ada supervisor dan pengganti; Direkrut keluarga, Urus kontrak dan cuti sendiri; Dari sekolah atau ULD, Bagian akomodasi yang layak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Melalui lembaga",
+    "d": "Ada supervisor dan pengganti",
+    "gambar": "a supervisor introducing a young assistant teacher to parents"
+   },
+   {
+    "n": 2,
+    "h": "Direkrut keluarga",
+    "d": "Urus kontrak dan cuti sendiri",
+    "gambar": "a mother shaking hands with a young assistant teacher at home"
+   },
+   {
+    "n": 3,
+    "h": "Dari sekolah atau ULD",
+    "d": "Bagian akomodasi yang layak",
+    "gambar": "a school assistant sitting beside a student in class"
+   }
+  ]
+ },
+ {
+  "id": "biaya-shadow-teacher-per-bulan-rumus",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Bandingkan **total**, bukan tarif dasarnya",
+  "sumber": "Isi dengan angka dari penawaran tertulis",
+  "alt": "Ilustrasi \"Bandingkan total, bukan tarif dasarnya\": Jam per hari, Termasuk serah terima; Hari efektif, Ikuti kalender sekolah; Tarif dasar, Per jam, hari, atau bulan; Biaya pokok, Jam x hari x tarif; Komponen tambahan, Transport, makan, supervisi; Total per bulan, Pokok ditambah tambahan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jam per hari",
+    "d": "Termasuk serah terima",
+    "gambar": "a clock without numbers above a school gate, a child arriving with an assistant"
+   },
+   {
+    "n": 2,
+    "h": "Hari efektif",
+    "d": "Ikuti kalender sekolah",
+    "gambar": "a wall calendar with several days marked yellow"
+   },
+   {
+    "n": 3,
+    "h": "Tarif dasar",
+    "d": "Per jam, hari, atau bulan",
+    "gambar": "a hand holding a price tag without text and a coin"
+   },
+   {
+    "n": 4,
+    "h": "Biaya pokok",
+    "d": "Jam x hari x tarif",
+    "gambar": "a calculator with blank keys beside stacks of coins"
+   },
+   {
+    "n": 5,
+    "h": "Komponen tambahan",
+    "d": "Transport, makan, supervisi",
+    "gambar": "a motorbike, a lunch box and a clipboard"
+   },
+   {
+    "n": 6,
+    "h": "Total per bulan",
+    "d": "Pokok ditambah tambahan",
+    "gambar": "a father and a mother counting money at a table with a notebook"
+   }
+  ]
+ },
+ {
+  "id": "biaya-shadow-teacher-per-bulan-fading",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Pendamping yang baik makin **jarang** dibutuhkan",
+  "sumber": "Rencana mengurangi pendampingan bertahap",
+  "alt": "Ilustrasi \"Pendamping yang baik makin jarang dibutuhkan\": Fase 1: adaptasi, Hampir seluruh kegiatan; Fase 2: terarah, Pelajaran yang menantang; Fase 3: dari jauh, Mengamati dari belakang; Fase 4: konsultasi, Kunjungan berkala.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fase 1: adaptasi",
+    "d": "Hampir seluruh kegiatan",
+    "gambar": "an assistant teacher sitting close beside a boy at a desk"
+   },
+   {
+    "n": 2,
+    "h": "Fase 2: terarah",
+    "d": "Pelajaran yang menantang",
+    "gambar": "an assistant teacher helping a boy with one task"
+   },
+   {
+    "n": 3,
+    "h": "Fase 3: dari jauh",
+    "d": "Mengamati dari belakang",
+    "gambar": "an assistant teacher standing at the back of a classroom"
+   },
+   {
+    "n": 4,
+    "h": "Fase 4: konsultasi",
+    "d": "Kunjungan berkala",
+    "gambar": "a boy working happily with friends, an assistant waving from the door"
+   }
+  ]
+ }
+]

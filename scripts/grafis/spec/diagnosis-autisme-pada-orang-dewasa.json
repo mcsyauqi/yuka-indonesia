@@ -1,0 +1,64 @@
+[
+ {
+  "id": "autisme-dewasa-tanda",
+  "tata": "lapis",
+  "tema": "navy",
+  "judul": "Tandanya bisa **tersamar** sampai dewasa",
+  "sumber": "Sumber: NHS",
+  "alt": "Ilustrasi \"Tandanya bisa tersamar sampai dewasa\": Sosial, Sulit membaca ekspresi dan nada; Rutinitas, Gelisah saat rutinitas berubah; Sensorik, Peka suara dan cahaya, lelah masking.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sosial",
+    "d": "Sulit membaca ekspresi dan nada",
+    "gambar": "a young man standing apart from a group of chatting people at a party"
+   },
+   {
+    "n": 2,
+    "h": "Rutinitas",
+    "d": "Gelisah saat rutinitas berubah",
+    "gambar": "a woman arranging her desk items in a perfectly straight order"
+   },
+   {
+    "n": 3,
+    "h": "Sensorik",
+    "d": "Peka suara dan cahaya, lelah masking",
+    "gambar": "a man in an office covering his ears under bright lights"
+   }
+  ]
+ },
+ {
+  "id": "autisme-dewasa-asesmen",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Diagnosis dimulai dari **catatan** sendiri",
+  "sumber": "Sumber: NHS dan NIMH, disesuaikan untuk Indonesia",
+  "alt": "Ilustrasi \"Diagnosis dimulai dari catatan sendiri\": Catat pengalaman, Sejak kecil sampai sekarang; Konsultasi awal, Minta rujukan psikiater atau psikolog; Asesmen, Kuesioner, riwayat, keterangan keluarga; Laporan, Kekuatan dan kebutuhan dukungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat pengalaman",
+    "d": "Sejak kecil sampai sekarang",
+    "gambar": "a woman writing in a journal at a desk with old childhood photos"
+   },
+   {
+    "n": 2,
+    "h": "Konsultasi awal",
+    "d": "Minta rujukan psikiater atau psikolog",
+    "gambar": "a man talking with a female doctor in a clinic"
+   },
+   {
+    "n": 3,
+    "h": "Asesmen",
+    "d": "Kuesioner, riwayat, keterangan keluarga",
+    "gambar": "a psychologist interviewing a young man with his mother beside"
+   },
+   {
+    "n": 4,
+    "h": "Laporan",
+    "d": "Kekuatan dan kebutuhan dukungan",
+    "gambar": "a psychologist handing a report folder to a smiling woman"
+   }
+  ]
+ }
+]

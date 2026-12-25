@@ -1,0 +1,36 @@
+[
+ {
+  "id": "sibling-anak-berkebutuhan-khusus-diagram",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Saudaranya juga **butuh** didengar",
+  "sumber": "Empat kebutuhan saudara kandung ABK",
+  "alt": "Ilustrasi \"Saudaranya juga butuh didengar\": Informasi jujur, Sesuai usia, boleh bertanya; Waktu khusus, Rutin berdua, walau singkat; Ruang perasaan, Boleh kesal atau cemburu; Teman senasib, Lewat kelompok sibling.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Informasi jujur",
+    "d": "Sesuai usia, boleh bertanya",
+    "gambar": "a father explaining something to his daughter, a boy in a wheelchair playing behind"
+   },
+   {
+    "n": 2,
+    "h": "Waktu khusus",
+    "d": "Rutin berdua, walau singkat",
+    "gambar": "a mother and a daughter eating ice cream together"
+   },
+   {
+    "n": 3,
+    "h": "Ruang perasaan",
+    "d": "Boleh kesal atau cemburu",
+    "gambar": "a girl with crossed arms, her mother hugging her"
+   },
+   {
+    "n": 4,
+    "h": "Teman senasib",
+    "d": "Lewat kelompok sibling",
+    "gambar": "a circle of children sitting on mats sharing stories"
+   }
+  ]
+ }
+]

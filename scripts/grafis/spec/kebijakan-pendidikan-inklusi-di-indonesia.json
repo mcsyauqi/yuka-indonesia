@@ -1,0 +1,166 @@
+[
+ {
+  "id": "inklusi-kerangka",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Hak baru **terasa** saat hambatan ditangani",
+  "sumber": "Kebijakan menjadi bermakna ketika hambatan ditangani",
+  "alt": "Ilustrasi \"Hak baru terasa saat hambatan ditangani\": Hak, Kesempatan sama, tanpa diskriminasi; Akses, Bangunan, informasi, prosedur; Akomodasi, Sesuai asesmen fungsional; Pantau, Catat hasil dan tindak lanjut.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hak",
+    "d": "Kesempatan sama, tanpa diskriminasi",
+    "gambar": "a balance scale with a school building and a child on each side"
+   },
+   {
+    "n": 2,
+    "h": "Akses",
+    "d": "Bangunan, informasi, prosedur",
+    "gambar": "a boy in a wheelchair looking at stairs in front of a school"
+   },
+   {
+    "n": 3,
+    "h": "Akomodasi",
+    "d": "Sesuai asesmen fungsional",
+    "gambar": "a teacher giving a large print book to a girl with glasses"
+   },
+   {
+    "n": 4,
+    "h": "Pantau",
+    "d": "Catat hasil dan tindak lanjut",
+    "gambar": "a teacher writing notes while watching a boy read"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-akomodasi",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Dukungan mengikuti **kebutuhan** siswa",
+  "sumber": "Contoh area kebijakan",
+  "alt": "Ilustrasi \"Dukungan mengikuti kebutuhan siswa\": Lingkungan, Ramp, toilet, rute aman; Pembelajaran, Materi fleksibel, alat bantu; Pengelolaan, ULD, pendidik, pelaporan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lingkungan",
+    "d": "Ramp, toilet, rute aman",
+    "gambar": "a school entrance with a ramp, a handrail and a wide door"
+   },
+   {
+    "n": 2,
+    "h": "Pembelajaran",
+    "d": "Materi fleksibel, alat bantu",
+    "gambar": "a desk with a tablet, a magnifier and a picture book"
+   },
+   {
+    "n": 3,
+    "h": "Pengelolaan",
+    "d": "ULD, pendidik, pelaporan",
+    "gambar": "two officers and a teacher discussing a document"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-pihak",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Satu **pertanyaan** untuk tiap pihak",
+  "sumber": "Pembagian peran mencegah rencana berhenti di atas kertas",
+  "alt": "Ilustrasi \"Satu pertanyaan untuk tiap pihak\": Peserta didik, Apa yang membantu dan menghambat?; Keluarga, Informasi apa yang perlu diketahui sekolah?; Sekolah, Siapa menjalankan akomodasi?; Pemerintah, Fasilitasi apa yang tersedia?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Peserta didik",
+    "gambar": "a student raising his hand in class",
+    "a": "Apa yang membantu dan menghambat?"
+   },
+   {
+    "n": 2,
+    "h": "Keluarga",
+    "gambar": "a mother and a father sitting with a teacher",
+    "a": "Informasi apa yang perlu diketahui sekolah?"
+   },
+   {
+    "n": 3,
+    "h": "Sekolah",
+    "gambar": "a school principal with a folder in front of a school",
+    "a": "Siapa menjalankan akomodasi?"
+   },
+   {
+    "n": 4,
+    "h": "Pemerintah",
+    "gambar": "a government officer at a service desk",
+    "a": "Fasilitasi apa yang tersedia?"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-langkah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Mulai dari **kebutuhan nyata** di kelas",
+  "sumber": "Langkah menerapkan kebijakan",
+  "alt": "Ilustrasi \"Mulai dari kebutuhan nyata di kelas\": Petakan hambatan, Contoh nyata dari kelas; Konsultasi, Siswa, keluarga, sekolah; Rencanakan, Dukungan, pelaksana, jadwal; Evaluasi, Perbaiki dari umpan balik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Petakan hambatan",
+    "d": "Contoh nyata dari kelas",
+    "gambar": "a teacher observing a boy struggling to reach a high shelf"
+   },
+   {
+    "n": 2,
+    "h": "Konsultasi",
+    "d": "Siswa, keluarga, sekolah",
+    "gambar": "a student, a parent and a teacher talking in a circle"
+   },
+   {
+    "n": 3,
+    "h": "Rencanakan",
+    "d": "Dukungan, pelaksana, jadwal",
+    "gambar": "a teacher planning on a wall calendar"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi",
+    "d": "Perbaiki dari umpan balik",
+    "gambar": "a teacher listening to a student and fixing a note on a board"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-praktis",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Baca aturannya **sampai tindak lanjut**",
+  "sumber": "Gunakan sumber primer dan catatan pelaksanaan",
+  "alt": "Ilustrasi \"Baca aturannya sampai tindak lanjut\": Identitas, Nomor, tahun, status berlaku; Isi, Hak, kewajiban, ruang lingkup; Penanggung jawab, Siapa yang menjalankan; Jadwal evaluasi, Dan bukti layanan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Identitas",
+    "d": "Nomor, tahun, status berlaku",
+    "gambar": "a hand holding a magnifying glass over a document with a stamp"
+   },
+   {
+    "n": 2,
+    "h": "Isi",
+    "d": "Hak, kewajiban, ruang lingkup",
+    "gambar": "a woman reading a thick book at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Penanggung jawab",
+    "d": "Siapa yang menjalankan",
+    "gambar": "a man pointing at himself in a meeting"
+   },
+   {
+    "n": 4,
+    "h": "Jadwal evaluasi",
+    "d": "Dan bukti layanan",
+    "gambar": "a hand circling a date on a wall calendar without numbers"
+   }
+  ]
+ }
+]

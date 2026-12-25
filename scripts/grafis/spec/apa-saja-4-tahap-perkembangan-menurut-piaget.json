@@ -1,0 +1,70 @@
+[
+ {
+  "id": "tahap-perkembangan-piaget-empat",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dari meraba benda sampai **berpikir abstrak**",
+  "sumber": "Usia adalah perkiraan, bukan patokan kaku",
+  "alt": "Ilustrasi \"Dari meraba benda sampai berpikir abstrak\": Sensorimotor, Sejak lahir, lewat indra dan gerak; Praoperasional, Sekitar 2 sampai 7 tahun, main pura-pura; Operasional konkret, Sekitar 7 sampai 11 tahun, logis tentang benda nyata; Operasional formal, Mulai sekitar 11 tahun, hipotesis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sensorimotor",
+    "d": "Sejak lahir, lewat indra dan gerak",
+    "gambar": "a baby lifting a blanket and finding a toy bear underneath"
+   },
+   {
+    "n": 2,
+    "h": "Praoperasional",
+    "d": "Sekitar 2 sampai 7 tahun, main pura-pura",
+    "gambar": "a preschool girl playing pretend cooking with a toy pot and a doll"
+   },
+   {
+    "n": 3,
+    "h": "Operasional konkret",
+    "d": "Sekitar 7 sampai 11 tahun, logis tentang benda nyata",
+    "gambar": "a school boy pouring water from a short wide glass into a tall thin glass"
+   },
+   {
+    "n": 4,
+    "h": "Operasional formal",
+    "d": "Mulai sekitar 11 tahun, hipotesis",
+    "gambar": "a teenage girl thinking with a light bulb and gears in a thought cloud"
+   }
+  ]
+ },
+ {
+  "id": "tahap-perkembangan-piaget-kelas",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Tugas mengikuti **cara berpikir** anak",
+  "sumber": "Rangkuman YUKA dari konsep Piaget",
+  "alt": "Ilustrasi \"Tugas mengikuti cara berpikir anak\": Sensorimotor, Benda dipegang, suara, gerak; Praoperasional, Bermain peran, gambar; Operasional konkret, Eksperimen, benda nyata; Operasional formal, Diskusi \"bagaimana jika\".",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sensorimotor",
+    "d": "Benda dipegang, suara, gerak",
+    "gambar": "a baby holding a rattle and a soft ball"
+   },
+   {
+    "n": 2,
+    "h": "Praoperasional",
+    "d": "Bermain peran, gambar",
+    "gambar": "two preschool children role playing doctor and patient"
+   },
+   {
+    "n": 3,
+    "h": "Operasional konkret",
+    "d": "Eksperimen, benda nyata",
+    "gambar": "school children doing a plant experiment with a teacher"
+   },
+   {
+    "n": 4,
+    "h": "Operasional formal",
+    "d": "Diskusi \"bagaimana jika\"",
+    "gambar": "teenagers discussing in a circle, one raising a hand"
+   }
+  ]
+ }
+]

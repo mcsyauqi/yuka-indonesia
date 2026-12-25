@@ -26,7 +26,7 @@ const ROOT = path.resolve(__dirname, '..', '..');
         const f = path.join(ROOT, 'artikel', `${slug}.html`);
         let h = fs.readFileSync(f, 'utf8');
         spec.forEach((g, i) => {
-          const re = new RegExp(`<figure\\b[^>]*>(?:(?!</figure>)[\\s\\S])*?/${g.id}(?:-g\\d+)?\\.webp(?:(?!</figure>)[\\s\\S])*?</figure>`);
+          const re = new RegExp(`<figure\\b[^>]*>(?:(?!</figure>)[\\s\\S])*?/${g.id}(?:-g\\d+)?\\.(?:webp|png|svg)(?:(?!</figure>)[\\s\\S])*?</figure>`);
           const lama = h.match(re);
           if (!lama) throw new Error(`figure ${g.id} tidak ditemukan di ${slug}`);
           const cap = g.caption || (lama[0].match(/<figcaption[^>]*>([\s\S]*?)(?:<span class="kredit"|<\/figcaption>)/) || [])[1] || '';

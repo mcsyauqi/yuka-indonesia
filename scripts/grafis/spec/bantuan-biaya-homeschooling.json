@@ -1,0 +1,110 @@
+[
+ {
+  "id": "bantuan-biaya-homeschooling-jenis",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Bantuan bisa datang dari **tiga arah**",
+  "sumber": "Untuk murid, untuk lembaga, dan dari masyarakat",
+  "alt": "Ilustrasi \"Bantuan bisa datang dari tiga arah\": PIP untuk murid, Tunai, wajib tercatat di Dapodik; BOP untuk lembaga, Diterima PKBM atau SKB; Dari masyarakat, Zakat, beasiswa, donasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "PIP untuk murid",
+    "d": "Tunai, wajib tercatat di Dapodik",
+    "gambar": "a student holding a small savings book with his mother"
+   },
+   {
+    "n": 2,
+    "h": "BOP untuk lembaga",
+    "d": "Diterima PKBM atau SKB",
+    "gambar": "a small community learning center building with a flag"
+   },
+   {
+    "n": 3,
+    "h": "Dari masyarakat",
+    "d": "Zakat, beasiswa, donasi",
+    "gambar": "two people giving a gift box and an envelope to a student"
+   }
+  ]
+ },
+ {
+  "id": "bantuan-biaya-homeschooling-status",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Peluangnya tergantung **status** pendaftaran",
+  "sumber": "Gambaran umum, pastikan ke dinas setempat",
+  "alt": "Ilustrasi \"Peluangnya tergantung status pendaftaran\": Murid PKBM, SKB, Dapat diusulkan PIP bila memenuhi; Komunitas berizin, Tanyakan pencatatan Dapodik; Tunggal, majemuk, Tanyakan jalur ke dinas; Belum terdaftar, Daftarkan dulu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Murid PKBM, SKB",
+    "d": "Dapat diusulkan PIP bila memenuhi",
+    "gambar": "a student in a learning center class raising a hand"
+   },
+   {
+    "n": 2,
+    "h": "Komunitas berizin",
+    "d": "Tanyakan pencatatan Dapodik",
+    "gambar": "a group of children learning together in a house yard"
+   },
+   {
+    "n": 3,
+    "h": "Tunggal, majemuk",
+    "d": "Tanyakan jalur ke dinas",
+    "gambar": "a mother teaching two children at a dining table"
+   },
+   {
+    "n": 4,
+    "h": "Belum terdaftar",
+    "d": "Daftarkan dulu",
+    "gambar": "a mother walking to an office building with a folder"
+   }
+  ]
+ },
+ {
+  "id": "bantuan-biaya-homeschooling-langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "PIP dimulai dari **tercatat** di Dapodik",
+  "sumber": "Jalur umum lewat pendidikan kesetaraan",
+  "alt": "Ilustrasi \"PIP dimulai dari tercatat di Dapodik\": Pilih PKBM atau SKB, Punya NPSN; Lengkapi data, NIK, NISN, tanggal lahir; Masuk Dapodik, Dicatat operator lembaga; Data kesejahteraan, Lewat desa atau dinas sosial; Ditandai layak, Diusulkan lembaga dan dinas; Pantau penetapan, Laman PIP, aktivasi rekening.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih PKBM atau SKB",
+    "d": "Punya NPSN",
+    "gambar": "a mother and a son visiting a learning center entrance"
+   },
+   {
+    "n": 2,
+    "h": "Lengkapi data",
+    "d": "NIK, NISN, tanggal lahir",
+    "gambar": "a folder with an identity card and a family document"
+   },
+   {
+    "n": 3,
+    "h": "Masuk Dapodik",
+    "d": "Dicatat operator lembaga",
+    "gambar": "an office worker typing data on a computer"
+   },
+   {
+    "n": 4,
+    "h": "Data kesejahteraan",
+    "d": "Lewat desa atau dinas sosial",
+    "gambar": "a mother talking with a village officer"
+   },
+   {
+    "n": 5,
+    "h": "Ditandai layak",
+    "d": "Diusulkan lembaga dan dinas",
+    "gambar": "an officer stamping a paper with a green check mark"
+   },
+   {
+    "n": 6,
+    "h": "Pantau penetapan",
+    "d": "Laman PIP, aktivasi rekening",
+    "gambar": "a mother checking her phone with a bank building behind"
+   }
+  ]
+ }
+]

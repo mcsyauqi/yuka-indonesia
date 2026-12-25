@@ -1,0 +1,138 @@
+[
+ {
+  "id": "bullying-bentuk",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Perundungan tidak selalu **memukul**",
+  "sumber": "Sumber definisi: CDC, Youth Violence Prevention",
+  "alt": "Ilustrasi \"Perundungan tidak selalu memukul\": Fisik, Mendorong, menjegal, menahan; Verbal, Julukan, ejekan, ancaman; Relasional, Dikucilkan, rumor; Daring dan barang, Unggahan, barang disembunyikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisik",
+    "d": "Mendorong, menjegal, menahan",
+    "gambar": "a boy frowning and blocking another boy's way in a school hallway"
+   },
+   {
+    "n": 2,
+    "h": "Verbal",
+    "d": "Julukan, ejekan, ancaman",
+    "gambar": "two children laughing and pointing at a sad boy"
+   },
+   {
+    "n": 3,
+    "h": "Relasional",
+    "d": "Dikucilkan, rumor",
+    "gambar": "a girl sitting alone on a bench while a group whispers far behind"
+   },
+   {
+    "n": 4,
+    "h": "Daring dan barang",
+    "d": "Unggahan, barang disembunyikan",
+    "gambar": "a sad girl looking at a phone, an empty bag beside her"
+   }
+  ]
+ },
+ {
+  "id": "bullying-tanda",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bukan bukti, tetapi **alasan** untuk bertanya",
+  "sumber": "Tanda yang perlu diamati dan ditanyakan",
+  "alt": "Ilustrasi \"Bukan bukti, tetapi alasan untuk bertanya\": Menolak berangkat, Tanya jam yang tak disukai; Barang sering hilang, Catat tanggal dan bendanya; Tidur, makan berubah, Beri waktu bercerita; Menarik diri, Tanya guru soal teman mainnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menolak berangkat",
+    "d": "Tanya jam yang tak disukai",
+    "gambar": "a boy in uniform sitting on the floor refusing to go, school bag beside"
+   },
+   {
+    "n": 2,
+    "h": "Barang sering hilang",
+    "d": "Catat tanggal dan bendanya",
+    "gambar": "a mother and a son looking into an almost empty pencil case"
+   },
+   {
+    "n": 3,
+    "h": "Tidur, makan berubah",
+    "d": "Beri waktu bercerita",
+    "gambar": "a boy awake in bed at night looking at the ceiling"
+   },
+   {
+    "n": 4,
+    "h": "Menarik diri",
+    "d": "Tanya guru soal teman mainnya",
+    "gambar": "a boy looking out of a window alone while children play outside"
+   }
+  ]
+ },
+ {
+  "id": "bullying-langkah",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Empat lapis yang **berjalan bersama**",
+  "sumber": "Pencegahan di sekolah",
+  "alt": "Ilustrasi \"Empat lapis yang berjalan bersama\": Aturan jelas, Dibahas bersama siswa; Awasi titik rawan, Kantin, toilet, tangga; Latih keterampilan, Menolak dan menolong; Tindak lanjut, Dicatat, dipantau.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aturan jelas",
+    "d": "Dibahas bersama siswa",
+    "gambar": "a teacher and students discussing around a blank poster"
+   },
+   {
+    "n": 2,
+    "h": "Awasi titik rawan",
+    "d": "Kantin, toilet, tangga",
+    "gambar": "a teacher standing near school stairs watching children kindly"
+   },
+   {
+    "n": 3,
+    "h": "Latih keterampilan",
+    "d": "Menolak dan menolong",
+    "gambar": "a girl raising her palm to say stop, a friend standing next to her"
+   },
+   {
+    "n": 4,
+    "h": "Tindak lanjut",
+    "d": "Dicatat, dipantau",
+    "gambar": "a teacher writing a report at a desk while a boy talks"
+   }
+  ]
+ },
+ {
+  "id": "bullying-respons",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "**Amankan** dulu, cari penyebab belakangan",
+  "sumber": "Urutan tanggapan saat sudah terjadi",
+  "alt": "Ilustrasi \"Amankan dulu, cari penyebab belakangan\": Hentikan, amankan, Pisahkan, cek cedera; Dengarkan, Tanpa menyela; Catat dan laporkan, Tanggal, tempat, saksi; Pantau pemulihan, Setelah satu dan dua pekan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hentikan, amankan",
+    "d": "Pisahkan, cek cedera",
+    "gambar": "a teacher standing between two boys with her arms gently spread"
+   },
+   {
+    "n": 2,
+    "h": "Dengarkan",
+    "d": "Tanpa menyela",
+    "gambar": "a father listening to his son on a sofa"
+   },
+   {
+    "n": 3,
+    "h": "Catat dan laporkan",
+    "d": "Tanggal, tempat, saksi",
+    "gambar": "a mother handing a letter to a teacher"
+   },
+   {
+    "n": 4,
+    "h": "Pantau pemulihan",
+    "d": "Setelah satu dan dua pekan",
+    "gambar": "a boy smiling again while eating with his mother"
+   }
+  ]
+ }
+]

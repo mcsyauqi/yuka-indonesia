@@ -1,0 +1,104 @@
+[
+ {
+  "id": "evaluasi-kemajuan-homeschooling-alat",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Tiga alat untuk **melihat** kemajuan",
+  "sumber": "Bukti yang mudah dikumpulkan di rumah",
+  "alt": "Ilustrasi \"Tiga alat untuk melihat kemajuan\": Portofolio, Karya bertanggal, dipilih bersama; Catatan pengamatan, Ditulis pada hari yang sama; Rubrik, Kriteria sebelum menilai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Portofolio",
+    "d": "Karya bertanggal, dipilih bersama",
+    "gambar": "a mother and a girl choosing drawings for a big folder"
+   },
+   {
+    "n": 2,
+    "h": "Catatan pengamatan",
+    "d": "Ditulis pada hari yang sama",
+    "gambar": "a mother writing in a notebook while her son plays with a magnifying glass outside"
+   },
+   {
+    "n": 3,
+    "h": "Rubrik",
+    "d": "Kriteria sebelum menilai",
+    "gambar": "a father and a daughter looking at a chart with colored stars on the wall"
+   }
+  ]
+ },
+ {
+  "id": "evaluasi-kemajuan-homeschooling-jadwal",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Sedikit **setiap hari**, rapi di akhir jenjang",
+  "sumber": "Contoh pembagian waktu untuk keluarga",
+  "alt": "Ilustrasi \"Sedikit setiap hari, rapi di akhir jenjang\": Harian, Satu sampai tiga hal penting; Mingguan, Pilih karya terbaik; Bulanan, Nilai dengan rubrik; Semester, Rangkum kemajuan; Akhir jenjang, Berkas penyetaraan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Harian",
+    "d": "Satu sampai tiga hal penting",
+    "gambar": "a hand writing in a small journal beside a cup of tea"
+   },
+   {
+    "n": 2,
+    "h": "Mingguan",
+    "d": "Pilih karya terbaik",
+    "gambar": "a girl holding up her best painting"
+   },
+   {
+    "n": 3,
+    "h": "Bulanan",
+    "d": "Nilai dengan rubrik",
+    "gambar": "a father and a son talking at a study table with a calendar behind"
+   },
+   {
+    "n": 4,
+    "h": "Semester",
+    "d": "Rangkum kemajuan",
+    "gambar": "a mother typing a report on a laptop"
+   },
+   {
+    "n": 5,
+    "h": "Akhir jenjang",
+    "d": "Berkas penyetaraan",
+    "gambar": "a teenager handing a thick folder to an officer"
+   }
+  ]
+ },
+ {
+  "id": "evaluasi-kemajuan-homeschooling-siklus",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Evaluasi untuk **memperbaiki** rencana",
+  "sumber": "Bukan hanya memberi nilai",
+  "alt": "Ilustrasi \"Evaluasi untuk memperbaiki rencana\": Tetapkan target, Yang bisa diamati; Kumpulkan, nilai, Rubrik yang sama tiap kali; Refleksi bersama, Apa yang mudah dan sulit; Sesuaikan, Cara, materi, atau waktu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tetapkan target",
+    "d": "Yang bisa diamati",
+    "gambar": "a boy and his mother drawing a target circle on a board"
+   },
+   {
+    "n": 2,
+    "h": "Kumpulkan, nilai",
+    "d": "Rubrik yang sama tiap kali",
+    "gambar": "a mother comparing two drawings on a table"
+   },
+   {
+    "n": 3,
+    "h": "Refleksi bersama",
+    "d": "Apa yang mudah dan sulit",
+    "gambar": "a boy telling his father something with hand gestures"
+   },
+   {
+    "n": 4,
+    "h": "Sesuaikan",
+    "d": "Cara, materi, atau waktu",
+    "gambar": "a mother rearranging colored blocks on a weekly board"
+   }
+  ]
+ }
+]

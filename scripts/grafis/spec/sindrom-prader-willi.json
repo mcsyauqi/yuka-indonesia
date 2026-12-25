@@ -1,0 +1,76 @@
+[
+ {
+  "id": "prader-willi-tahapan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dari sulit menyusu sampai **lapar terus**",
+  "sumber": "Sumber: NHS dan MedlinePlus. Tiap anak bisa berbeda",
+  "alt": "Ilustrasi \"Dari sulit menyusu sampai lapar terus\": Baru lahir, Tubuh lemas, sulit menyusu; Tahun pertama, Berat kurang, duduk sekitar 12 bulan; Usia 1 sampai 4, Minat makan mulai bertambah; Sekitar usia 2, Lebih pendek dari teman seusia; Anak dan remaja, Lapar terus, risiko obesitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Baru lahir",
+    "d": "Tubuh lemas, sulit menyusu",
+    "gambar": "a sleepy newborn baby wrapped in a blanket in mother's arms, a milk bottle beside"
+   },
+   {
+    "n": 2,
+    "h": "Tahun pertama",
+    "d": "Berat kurang, duduk sekitar 12 bulan",
+    "gambar": "a baby about one year sitting on a mat supported by pillows"
+   },
+   {
+    "n": 3,
+    "h": "Usia 1 sampai 4",
+    "d": "Minat makan mulai bertambah",
+    "gambar": "a toddler looking eagerly at food on a table"
+   },
+   {
+    "n": 4,
+    "h": "Sekitar usia 2",
+    "d": "Lebih pendek dari teman seusia",
+    "gambar": "two toddlers standing side by side, one clearly shorter, height chart behind"
+   },
+   {
+    "n": 5,
+    "h": "Anak dan remaja",
+    "d": "Lapar terus, risiko obesitas",
+    "gambar": "a teenager standing in a kitchen looking at a closed refrigerator"
+   }
+  ]
+ },
+ {
+  "id": "prader-willi-rumah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Dapur **terkunci**, jadwal makan jelas",
+  "sumber": "Sumber: anjuran NHS dan MedlinePlus",
+  "alt": "Ilustrasi \"Dapur terkunci, jadwal makan jelas\": Makanan aman, Disimpan terkunci; Jadwal jelas, Porsi disiapkan orang dewasa; Semua sepakat, Hadiah bukan makanan; Tetap bergerak, Setiap hari bersama keluarga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Makanan aman",
+    "d": "Disimpan terkunci",
+    "gambar": "a kitchen cupboard with a padlock and a closed trash bin"
+   },
+   {
+    "n": 2,
+    "h": "Jadwal jelas",
+    "d": "Porsi disiapkan orang dewasa",
+    "gambar": "a family dinner table with one prepared plate per person, wall clock without numbers"
+   },
+   {
+    "n": 3,
+    "h": "Semua sepakat",
+    "d": "Hadiah bukan makanan",
+    "gambar": "a grandmother and a teacher talking with parents, a sticker as reward in hand"
+   },
+   {
+    "n": 4,
+    "h": "Tetap bergerak",
+    "d": "Setiap hari bersama keluarga",
+    "gambar": "a family walking together in a park"
+   }
+  ]
+ }
+]

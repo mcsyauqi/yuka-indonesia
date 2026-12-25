@@ -1,0 +1,110 @@
+[
+ {
+  "id": "pelatihan-guru-inklusi-magang",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Lima hal yang **wajib** dipraktikkan saat magang",
+  "sumber": "Sumber: Permendikbudristek 48/2023 Pasal 9 ayat (7)",
+  "alt": "Ilustrasi \"Lima hal yang wajib dipraktikkan saat magang\": Identifikasi, asesmen, Kenali kebutuhan murid; Diskusi orang tua, Samakan tujuan; Rencana individual, Menyusun rencana belajar; Proses pengajaran, Kelas dengan murid disabilitas; Evaluasi, Hasil dan prosesnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Identifikasi, asesmen",
+    "d": "Kenali kebutuhan murid",
+    "gambar": "a young teacher observing a child with blocks, holding a clipboard"
+   },
+   {
+    "n": 2,
+    "h": "Diskusi orang tua",
+    "d": "Samakan tujuan",
+    "gambar": "a young teacher talking with a mother and a father"
+   },
+   {
+    "n": 3,
+    "h": "Rencana individual",
+    "d": "Menyusun rencana belajar",
+    "gambar": "a young teacher writing a plan at a desk with colored cards"
+   },
+   {
+    "n": 4,
+    "h": "Proses pengajaran",
+    "d": "Kelas dengan murid disabilitas",
+    "gambar": "a young teacher teaching a class with a student in a wheelchair"
+   },
+   {
+    "n": 5,
+    "h": "Evaluasi",
+    "d": "Hasil dan prosesnya",
+    "gambar": "a senior teacher and a young teacher reviewing notes together"
+   }
+  ]
+ },
+ {
+  "id": "pelatihan-guru-inklusi-materi",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Tiga **kemampuan** inti guru inklusi",
+  "sumber": "Yang paling sering dibutuhkan guru kelas reguler",
+  "alt": "Ilustrasi \"Tiga kemampuan inti guru inklusi\": Mengenali kebutuhan, Identifikasi awal, baca asesmen; Menyesuaikan pelajaran, Modifikasi tugas dan penilaian; Bekerja sama, Dengan GPK dan orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengenali kebutuhan",
+    "d": "Identifikasi awal, baca asesmen",
+    "gambar": "a teacher noticing a boy who squints at the board"
+   },
+   {
+    "n": 2,
+    "h": "Menyesuaikan pelajaran",
+    "d": "Modifikasi tugas dan penilaian",
+    "gambar": "a teacher cutting a big paper into smaller pieces for a student"
+   },
+   {
+    "n": 3,
+    "h": "Bekerja sama",
+    "d": "Dengan GPK dan orang tua",
+    "gambar": "two teachers and a parent putting their hands together"
+   }
+  ]
+ },
+ {
+  "id": "pelatihan-guru-inklusi-dukungan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Guru tidak **bekerja sendiri**",
+  "sumber": "Sumber: Permendikbudristek 48/2023",
+  "alt": "Ilustrasi \"Guru tidak bekerja sendiri\": Guru pendidikan khusus, Membimbing guru lain; Unit Layanan Disabilitas, Pelatihan dan pendampingan; Psikolog, terapis, Masukan asesmen dan strategi; Praktisi khusus, Bahasa isyarat, braille; Pendamping magang, Mendampingi praktik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Guru pendidikan khusus",
+    "d": "Membimbing guru lain",
+    "gambar": "a special education teacher coaching another teacher in class"
+   },
+   {
+    "n": 2,
+    "h": "Unit Layanan Disabilitas",
+    "d": "Pelatihan dan pendampingan",
+    "gambar": "an officer welcoming teachers at a service office desk"
+   },
+   {
+    "n": 3,
+    "h": "Psikolog, terapis",
+    "d": "Masukan asesmen dan strategi",
+    "gambar": "a psychologist talking with a teacher over a notebook"
+   },
+   {
+    "n": 4,
+    "h": "Praktisi khusus",
+    "d": "Bahasa isyarat, braille",
+    "gambar": "a woman teaching sign language gestures to a teacher"
+   },
+   {
+    "n": 5,
+    "h": "Pendamping magang",
+    "d": "Mendampingi praktik",
+    "gambar": "a senior teacher standing behind a young teacher at the whiteboard"
+   }
+  ]
+ }
+]

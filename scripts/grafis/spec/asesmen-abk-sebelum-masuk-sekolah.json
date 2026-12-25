@@ -1,0 +1,116 @@
+[
+ {
+  "id": "asesmen-abk-sebelum-masuk-sekolah-tujuan",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Untuk **memahami** anak, bukan menyeleksi",
+  "sumber": "Membedakan tujuan asesmen dari seleksi masuk",
+  "alt": "Ilustrasi \"Untuk memahami anak, bukan menyeleksi\": Tujuannya, Kekuatan, hambatan, akomodasi; Bukan tujuannya, Tes calistung, menolak, memberi label; Hasil berguna, Profil jelas, penyesuaian konkret.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuannya",
+    "d": "Kekuatan, hambatan, akomodasi",
+    "gambar": "a teacher sitting on the floor playing with a boy, taking notes"
+   },
+   {
+    "n": 2,
+    "h": "Bukan tujuannya",
+    "d": "Tes calistung, menolak, memberi label",
+    "gambar": "a worried boy in front of a pile of test papers, a teacher removing them"
+   },
+   {
+    "n": 3,
+    "h": "Hasil berguna",
+    "d": "Profil jelas, penyesuaian konkret",
+    "gambar": "a mother and a teacher smiling at a colorful profile sheet"
+   }
+  ]
+ },
+ {
+  "id": "asesmen-abk-sebelum-masuk-sekolah-alur",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Siapkan **sebelum** hari pertama",
+  "sumber": "Urutan yang bisa dibicarakan dengan sekolah",
+  "alt": "Ilustrasi \"Siapkan sebelum hari pertama\": Kumpulkan catatan, Riwayat, terapi, rapor PAUD; Kunjungi sekolah, Tanya layanan dan ULD; Asesmen fungsional, Bukan menguji untuk menolak; Konsultasi bersama, Bentuk akomodasi; Rencana awal, Semester pertama, tertulis; Tinjau ulang, Setelah beberapa pekan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kumpulkan catatan",
+    "d": "Riwayat, terapi, rapor PAUD",
+    "gambar": "a mother collecting papers and photos into a folder"
+   },
+   {
+    "n": 2,
+    "h": "Kunjungi sekolah",
+    "d": "Tanya layanan dan ULD",
+    "gambar": "a family visiting a school yard with a teacher"
+   },
+   {
+    "n": 3,
+    "h": "Asesmen fungsional",
+    "d": "Bukan menguji untuk menolak",
+    "gambar": "a teacher watching a girl build with blocks"
+   },
+   {
+    "n": 4,
+    "h": "Konsultasi bersama",
+    "d": "Bentuk akomodasi",
+    "gambar": "parents, a child and a teacher at a round table"
+   },
+   {
+    "n": 5,
+    "h": "Rencana awal",
+    "d": "Semester pertama, tertulis",
+    "gambar": "a hand writing a plan with colored sticky notes"
+   },
+   {
+    "n": 6,
+    "h": "Tinjau ulang",
+    "d": "Setelah beberapa pekan",
+    "gambar": "a teacher and a mother talking at a classroom door"
+   }
+  ]
+ },
+ {
+  "id": "asesmen-abk-sebelum-masuk-sekolah-berkas",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Bawa **yang ada**, tidak harus lengkap",
+  "sumber": "Berkas yang membantu asesmen",
+  "alt": "Ilustrasi \"Bawa yang ada, tidak harus lengkap\": Catatan perkembangan, Boleh tulisan tangan; Laporan terapi, Strategi yang terbukti membantu; Rapor PAUD, Cara anak ikut kelompok; Kartu disabilitas, Syarat jalur afirmasi SPMB; Karya dan video, Minta izin anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catatan perkembangan",
+    "d": "Boleh tulisan tangan",
+    "gambar": "a handwritten notebook with a baby photo beside"
+   },
+   {
+    "n": 2,
+    "h": "Laporan terapi",
+    "d": "Strategi yang terbukti membantu",
+    "gambar": "a therapist's report folder with a small toy"
+   },
+   {
+    "n": 3,
+    "h": "Rapor PAUD",
+    "d": "Cara anak ikut kelompok",
+    "gambar": "a kindergarten report book with a star sticker"
+   },
+   {
+    "n": 4,
+    "h": "Kartu disabilitas",
+    "d": "Syarat jalur afirmasi SPMB",
+    "gambar": "a hand holding a plain identity card with a photo of a boy"
+   },
+   {
+    "n": 5,
+    "h": "Karya dan video",
+    "d": "Minta izin anak",
+    "gambar": "a child's drawing next to a phone showing a boy playing"
+   }
+  ]
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "id": "autisme-istilah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "\"Ringan\" tidak menjelaskan **kebutuhannya**",
+  "sumber": "Gunakan kebutuhan dukungan sebagai dasar bantuan",
+  "alt": "Ilustrasi \"\"Ringan\" tidak menjelaskan kebutuhannya\": Dengar kekhawatiran, Pengalaman nyata anak; Lihat pola, Komunikasi dan perilaku berulang; Nilai fungsi, Belajar, bermain, keseharian; Rancang dukungan, Yang membantu ikut serta.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dengar kekhawatiran",
+    "d": "Pengalaman nyata anak",
+    "gambar": "a mother listening to her son who speaks with his hands"
+   },
+   {
+    "n": 2,
+    "h": "Lihat pola",
+    "d": "Komunikasi dan perilaku berulang",
+    "gambar": "a boy lining up toy cars in a row while a woman observes"
+   },
+   {
+    "n": 3,
+    "h": "Nilai fungsi",
+    "d": "Belajar, bermain, keseharian",
+    "gambar": "a boy trying to join two children playing with blocks"
+   },
+   {
+    "n": 4,
+    "h": "Rancang dukungan",
+    "d": "Yang membantu ikut serta",
+    "gambar": "a boy with headphones happily painting with friends"
+   }
+  ]
+ },
+ {
+  "id": "autisme-ciri",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Satu ciri saja **bukan** diagnosis",
+  "sumber": "Tidak satu pun area berdiri sendiri sebagai diagnosis",
+  "alt": "Ilustrasi \"Satu ciri saja bukan diagnosis\": Komunikasi sosial, Percakapan, gestur, sudut pandang; Rutinitas, Transisi, minat mendalam, pola; Fungsi harian, Belajar, sensorik, mandiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi sosial",
+    "d": "Percakapan, gestur, sudut pandang",
+    "gambar": "a girl looking away while a friend is talking to her"
+   },
+   {
+    "n": 2,
+    "h": "Rutinitas",
+    "d": "Transisi, minat mendalam, pola",
+    "gambar": "a boy deeply interested in a book about trains, toy trains around"
+   },
+   {
+    "n": 3,
+    "h": "Fungsi harian",
+    "d": "Belajar, sensorik, mandiri",
+    "gambar": "a boy covering his ears while brushing teeth at a sink"
+   }
+  ]
+ },
+ {
+  "id": "autisme-evaluasi",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Dari **khawatir** menuju rencana",
+  "sumber": "Menggabungkan riwayat, observasi, dan kebutuhan fungsi",
+  "alt": "Ilustrasi \"Dari khawatir menuju rencana\": Kekhawatiran, Contoh nyata dari keluarga; Skrining, Bila diperlukan; Evaluasi, Perkembangan, komunikasi, fungsi; Rencana, Layanan dan penyesuaian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kekhawatiran",
+    "d": "Contoh nyata dari keluarga",
+    "gambar": "a grandmother and a mother talking while a boy plays alone"
+   },
+   {
+    "n": 2,
+    "h": "Skrining",
+    "d": "Bila diperlukan",
+    "gambar": "a nurse asking a mother questions with a clipboard"
+   },
+   {
+    "n": 3,
+    "h": "Evaluasi",
+    "d": "Perkembangan, komunikasi, fungsi",
+    "gambar": "a psychologist playing with a boy using toys at a table"
+   },
+   {
+    "n": 4,
+    "h": "Rencana",
+    "d": "Layanan dan penyesuaian",
+    "gambar": "parents and a therapist discussing around a table"
+   }
+  ]
+ },
+ {
+  "id": "autisme-dukungan",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Ubah **sekitarnya**, bukan hanya anaknya",
+  "sumber": "Contoh dukungan, pilih sesuai hambatan anak",
+  "alt": "Ilustrasi \"Ubah sekitarnya, bukan hanya anaknya\": Transisi, Jadwal visual, peringatan waktu; Instruksi, Kalimat singkat, beri waktu; Sensorik, Kurangi pemicu, sediakan jeda; Komunikasi, Bicara, gambar, atau alat bantu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Transisi",
+    "d": "Jadwal visual, peringatan waktu",
+    "gambar": "a boy looking at a picture schedule next to a sand timer"
+   },
+   {
+    "n": 2,
+    "h": "Instruksi",
+    "d": "Kalimat singkat, beri waktu",
+    "gambar": "a teacher showing one picture card to a boy and waiting"
+   },
+   {
+    "n": 3,
+    "h": "Sensorik",
+    "d": "Kurangi pemicu, sediakan jeda",
+    "gambar": "a boy resting in a small tent with cushions"
+   },
+   {
+    "n": 4,
+    "h": "Komunikasi",
+    "d": "Bicara, gambar, atau alat bantu",
+    "gambar": "a boy tapping picture symbols on a tablet beside his mother"
+   }
+  ]
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "tantrum-triggers",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Di balik tantrum ada **pemicunya**",
+  "sumber": "Catat sebelum, selama, dan sesudah kejadian",
+  "alt": "Ilustrasi \"Di balik tantrum ada pemicunya\": Sensorik, Suara keras, cahaya, kerumunan; Perubahan, Jadwal, rute, guru pengganti; Komunikasi, Sulit meminta bantuan atau jeda; Kebutuhan tubuh, Lapar, haus, kurang tidur, nyeri; Tuntutan, Instruksi panjang, tugas sulit.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sensorik",
+    "d": "Suara keras, cahaya, kerumunan",
+    "gambar": "a boy covering his ears in a noisy market"
+   },
+   {
+    "n": 2,
+    "h": "Perubahan",
+    "d": "Jadwal, rute, guru pengganti",
+    "gambar": "a confused boy looking at a new teacher at a classroom door"
+   },
+   {
+    "n": 3,
+    "h": "Komunikasi",
+    "d": "Sulit meminta bantuan atau jeda",
+    "gambar": "a frustrated boy pointing at a high shelf, father puzzled"
+   },
+   {
+    "n": 4,
+    "h": "Kebutuhan tubuh",
+    "d": "Lapar, haus, kurang tidur, nyeri",
+    "gambar": "a tired boy rubbing his eyes with a hand on his tummy"
+   },
+   {
+    "n": 5,
+    "h": "Tuntutan",
+    "d": "Instruksi panjang, tugas sulit",
+    "gambar": "a boy overwhelmed by a pile of worksheets"
+   }
+  ]
+ },
+ {
+  "id": "tantrum-communication",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Ajarkan cara **meminta** saat anak tenang",
+  "sumber": "Bisa lewat ucapan, gestur, kartu, atau tulisan",
+  "alt": "Ilustrasi \"Ajarkan cara meminta saat anak tenang\": Terlalu ramai (ucapan Terlalu ramai); Mau minum (ucapan Mau minum); Sakit (ucapan Sakit); Butuh istirahat (ucapan Istirahat).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu ramai",
+    "gambar": "a boy holding his ears and showing a picture card to his mother",
+    "b": "Terlalu ramai"
+   },
+   {
+    "n": 2,
+    "h": "Mau minum",
+    "gambar": "a girl pointing at a glass of water",
+    "b": "Mau minum"
+   },
+   {
+    "n": 3,
+    "h": "Sakit",
+    "gambar": "a boy touching his tummy and looking at his father",
+    "b": "Sakit"
+   },
+   {
+    "n": 4,
+    "h": "Butuh istirahat",
+    "gambar": "a boy showing a card to his teacher, a cushion corner behind",
+    "b": "Istirahat"
+   }
+  ]
+ },
+ {
+  "id": "tantrum-recovery",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Setelah reda, **pulihkan** dulu",
+  "sumber": "Anak tidak harus langsung kembali produktif",
+  "alt": "Ilustrasi \"Setelah reda, pulihkan dulu\": Air dan ruang tenang, Makan bila memang lapar; Jangan ceramah, Beri waktu; Bahasa netral, \"Tadi suaranya terlalu ramai.\"; Catat strategi, Bagikan ke guru atau terapis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Air dan ruang tenang",
+    "d": "Makan bila memang lapar",
+    "gambar": "a boy drinking water in a calm room with cushions"
+   },
+   {
+    "n": 2,
+    "h": "Jangan ceramah",
+    "d": "Beri waktu",
+    "gambar": "a mother sitting quietly beside her resting son"
+   },
+   {
+    "n": 3,
+    "h": "Bahasa netral",
+    "d": "\"Tadi suaranya terlalu ramai.\"",
+    "gambar": "a mother talking softly with a calm boy on a sofa"
+   },
+   {
+    "n": 4,
+    "h": "Catat strategi",
+    "d": "Bagikan ke guru atau terapis",
+    "gambar": "a mother and a therapist looking at a notebook"
+   }
+  ]
+ }
+]

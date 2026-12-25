@@ -1,0 +1,76 @@
+[
+ {
+  "id": "multisensori-vakt",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Satu huruf, **empat** jalur indra",
+  "sumber": "Empat jalur indra dalam metode VAKT",
+  "alt": "Ilustrasi \"Satu huruf, empat jalur indra\": Visual, Melihat huruf yang jelas; Auditori, Mendengar dan mengucapkan; Kinestetik, Menulis besar di udara; Taktil, Meraba, menulis di pasir.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Visual",
+    "d": "Melihat huruf yang jelas",
+    "gambar": "a girl looking closely at a big colorful card held by a teacher"
+   },
+   {
+    "n": 2,
+    "h": "Auditori",
+    "d": "Mendengar dan mengucapkan",
+    "gambar": "a boy cupping his ear while a teacher speaks"
+   },
+   {
+    "n": 3,
+    "h": "Kinestetik",
+    "d": "Menulis besar di udara",
+    "gambar": "a boy drawing a big shape in the air with his arm, motion line"
+   },
+   {
+    "n": 4,
+    "h": "Taktil",
+    "d": "Meraba, menulis di pasir",
+    "gambar": "a child's finger drawing a curved line in a tray of sand"
+   }
+  ]
+ },
+ {
+  "id": "multisensori-sesi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Satu sesi, lima **langkah kecil**",
+  "sumber": "Contoh sesi 15 sampai 30 menit untuk anak usia SD",
+  "alt": "Ilustrasi \"Satu sesi, lima langkah kecil\": Ulang, Huruf yang sudah dipelajari; Kenalkan, Satu bunyi baru; Rasakan, Telusuri dan bentuk hurufnya; Rangkai, Jadi suku kata; Baca, Di kata dan kalimat pendek.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ulang",
+    "d": "Huruf yang sudah dipelajari",
+    "gambar": "a teacher and a girl flipping through picture cards"
+   },
+   {
+    "n": 2,
+    "h": "Kenalkan",
+    "d": "Satu bunyi baru",
+    "gambar": "a teacher pointing at her mouth while a girl watches"
+   },
+   {
+    "n": 3,
+    "h": "Rasakan",
+    "d": "Telusuri dan bentuk hurufnya",
+    "gambar": "a girl shaping a curved line from yellow clay"
+   },
+   {
+    "n": 4,
+    "h": "Rangkai",
+    "d": "Jadi suku kata",
+    "gambar": "hands joining two blank colored wooden blocks together"
+   },
+   {
+    "n": 5,
+    "h": "Baca",
+    "d": "Di kata dan kalimat pendek",
+    "gambar": "a girl reading a book proudly, teacher clapping"
+   }
+  ]
+ }
+]

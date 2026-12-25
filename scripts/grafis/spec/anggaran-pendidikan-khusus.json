@@ -1,0 +1,104 @@
+[
+ {
+  "id": "anggaran-pendidikan-khusus-fasilitasi",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Empat dukungan yang **wajib difasilitasi**",
+  "sumber": "Sumber: PP 13/2020 Pasal 4",
+  "alt": "Ilustrasi \"Empat dukungan yang wajib difasilitasi\": Anggaran, Dari APBN dan/atau APBD; Sarana, Bangunan yang aksesibel; Pendidik, Guru khusus dan pelatihan; Kurikulum, Sesuai kebutuhan peserta didik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anggaran",
+    "d": "Dari APBN dan/atau APBD",
+    "gambar": "a stack of coins and a document in front of a government building"
+   },
+   {
+    "n": 2,
+    "h": "Sarana",
+    "d": "Bangunan yang aksesibel",
+    "gambar": "a school building with a wheelchair ramp and a handrail"
+   },
+   {
+    "n": 3,
+    "h": "Pendidik",
+    "d": "Guru khusus dan pelatihan",
+    "gambar": "a group of teachers learning in a training class"
+   },
+   {
+    "n": 4,
+    "h": "Kurikulum",
+    "d": "Sesuai kebutuhan peserta didik",
+    "gambar": "an open curriculum folder with books, pencil and check marks"
+   }
+  ]
+ },
+ {
+  "id": "anggaran-pendidikan-khusus-bos",
+  "tata": "angka",
+  "tema": "kuning",
+  "judul": "Dana BOS punya **batas** pakainya",
+  "sumber": "Satu koin mewakili 1 persen. Permendikdasmen 8/2026 Pasal 42",
+  "alt": "Ilustrasi \"Dana BOS punya batas pakainya\": Penyediaan buku, 10%, Paling sedikit; Pemeliharaan sarana, 20%, Paling banyak; Honor sekolah negeri, 20%, Paling banyak; Honor sekolah swasta, 40%, Paling banyak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Penyediaan buku",
+    "d": "Paling sedikit",
+    "gambar": "(100 orang)",
+    "a": "10%",
+    "u": 0.1,
+    "ikon": "koin"
+   },
+   {
+    "n": 2,
+    "h": "Pemeliharaan sarana",
+    "d": "Paling banyak",
+    "gambar": "(100 orang)",
+    "a": "20%",
+    "u": 0.2,
+    "ikon": "koin"
+   },
+   {
+    "n": 3,
+    "h": "Honor sekolah negeri",
+    "d": "Paling banyak",
+    "gambar": "(100 orang)",
+    "a": "20%",
+    "u": 0.2,
+    "ikon": "koin"
+   },
+   {
+    "n": 4,
+    "h": "Honor sekolah swasta",
+    "d": "Paling banyak",
+    "gambar": "(100 orang)",
+    "a": "40%",
+    "u": 0.4,
+    "ikon": "koin"
+   }
+  ]
+ },
+ {
+  "id": "anggaran-pendidikan-khusus-hak",
+  "tata": "belah",
+  "tema": "navy",
+  "judul": "Biaya sekolah yang jadi **hak** keluarga",
+  "sumber": "Sumber: UU 8/2016 Pasal 40",
+  "alt": "Ilustrasi \"Biaya sekolah yang jadi hak keluarga\": Beasiswa, ayat (6), Siswa disabilitas berprestasi yang orang tuanya tidak mampu; Biaya pendidikan, ayat (7), Anak dari penyandang disabilitas yang tidak mampu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Beasiswa, ayat (6)",
+    "d": "Siswa disabilitas berprestasi yang orang tuanya tidak mampu",
+    "gambar": "a student in a wheelchair receiving a graduation scroll and a medal"
+   },
+   {
+    "n": 2,
+    "h": "Biaya pendidikan, ayat (7)",
+    "d": "Anak dari penyandang disabilitas yang tidak mampu",
+    "gambar": "a father using crutches walking his daughter in school uniform to school"
+   }
+  ]
+ }
+]

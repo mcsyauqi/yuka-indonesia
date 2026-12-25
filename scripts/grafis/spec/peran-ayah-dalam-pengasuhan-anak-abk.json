@@ -1,0 +1,82 @@
+[
+ {
+  "id": "peran-ayah-bentuk",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Tidak harus besar, yang penting **rutin**",
+  "sumber": "Empat bentuk keterlibatan ayah",
+  "alt": "Ilustrasi \"Tidak harus besar, yang penting rutin\": Harian, Pegang satu rutinitas tetap; Bermain, Sesuai minat anak; Keputusan, Ikut rapat sekolah dan asesmen; Dukungan, Tempat cerita pasangan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Harian",
+    "d": "Pegang satu rutinitas tetap",
+    "gambar": "a father feeding his toddler at a dining table"
+   },
+   {
+    "n": 2,
+    "h": "Bermain",
+    "d": "Sesuai minat anak",
+    "gambar": "a father and a son building blocks on the floor"
+   },
+   {
+    "n": 3,
+    "h": "Keputusan",
+    "d": "Ikut rapat sekolah dan asesmen",
+    "gambar": "a father talking with a teacher at a school desk"
+   },
+   {
+    "n": 4,
+    "h": "Dukungan",
+    "d": "Tempat cerita pasangan",
+    "gambar": "a father and a mother talking over tea on a sofa"
+   }
+  ]
+ },
+ {
+  "id": "peran-ayah-mulai",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Ayah bisa mulai dari **satu tugas**",
+  "sumber": "Mulai dari satu kebiasaan, lalu tambah perlahan",
+  "alt": "Ilustrasi \"Ayah bisa mulai dari satu tugas\": Kenali anak, Kekuatan, minat, pemicu; Pilih satu tugas, Ambil alih penuh; Jadwalkan bermain, Singkat tetapi rutin; Hadir di sekolah, Minimal satu pertemuan; Bicara berdua, Evaluasi tugas tiap pekan; Teman sesama ayah, Komunitas orang tua ABK.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kenali anak",
+    "d": "Kekuatan, minat, pemicu",
+    "gambar": "a father watching his son playing and smiling"
+   },
+   {
+    "n": 2,
+    "h": "Pilih satu tugas",
+    "d": "Ambil alih penuh",
+    "gambar": "a father helping his son brush teeth"
+   },
+   {
+    "n": 3,
+    "h": "Jadwalkan bermain",
+    "d": "Singkat tetapi rutin",
+    "gambar": "a father and a daughter kicking a ball in a yard"
+   },
+   {
+    "n": 4,
+    "h": "Hadir di sekolah",
+    "d": "Minimal satu pertemuan",
+    "gambar": "a father shaking hands with a teacher at a school gate"
+   },
+   {
+    "n": 5,
+    "h": "Bicara berdua",
+    "d": "Evaluasi tugas tiap pekan",
+    "gambar": "a couple looking at a wall calendar together"
+   },
+   {
+    "n": 6,
+    "h": "Teman sesama ayah",
+    "d": "Komunitas orang tua ABK",
+    "gambar": "four fathers chatting around a table with coffee"
+   }
+  ]
+ }
+]

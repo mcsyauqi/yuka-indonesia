@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hipotiroid-skrining-20261008",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Hasil normal **bukan** alasan berhenti cek",
+  "sumber": "Sumber: AAP 2022. Jadwal disesuaikan dokter",
+  "alt": "Ilustrasi \"Hasil normal bukan alasan berhenti cek\": Saat lahir, Tinjau hasil skrining bayi; 6 bulan, Pemeriksaan TSH; 12 bulan, TSH diperiksa kembali; Setiap tahun, Lebih cepat bila ada gejala.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Saat lahir",
+    "d": "Tinjau hasil skrining bayi",
+    "gambar": "a newborn baby with Down syndrome in a blanket with a doctor"
+   },
+   {
+    "n": 2,
+    "h": "6 bulan",
+    "d": "Pemeriksaan TSH",
+    "gambar": "a baby with Down syndrome on mother's lap at a clinic"
+   },
+   {
+    "n": 3,
+    "h": "12 bulan",
+    "d": "TSH diperiksa kembali",
+    "gambar": "a one year old child with Down syndrome standing, doctor smiling"
+   },
+   {
+    "n": 4,
+    "h": "Setiap tahun",
+    "d": "Lebih cepat bila ada gejala",
+    "gambar": "a girl with Down syndrome talking to a doctor, a calendar on the wall"
+   }
+  ]
+ },
+ {
+  "id": "hipotiroid-tsht4-20261008",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Dua angka, dibaca **bersama** kondisi anak",
+  "sumber": "Sumber: American Thyroid Association",
+  "alt": "Ilustrasi \"Dua angka, dibaca bersama kondisi anak\": TSH, Seberapa kuat tubuh meminta hormon; Free T4, Menilai ketersediaan hormon; Konteks, Usia, gejala, dan riwayat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "TSH",
+    "d": "Seberapa kuat tubuh meminta hormon",
+    "gambar": "a small tube of blood sample in a rack next to a lab microscope"
+   },
+   {
+    "n": 2,
+    "h": "Free T4",
+    "d": "Menilai ketersediaan hormon",
+    "gambar": "a simple drawing of a butterfly shaped thyroid gland on a neck model"
+   },
+   {
+    "n": 3,
+    "h": "Konteks",
+    "d": "Usia, gejala, dan riwayat",
+    "gambar": "a doctor looking at a chart while a boy with Down syndrome sits with his mother"
+   }
+  ]
+ },
+ {
+  "id": "hipotiroid-kontrol-20261008",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Empat hal yang **dibawa** saat kontrol",
+  "sumber": "Sumber: AAP dan American Thyroid Association",
+  "alt": "Ilustrasi \"Empat hal yang dibawa saat kontrol\": Hasil tes, Tanggal, TSH, free T4; Pertumbuhan, Tinggi, berat, energi, tidur; Obat, Nama, aturan minum, kendala; Pertanyaan, Kapan tes ulang? Dosis terlupa?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hasil tes",
+    "d": "Tanggal, TSH, free T4",
+    "gambar": "a lab result paper in a folder"
+   },
+   {
+    "n": 2,
+    "h": "Pertumbuhan",
+    "d": "Tinggi, berat, energi, tidur",
+    "gambar": "a girl with Down syndrome standing at a height chart"
+   },
+   {
+    "n": 3,
+    "h": "Obat",
+    "d": "Nama, aturan minum, kendala",
+    "gambar": "a pill box and a glass of water"
+   },
+   {
+    "n": 4,
+    "h": "Pertanyaan",
+    "d": "Kapan tes ulang? Dosis terlupa?",
+    "gambar": "a mother with a notebook asking a doctor"
+   }
+  ]
+ }
+]

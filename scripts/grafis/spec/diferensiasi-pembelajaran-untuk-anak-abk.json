@@ -1,0 +1,36 @@
+[
+ {
+  "id": "diferensiasi-empat-aspek",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tujuan sama, **jalannya** disesuaikan",
+  "sumber": "Empat aspek yang bisa didiferensiasi",
+  "alt": "Ilustrasi \"Tujuan sama, jalannya disesuaikan\": Konten, Teks bergambar, benda nyata; Proses, Langkah kecil, waktu lebih; Produk, Lisan, gambar, atau model; Lingkungan, Sudut tenang, dekat guru.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konten",
+    "d": "Teks bergambar, benda nyata",
+    "gambar": "a teacher showing a real apple and a picture book to a student"
+   },
+   {
+    "n": 2,
+    "h": "Proses",
+    "d": "Langkah kecil, waktu lebih",
+    "gambar": "a boy doing a puzzle step by step with a sand timer"
+   },
+   {
+    "n": 3,
+    "h": "Produk",
+    "d": "Lisan, gambar, atau model",
+    "gambar": "a girl presenting a clay volcano model"
+   },
+   {
+    "n": 4,
+    "h": "Lingkungan",
+    "d": "Sudut tenang, dekat guru",
+    "gambar": "a student at a desk near the teacher in a calm corner"
+   }
+  ]
+ }
+]

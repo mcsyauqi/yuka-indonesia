@@ -1,0 +1,156 @@
+[
+ {
+  "id": "pecs-komunikasi-autis-tujuan",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Gambar kecil yang **menyampaikan** keinginan",
+  "sumber": "Komunikasi fungsional dimulai dari kebutuhan anak",
+  "alt": "Ilustrasi \"Gambar kecil yang menyampaikan keinginan\": Meminta, Menunjukkan keinginan dengan jelas; Menolak, Menyampaikan \"tidak\" atau \"selesai\"; Berkomentar, Berbagi yang dilihat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Meminta",
+    "d": "Menunjukkan keinginan dengan jelas",
+    "gambar": "a boy handing a picture card of an apple to his mother"
+   },
+   {
+    "n": 2,
+    "h": "Menolak",
+    "d": "Menyampaikan \"tidak\" atau \"selesai\"",
+    "gambar": "a girl holding out a red round card with her palm raised"
+   },
+   {
+    "n": 3,
+    "h": "Berkomentar",
+    "d": "Berbagi yang dilihat",
+    "gambar": "a boy showing a picture card of a bird while pointing at a bird on a tree"
+   }
+  ]
+ },
+ {
+  "id": "pecs-komunikasi-autis-fase",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Enam fase, dari **menukar** sampai berkomentar",
+  "sumber": "Urutan mengajarkan pertukaran gambar",
+  "alt": "Ilustrasi \"Enam fase, dari menukar sampai berkomentar\": Fase I, Menukar satu gambar; Fase II, Mencari buku komunikasi; Fase III, Memilih gambar yang sesuai; Fase IV, Menyusun strip kalimat; Fase V, Menjawab pertanyaan; Fase VI, Berkomentar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fase I",
+    "d": "Menukar satu gambar",
+    "gambar": "a toddler giving one card to an adult who holds a cookie"
+   },
+   {
+    "n": 2,
+    "h": "Fase II",
+    "d": "Mencari buku komunikasi",
+    "gambar": "a boy walking across a room to a yellow binder with picture cards"
+   },
+   {
+    "n": 3,
+    "h": "Fase III",
+    "d": "Memilih gambar yang sesuai",
+    "gambar": "a girl choosing one card from four picture cards on a table"
+   },
+   {
+    "n": 4,
+    "h": "Fase IV",
+    "d": "Menyusun strip kalimat",
+    "gambar": "hands placing two picture cards on a long blank strip"
+   },
+   {
+    "n": 5,
+    "h": "Fase V",
+    "d": "Menjawab pertanyaan",
+    "gambar": "a boy answering his teacher by giving a card strip"
+   },
+   {
+    "n": 6,
+    "h": "Fase VI",
+    "d": "Berkomentar",
+    "gambar": "a girl and her father at a window, she shows a card with a rainbow"
+   }
+  ]
+ },
+ {
+  "id": "pecs-komunikasi-autis-sesi",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "**Tunggu** anak memulai dulu",
+  "sumber": "Contoh alur latihan singkat",
+  "alt": "Ilustrasi \"Tunggu anak memulai dulu\": Siapkan pilihan, Benda favorit dan gambarnya; Tunggu inisiatif, Jangan banyak bertanya; Bantu seperlunya, Kurangi bertahap; Berikan hasil, Langsung setelah ditukar; Catat singkat, Gambar, bantuan, konteks; Ulangi alami, Rumah, sekolah, komunitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Siapkan pilihan",
+    "d": "Benda favorit dan gambarnya",
+    "gambar": "a toy car and a ball on a table with two picture cards"
+   },
+   {
+    "n": 2,
+    "h": "Tunggu inisiatif",
+    "d": "Jangan banyak bertanya",
+    "gambar": "a mother waiting patiently with a smile while her son looks at the cards"
+   },
+   {
+    "n": 3,
+    "h": "Bantu seperlunya",
+    "d": "Kurangi bertahap",
+    "gambar": "a mother gently guiding her son's hand to a card"
+   },
+   {
+    "n": 4,
+    "h": "Berikan hasil",
+    "d": "Langsung setelah ditukar",
+    "gambar": "a mother giving a toy car to a happy boy who gives her a card"
+   },
+   {
+    "n": 5,
+    "h": "Catat singkat",
+    "d": "Gambar, bantuan, konteks",
+    "gambar": "a hand writing short notes on a clipboard"
+   },
+   {
+    "n": 6,
+    "h": "Ulangi alami",
+    "d": "Rumah, sekolah, komunitas",
+    "gambar": "a boy giving a card to a shop lady at a small fruit stall"
+   }
+  ]
+ },
+ {
+  "id": "pecs-komunikasi-autis-partner",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Gambarnya bermakna bila ada yang **merespons**",
+  "sumber": "Peran pasangan komunikasi",
+  "alt": "Ilustrasi \"Gambarnya bermakna bila ada yang merespons\": Siap mendengar, Buku dan gambar terjangkau; Responsif, Ucapkan katanya secara alami; Konsisten, Pakai cara yang sama; Evaluasi, Bagikan catatan ke tim.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Siap mendengar",
+    "d": "Buku dan gambar terjangkau",
+    "gambar": "a father sitting at eye level with his son, a picture binder between them"
+   },
+   {
+    "n": 2,
+    "h": "Responsif",
+    "d": "Ucapkan katanya secara alami",
+    "gambar": "a grandmother happily receiving a picture card from a girl"
+   },
+   {
+    "n": 3,
+    "h": "Konsisten",
+    "d": "Pakai cara yang sama",
+    "gambar": "a mother and a teacher holding the same yellow picture binder"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi",
+    "d": "Bagikan catatan ke tim",
+    "gambar": "three adults discussing notes at a table"
+   }
+  ]
+ }
+]

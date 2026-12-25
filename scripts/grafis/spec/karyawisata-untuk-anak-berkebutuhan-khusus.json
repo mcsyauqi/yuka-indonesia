@@ -1,0 +1,36 @@
+[
+ {
+  "id": "karyawisata-untuk-anak-berkebutuhan-khusus-diagram",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Karyawisata tenang **dimulai** sebelum berangkat",
+  "sumber": "Direncanakan guru bersama orang tua",
+  "alt": "Ilustrasi \"Karyawisata tenang dimulai sebelum berangkat\": Sebelum berangkat, Survei, cerita bergambar, data kesehatan; Di perjalanan, Tempat duduk disepakati, bekal, jeda; Di lokasi, Titik kumpul, tanda pengenal; Sesudah pulang, Bercerita lewat foto.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum berangkat",
+    "d": "Survei, cerita bergambar, data kesehatan",
+    "gambar": "a teacher and a mother planning with a picture story and a map"
+   },
+   {
+    "n": 2,
+    "h": "Di perjalanan",
+    "d": "Tempat duduk disepakati, bekal, jeda",
+    "gambar": "a boy with headphones sitting by a bus window, teacher beside"
+   },
+   {
+    "n": 3,
+    "h": "Di lokasi",
+    "d": "Titik kumpul, tanda pengenal",
+    "gambar": "children with yellow name tags gathering under a big tree"
+   },
+   {
+    "n": 4,
+    "h": "Sesudah pulang",
+    "d": "Bercerita lewat foto",
+    "gambar": "a boy showing photos to his classmates"
+   }
+  ]
+ }
+]

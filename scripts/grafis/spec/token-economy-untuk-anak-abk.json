@@ -1,0 +1,82 @@
+[
+ {
+  "id": "token-economy-alur",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bintang diberikan **segera**, ditukar teratur",
+  "sumber": "Dari perilaku target sampai penukaran",
+  "alt": "Ilustrasi \"Bintang diberikan segera, ditukar teratur\": Tentukan target, Satu sampai tiga perilaku; Pilih token, Stiker, bintang, keping; Daftar penguat, Yang benar-benar disukai; Beri segera, Disertai pujian; Tukar teratur, Awalnya cepat, lalu diperpanjang; Evaluasi, Catat tiap minggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tentukan target",
+    "d": "Satu sampai tiga perilaku",
+    "gambar": "a teacher and a boy looking at three picture cards on a board"
+   },
+   {
+    "n": 2,
+    "h": "Pilih token",
+    "d": "Stiker, bintang, keping",
+    "gambar": "a small bowl with star stickers and round colorful chips"
+   },
+   {
+    "n": 3,
+    "h": "Daftar penguat",
+    "d": "Yang benar-benar disukai",
+    "gambar": "a picture menu with a ball, a book and crayons, a girl pointing"
+   },
+   {
+    "n": 4,
+    "h": "Beri segera",
+    "d": "Disertai pujian",
+    "gambar": "a teacher giving a star sticker to a smiling boy at his desk"
+   },
+   {
+    "n": 5,
+    "h": "Tukar teratur",
+    "d": "Awalnya cepat, lalu diperpanjang",
+    "gambar": "a boy exchanging a board of stars for a box of crayons"
+   },
+   {
+    "n": 6,
+    "h": "Evaluasi",
+    "d": "Catat tiap minggu",
+    "gambar": "a teacher writing notes beside a chart with stars"
+   }
+  ]
+ },
+ {
+  "id": "token-economy-papan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Perilaku kecil, **penukaran** yang ia suka",
+  "sumber": "Contoh untuk satu anak di kelas inklusi",
+  "alt": "Ilustrasi \"Perilaku kecil, penukaran yang ia suka\": Duduk mendengarkan, 5 token: pilih kegiatan 10 menit; Mengangkat tangan, 5 token: membantu bagi buku; Selesai satu lembar, 5 token: baca buku favorit; Merapikan meja, Dihitung untuk hari Jumat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk mendengarkan",
+    "d": "5 token: pilih kegiatan 10 menit",
+    "gambar": "a boy sitting nicely while the teacher explains"
+   },
+   {
+    "n": 2,
+    "h": "Mengangkat tangan",
+    "d": "5 token: membantu bagi buku",
+    "gambar": "a girl raising her hand in class"
+   },
+   {
+    "n": 3,
+    "h": "Selesai satu lembar",
+    "d": "5 token: baca buku favorit",
+    "gambar": "a boy handing a finished worksheet to his teacher"
+   },
+   {
+    "n": 4,
+    "h": "Merapikan meja",
+    "d": "Dihitung untuk hari Jumat",
+    "gambar": "a girl tidying books and pencils on her desk"
+   }
+  ]
+ }
+]

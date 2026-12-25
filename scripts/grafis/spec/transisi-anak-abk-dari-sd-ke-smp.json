@@ -1,0 +1,42 @@
+[
+ {
+  "id": "sd-smp-linimasa",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Pindah ke SMP disiapkan **sejak kelas 5**",
+  "sumber": "Contoh urutan kerja keluarga dan sekolah",
+  "alt": "Ilustrasi \"Pindah ke SMP disiapkan sejak kelas 5\": Kelas 5, Kumpulkan catatan dan PPI; Awal kelas 6, Kunjungi 2 sampai 3 calon SMP; Semester 2, Siapkan dokumen, pantau SPMB; Libur kenaikan, Latihan rute, jadwal visual; Bulan pertama SMP, Pantau, susun PPI baru.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kelas 5",
+    "d": "Kumpulkan catatan dan PPI",
+    "gambar": "a mother putting papers into a folder beside her son in school uniform"
+   },
+   {
+    "n": 2,
+    "h": "Awal kelas 6",
+    "d": "Kunjungi 2 sampai 3 calon SMP",
+    "gambar": "a family looking at a school building from the gate"
+   },
+   {
+    "n": 3,
+    "h": "Semester 2",
+    "d": "Siapkan dokumen, pantau SPMB",
+    "gambar": "a father using a laptop with a stack of documents beside"
+   },
+   {
+    "n": 4,
+    "h": "Libur kenaikan",
+    "d": "Latihan rute, jadwal visual",
+    "gambar": "a boy and his mother walking along a sidewalk with a simple map"
+   },
+   {
+    "n": 5,
+    "h": "Bulan pertama SMP",
+    "d": "Pantau, susun PPI baru",
+    "gambar": "a boy in a new school uniform greeting two teachers"
+   }
+  ]
+ }
+]

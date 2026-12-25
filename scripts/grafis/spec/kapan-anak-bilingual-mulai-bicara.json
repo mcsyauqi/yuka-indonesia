@@ -1,0 +1,64 @@
+[
+ {
+  "id": "bilingual-tahapan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Hitung kata dari **semua bahasa**",
+  "sumber": "Patokan sama dengan anak satu bahasa",
+  "alt": "Ilustrasi \"Hitung kata dari semua bahasa\": Sekitar 12 bulan, Kata pertama, bahasa mana saja; 18 bulan, 3 kata atau lebih selain mama, papa; 24 bulan, Frasa dua kata, boleh campuran; Sekitar 3 tahun, Frasa 2 sampai 3 kata; 3 sampai 4 tahun, Kalimat 4 kata atau lebih.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekitar 12 bulan",
+    "d": "Kata pertama, bahasa mana saja",
+    "gambar": "a one year old baby saying a first word to mother"
+   },
+   {
+    "n": 2,
+    "h": "18 bulan",
+    "d": "3 kata atau lebih selain mama, papa",
+    "gambar": "a toddler pointing at a ball, a cat and a cup"
+   },
+   {
+    "n": 3,
+    "h": "24 bulan",
+    "d": "Frasa dua kata, boleh campuran",
+    "gambar": "a two year old child asking for a glass of milk"
+   },
+   {
+    "n": 4,
+    "h": "Sekitar 3 tahun",
+    "d": "Frasa 2 sampai 3 kata",
+    "gambar": "a three year old child talking to grandmother and to a foreign friend"
+   },
+   {
+    "n": 5,
+    "h": "3 sampai 4 tahun",
+    "d": "Kalimat 4 kata atau lebih",
+    "gambar": "two four year old children chatting happily"
+   }
+  ]
+ },
+ {
+  "id": "bilingual-kosakata",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Dua bahasa, **jumlah kata** tetap sama",
+  "sumber": "Sumber: contoh dari AAP",
+  "alt": "Ilustrasi \"Dua bahasa, jumlah kata tetap sama\": Satu bahasa, 50 kata bahasa Inggris. Total 50; Dua bahasa, 25 Inggris dan 25 Spanyol. Total juga 50.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu bahasa",
+    "d": "50 kata bahasa Inggris. Total 50",
+    "gambar": "a two year old toddler talking to his mother"
+   },
+   {
+    "n": 2,
+    "h": "Dua bahasa",
+    "d": "25 Inggris dan 25 Spanyol. Total juga 50",
+    "gambar": "a two year old toddler between a mother and a father who both talk"
+   }
+  ]
+ }
+]

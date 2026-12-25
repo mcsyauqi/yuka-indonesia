@@ -1,0 +1,64 @@
+[
+ {
+  "id": "amputasi-jenis",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Letak yang **tidak terbentuk** berbeda-beda",
+  "sumber": "Garis putus-putus = tidak terbentuk. Panduan surveilans CDC",
+  "alt": "Ilustrasi \"Letak yang tidak terbentuk berbeda-beda\": Transversal terminal, Bagian ujung tidak terbentuk; Transversal interkalari, Bagian tengah hilang, ujung tetap ada; Longitudinal, Tulang di satu sisi tidak terbentuk.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Transversal terminal",
+    "d": "Bagian ujung tidak terbentuk",
+    "gambar": "a smiling boy waving, his other arm ends just below the elbow"
+   },
+   {
+    "n": 2,
+    "h": "Transversal interkalari",
+    "d": "Bagian tengah hilang, ujung tetap ada",
+    "gambar": "a smiling girl in a yellow shirt whose one forearm is very short with a hand at its end"
+   },
+   {
+    "n": 3,
+    "h": "Longitudinal",
+    "d": "Tulang di satu sisi tidak terbentuk",
+    "gambar": "a smiling child holding a toy car with a hand that has four fingers"
+   }
+  ]
+ },
+ {
+  "id": "amputasi-penanganan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tujuannya sama: **leluasa** beraktivitas",
+  "sumber": "Sumber: CDC. Ditentukan dokter sesuai kondisi anak",
+  "alt": "Ilustrasi \"Tujuannya sama: leluasa beraktivitas\": Prostesis, Disesuaikan saat anak tumbuh; Ortosis, Bidai yang menopang; Operasi, Pada sebagian anak; Rehabilitasi, Fisioterapi dan terapi okupasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Prostesis",
+    "d": "Disesuaikan saat anak tumbuh",
+    "gambar": "a child with a prosthetic arm holding a cup, therapist beside"
+   },
+   {
+    "n": 2,
+    "h": "Ortosis",
+    "d": "Bidai yang menopang",
+    "gambar": "a child's hand and forearm wearing a splint with straps"
+   },
+   {
+    "n": 3,
+    "h": "Operasi",
+    "d": "Pada sebagian anak",
+    "gambar": "a surgeon talking with parents and a child in a clinic"
+   },
+   {
+    "n": 4,
+    "h": "Rehabilitasi",
+    "d": "Fisioterapi dan terapi okupasi",
+    "gambar": "a child doing exercises with a therapist, stacking rings"
+   }
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "buddy-system-untuk-anak-abk-di-sekolah-diagram",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Teman pendamping **dilatih**, bukan ditunjuk",
+  "sumber": "Urutan kerja guru menyiapkan buddy system",
+  "alt": "Ilustrasi \"Teman pendamping dilatih, bukan ditunjuk\": Tentukan tujuan, Misalnya ikut main saat istirahat; Tanya anak, keluarga, Kegiatan dan teman disukai; Pilih, latih teman, Sukarela, dua sampai empat anak; Kegiatan nyata, Kelompok, istirahat, ekskul; Pantau, Lalu kurangi bantuan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tentukan tujuan",
+    "d": "Misalnya ikut main saat istirahat",
+    "gambar": "a teacher watching a boy who sits alone at recess"
+   },
+   {
+    "n": 2,
+    "h": "Tanya anak, keluarga",
+    "d": "Kegiatan dan teman disukai",
+    "gambar": "a teacher asking a boy and his mother"
+   },
+   {
+    "n": 3,
+    "h": "Pilih, latih teman",
+    "d": "Sukarela, dua sampai empat anak",
+    "gambar": "a teacher training three students in a circle"
+   },
+   {
+    "n": 4,
+    "h": "Kegiatan nyata",
+    "d": "Kelompok, istirahat, ekskul",
+    "gambar": "a boy playing ball with two friends in a school yard"
+   },
+   {
+    "n": 5,
+    "h": "Pantau",
+    "d": "Lalu kurangi bantuan",
+    "gambar": "a teacher smiling from afar while children play together"
+   }
+  ]
+ }
+]

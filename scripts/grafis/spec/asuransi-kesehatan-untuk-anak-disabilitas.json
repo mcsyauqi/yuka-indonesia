@@ -1,0 +1,82 @@
+[
+ {
+  "id": "asuransi-disabilitas-alur-jkn",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Berobat JKN **berawal** dari FKTP",
+  "sumber": "Gambaran umum untuk kasus tidak darurat",
+  "alt": "Ilustrasi \"Berobat JKN berawal dari FKTP\": FKTP, Puskesmas, klinik, dokter keluarga; Pemeriksaan, Ditangani bila bisa di sini; Rujukan, Bila perlu spesialis; Rumah sakit, Spesialis, rehabilitasi, alat bantu; Kontrol, Sesuai anjuran dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "FKTP",
+    "d": "Puskesmas, klinik, dokter keluarga",
+    "gambar": "a mother and a child in a wheelchair arriving at a small clinic"
+   },
+   {
+    "n": 2,
+    "h": "Pemeriksaan",
+    "d": "Ditangani bila bisa di sini",
+    "gambar": "a family doctor examining a child with a stethoscope over the shirt"
+   },
+   {
+    "n": 3,
+    "h": "Rujukan",
+    "d": "Bila perlu spesialis",
+    "gambar": "a doctor handing a letter to a mother"
+   },
+   {
+    "n": 4,
+    "h": "Rumah sakit",
+    "d": "Spesialis, rehabilitasi, alat bantu",
+    "gambar": "a hospital building with a ramp, family entering"
+   },
+   {
+    "n": 5,
+    "h": "Kontrol",
+    "d": "Sesuai anjuran dokter",
+    "gambar": "a doctor greeting a child and pointing at a wall calendar"
+   }
+  ]
+ },
+ {
+  "id": "asuransi-disabilitas-cek-polis",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Tanyakan ini **sebelum** membeli polis",
+  "sumber": "Minta jawaban tertulis dari perusahaan asuransi",
+  "alt": "Ilustrasi \"Tanyakan ini sebelum membeli polis\": Pengecualian, Apakah kondisi anak yang sudah ada dikecualikan?; Masa tunggu, Berapa lama sampai klaim bisa diajukan?; Batas manfaat, Berapa batas per tahun dan per layanan?; Jaringan, Apakah terapis langganan anak termasuk rekanan?; Koordinasi JKN, Bagaimana klaim bila anak juga peserta JKN?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pengecualian",
+    "gambar": "a mother reading a document with a magnifying glass",
+    "a": "Apakah kondisi anak yang sudah ada dikecualikan?"
+   },
+   {
+    "n": 2,
+    "h": "Masa tunggu",
+    "gambar": "a big hourglass beside a calendar",
+    "a": "Berapa lama sampai klaim bisa diajukan?"
+   },
+   {
+    "n": 3,
+    "h": "Batas manfaat",
+    "gambar": "a piggy bank and a stack of coins",
+    "a": "Berapa batas per tahun dan per layanan?"
+   },
+   {
+    "n": 4,
+    "h": "Jaringan",
+    "gambar": "a therapist with a child in a therapy room",
+    "a": "Apakah terapis langganan anak termasuk rekanan?"
+   },
+   {
+    "n": 5,
+    "h": "Koordinasi JKN",
+    "gambar": "a father talking with an insurance officer at a desk",
+    "a": "Bagaimana klaim bila anak juga peserta JKN?"
+   }
+  ]
+ }
+]

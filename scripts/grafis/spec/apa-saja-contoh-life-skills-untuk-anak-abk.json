@@ -1,0 +1,64 @@
+[
+ {
+  "id": "contoh-life-skills-who",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Sepuluh life skills, tiga **kelompok**",
+  "sumber": "Sepuluh life skills inti menurut WHO, dikelompokkan umum",
+  "alt": "Ilustrasi \"Sepuluh life skills, tiga kelompok\": Kognitif, Memutuskan, memecahkan masalah, kreatif, kritis; Sosial, Komunikasi, hubungan, empati; Emosional, Sadar diri, mengatasi stres dan emosi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kognitif",
+    "d": "Memutuskan, memecahkan masalah, kreatif, kritis",
+    "gambar": "a teenage girl solving a wooden puzzle with a light bulb above"
+   },
+   {
+    "n": 2,
+    "h": "Sosial",
+    "d": "Komunikasi, hubungan, empati",
+    "gambar": "two teenagers talking and listening to each other on a bench"
+   },
+   {
+    "n": 3,
+    "h": "Emosional",
+    "d": "Sadar diri, mengatasi stres dan emosi",
+    "gambar": "a boy with a hand on his chest breathing calmly under a tree"
+   }
+  ]
+ },
+ {
+  "id": "contoh-life-skills-langkah",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Cuci tangan bisa dilatih **setahap demi setahap**",
+  "sumber": "Pecah jadi langkah kecil, lalu kurangi bantuan",
+  "alt": "Ilustrasi \"Cuci tangan bisa dilatih setahap demi setahap\": Pilih satu, Yang paling berguna di rutinitas; Pecah langkah, Dari buka keran sampai kering; Contohkan, bantu, Sambil menyebut tiap langkah; Kurangi bantuan, Rayakan tiap kemajuan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih satu",
+    "d": "Yang paling berguna di rutinitas",
+    "gambar": "a boy choosing one card from picture cards of daily routines"
+   },
+   {
+    "n": 2,
+    "h": "Pecah langkah",
+    "d": "Dari buka keran sampai kering",
+    "gambar": "hands washing under a tap with soap bubbles, small towel beside"
+   },
+   {
+    "n": 3,
+    "h": "Contohkan, bantu",
+    "d": "Sambil menyebut tiap langkah",
+    "gambar": "a mother guiding a child's hands at a sink"
+   },
+   {
+    "n": 4,
+    "h": "Kurangi bantuan",
+    "d": "Rayakan tiap kemajuan",
+    "gambar": "a child washing hands alone while mother claps from the door"
+   }
+  ]
+ }
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "id": "self-dressing-urutan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Satu lengan dulu, **baru** bajunya",
+  "sumber": "Pecah tugas menjadi langkah yang bisa diulang",
+  "alt": "Ilustrasi \"Satu lengan dulu, baru bajunya\": Pilih pakaian, Nyaman, bukaan mudah; Atur posisi, Duduk atau berdiri stabil; Satu langkah, Misalnya memasukkan lengan; Kurangi bantuan, Tunggu respons anak; Ulangi, Singkat dan konsisten.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih pakaian",
+    "d": "Nyaman, bukaan mudah",
+    "gambar": "a loose yellow shirt and elastic pants on a bed"
+   },
+   {
+    "n": 2,
+    "h": "Atur posisi",
+    "d": "Duduk atau berdiri stabil",
+    "gambar": "a boy in a t-shirt sitting steadily on a chair with foot support"
+   },
+   {
+    "n": 3,
+    "h": "Satu langkah",
+    "d": "Misalnya memasukkan lengan",
+    "gambar": "a boy in a t-shirt putting one arm into a jacket sleeve"
+   },
+   {
+    "n": 4,
+    "h": "Kurangi bantuan",
+    "d": "Tunggu respons anak",
+    "gambar": "a mother waiting with hands on her lap while a boy pulls a jacket"
+   },
+   {
+    "n": 5,
+    "h": "Ulangi",
+    "d": "Singkat dan konsisten",
+    "gambar": "a boy wearing his jacket and smiling in front of a mirror"
+   }
+  ]
+ },
+ {
+  "id": "self-dressing-adaptasi",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Ubah **bajunya**, posisinya, waktunya",
+  "sumber": "Pilih sesuai asesmen, bukan tren produk",
+  "alt": "Ilustrasi \"Ubah bajunya, posisinya, waktunya\": Pakaian, Pinggang elastis, leher lebar; Posisi, Penopang, pijakan, cermin; Rutinitas, Urutan gambar, tidak buru-buru.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pakaian",
+    "d": "Pinggang elastis, leher lebar",
+    "gambar": "elastic waist pants, a wide neck shirt and a jacket with big buttons"
+   },
+   {
+    "n": 2,
+    "h": "Posisi",
+    "d": "Penopang, pijakan, cermin",
+    "gambar": "a supportive chair with armrests and footrest in front of a low mirror"
+   },
+   {
+    "n": 3,
+    "h": "Rutinitas",
+    "d": "Urutan gambar, tidak buru-buru",
+    "gambar": "a wardrobe with labeled picture cards and folded clothes"
+   }
+  ]
+ },
+ {
+  "id": "self-dressing-bantuan",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Tangan orang dewasa makin **ringan**",
+  "sumber": "Catat bantuan yang dipakai",
+  "alt": "Ilustrasi \"Tangan orang dewasa makin ringan\": Mulai, Siapkan posisi, tunjukkan; Dengan isyarat, Contoh atau gestur singkat; Sentuhan ringan, Menstabilkan tubuh saja; Mandiri, Awasi dan beri waktu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mulai",
+    "d": "Siapkan posisi, tunjukkan",
+    "gambar": "a mother showing a jacket to a boy sitting on a chair"
+   },
+   {
+    "n": 2,
+    "h": "Dengan isyarat",
+    "d": "Contoh atau gestur singkat",
+    "gambar": "a mother pointing at her own sleeve while a boy watches"
+   },
+   {
+    "n": 3,
+    "h": "Sentuhan ringan",
+    "d": "Menstabilkan tubuh saja",
+    "gambar": "a mother holding a boy's shoulder while he puts on a jacket"
+   },
+   {
+    "n": 4,
+    "h": "Mandiri",
+    "d": "Awasi dan beri waktu",
+    "gambar": "a boy zipping his jacket alone, mother smiling far behind"
+   }
+  ]
+ },
+ {
+  "id": "self-dressing-evaluasi",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Kemajuan **bukan** soal cepat",
+  "sumber": "Evaluasi tujuan fungsional",
+  "alt": "Ilustrasi \"Kemajuan bukan soal cepat\": Tugas apa?, Aktivitas berpakaian mana yang bermakna?; Bantuan apa?, Jenis bantuan, posisi, dan alatnya?; Seberapa aman?, Bagaimana seimbang, kulit, nyeri, lelahnya?; Apa berubah?, Apa bedanya di rumah dan di sekolah?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tugas apa?",
+    "gambar": "a boy pointing at a jacket on a hook",
+    "a": "Aktivitas berpakaian mana yang bermakna?"
+   },
+   {
+    "n": 2,
+    "h": "Bantuan apa?",
+    "gambar": "a mother helping a boy with a button",
+    "a": "Jenis bantuan, posisi, dan alatnya?"
+   },
+   {
+    "n": 3,
+    "h": "Seberapa aman?",
+    "gambar": "a boy sitting stable on a chair with foot support",
+    "a": "Bagaimana seimbang, kulit, nyeri, lelahnya?"
+   },
+   {
+    "n": 4,
+    "h": "Apa berubah?",
+    "gambar": "a boy hanging his jacket at school, proud",
+    "a": "Apa bedanya di rumah dan di sekolah?"
+   }
+  ]
+ }
+]

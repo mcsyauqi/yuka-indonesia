@@ -1,0 +1,110 @@
+[
+ {
+  "id": "indikator-keberhasilan-sekolah-inklusi-dimensi",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Berawal dari **budaya**, terlihat di kelas",
+  "sumber": "Sumber: Index for Inclusion (Booth dan Ainscow, 2002)",
+  "alt": "Ilustrasi \"Berawal dari budaya, terlihat di kelas\": Budaya inklusif, Semua warga merasa dihargai; Kebijakan inklusif, Menerima tanpa menyaring; Praktik inklusif, Pelajaran dirancang untuk semua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Budaya inklusif",
+    "d": "Semua warga merasa dihargai",
+    "gambar": "a school yard with diverse children and teachers greeting each other"
+   },
+   {
+    "n": 2,
+    "h": "Kebijakan inklusif",
+    "d": "Menerima tanpa menyaring",
+    "gambar": "a school principal welcoming a girl in a wheelchair and her parents"
+   },
+   {
+    "n": 3,
+    "h": "Praktik inklusif",
+    "d": "Pelajaran dirancang untuk semua",
+    "gambar": "students with different abilities doing a science project together"
+   }
+  ]
+ },
+ {
+  "id": "indikator-keberhasilan-sekolah-inklusi-bukti",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Orang tua boleh **minta** buktinya",
+  "sumber": "Turunan Permendikbudristek 48/2023 dan Index for Inclusion",
+  "alt": "Ilustrasi \"Orang tua boleh minta buktinya\": Asesmen, Ringkasan dan rekomendasi; Perencanaan, PPI dengan target terukur; Guru, Jadwal pelatihan, GPK; Partisipasi, Foto kegiatan, catatan guru; Kemajuan, Laporan dan grafik capaian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Ringkasan dan rekomendasi",
+    "gambar": "a psychologist showing a report to a mother"
+   },
+   {
+    "n": 2,
+    "h": "Perencanaan",
+    "d": "PPI dengan target terukur",
+    "gambar": "a teacher and a father looking at a plan folder"
+   },
+   {
+    "n": 3,
+    "h": "Guru",
+    "d": "Jadwal pelatihan, GPK",
+    "gambar": "teachers learning together in a training room"
+   },
+   {
+    "n": 4,
+    "h": "Partisipasi",
+    "d": "Foto kegiatan, catatan guru",
+    "gambar": "a boy with a hearing aid dancing with classmates on a stage"
+   },
+   {
+    "n": 5,
+    "h": "Kemajuan",
+    "d": "Laporan dan grafik capaian",
+    "gambar": "a mother looking at a rising bar chart without text"
+   }
+  ]
+ },
+ {
+  "id": "indikator-keberhasilan-sekolah-inklusi-fase",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Meninjau sekolah itu **berputar** terus",
+  "sumber": "Sumber: siklus Index for Inclusion",
+  "alt": "Ilustrasi \"Meninjau sekolah itu berputar terus\": Memulai, Tim guru, orang tua, murid; Mencari tahu, Dengar warga sekolah; Menyusun rencana, Pilih prioritas; Menjalankan, Catat kemajuannya; Meninjau ulang, Lalu mulai lagi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Memulai",
+    "d": "Tim guru, orang tua, murid",
+    "gambar": "a teacher, a parent and a student sitting around a table"
+   },
+   {
+    "n": 2,
+    "h": "Mencari tahu",
+    "d": "Dengar warga sekolah",
+    "gambar": "a girl interviewing a school guard with a notebook"
+   },
+   {
+    "n": 3,
+    "h": "Menyusun rencana",
+    "d": "Pilih prioritas",
+    "gambar": "hands sticking colored blank notes on a board"
+   },
+   {
+    "n": 4,
+    "h": "Menjalankan",
+    "d": "Catat kemajuannya",
+    "gambar": "teachers and students painting a new ramp yellow"
+   },
+   {
+    "n": 5,
+    "h": "Meninjau ulang",
+    "d": "Lalu mulai lagi",
+    "gambar": "a team looking at a board with a circular arrow"
+   }
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "morning-steps-20261009",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Pagi yang **bisa ditebak** terasa ringan",
+  "sumber": "Contoh edukasi keluarga, bukan jadwal wajib",
+  "alt": "Ilustrasi \"Pagi yang bisa ditebak terasa ringan\": Lihat urutan, Foto, benda, atau daftar; Bagian kecil, Bangun, toilet, baju, sarapan; Tanda transisi, Sampaikan dengan tenang; Kelonggaran, Bisa berubah saat perlu jeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lihat urutan",
+    "d": "Foto, benda, atau daftar",
+    "gambar": "a boy in pajamas looking at a picture schedule on a wall"
+   },
+   {
+    "n": 2,
+    "h": "Bagian kecil",
+    "d": "Bangun, toilet, baju, sarapan",
+    "gambar": "a bed, a toothbrush, a shirt and a bowl arranged in a row"
+   },
+   {
+    "n": 3,
+    "h": "Tanda transisi",
+    "d": "Sampaikan dengan tenang",
+    "gambar": "a mother showing a sand timer to her son"
+   },
+   {
+    "n": 4,
+    "h": "Kelonggaran",
+    "d": "Bisa berubah saat perlu jeda",
+    "gambar": "a boy resting on a bean bag with a blanket in the morning"
+   }
+  ]
+ },
+ {
+  "id": "morning-sensory-20261009",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Ubah **ruangannya** sebelum meminta anak",
+  "sumber": "Jangan memaksa paparan sensori",
+  "alt": "Ilustrasi \"Ubah ruangannya sebelum meminta anak\": Cahaya, Kurangi silau; Suara, Matikan yang tidak perlu; Pakaian, Cek jahitan dan label; Jeda, Dukungan, bukan hukuman.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cahaya",
+    "d": "Kurangi silau",
+    "gambar": "a hand closing a curtain to soften morning sunlight"
+   },
+   {
+    "n": 2,
+    "h": "Suara",
+    "d": "Matikan yang tidak perlu",
+    "gambar": "a hand turning off a radio"
+   },
+   {
+    "n": 3,
+    "h": "Pakaian",
+    "d": "Cek jahitan dan label",
+    "gambar": "a soft shirt turned inside out with a label being cut by scissors"
+   },
+   {
+    "n": 4,
+    "h": "Jeda",
+    "d": "Dukungan, bukan hukuman",
+    "gambar": "a calm corner with a cushion, a lamp and a small plant"
+   }
+  ]
+ },
+ {
+  "id": "morning-review-20261009",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Bukan gagal, hanya **perlu diubah** sedikit",
+  "sumber": "Tujuan: pagi lebih aman dan nyaman",
+  "alt": "Ilustrasi \"Bukan gagal, hanya perlu diubah sedikit\": Apa, Langkah mana yang terasa berat?; Kapan, Bagaimana tidur dan waktu berangkatnya?; Bantuan, Gambar, pilihan, atau tambahan waktu?; Ubah, Satu perubahan kecil apa yang dicoba?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Apa",
+    "gambar": "a boy struggling to put on socks",
+    "a": "Langkah mana yang terasa berat?"
+   },
+   {
+    "n": 2,
+    "h": "Kapan",
+    "gambar": "a clock without numbers and a rainy window",
+    "a": "Bagaimana tidur dan waktu berangkatnya?"
+   },
+   {
+    "n": 3,
+    "h": "Bantuan",
+    "gambar": "a mother offering two shirts to choose from",
+    "a": "Gambar, pilihan, atau tambahan waktu?"
+   },
+   {
+    "n": 4,
+    "h": "Ubah",
+    "gambar": "a hand moving one card on a picture schedule",
+    "a": "Satu perubahan kecil apa yang dicoba?"
+   }
+  ]
+ }
+]

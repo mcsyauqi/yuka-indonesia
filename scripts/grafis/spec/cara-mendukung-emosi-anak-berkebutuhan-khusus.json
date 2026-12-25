@@ -1,0 +1,76 @@
+[
+ {
+  "id": "emosi-abk-termometer",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Bantuan mengikuti **suhu** emosinya",
+  "sumber": "Respons orang dewasa mengikuti suhu emosi anak",
+  "alt": "Ilustrasi \"Bantuan mengikuti suhu emosinya\": Tenang, Waktu terbaik untuk belajar; Gelisah, Beri jeda, pilihan, tempat sepi; Kesal, Kurangi rangsangan, sedikit kata; Meledak, Utamakan aman, diam, tunggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tenang",
+    "d": "Waktu terbaik untuk belajar",
+    "gambar": "a calm smiling boy looking at face emotion cards with his mother"
+   },
+   {
+    "n": 2,
+    "h": "Gelisah",
+    "d": "Beri jeda, pilihan, tempat sepi",
+    "gambar": "a restless boy tapping his feet, father pointing to a quiet corner"
+   },
+   {
+    "n": 3,
+    "h": "Kesal",
+    "d": "Kurangi rangsangan, sedikit kata",
+    "gambar": "a frowning boy with crossed arms, mother turning off a television"
+   },
+   {
+    "n": 4,
+    "h": "Meledak",
+    "d": "Utamakan aman, diam, tunggu",
+    "gambar": "a crying boy sitting on a mat, father sitting quietly at a distance"
+   }
+  ]
+ },
+ {
+  "id": "emosi-abk-alur",
+  "tata": "jalan",
+  "tema": "navy",
+  "judul": "Orang dewasa **tenang dulu**",
+  "sumber": "Lima langkah ko-regulasi saat emosi memuncak",
+  "alt": "Ilustrasi \"Orang dewasa tenang dulu\": Tenang dulu, Atur napas sendiri; Dekati, Sedikit kata, suara rendah; Beri nama, \"Kamu kesal ya.\"; Tawarkan, Cara menenangkan yang dikenal; Bahas nanti, Setelah benar-benar pulih.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tenang dulu",
+    "d": "Atur napas sendiri",
+    "gambar": "a mother with closed eyes and a hand on her chest breathing"
+   },
+   {
+    "n": 2,
+    "h": "Dekati",
+    "d": "Sedikit kata, suara rendah",
+    "gambar": "a mother kneeling slowly near a crying boy"
+   },
+   {
+    "n": 3,
+    "h": "Beri nama",
+    "d": "\"Kamu kesal ya.\"",
+    "gambar": "a mother talking softly to a boy with a sad face, an empty small cloud above"
+   },
+   {
+    "n": 4,
+    "h": "Tawarkan",
+    "d": "Cara menenangkan yang dikenal",
+    "gambar": "a mother offering a teddy bear and a blanket to a boy"
+   },
+   {
+    "n": 5,
+    "h": "Bahas nanti",
+    "d": "Setelah benar-benar pulih",
+    "gambar": "a mother and a calm boy talking on a porch in the evening"
+   }
+  ]
+ }
+]

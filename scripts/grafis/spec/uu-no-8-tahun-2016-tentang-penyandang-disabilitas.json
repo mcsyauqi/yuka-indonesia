@@ -1,0 +1,138 @@
+[
+ {
+  "id": "uu-8-kerangka-hak",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dari **hak** di kertas ke hidup sehari-hari",
+  "sumber": "Baca sebagai kerangka hak, lalu cek aturan teknisnya",
+  "alt": "Ilustrasi \"Dari hak di kertas ke hidup sehari-hari\": Hak, Kesamaan kesempatan; Aksesibilitas, Hapus hambatan; Akomodasi, Dukungan disesuaikan; Partisipasi, Dilibatkan dalam keputusan; Akuntabilitas, Rencana dan jalur aduan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hak",
+    "d": "Kesamaan kesempatan",
+    "gambar": "a woman in a wheelchair and a man standing, both holding an open law book"
+   },
+   {
+    "n": 2,
+    "h": "Aksesibilitas",
+    "d": "Hapus hambatan",
+    "gambar": "a city sidewalk with a ramp and tactile paving, a blind man walking with a cane"
+   },
+   {
+    "n": 3,
+    "h": "Akomodasi",
+    "d": "Dukungan disesuaikan",
+    "gambar": "a sign language interpreter helping a woman at a service counter"
+   },
+   {
+    "n": 4,
+    "h": "Partisipasi",
+    "d": "Dilibatkan dalam keputusan",
+    "gambar": "a man in a wheelchair speaking at a meeting table"
+   },
+   {
+    "n": 5,
+    "h": "Akuntabilitas",
+    "d": "Rencana dan jalur aduan",
+    "gambar": "a woman putting a letter into a suggestion box"
+   }
+  ]
+ },
+ {
+  "id": "uu-8-pendidikan",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Hak belajar harus **terlihat** di sekolah",
+  "sumber": "Prinsip umum perlu menjadi layanan yang dapat diamati",
+  "alt": "Ilustrasi \"Hak belajar harus terlihat di sekolah\": Akses, Masuk, bergerak, memahami informasi; Pembelajaran, Proses, alat bantu, penilaian; Dukungan, ULD, guru, koordinasi keluarga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akses",
+    "d": "Masuk, bergerak, memahami informasi",
+    "gambar": "a boy in a wheelchair going through a wide classroom door"
+   },
+   {
+    "n": 2,
+    "h": "Pembelajaran",
+    "d": "Proses, alat bantu, penilaian",
+    "gambar": "a blind girl reading a braille book with her fingers"
+   },
+   {
+    "n": 3,
+    "h": "Dukungan",
+    "d": "ULD, guru, koordinasi keluarga",
+    "gambar": "a helper, a teacher and a mother standing around a student"
+   }
+  ]
+ },
+ {
+  "id": "uu-8-pihak",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Satu **pertanyaan** untuk tiap pihak",
+  "sumber": "Membantu rapat sekolah menjadi konkret",
+  "alt": "Ilustrasi \"Satu pertanyaan untuk tiap pihak\": Peserta didik, Apa tujuan dan hambatan yang kamu rasakan?; Keluarga, Informasi apa yang membantu sekolah?; Sekolah, Siapa koordinator akomodasinya?; Pemerintah daerah, Fasilitasi apa yang dapat diakses sekolah?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Peserta didik",
+    "gambar": "a smiling student with a hearing aid",
+    "a": "Apa tujuan dan hambatan yang kamu rasakan?"
+   },
+   {
+    "n": 2,
+    "h": "Keluarga",
+    "gambar": "a father and a mother sitting on a sofa",
+    "a": "Informasi apa yang membantu sekolah?"
+   },
+   {
+    "n": 3,
+    "h": "Sekolah",
+    "gambar": "a school principal at her desk",
+    "a": "Siapa koordinator akomodasinya?"
+   },
+   {
+    "n": 4,
+    "h": "Pemerintah daerah",
+    "gambar": "an officer in front of a city hall",
+    "a": "Fasilitasi apa yang dapat diakses sekolah?"
+   }
+  ]
+ },
+ {
+  "id": "uu-8-langkah",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Minta akomodasi dengan **catatan** rapi",
+  "sumber": "Mulai dari kebutuhan nyata dan dokumentasi",
+  "alt": "Ilustrasi \"Minta akomodasi dengan catatan rapi\": Catat hambatan, Situasi dan dampaknya; Bertemu sekolah, Guru dan pimpinan; Susun rencana, Bentuk, pelaksana, waktu; Pantau, Catat perubahan kebutuhan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat hambatan",
+    "d": "Situasi dan dampaknya",
+    "gambar": "a mother writing notes at a kitchen table"
+   },
+   {
+    "n": 2,
+    "h": "Bertemu sekolah",
+    "d": "Guru dan pimpinan",
+    "gambar": "a mother sitting with a teacher and a principal"
+   },
+   {
+    "n": 3,
+    "h": "Susun rencana",
+    "d": "Bentuk, pelaksana, waktu",
+    "gambar": "three hands placing colored cards on a table plan"
+   },
+   {
+    "n": 4,
+    "h": "Pantau",
+    "d": "Catat perubahan kebutuhan",
+    "gambar": "a teacher observing a student using a magnifier"
+   }
+  ]
+ }
+]

@@ -53,7 +53,7 @@ function lapis(g, k) {
 const kolam = lapis;
 
 function papan(g) {
-  const r = [-2.4, 1.8, 1.6, -2, -1.6, 2.2], n = g.panel.length;
+  const r = [-2.4, 1.8, 1.6, -2, -1.6, 2.2, -1], n = g.panel.length;
   return `<div class="pp">${g.panel.map((p, i) => `<figure class="${n % 2 && i === n - 1 ? 'lebar' : ''}" style="transform:rotate(${n % 2 && i === n - 1 ? -1 : r[i]}deg)"><u></u><img src="${p.asli}" style="background:${p.bg}"><figcaption><h2>${esc(p.h)}</h2>${p.d ? `<p>${esc(p.d)}</p>` : ''}</figcaption></figure>`).join('')}</div>`;
 }
 
@@ -79,8 +79,8 @@ function obrolan(g) {
 }
 
 function angka(g) {
-  const orang = (u) => `<div class="or">${Array.from({ length: 100 }, (_, j) => `<svg viewBox="0 0 20 30"><g fill="${j < Math.round(u * 100) ? K : '#fff'}" stroke="${N}" stroke-width="2"><circle cx="10" cy="7" r="5"/><path d="M2 28v-6q0-8 8-8t8 8v6z"/></g></svg>`).join('')}</div>`;
-  return `<div class="ak">${g.panel.map((p, i) => `<section class="${i % 2 ? 'balik' : ''}"><div class="kiri"><div class="bsr">${esc(p.a)}</div>${teks(p)}</div>${p.u && p.u >= 0.1 || p.u ? orang(p.u) : tokoh(p, 290, 210, '#fff')}</section>`).join('')}</div>`;
+  const orang = (u, ikon) => `<div class="or">${Array.from({ length: 100 }, (_, j) => `<svg viewBox="0 0 20 30"><g fill="${j < Math.round(u * 100) ? K : '#fff'}" stroke="${N}" stroke-width="2">${ikon === 'koin' ? '<circle cx="10" cy="15" r="8.6"/><circle cx="10" cy="15" r="4.6" fill="none"/>' : '<circle cx="10" cy="7" r="5"/><path d="M2 28v-6q0-8 8-8t8 8v6z"/>'}</g></svg>`).join('')}</div>`;
+  return `<div class="ak">${g.panel.map((p, i) => `<section class="${i % 2 ? 'balik' : ''}"><div class="kiri"><div class="bsr${p.a.length > 5 ? ' kata' : ''}">${esc(p.a)}</div>${teks(p)}</div>${p.u && p.u >= 0.1 || p.u ? orang(p.u, p.ikon) : tokoh(p, 290, 210, '#fff')}</section>`).join('')}</div>`;
 }
 
 function skor(g) {
@@ -117,11 +117,18 @@ h2{font-size:36px;line-height:1.16;font-weight:700;letter-spacing:-.3px;text-wra
 .km{padding:0 30px;display:flex;flex-direction:column;gap:14px}.kb{display:flex;gap:14px}.kb section{border:6px solid #1A2544;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:#1A2544}.kb .bl{margin:16px 12px 20px}.kb img{max-width:100%;object-fit:contain;object-position:50% 100%;flex:none}.cp{align-self:stretch;background:#FFD700;border-top:6px solid #1A2544;padding:12px 18px 14px;flex:0 0 auto;min-height:104px}.kuning .cp{background:#fff}.cp.nv{background:#2B3A67!important;color:#fff}.cp h2{font-size:33px}
 .aw{display:flex;flex-wrap:wrap;justify-content:center;gap:26px 24px;padding:0 24px}.aw section{width:360px;text-align:center}.aw .gm{background:#fff;border-radius:50%/50%;padding:14px 20px 8px;display:flex;justify-content:center;border:0;box-shadow:-54px 34px 0 -44px #fff,58px 30px 0 -40px #fff,-30px -26px 0 -30px #fff}.aw .tx{margin-top:14px}
 .ob{padding:0 34px;display:flex;flex-direction:column;gap:20px}.ob section{display:flex;align-items:center;gap:26px}.ob .balik{flex-direction:row-reverse}.av{width:236px;height:236px;border-radius:50%;overflow:hidden;border:6px solid #2B3A67;flex:none;display:flex;align-items:flex-end}.navy .av{border-color:#FFD700}.av img{width:100%;height:92%;object-fit:cover;object-position:50% 100%}.is{flex:1}.ob .balik .is{text-align:right}.ch{display:inline-block;background:#fff;color:#1A2544;border-radius:26px 26px 26px 4px;padding:16px 26px;font-size:36px;font-weight:600;line-height:1.2;margin-top:10px}.ob .balik .ch{border-radius:26px 26px 4px 26px;background:#FFD700}
-.ak section{display:flex;align-items:center;gap:26px;padding:22px 44px;border-top:5px solid #2B3A67;color:#1A2544}.ak section:nth-child(even){background:#fff}.ak .balik{flex-direction:row-reverse}.ak .kiri{flex:1}.bsr{font-size:84px;font-weight:700;line-height:1;letter-spacing:-2px}.or{width:380px;display:grid;grid-template-columns:repeat(20,1fr);gap:4px 3px;flex:none}.or svg{width:100%;display:block}
+.rt section{display:flex;align-items:center;gap:30px;padding:12px 40px 12px 30px;color:#1A2544;border-top:5px solid #2B3A67}.rt h2{font-size:34px;margin-bottom:12px}.rt svg{display:block}
+.ak section{display:flex;align-items:center;gap:26px;padding:22px 44px;border-top:5px solid #2B3A67;color:#1A2544}.ak section:nth-child(even){background:#fff}.kuning .ak section:nth-child(odd){background:#FFF8E6}.ak .balik{flex-direction:row-reverse}.ak .kiri{flex:1}.bsr{font-size:84px;font-weight:700;line-height:1;letter-spacing:-2px}.bsr.kata{font-size:62px;letter-spacing:-1.5px;margin-bottom:8px;white-space:nowrap}.or{width:380px;display:grid;grid-template-columns:repeat(20,1fr);gap:4px 3px;flex:none}.or svg{width:100%;display:block}
 .sk section{display:grid;grid-template-columns:200px 1fr 250px;align-items:center;gap:20px;padding:12px 26px 0 44px;color:#1A2544}.sk .glp{color:#fff}.sk .bsr{font-size:66px}.sk>svg{display:block;margin:0 auto 18px}
 .bo section{padding:26px 34px 30px}.jz{font-size:33px;font-weight:700;margin-bottom:16px}.kmr{background:#2B3A67;color:#fff;border:12px solid #1A2544;margin:0 26px;border-radius:26px 26px 0 0}.luar{background:#FFD700;color:#1A2544;margin-top:0}.iz{display:flex;justify-content:space-around;gap:14px}.iz>div{flex:1;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}.kmr .tk{background:#FFF8E6;border-radius:16px;width:206px!important;height:180px!important;overflow:hidden}.iz h2{font-size:31px}.luar .tk{background:#FFE966;border-radius:16px;width:300px!important;height:200px!important}
 .jt{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 24px;padding:0 30px}.jt section{width:340px;text-align:center}.jt svg{height:276px;display:block;margin:0 auto 6px}
 .kk4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 24px}.kk4 section{text-align:center}.kk4 svg{width:100%;display:block;margin-bottom:8px}.kk4 h2{font-size:31px}.kk4 p{font-size:28px;line-height:1.22}.tgn{display:flex;align-items:center;gap:26px;padding:22px 44px;margin-top:24px;background:#E8EAF6}
 .ht{display:flex;flex-direction:column}.ht section{display:flex;align-items:center;gap:26px;padding:20px 44px;color:#1A2544}.ht svg{width:370px;flex:none}
 `;
-module.exports = { TATA: { jalan, tangga, belah, belah4, kuadran, lapis, kolam, papan, rumah, komik, awan, obrolan, angka, skor, boleh, jantung, kaki }, CSS, esc };
+/** Rentang usia (bulan): panel.r = [dari, sampai], skala 0 sampai 18. */
+function rentang(g) {
+  const x = (v) => 8 + (v / 18) * 484, t = (v) => String(v.toFixed(1)).replace('.', ',');
+  return `<div class="rt">${g.panel.map((p, i) => `<section style="background:${['#fff', L][i % 2]}">${tokoh(p, 200, 158, i % 2 ? '#fff' : '#FFE966')}<div><h2>${esc(p.h)}</h2><svg viewBox="0 0 500 78" width="500" height="78"><path d="M8 20H492" stroke="#C9CEE6" stroke-width="10" stroke-linecap="round"/><rect x="${x(p.r[0])}" y="4" width="${x(p.r[1]) - x(p.r[0])}" height="32" rx="16" fill="${K}" stroke="${N}" stroke-width="4"/><g font-family="Poppins" font-size="28" font-weight="600" fill="#1A2544"><text x="${x(p.r[0])}" y="70">${t(p.r[0])}</text><text x="${x(p.r[1])}" y="70" text-anchor="end">${t(p.r[1])} bulan</text></g></svg></div></section>`).join('')}</div>`;
+}
+
+module.exports = { TATA: { jalan, tangga, belah, belah4, kuadran, lapis, kolam, papan, rumah, komik, awan, obrolan, angka, rentang, skor, boleh, jantung, kaki }, CSS, esc };

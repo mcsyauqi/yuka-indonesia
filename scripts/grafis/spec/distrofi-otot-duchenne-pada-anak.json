@@ -1,0 +1,76 @@
+[
+ {
+  "id": "duchenne-perjalanan",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Ototnya melemah **seiring usia**",
+  "sumber": "Sumber: MedlinePlus. Tiap anak bisa berbeda",
+  "alt": "Ilustrasi \"Ototnya melemah seiring usia\": Tahun pertama, Sering belum bergejala; Sebelum usia 6, Sering jatuh, sulit bangun dari lantai; Sekitar 4 sampai 5, Betis tampak membesar; Sekitar 12 tahun, Kemampuan berjalan dapat hilang; Remaja, dewasa muda, Jantung dan napas dipantau ketat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tahun pertama",
+    "d": "Sering belum bergejala",
+    "gambar": "a baby learning to stand holding a sofa"
+   },
+   {
+    "n": 2,
+    "h": "Sebelum usia 6",
+    "d": "Sering jatuh, sulit bangun dari lantai",
+    "gambar": "a young boy getting up from the floor with his hands on his knees"
+   },
+   {
+    "n": 3,
+    "h": "Sekitar 4 sampai 5",
+    "d": "Betis tampak membesar",
+    "gambar": "a boy in shorts seen from behind standing on tiptoe reaching a shelf, strong calves"
+   },
+   {
+    "n": 4,
+    "h": "Sekitar 12 tahun",
+    "d": "Kemampuan berjalan dapat hilang",
+    "gambar": "a twelve year old boy in a wheelchair with a friend"
+   },
+   {
+    "n": 5,
+    "h": "Remaja, dewasa muda",
+    "d": "Jantung dan napas dipantau ketat",
+    "gambar": "a young man in a power wheelchair with a doctor checking his chest with a stethoscope"
+   }
+  ]
+ },
+ {
+  "id": "duchenne-tim",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Satu anak, **banyak ahli** bekerja sama",
+  "sumber": "Penanganan melibatkan beberapa spesialis sekaligus",
+  "alt": "Ilustrasi \"Satu anak, banyak ahli bekerja sama\": Saraf dan otot, Obat steroid sesuai resep; Gerak, Fisioterapi dan alat bantu; Jantung dan paru, Diperiksa berkala; Tulang dan keluarga, Pantau skoliosis, konseling genetik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Saraf dan otot",
+    "d": "Obat steroid sesuai resep",
+    "gambar": "a doctor tapping a boy's knee with a small reflex hammer"
+   },
+   {
+    "n": 2,
+    "h": "Gerak",
+    "d": "Fisioterapi dan alat bantu",
+    "gambar": "a physiotherapist helping a boy stretch his leg on a mat, a wheelchair beside"
+   },
+   {
+    "n": 3,
+    "h": "Jantung dan paru",
+    "d": "Diperiksa berkala",
+    "gambar": "a doctor listening to a boy's chest over his shirt with a stethoscope"
+   },
+   {
+    "n": 4,
+    "h": "Tulang dan keluarga",
+    "d": "Pantau skoliosis, konseling genetik",
+    "gambar": "a doctor looking at a spine X ray picture with a boy's parents"
+   }
+  ]
+ }
+]

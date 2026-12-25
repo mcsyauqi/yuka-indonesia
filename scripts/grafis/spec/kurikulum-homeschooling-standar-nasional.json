@@ -1,0 +1,110 @@
+[
+ {
+  "id": "kurikulum-homeschooling-standar-nasional-lapisan",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tiga **lapis** aturan di balik belajar rumah",
+  "sumber": "Dari aturan sekolahrumah sampai capaian pembelajaran",
+  "alt": "Ilustrasi \"Tiga lapis aturan di balik belajar rumah\": Aturan sekolahrumah, Permendikbud 129/2014 Pasal 7; Kurikulum nasional, Permendikbudristek 12/2024, diubah 13/2025; Capaian pembelajaran, Kepka BSKAP 032/H/KR/2024.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aturan sekolahrumah",
+    "d": "Permendikbud 129/2014 Pasal 7",
+    "gambar": "a family house with a study desk seen through the window"
+   },
+   {
+    "n": 2,
+    "h": "Kurikulum nasional",
+    "d": "Permendikbudristek 12/2024, diubah 13/2025",
+    "gambar": "a stack of thick guide books beside a globe"
+   },
+   {
+    "n": 3,
+    "h": "Capaian pembelajaran",
+    "d": "Kepka BSKAP 032/H/KR/2024",
+    "gambar": "a girl climbing small steps made of books holding a star"
+   }
+  ]
+ },
+ {
+  "id": "kurikulum-homeschooling-standar-nasional-skk",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Satu SKK bisa ditempuh **tiga cara**",
+  "sumber": "Sumber: Permendikdasmen 13/2025",
+  "alt": "Ilustrasi \"Satu SKK bisa ditempuh tiga cara\": 1 jam tatap muka, 35 menit Paket A, 40 B, 45 C; 2 jam tutorial, Bobotnya sama, 1 SKK; 3 jam belajar mandiri, Di rumah juga diakui; 220 SKK Paket A, 64, 78, dan 78 di Fase A, B, C.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1 jam tatap muka",
+    "d": "35 menit Paket A, 40 B, 45 C",
+    "gambar": "a tutor teaching two students in a small class"
+   },
+   {
+    "n": 2,
+    "h": "2 jam tutorial",
+    "d": "Bobotnya sama, 1 SKK",
+    "gambar": "a tutor helping one student with a workbook"
+   },
+   {
+    "n": 3,
+    "h": "3 jam belajar mandiri",
+    "d": "Di rumah juga diakui",
+    "gambar": "a teenage girl studying alone at home with a laptop"
+   },
+   {
+    "n": 4,
+    "h": "220 SKK Paket A",
+    "d": "64, 78, dan 78 di Fase A, B, C",
+    "gambar": "a boy proudly standing beside a tall stack of books"
+   }
+  ]
+ },
+ {
+  "id": "kurikulum-homeschooling-standar-nasional-alur",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Belajar di rumah, ijazahnya **disetarakan**",
+  "sumber": "Alur umum keluarga yang memakai kurikulum nasional",
+  "alt": "Ilustrasi \"Belajar di rumah, ijazahnya disetarakan\": Pilih acuan, Formal atau kesetaraan; Petakan capaian, Sesuai fase anak; Susun rencana, Tema, jadwal, sumber belajar; Nilai berkala, Proses dan kemajuan; Terdaftar resmi, Syarat peserta TKA; Penyetaraan, Lewat hasil TKA.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih acuan",
+    "d": "Formal atau kesetaraan",
+    "gambar": "a mother and a father comparing two books at a table"
+   },
+   {
+    "n": 2,
+    "h": "Petakan capaian",
+    "d": "Sesuai fase anak",
+    "gambar": "a mother placing colored pins on a path drawing"
+   },
+   {
+    "n": 3,
+    "h": "Susun rencana",
+    "d": "Tema, jadwal, sumber belajar",
+    "gambar": "a weekly planner board with colored blocks and a hand"
+   },
+   {
+    "n": 4,
+    "h": "Nilai berkala",
+    "d": "Proses dan kemajuan",
+    "gambar": "a father checking a notebook with his son"
+   },
+   {
+    "n": 5,
+    "h": "Terdaftar resmi",
+    "d": "Syarat peserta TKA",
+    "gambar": "a mother registering at an office desk with a folder"
+   },
+   {
+    "n": 6,
+    "h": "Penyetaraan",
+    "d": "Lewat hasil TKA",
+    "gambar": "a teenage boy sitting a test at a computer in a quiet room"
+   }
+  ]
+ }
+]
