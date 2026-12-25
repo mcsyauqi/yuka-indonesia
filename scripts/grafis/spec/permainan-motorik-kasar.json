@@ -2,7 +2,7 @@
  {
   "id": "main-kasar-durasi",
   "setelah": "durasi",
-  "tata": "papan",
+  "tata": "lapis",
   "tema": "lavender",
   "judul": "Berapa menit sehari **anak perlu bergerak**?",
   "sumber": "Anjuran WHO dan NHS",

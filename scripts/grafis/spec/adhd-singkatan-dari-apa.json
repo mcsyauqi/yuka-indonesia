@@ -78,7 +78,7 @@
   "tema": "krem",
   "judul": "Kira-kira tiga dari seratus anak di dunia **mengalaminya**",
   "sumber": "Polanczyk dkk., 2015, 41 studi dari 27 negara",
-  "alt": "Ilustrasi \"Kira-kira tiga dari seratus anak di dunia mengalaminya\": anak dan remaja, 3,4%, Perkiraan di seluruh dunia.",
+  "alt": "Ilustrasi \"Kira-kira tiga dari seratus anak di dunia mengalaminya\": anak dan remaja, 3,4%, Perkiraan di seluruh dunia; studi dihitung bersama, 41, Dari 27 negara.",
   "caption": "Perkiraan prevalensi ADHD pada anak dan remaja di dunia menurut Polanczyk dan rekan, 2015.",
   "panel": [
    {
@@ -88,6 +88,13 @@
     "gambar": "(100 orang)",
     "a": "3,4%",
     "u": 0.034
+   },
+   {
+    "n": 2,
+    "h": "studi dihitung bersama",
+    "d": "Dari 27 negara",
+    "gambar": "a researcher comparing stacks of reports beside a plain world map on the wall",
+    "a": "41"
    }
   ]
  }

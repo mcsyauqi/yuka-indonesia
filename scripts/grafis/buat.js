@@ -33,7 +33,9 @@ const ROOT = path.resolve(__dirname, '..', '..');
           if (!lama && g.setelah) {
             const h2 = h.search(new RegExp(`<h2\\b[^>]*\\bid="${g.setelah}"`));
             const batas = h2 < 0 ? -1 : (h.slice(h2 + 4).search(/<h2\b|<\/article>/) + h2 + 4);
-            const p = h2 < 0 ? -1 : h.indexOf('</p>', h2) + 4;
+            let p = h2 < 0 ? -1 : h.indexOf('</p>', h2) + 4;
+            // bagian tanpa paragraf (langsung daftar): pasang sesudah daftar pertama
+            if (h2 >= 0 && (p < h2 || p > batas)) p = h.indexOf('</ul>', h2) + 5;
             if (h2 < 0 || p < h2 || p > batas) throw new Error(`bagian ${g.setelah} tidak ditemukan di ${slug}`);
             if (!g.caption) throw new Error(`${g.id} belum punya caption`);
             h = `${h.slice(0, p)}\n${figure(hasil[i], g.alt, g.caption)}${h.slice(p)}`;
