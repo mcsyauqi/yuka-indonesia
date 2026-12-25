@@ -79,7 +79,7 @@
   "tema": "krem",
   "judul": "Ragu? **Jangan menunggu**",
   "sumber": "Sumber: Anjuran CDC Learn the Signs. Act Early.",
-  "alt": "Ilustrasi \"Ragu? Jangan menunggu\": Lihat tandanya, Milestone belum tercapai atau kemampuan hilang; Tanya dokter, Minta skrining perkembangan; Percaya diri Anda, Orang tua paling mengenal anaknya.",
+  "alt": "Ilustrasi \"Ragu? Jangan menunggu\": Lihat tandanya, Milestone belum tercapai atau kemampuan hilang; Tanya dokter, Minta skrining perkembangan; Anda paling tahu, Orang tua paling mengenal anaknya.",
   "panel": [
    {
     "n": 1,
@@ -95,7 +95,7 @@
    },
    {
     "n": 3,
-    "h": "Percaya diri Anda",
+    "h": "Anda paling tahu",
     "gambar": "a mother hugging her child warmly",
     "d": "Orang tua paling mengenal anaknya"
    }
