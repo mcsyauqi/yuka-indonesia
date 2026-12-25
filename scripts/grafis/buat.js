@@ -35,7 +35,10 @@ const ROOT = path.resolve(__dirname, '..', '..');
             const batas = h2 < 0 ? -1 : (h.slice(h2 + 4).search(/<h2\b|<\/article>/) + h2 + 4);
             let p = h2 < 0 ? -1 : h.indexOf('</p>', h2) + 4;
             // bagian tanpa paragraf (langsung daftar): pasang sesudah daftar pertama
-            if (h2 >= 0 && (p < h2 || p > batas)) p = h.indexOf('</ul>', h2) + 5;
+            if (h2 >= 0 && (p < h2 || p > batas)) p = h.slice(h2).search(/<\/(?:ul|ol)>/) + h2 + 5;
+            // jangan memisahkan kalimat pengantar (berakhir titik dua) dari daftarnya
+            const pengantar = h.slice(p - 5, p) === ':</p>' && h.slice(p, batas).match(/^\s*<(ul|ol)\b[\s\S]*?<\/\1>/);
+            if (pengantar) p += pengantar[0].length;
             if (h2 < 0 || p < h2 || p > batas) throw new Error(`bagian ${g.setelah} tidak ditemukan di ${slug}`);
             if (!g.caption) throw new Error(`${g.id} belum punya caption`);
             h = `${h.slice(0, p)}\n${figure(hasil[i], g.alt, g.caption)}${h.slice(p)}`;

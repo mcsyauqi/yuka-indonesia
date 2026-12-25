@@ -6,7 +6,7 @@
   "tema": "lavender",
   "judul": "Ada alat untuk **melatih**, ada untuk membantu",
   "sumber": "Keduanya dibutuhkan",
-  "alt": "Ilustrasi \"Ada alat untuk melatih, ada untuk membantu\": Melatih, Kartu huruf, huruf timbul, nampan pasir; Mengakomodasi, Text-to-speech, buku audio, dikte.",
+  "alt": "Ilustrasi \"Ada alat untuk melatih, ada untuk membantu\": Melatih, Kartu huruf, huruf timbul, nampan pasir; Membantu, Text-to-speech, buku audio, dikte.",
   "caption": "Dua fungsi alat bantu belajar anak disleksia: melatih kemampuan membaca dan mengakomodasi kesulitan.",
   "panel": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "n": 2,
-    "h": "Mengakomodasi",
+    "h": "Membantu",
     "d": "Text-to-speech, buku audio, dikte",
     "gambar": "a boy with headphones listening while a tablet shows an open book"
    }
