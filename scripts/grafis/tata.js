@@ -48,7 +48,7 @@ const ombak = (w, t) => `<svg class="om" viewBox="0 0 800 40" width="800" height
 function lapis(g, k) {
   const n = g.panel.length;
   const w = { lavender: [C, K, N, '#fff'], krem: [L, '#fff', K, N], kuning: ['#fff', L, N, C], navy: [L, C, K, '#fff'], biru: ['#CDE3F5', '#9CC7EA', '#6FAFE0'] }[k.nama];
-  return `<div class="lp">${g.panel.map((p, i) => `<section class="${w[i] === N ? 'glp' : ''} ${i % 2 ? 'balik' : ''}" style="background:${w[i]};min-height:${n > 3 ? 256 : 312}px">${k.nama === 'biru' ? ombak(w[i]) : ''}${tokoh(p, 350, n > 3 ? 236 : 288, w[i] === N ? K : w[i] === K ? '#FFE966' : w[i] === '#fff' ? L : '#fff')}${teks(p, 'besar')}</section>`).join('')}</div>`;
+  return `<div class="lp">${g.panel.map((p, i) => `<section class="${w[i] === N ? 'glp' : ''} ${i % 2 ? 'balik' : ''}" style="background:${w[i]};min-height:${n > 3 ? 256 : 312}px${k.nama === 'biru' ? ';padding-bottom:46px;padding-top:24px' : ''}">${k.nama === 'biru' ? ombak(w[i]) : ''}${tokoh(p, 350, n > 3 ? 236 : 288, w[i] === N ? K : w[i] === K ? '#FFE966' : w[i] === '#fff' ? L : '#fff')}${teks(p, 'besar')}</section>`).join('')}</div>`;
 }
 const kolam = lapis;
 

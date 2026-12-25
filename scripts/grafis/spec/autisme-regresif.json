@@ -3,9 +3,9 @@
   "id": "autisme-regresif-angka",
   "tata": "angka",
   "tema": "lavender",
-  "judul": "Sekitar **tiga dari sepuluh** anak dalam studi",
+  "judul": "Sekitar **tiga dari sepuluh** anak autis",
   "sumber": "Sumber: Tan dkk. (2021), 33.014 peserta",
-  "alt": "Ilustrasi \"Sekitar tiga dari sepuluh anak dalam studi\": Gabungan semua studi, 30%, Meta-analisis 75 studi; Bahasa dan/atau sosial, 40%, Definisi yang lebih luas; Hanya bahasa, 20%, Definisi yang lebih sempit; Rata-rata usia mulai, 19,8 bulan, Saat regresi terlihat.",
+  "alt": "Ilustrasi \"Sekitar tiga dari sepuluh anak autis\": Gabungan semua studi, 30%, Meta-analisis 75 studi; Bahasa dan/atau sosial, 40%, Definisi yang lebih luas; Hanya bahasa, 20%, Definisi yang lebih sempit; Rata-rata usia mulai, 19,8 bulan, Saat regresi terlihat.",
   "panel": [
    {
     "n": 1,
@@ -44,9 +44,9 @@
   "id": "autisme-regresif-kemampuan",
   "tata": "lapis",
   "tema": "kuning",
-  "judul": "Kata dan tatapan **hilang**, langkahnya tetap",
+  "judul": "Bahasa bisa **hilang**, gerak biasanya tetap",
   "sumber": "Sumber: Tan dkk. (2021), Hansen dkk. (2008), dan Ozonoff dkk. (2010)",
-  "alt": "Ilustrasi \"Kata dan tatapan hilang, langkahnya tetap\": Bahasa, Kata dan celoteh menghilang; Sosial, Tatapan dan senyum berkurang; Gerak, Biasanya tetap.",
+  "alt": "Ilustrasi \"Bahasa bisa hilang, gerak biasanya tetap\": Bahasa, Kata dan celoteh menghilang; Sosial, Tatapan dan senyum berkurang; Gerak, Biasanya tetap.",
   "panel": [
    {
     "n": 1,
@@ -74,7 +74,7 @@
   "tema": "navy",
   "judul": "Dokter perlu **menyingkirkan** sebab lain",
   "sumber": "Pemeriksaan ditentukan dokter sesuai kondisi anak",
-  "alt": "Ilustrasi \"Dokter perlu menyingkirkan sebab lain\": Pendengaran, Anak tidak menoleh; Sindrom Rett, Gerak tangan ikut hilang; Kejang, Bahasa bisa ikut hilang; Perkembangan global, Tertinggal di banyak bidang.",
+  "alt": "Ilustrasi \"Dokter perlu menyingkirkan sebab lain\": Pendengaran, Anak tidak menoleh; Sindrom Rett, Bicara dan fungsi tangan hilang; Kejang, Bahasa bisa ikut hilang; Perkembangan global, Tertinggal di banyak bidang.",
   "panel": [
    {
     "n": 1,
@@ -86,7 +86,7 @@
     "n": 2,
     "h": "Sindrom Rett",
     "gambar": "a small girl wringing her hands together in front of her chest",
-    "d": "Gerak tangan ikut hilang"
+    "d": "Bicara dan fungsi tangan hilang"
    },
    {
     "n": 3,
