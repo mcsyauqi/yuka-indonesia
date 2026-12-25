@@ -1,0 +1,150 @@
+[
+ {
+  "id": "stimming-jenis",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tiap **indra** punya stimming sendiri",
+  "sumber": "Sumber: Cleveland Clinic",
+  "alt": "Ilustrasi \"Tiap indra punya stimming sendiri\": Dengar, Bersenandung; Lihat, Menatap benda berputar; Sentuh, Mengelus kain; Mulut, Mengunyah; Cium, Mengendus benda; Gerak, Mengepakkan tangan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dengar",
+    "gambar": "a boy humming with closed eyes, small sound waves around him",
+    "d": "Bersenandung"
+   },
+   {
+    "n": 2,
+    "h": "Lihat",
+    "gambar": "a girl looking closely at a spinning pinwheel, a row of toy cars beside",
+    "d": "Menatap benda berputar"
+   },
+   {
+    "n": 3,
+    "h": "Sentuh",
+    "gambar": "a boy rubbing a soft blanket on his cheek",
+    "d": "Mengelus kain"
+   },
+   {
+    "n": 4,
+    "h": "Mulut",
+    "gambar": "a boy chewing on a silicone chew necklace",
+    "d": "Mengunyah"
+   },
+   {
+    "n": 5,
+    "h": "Cium",
+    "gambar": "a girl smelling a flower scented soap held to her nose",
+    "d": "Mengendus benda"
+   },
+   {
+    "n": 6,
+    "h": "Gerak",
+    "gambar": "a boy happily flapping his hands and rocking",
+    "d": "Mengepakkan tangan"
+   }
+  ]
+ },
+ {
+  "id": "stimming-fungsi",
+  "tata": "awan",
+  "tema": "navy",
+  "judul": "Gerakan berulang itu **ada gunanya**",
+  "sumber": "Sumber: APA dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Gerakan berulang itu ada gunanya\": Menenangkan, Mengurangi cemas; Merangsang indra, Rangsangan yang dicari tubuh; Meredam ramai, Saat suara dan cahaya berlebih; Mengungkap rasa, Gembira atau kesal; Meredakan sakit, Kadang karena nyeri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menenangkan",
+    "gambar": "a calm boy rocking gently on a chair with closed eyes",
+    "d": "Mengurangi cemas"
+   },
+   {
+    "n": 2,
+    "h": "Merangsang indra",
+    "gambar": "a girl spinning around with arms out and motion lines",
+    "d": "Rangsangan yang dicari tubuh"
+   },
+   {
+    "n": 3,
+    "h": "Meredam ramai",
+    "gambar": "a child covering ears in a bright noisy shopping mall",
+    "d": "Saat suara dan cahaya berlebih"
+   },
+   {
+    "n": 4,
+    "h": "Mengungkap rasa",
+    "gambar": "an excited boy jumping and flapping his hands",
+    "d": "Gembira atau kesal"
+   },
+   {
+    "n": 5,
+    "h": "Meredakan sakit",
+    "gambar": "a boy holding his cheek because of a tooth ache",
+    "d": "Kadang karena nyeri"
+   }
+  ]
+ },
+ {
+  "id": "stimming-wajar-vs-perhatian",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Biarkan bila aman, bantu bila **melukai**",
+  "sumber": "Sumber: Cleveland Clinic, Ohio State, dan NHS",
+  "alt": "Ilustrasi \"Biarkan bila aman, bantu bila melukai\": Umumnya wajar, Tidak melukai, tetap bisa belajar dan bermain; Perlu perhatian, Melukai diri atau tak sadar bahaya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Umumnya wajar",
+    "gambar": "a happy boy flapping his hands while playing with blocks at home, mother smiling",
+    "d": "Tidak melukai, tetap bisa belajar dan bermain"
+   },
+   {
+    "n": 2,
+    "h": "Perlu perhatian",
+    "gambar": "a distressed boy with hands on his head, mother kneeling and placing a soft pillow beside him",
+    "d": "Melukai diri atau tak sadar bahaya"
+   }
+  ]
+ },
+ {
+  "id": "stimming-langkah-aman",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Jangan langsung dihentikan, cari **sebabnya**",
+  "sumber": "Sumber: Ohio State dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Jangan langsung dihentikan, cari sebabnya\": Catat polanya, Kapan, di mana, pemicunya; Cek rasa sakit, Singkirkan nyeri; Cek pesannya, Apa yang ingin ia sampaikan?; Ganti yang aman, Rangsangan yang serupa; Libatkan ahli, Dokter dan terapis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat polanya",
+    "gambar": "a father writing in a notebook while his son rocks on the floor",
+    "d": "Kapan, di mana, pemicunya"
+   },
+   {
+    "n": 2,
+    "h": "Cek rasa sakit",
+    "gambar": "a doctor checking a child's ear with an otoscope",
+    "d": "Singkirkan nyeri"
+   },
+   {
+    "n": 3,
+    "h": "Cek pesannya",
+    "gambar": "a boy pointing at a picture card held by his mother",
+    "d": "Apa yang ingin ia sampaikan?"
+   },
+   {
+    "n": 4,
+    "h": "Ganti yang aman",
+    "gambar": "a hand offering a soft squeeze ball and a chew toy to a child",
+    "d": "Rangsangan yang serupa"
+   },
+   {
+    "n": 5,
+    "h": "Libatkan ahli",
+    "gambar": "parents sitting with a doctor and a therapist around a table",
+    "d": "Dokter dan terapis"
+   }
+  ]
+ }
+]

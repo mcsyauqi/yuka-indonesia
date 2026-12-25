@@ -1,0 +1,104 @@
+[
+ {
+  "id": "odd-gejala",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Tiga wajah ODD: **marah**, membantah, membalas",
+  "sumber": "Sumber: Cleveland Clinic",
+  "alt": "Ilustrasi \"Tiga wajah ODD: marah, membantah, membalas\": Suasana hati, Mudah kesal, sering meledak; Perilaku, Mendebat dan menolak aturan; Dendam, Ingin membalas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Suasana hati",
+    "gambar": "a boy with a red angry face and steam lines above his head",
+    "d": "Mudah kesal, sering meledak"
+   },
+   {
+    "n": 2,
+    "h": "Perilaku",
+    "gambar": "a boy arguing with his mother, arms crossed, refusing to pick up toys",
+    "d": "Mendebat dan menolak aturan"
+   },
+   {
+    "n": 3,
+    "h": "Dendam",
+    "gambar": "a boy glaring at another child from behind, holding the other child's toy",
+    "d": "Ingin membalas"
+   }
+  ]
+ },
+ {
+  "id": "odd-beda",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Kapan menentang bukan lagi **kenakalan biasa**?",
+  "sumber": "Sumber: CDC dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Kapan menentang bukan lagi kenakalan biasa?\": Menguji batas, Sesekali menolak mandi. Wajar; ODD, Berdebat dan marah hampir tiap hari; Conduct disorder, Berkelahi, mencuri, merusak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menguji batas",
+    "gambar": "a fully dressed toddler in shirt and shorts shaking his head and refusing, a towel and a small water bucket beside him, mother smiling patiently",
+    "d": "Sesekali menolak mandi. Wajar"
+   },
+   {
+    "n": 2,
+    "h": "ODD",
+    "gambar": "a boy arguing loudly with his father at the dinner table",
+    "d": "Berdebat dan marah hampir tiap hari"
+   },
+   {
+    "n": 3,
+    "h": "Conduct disorder",
+    "gambar": "a teenage boy kicking a trash can beside a school wall",
+    "d": "Berkelahi, mencuri, merusak"
+   }
+  ]
+ },
+ {
+  "id": "odd-langkah",
+  "tata": "rumah",
+  "tema": "krem",
+  "judul": "Tenang dan **konsisten** meredakan perlawanan",
+  "sumber": "Sumber: AACAP dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Tenang dan konsisten meredakan perlawanan\": Puji yang baik, Saat ia kooperatif; Batas jelas, Aturan sesuai usia; Pilih prioritas, Hindari rebutan kuasa; Ambil jeda, Sebelum meledak; Kompak, Pasangan dan guru; Jaga diri, Orang tua istirahat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Puji yang baik",
+    "gambar": "a mother giving a high five to her son who tidied his toys",
+    "d": "Saat ia kooperatif"
+   },
+   {
+    "n": 2,
+    "h": "Batas jelas",
+    "gambar": "a father kneeling and explaining a simple picture rule chart on the wall",
+    "d": "Aturan sesuai usia"
+   },
+   {
+    "n": 3,
+    "h": "Pilih prioritas",
+    "gambar": "a mother choosing one card from several picture cards at a table",
+    "d": "Hindari rebutan kuasa"
+   },
+   {
+    "n": 4,
+    "h": "Ambil jeda",
+    "gambar": "a father sitting and breathing calmly with closed eyes, child behind him",
+    "d": "Sebelum meledak"
+   },
+   {
+    "n": 5,
+    "h": "Kompak",
+    "gambar": "a mother, a father and a teacher sitting together talking",
+    "d": "Pasangan dan guru"
+   },
+   {
+    "n": 6,
+    "h": "Jaga diri",
+    "gambar": "a mother relaxing with a cup of tea by a window",
+    "d": "Orang tua istirahat"
+   }
+  ]
+ }
+]

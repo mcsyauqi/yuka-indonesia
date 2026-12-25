@@ -1,0 +1,116 @@
+[
+ {
+  "id": "tourette-syndrome-jenis-tic",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tic bisa berupa **gerakan**, bisa juga **suara**",
+  "sumber": "Sumber: CDC dan NINDS",
+  "alt": "Ilustrasi \"Tic bisa berupa gerakan, bisa juga suara\": Tic motorik, Berkedip, angkat bahu; Tic vokal, Berdeham, bergumam; Sederhana, Sedikit bagian tubuh; Kompleks, Beberapa gerakan berpola.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tic motorik",
+    "gambar": "a boy blinking one eye and shrugging his shoulder, small motion lines around the shoulder",
+    "d": "Berkedip, angkat bahu"
+   },
+   {
+    "n": 2,
+    "h": "Tic vokal",
+    "gambar": "a girl clearing her throat with a hand on her neck, small sound waves from the mouth",
+    "d": "Berdeham, bergumam"
+   },
+   {
+    "n": 3,
+    "h": "Sederhana",
+    "gambar": "close up of a boy squinting his eyes and wrinkling his nose",
+    "d": "Sedikit bagian tubuh"
+   },
+   {
+    "n": 4,
+    "h": "Kompleks",
+    "gambar": "a boy jumping while his arm jerks to the side, motion lines around",
+    "d": "Beberapa gerakan berpola"
+   }
+  ]
+ },
+ {
+  "id": "tourette-syndrome-penyerta",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tic sering datang bersama **kondisi lain**",
+  "sumber": "Sumber: CDC dan NINDS",
+  "alt": "Ilustrasi \"Tic sering datang bersama kondisi lain\": Sulit fokus, ADHD, impulsif; Cemas, OCD, sulit kelola marah; Sulit belajar, Membaca, menulis, berhitung; Sulit tidur, Mengganggu keseharian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sulit fokus",
+    "gambar": "a boy at a desk looking out of the window at a butterfly instead of his book",
+    "d": "ADHD, impulsif"
+   },
+   {
+    "n": 2,
+    "h": "Cemas",
+    "gambar": "an anxious girl hugging her knees with a scribble cloud above her head",
+    "d": "OCD, sulit kelola marah"
+   },
+   {
+    "n": 3,
+    "h": "Sulit belajar",
+    "gambar": "a boy struggling to read an open book, hand on forehead",
+    "d": "Membaca, menulis, berhitung"
+   },
+   {
+    "n": 4,
+    "h": "Sulit tidur",
+    "gambar": "a boy lying awake in bed at night, moon in the window",
+    "d": "Mengganggu keseharian"
+   }
+  ]
+ },
+ {
+  "id": "tourette-syndrome-langkah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Tidak semua tic **perlu diobati**",
+  "sumber": "Sumber: CDC, NHS, dan NINDS",
+  "alt": "Ilustrasi \"Tidak semua tic perlu diobati\": Amati, Kapan mulai, apa pemicunya; Ke dokter, Rujuk ke dokter saraf bila perlu; Cek penyerta, ADHD, cemas, OCD; Tidak mengganggu?, Sering tidak perlu diobati; Mengganggu?, Terapi perilaku, CBIT; Ajak sekolah, Guru dan teman paham.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "gambar": "a mother recording her son with a phone while he plays, notebook beside her",
+    "d": "Kapan mulai, apa pemicunya"
+   },
+   {
+    "n": 2,
+    "h": "Ke dokter",
+    "gambar": "a boy and his father meeting a doctor in a clinic",
+    "d": "Rujuk ke dokter saraf bila perlu"
+   },
+   {
+    "n": 3,
+    "h": "Cek penyerta",
+    "gambar": "a female psychologist talking with a boy at a table with picture cards",
+    "d": "ADHD, cemas, OCD"
+   },
+   {
+    "n": 4,
+    "h": "Tidak mengganggu?",
+    "gambar": "a happy boy playing football with friends",
+    "d": "Sering tidak perlu diobati"
+   },
+   {
+    "n": 5,
+    "h": "Mengganggu?",
+    "gambar": "a therapist teaching a boy to breathe and press his hands together",
+    "d": "Terapi perilaku, CBIT"
+   },
+   {
+    "n": 6,
+    "h": "Ajak sekolah",
+    "gambar": "a teacher talking to a class while a boy stands proudly beside her",
+    "d": "Guru dan teman paham"
+   }
+  ]
+ }
+]

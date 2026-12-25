@@ -20,6 +20,7 @@ const path = require('path');
 const { ensureArticleShell, missingShellParts } = require('./article-shell');
 const { missingSkeletonParts } = require('./article-skeleton');
 const { checkArticleQuality } = require('./article-quality');
+const { periksaGrafis } = require('./article-grafis');
 const { pasang } = require('../redesign/pasang-desain');
 
 const SITE = 'https://www.yukaindonesia.com';
@@ -255,6 +256,12 @@ ${a.bodyHtml.trim()}
   if (q.fail.length) {
     if (a.legacyRewrapReason) console.warn(`${a.slug}: DI BAWAH STANDAR MUTU (${q.fail.join('; ')}), lolos karena legacyRewrapReason: ${a.legacyRewrapReason}`);
     else throw new Error(`${a.slug}: quality gate failed: ${q.fail.join('; ')}. Perluas isi (lihat AGENTS.md "Standar mutu konten").`);
+  }
+  // Gate GRAFIS (2026-12-25): tabel atau kotak teks polos sebagai gambar ditolak (scripts/grafis/README.md).
+  const gr = periksaGrafis(html);
+  if (gr.length) {
+    if (a.legacyRewrapReason) console.warn(`${a.slug}: GRAFIS LAMA (${gr.join('; ')}), lolos karena legacyRewrapReason`);
+    else throw new Error(`${a.slug}: grafis gate failed: ${gr.join('; ')}`);
   }
   return html;
 }

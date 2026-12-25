@@ -1,0 +1,145 @@
+[
+ {
+  "id": "autisme-regresif-angka",
+  "tata": "angka",
+  "tema": "lavender",
+  "judul": "Sekitar **tiga dari sepuluh** anak dalam studi",
+  "sumber": "Sumber: Tan dkk. (2021), 33.014 peserta",
+  "alt": "Ilustrasi \"Sekitar tiga dari sepuluh anak dalam studi\": Gabungan semua studi, 30%, Meta-analisis 75 studi; Bahasa dan/atau sosial, 40%, Definisi yang lebih luas; Hanya bahasa, 20%, Definisi yang lebih sempit; Rata-rata usia mulai, 19,8 bulan, Saat regresi terlihat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gabungan semua studi",
+    "gambar": "a crowd of small simple toddlers standing together",
+    "d": "Meta-analisis 75 studi",
+    "a": "30%",
+    "u": 0.3
+   },
+   {
+    "n": 4,
+    "h": "Bahasa dan/atau sosial",
+    "gambar": "a toddler sitting alone looking away while a mother reaches out with a toy",
+    "d": "Definisi yang lebih luas",
+    "a": "40%",
+    "u": 0.4
+   },
+   {
+    "n": 3,
+    "h": "Hanya bahasa",
+    "gambar": "a toddler with closed mouth, an empty speech bubble fading beside him",
+    "d": "Definisi yang lebih sempit",
+    "a": "20%",
+    "u": 0.2
+   },
+   {
+    "n": 5,
+    "h": "Rata-rata usia mulai",
+    "gambar": "a one and a half year old toddler standing next to a calendar page",
+    "d": "Saat regresi terlihat",
+    "a": "19,8 bulan"
+   }
+  ]
+ },
+ {
+  "id": "autisme-regresif-kemampuan",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Kata dan tatapan **hilang**, langkahnya tetap",
+  "sumber": "Sumber: Tan dkk. (2021), Hansen dkk. (2008), dan Ozonoff dkk. (2010)",
+  "alt": "Ilustrasi \"Kata dan tatapan hilang, langkahnya tetap\": Bahasa, Kata dan celoteh menghilang; Sosial, Tatapan dan senyum berkurang; Gerak, Biasanya tetap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa",
+    "gambar": "a baby babbling toward her mother, small sound waves",
+    "d": "Kata dan celoteh menghilang"
+   },
+   {
+    "n": 2,
+    "h": "Sosial",
+    "gambar": "a toddler looking down at a toy while father smiles and tries to make eye contact",
+    "d": "Tatapan dan senyum berkurang"
+   },
+   {
+    "n": 3,
+    "h": "Gerak",
+    "gambar": "a toddler running happily on grass",
+    "d": "Biasanya tetap"
+   }
+  ]
+ },
+ {
+  "id": "autisme-regresif-pembeda",
+  "tata": "papan",
+  "tema": "navy",
+  "judul": "Dokter perlu **menyingkirkan** sebab lain",
+  "sumber": "Pemeriksaan ditentukan dokter sesuai kondisi anak",
+  "alt": "Ilustrasi \"Dokter perlu menyingkirkan sebab lain\": Pendengaran, Anak tidak menoleh; Sindrom Rett, Gerak tangan ikut hilang; Kejang, Bahasa bisa ikut hilang; Perkembangan global, Tertinggal di banyak bidang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pendengaran",
+    "gambar": "a mother calling from behind a toddler who does not turn around",
+    "d": "Anak tidak menoleh"
+   },
+   {
+    "n": 2,
+    "h": "Sindrom Rett",
+    "gambar": "a small girl wringing her hands together in front of her chest",
+    "d": "Gerak tangan ikut hilang"
+   },
+   {
+    "n": 3,
+    "h": "Kejang",
+    "gambar": "a child wearing an EEG cap with small wires, a nurse beside",
+    "d": "Bahasa bisa ikut hilang"
+   },
+   {
+    "n": 4,
+    "h": "Perkembangan global",
+    "gambar": "a doctor testing a toddler with blocks, ball and picture book",
+    "d": "Tertinggal di banyak bidang"
+   }
+  ]
+ },
+ {
+  "id": "autisme-regresif-langkah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Kemampuan hilang? **Segera** bergerak",
+  "sumber": "Sumber: anjuran CDC dan AAP",
+  "alt": "Ilustrasi \"Kemampuan hilang? Segera bergerak\": Catat, Apa yang hilang, sejak kapan; Kumpulkan video, Lama dan baru; Ke dokter, Jangan menunggu; Pemeriksaan, Dengar, saraf, perkembangan; Mulai dukungan, Sambil menunggu diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat",
+    "gambar": "a mother writing in a notebook beside a calendar",
+    "d": "Apa yang hilang, sejak kapan"
+   },
+   {
+    "n": 2,
+    "h": "Kumpulkan video",
+    "gambar": "a father watching videos of a toddler on a phone",
+    "d": "Lama dan baru"
+   },
+   {
+    "n": 3,
+    "h": "Ke dokter",
+    "gambar": "two parents carrying a toddler into a clinic door",
+    "d": "Jangan menunggu"
+   },
+   {
+    "n": 4,
+    "h": "Pemeriksaan",
+    "gambar": "a child wearing headphones for a hearing test with an audiologist",
+    "d": "Dengar, saraf, perkembangan"
+   },
+   {
+    "n": 5,
+    "h": "Mulai dukungan",
+    "gambar": "a therapist and a toddler singing together on a mat",
+    "d": "Sambil menunggu diagnosis"
+   }
+  ]
+ }
+]

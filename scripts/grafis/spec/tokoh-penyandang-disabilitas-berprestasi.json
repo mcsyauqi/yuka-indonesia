@@ -1,0 +1,64 @@
+[
+ {
+  "id": "tokoh-penyandang-disabilitas-berprestasi-bidang",
+  "tata": "lapis",
+  "tema": "navy",
+  "judul": "Karya mereka **melampaui** hambatan",
+  "sumber": "Sumber: halaman Wikipedia masing-masing tokoh",
+  "alt": "Ilustrasi \"Karya mereka melampaui hambatan\": Tulisan dan sains, Helen Keller, Stephen Hawking; Seni, Beethoven, Frida Kahlo; Indonesia, Angkie Yudistia, Ni Nengah Widiasih.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tulisan dan sains",
+    "gambar": "an open book, a quill pen and a small telescope with stars and planets",
+    "d": "Helen Keller, Stephen Hawking"
+   },
+   {
+    "n": 2,
+    "h": "Seni",
+    "gambar": "a grand piano beside a painter's easel with flowers and a color palette",
+    "d": "Beethoven, Frida Kahlo"
+   },
+   {
+    "n": 3,
+    "h": "Indonesia",
+    "gambar": "a weightlifting barbell on a bench press bench with a gold medal, and a microphone stand",
+    "d": "Angkie Yudistia, Ni Nengah Widiasih"
+   }
+  ]
+ },
+ {
+  "id": "tokoh-penyandang-disabilitas-berprestasi-dukungan",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Prestasi berdiri di atas **dukungan**",
+  "sumber": "Sumber: Pola yang tampak dari kisah keenam tokoh",
+  "alt": "Ilustrasi \"Prestasi berdiri di atas dukungan\": Akses belajar, Guru yang sabar; Orang dekat, Keluarga dan pelatih; Perangkat bantu, Sesuai kebutuhan; Kesempatan tampil, Panggung untuk semua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akses belajar",
+    "gambar": "a patient teacher guiding a student reading a braille book",
+    "d": "Guru yang sabar"
+   },
+   {
+    "n": 2,
+    "h": "Orang dekat",
+    "gambar": "a family and a coach cheering for a girl in a wheelchair",
+    "d": "Keluarga dan pelatih"
+   },
+   {
+    "n": 3,
+    "h": "Perangkat bantu",
+    "gambar": "a boy in a wheelchair using a tablet speech device",
+    "d": "Sesuai kebutuhan"
+   },
+   {
+    "n": 4,
+    "h": "Kesempatan tampil",
+    "gambar": "a performer in a wheelchair on a stage with a spotlight and an audience",
+    "d": "Panggung untuk semua"
+   }
+  ]
+ }
+]

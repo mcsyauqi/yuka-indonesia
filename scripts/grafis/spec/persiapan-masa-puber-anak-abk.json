@@ -1,0 +1,162 @@
+[
+ {
+  "id": "puber-anak-abk-tahap",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Siapkan **sebelum** tubuhnya berubah",
+  "sumber": "Mulai sebelum perubahan tubuh terlihat",
+  "alt": "Ilustrasi \"Siapkan sebelum tubuhnya berubah\": Nama tubuh, Pakai nama yang benar; Perubahan, Jelaskan, itu normal; Kebersihan, Mandi, keramas, deodoran; Haid, mimpi basah, Latih sebelum terjadi; Pribadi dan umum, Bedakan tempatnya; Keselamatan, Berani berkata tidak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Nama tubuh",
+    "gambar": "a mother and a child looking at a simple body outline poster, clothed figure",
+    "d": "Pakai nama yang benar"
+   },
+   {
+    "n": 2,
+    "h": "Perubahan",
+    "gambar": "a child, a taller teenager and an adult standing in a row showing growth, clothed",
+    "d": "Jelaskan, itu normal"
+   },
+   {
+    "n": 3,
+    "h": "Kebersihan",
+    "gambar": "a teenage boy washing his hair at a sink with shampoo, wearing a shirt",
+    "d": "Mandi, keramas, deodoran"
+   },
+   {
+    "n": 4,
+    "h": "Haid, mimpi basah",
+    "gambar": "a mother showing a sanitary pad package to her daughter at a table",
+    "d": "Latih sebelum terjadi"
+   },
+   {
+    "n": 5,
+    "h": "Pribadi dan umum",
+    "gambar": "a bedroom door closed with a door knock hand picture",
+    "d": "Bedakan tempatnya"
+   },
+   {
+    "n": 6,
+    "h": "Keselamatan",
+    "gambar": "a teenage girl holding out her palm in a stop gesture confidently",
+    "d": "Berani berkata tidak"
+   }
+  ]
+ },
+ {
+  "id": "puber-anak-abk-kotak",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Satu **kotak** untuk satu tugas",
+  "sumber": "Satu kotak untuk satu tugas, tempel gambar isinya di tutup kotak",
+  "alt": "Ilustrasi \"Satu kotak untuk satu tugas\": Kotak mandi, Sabun, sampo, sikat bergagang; Kotak ketiak dan wajah, Deodoran, sabun muka, handuk kecil; Kotak haid, Pembalut, celana cadangan, tisu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kotak mandi",
+    "gambar": "an open box with soap, a shampoo bottle and a long handled bath brush",
+    "d": "Sabun, sampo, sikat bergagang"
+   },
+   {
+    "n": 2,
+    "h": "Kotak ketiak dan wajah",
+    "gambar": "an open box with a deodorant stick, face soap, a small towel and a folded clean shirt",
+    "d": "Deodoran, sabun muka, handuk kecil"
+   },
+   {
+    "n": 3,
+    "h": "Kotak haid",
+    "gambar": "an open box with sanitary pads, folded underwear, a small paper bag and tissues",
+    "d": "Pembalut, celana cadangan, tisu"
+   }
+  ]
+ },
+ {
+  "id": "puber-anak-abk-ganti-pembalut",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Enam gambar untuk **ditempel** di kamar mandi",
+  "sumber": "Cetak dan tempel di kamar mandi, tandai tiap langkah",
+  "alt": "Ilustrasi \"Enam gambar untuk ditempel di kamar mandi\": 1. Cuci tangan, Siapkan pembalut baru; 2. Lepas yang lama, Gulung, bungkus, buang; 3. Bersihkan, Basuh, keringkan; 4. Pasang baru, Tempel di tengah; 5. Rapikan baju, Cek noda; 6. Cuci tangan lagi, Tandai kalender.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1. Cuci tangan",
+    "gambar": "hands washing under a tap, a wrapped sanitary pad beside the sink",
+    "d": "Siapkan pembalut baru"
+   },
+   {
+    "n": 2,
+    "h": "2. Lepas yang lama",
+    "gambar": "a rolled small paper wrap being dropped into a bathroom trash bin",
+    "d": "Gulung, bungkus, buang"
+   },
+   {
+    "n": 3,
+    "h": "3. Bersihkan",
+    "gambar": "a towel, a water dipper and a bucket in a clean bathroom",
+    "d": "Basuh, keringkan"
+   },
+   {
+    "n": 4,
+    "h": "4. Pasang baru",
+    "gambar": "an open sanitary pad placed on folded underwear lying on a shelf",
+    "d": "Tempel di tengah"
+   },
+   {
+    "n": 5,
+    "h": "5. Rapikan baju",
+    "gambar": "a teenage girl straightening her skirt in front of a mirror",
+    "d": "Cek noda"
+   },
+   {
+    "n": 6,
+    "h": "6. Cuci tangan lagi",
+    "gambar": "hands washing with soap foam, a wall calendar with a yellow mark",
+    "d": "Tandai kalender"
+   }
+  ]
+ },
+ {
+  "id": "puber-anak-abk-tempat",
+  "tata": "boleh",
+  "tema": "lavender",
+  "judul": "Kamar untuk yang **pribadi**",
+  "sumber": "Contoh bahan ajar, sesuaikan aturan keluarga",
+  "alt": "Ilustrasi \"Kamar untuk yang pribadi\": Ganti baju; Menyentuh area pribadi; Ganti pembalut; Bicara soal haid, Orang tepercaya, guru, UKS; Berjabat tangan, Bila anak mau.",
+  "caption": "Contoh aturan tempat pribadi dan tempat umum yang dapat ditempel di kamar anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ganti baju",
+    "gambar": "a closed bedroom door with a shirt hanging on the handle"
+   },
+   {
+    "n": 2,
+    "h": "Menyentuh area pribadi",
+    "gambar": "a closed bathroom door with a small lock"
+   },
+   {
+    "n": 3,
+    "h": "Ganti pembalut",
+    "gambar": "a bathroom shelf with sanitary pads and a trash bin"
+   },
+   {
+    "n": 4,
+    "h": "Bicara soal haid",
+    "gambar": "a teenage girl talking quietly with her mother on a bed",
+    "d": "Orang tepercaya, guru, UKS",
+    "zona": "luar"
+   },
+   {
+    "n": 5,
+    "h": "Berjabat tangan",
+    "gambar": "a teenager shaking hands with a man at a school gate",
+    "d": "Bila anak mau",
+    "zona": "luar"
+   }
+  ]
+ }
+]

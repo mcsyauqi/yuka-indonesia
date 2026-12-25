@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initSmoothScroll();
     initGalleryLightbox();
     initFormValidation();
+    initDaftarIsiAktif();
 });
 
 /**
@@ -156,7 +157,7 @@ function initSmoothScroll() {
             if (target) {
                 e.preventDefault();
                 const navbarHeight = document.querySelector('.navbar')?.offsetHeight || 0;
-                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight - (this.closest('.toc') ? 24 : 0);
 
                 window.scrollTo({
                     top: targetPosition,
@@ -356,3 +357,46 @@ function isValidPhone(phone) {
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();
 })();
+
+/**
+ * Daftar isi artikel: tandai bagian yang sedang dibaca (aria-current="true"), wajib di semua artikel
+ * (Syauqi 2026-12-25). Gaya tautan aktif ada di style.css.
+ */
+function initDaftarIsiAktif() {
+    const kotak = document.querySelector('.article-content .toc');
+    if (!kotak) return;
+    const pasangan = [];
+    kotak.querySelectorAll('a[href^="#"]').forEach(function(tautan) {
+        const judul = document.getElementById(decodeURIComponent(tautan.hash.slice(1)));
+        if (judul) pasangan.push({ tautan: tautan, judul: judul });
+    });
+    if (!pasangan.length) return;
+
+    let raf = 0;
+    let aktif = null;
+    function tandai() {
+        raf = 0;
+        const navbar = document.querySelector('.navbar');
+        const garis = (navbar ? navbar.offsetHeight : 0) + 60;
+        let kini = pasangan[0];
+        pasangan.forEach(function(p) {
+            if (p.judul.getBoundingClientRect().top <= garis) kini = p;
+        });
+        if (kini.tautan === aktif) return;
+        if (aktif) aktif.removeAttribute('aria-current');
+        aktif = kini.tautan;
+        aktif.setAttribute('aria-current', 'true');
+        // Geser kotak daftar isinya saja, jangan halamannya.
+        if (kotak.scrollHeight > kotak.clientHeight + 4 && getComputedStyle(kotak).position === 'sticky') {
+            const a = aktif.getBoundingClientRect();
+            const w = kotak.getBoundingClientRect();
+            if (a.top < w.top + 40 || a.bottom > w.bottom - 40) kotak.scrollTop += a.top - w.top - w.height / 2;
+        }
+    }
+    function jadwalkan() {
+        if (!raf) raf = requestAnimationFrame(tandai);
+    }
+    tandai();
+    window.addEventListener('scroll', jadwalkan, { passive: true });
+    window.addEventListener('resize', jadwalkan, { passive: true });
+}

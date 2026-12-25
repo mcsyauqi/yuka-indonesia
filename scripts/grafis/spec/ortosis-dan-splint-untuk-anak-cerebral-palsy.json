@@ -1,0 +1,116 @@
+[
+ {
+  "id": "ortosis-cp-jenis",
+  "tata": "kaki",
+  "tema": "krem",
+  "judul": "Makin **tinggi** penopangnya, makin banyak sendi dibantu",
+  "sumber": "Nama biasanya diambil dari sendi yang ditopang",
+  "alt": "Ilustrasi \"Makin tinggi penopangnya, makin banyak sendi dibantu\": SMO, Sampai di atas mata kaki; AFO kaku, Bawah lutut sampai kaki; AFO bersendi, Ada engsel di pergelangan; KAFO, Melewati lutut; WHO, Pergelangan dan tangan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "SMO",
+    "gambar": "a child's foot wearing a short plastic brace that ends just above the ankle",
+    "d": "Sampai di atas mata kaki"
+   },
+   {
+    "n": 2,
+    "h": "AFO kaku",
+    "gambar": "a child's lower leg wearing a one piece rigid plastic brace from below the knee to the foot",
+    "d": "Bawah lutut sampai kaki"
+   },
+   {
+    "n": 3,
+    "h": "AFO bersendi",
+    "gambar": "a child's lower leg wearing a plastic brace with a round hinge at the ankle",
+    "d": "Ada engsel di pergelangan"
+   },
+   {
+    "n": 4,
+    "h": "KAFO",
+    "gambar": "a child's whole leg wearing a long brace with a hinge at the knee, from thigh to foot",
+    "d": "Melewati lutut"
+   },
+   {
+    "n": 5,
+    "h": "WHO",
+    "gambar": "a child's forearm and hand wearing a wrist brace with straps",
+    "d": "Pergelangan dan tangan"
+   }
+  ]
+ },
+ {
+  "id": "ortosis-cp-proses",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dari **cetakan** sampai terbiasa dipakai",
+  "sumber": "Alur umum, dapat berbeda di tiap rumah sakit",
+  "alt": "Ilustrasi \"Dari cetakan sampai terbiasa dipakai\": Pemeriksaan, Otot, sendi, cara gerak; Tujuan, Target yang nyata; Pengukuran, Kaki dicetak ortotis; Pencocokan, Dengan kaus kaki dan sepatu; Adaptasi, Ditambah sedikit demi sedikit; Kontrol, Dinilai ulang berkala.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pemeriksaan",
+    "gambar": "a doctor bending a child's knee gently on an examination bed",
+    "d": "Otot, sendi, cara gerak"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan",
+    "gambar": "parents, a child and a therapist talking around a table",
+    "d": "Target yang nyata"
+   },
+   {
+    "n": 3,
+    "h": "Pengukuran",
+    "gambar": "an orthotist wrapping a child's lower leg with white cast bandage",
+    "d": "Kaki dicetak ortotis"
+   },
+   {
+    "n": 4,
+    "h": "Pencocokan",
+    "gambar": "a child trying on a leg brace with a sock and a shoe",
+    "d": "Dengan kaus kaki dan sepatu"
+   },
+   {
+    "n": 5,
+    "h": "Adaptasi",
+    "gambar": "a child wearing a leg brace playing for a short time, wall clock without numbers",
+    "d": "Ditambah sedikit demi sedikit"
+   },
+   {
+    "n": 6,
+    "h": "Kontrol",
+    "gambar": "an orthotist checking the brace on a child's leg, notebook beside",
+    "d": "Dinilai ulang berkala"
+   }
+  ]
+ },
+ {
+  "id": "ortosis-cp-kulit",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Warna kulit memberi tahu kapan **berhenti**",
+  "sumber": "Batas waktu berbeda antar rumah sakit, ikuti arahan ortotis anak",
+  "alt": "Ilustrasi \"Warna kulit memberi tahu kapan berhenti\": Wajar, Merah ringan, lalu memudar; Hentikan, hubungi, Merah lebih dari 20 sampai 30 menit; Periksa segera, Lecet, kulit terbuka, memar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Wajar",
+    "gambar": "a child's lower leg with a faint pink spot on the calf, a brace lying beside",
+    "d": "Merah ringan, lalu memudar"
+   },
+   {
+    "n": 2,
+    "h": "Hentikan, hubungi",
+    "gambar": "a child's ankle with a stronger red patch, mother pointing at it",
+    "d": "Merah lebih dari 20 sampai 30 menit"
+   },
+   {
+    "n": 3,
+    "h": "Periksa segera",
+    "gambar": "a child's heel with a small blister and a plaster, a doctor looking at it",
+    "d": "Lecet, kulit terbuka, memar"
+   }
+  ]
+ }
+]

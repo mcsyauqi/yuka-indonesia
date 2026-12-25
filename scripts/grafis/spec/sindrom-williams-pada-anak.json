@@ -1,0 +1,116 @@
+[
+ {
+  "id": "sindrom-williams-ciri",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Wajah ramah dengan **jantung** yang perlu dijaga",
+  "sumber": "Sumber: MedlinePlus dan CHOP",
+  "alt": "Ilustrasi \"Wajah ramah dengan jantung yang perlu dijaga\": Wajah khas, Pipi penuh, dahi lebar; Pembuluh sempit, Aorta menyempit (SVAS); Tubuh pendek, Tonus otot lemah; Sangat supel, Tetapi mudah cemas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Wajah khas",
+    "gambar": "a cheerful smiling child with full cheeks and a wide forehead, small gaps between teeth",
+    "d": "Pipi penuh, dahi lebar"
+   },
+   {
+    "n": 2,
+    "h": "Pembuluh sempit",
+    "gambar": "a simple anatomical heart with the large artery on top, one narrow section highlighted yellow",
+    "d": "Aorta menyempit (SVAS)"
+   },
+   {
+    "n": 3,
+    "h": "Tubuh pendek",
+    "gambar": "a small child standing next to a height chart beside a taller child",
+    "d": "Tonus otot lemah"
+   },
+   {
+    "n": 4,
+    "h": "Sangat supel",
+    "gambar": "a very friendly child waving and greeting a group of people",
+    "d": "Tetapi mudah cemas"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-williams-kekuatan",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Kuat di **kata dan lagu**, sulit di **gambar**",
+  "sumber": "Sumber: MedlinePlus",
+  "alt": "Ilustrasi \"Kuat di kata dan lagu, sulit di gambar\": Bahasa lisan, Jelaskan dengan kata-kata; Musik, Pakai lagu untuk urutan; Puzzle dan gambar, Pecah jadi langkah kecil; Mudah cemas, Jaga rutinitas tetap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa lisan",
+    "gambar": "a child telling a story happily to a teacher",
+    "d": "Jelaskan dengan kata-kata"
+   },
+   {
+    "n": 2,
+    "h": "Musik",
+    "gambar": "a child singing and playing a small drum, music notes without text",
+    "d": "Pakai lagu untuk urutan"
+   },
+   {
+    "n": 3,
+    "h": "Puzzle dan gambar",
+    "gambar": "a child looking confused at a jigsaw puzzle on a table",
+    "d": "Pecah jadi langkah kecil"
+   },
+   {
+    "n": 4,
+    "h": "Mudah cemas",
+    "gambar": "a worried child holding a teacher's hand next to a picture schedule on the wall",
+    "d": "Jaga rutinitas tetap"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-williams-langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Curiga sindrom Williams? **Jantung** ikut dicek",
+  "sumber": "Sumber: CHOP dan GARD (NIH)",
+  "alt": "Ilustrasi \"Curiga sindrom Williams? Jantung ikut dicek\": Curiga, Gagal tumbuh, terlambat bicara; Tes genetik, Microarray atau FISH; Cek jantung, Aorta dan tekanan darah; Terapi, Fisik, okupasi, wicara; Rencana belajar, Evaluasi neuropsikologis; Pantau rutin, Jantung, ginjal, mata, telinga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Curiga",
+    "gambar": "a mother carrying a baby talking to a pediatrician",
+    "d": "Gagal tumbuh, terlambat bicara"
+   },
+   {
+    "n": 2,
+    "h": "Tes genetik",
+    "gambar": "a laboratory worker looking into a microscope next to a DNA model",
+    "d": "Microarray atau FISH"
+   },
+   {
+    "n": 3,
+    "h": "Cek jantung",
+    "gambar": "a child lying on a bed having a heart ultrasound by a doctor",
+    "d": "Aorta dan tekanan darah"
+   },
+   {
+    "n": 4,
+    "h": "Terapi",
+    "gambar": "a physiotherapist and a child balancing on a big therapy ball",
+    "d": "Fisik, okupasi, wicara"
+   },
+   {
+    "n": 5,
+    "h": "Rencana belajar",
+    "gambar": "a teacher and a psychologist discussing with a child doing blocks",
+    "d": "Evaluasi neuropsikologis"
+   },
+   {
+    "n": 6,
+    "h": "Pantau rutin",
+    "gambar": "a doctor checking a child's eyes with a small light",
+    "d": "Jantung, ginjal, mata, telinga"
+   }
+  ]
+ }
+]

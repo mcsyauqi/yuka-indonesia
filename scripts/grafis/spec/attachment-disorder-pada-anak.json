@@ -1,0 +1,104 @@
+[
+ {
+  "id": "attachment-disorder-jenis",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang satu **menjauh**, yang satu **terlalu dekat**",
+  "sumber": "Sumber: AACAP dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Yang satu menjauh, yang satu terlalu dekat\": RAD, Menghindar, tidak mencari kenyamanan dari pengasuh; DSED, Terlalu ramah, mudah ikut orang asing.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "RAD",
+    "gambar": "a small child sitting alone in a corner hugging a pillow, turned away from a caregiver who opens her arms",
+    "d": "Menghindar, tidak mencari kenyamanan dari pengasuh"
+   },
+   {
+    "n": 2,
+    "h": "DSED",
+    "gambar": "a small child happily holding the hand of a stranger in a park and walking away while the caregiver on a bench looks worried",
+    "d": "Terlalu ramah, mudah ikut orang asing"
+   }
+  ]
+ },
+ {
+  "id": "attachment-disorder-faktor",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Ikatan rapuh saat **rasa aman** hilang",
+  "sumber": "Sumber: MedlinePlus, Cleveland Clinic, dan AACAP",
+  "alt": "Ilustrasi \"Ikatan rapuh saat rasa aman hilang\": Kebutuhan dasar, Makan dan rasa aman kurang; Ikatan emosional, Pengasuh tidak mendekat; Pengasuh berganti, Pindah berulang kali; Pengasuh kesulitan, Terisolasi, tanpa bantuan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kebutuhan dasar",
+    "gambar": "an empty plate and an empty cup on a table with a small child looking at them",
+    "d": "Makan dan rasa aman kurang"
+   },
+   {
+    "n": 2,
+    "h": "Ikatan emosional",
+    "gambar": "a crying baby in a crib and an adult standing far away with back turned",
+    "d": "Pengasuh tidak mendekat"
+   },
+   {
+    "n": 3,
+    "h": "Pengasuh berganti",
+    "gambar": "a small child with a suitcase standing between two different houses",
+    "d": "Pindah berulang kali"
+   },
+   {
+    "n": 4,
+    "h": "Pengasuh kesulitan",
+    "gambar": "a tired lonely woman sitting on a bed edge, head in her hands, baby crib behind",
+    "d": "Terisolasi, tanpa bantuan"
+   }
+  ]
+ },
+ {
+  "id": "attachment-disorder-langkah",
+  "tata": "rumah",
+  "tema": "kuning",
+  "judul": "Pemulihan dibangun dari **rumah yang aman**",
+  "sumber": "Sumber: MedlinePlus, Cleveland Clinic, dan AACAP",
+  "alt": "Ilustrasi \"Pemulihan dibangun dari rumah yang aman\": Lingkungan aman, Kebutuhan terpenuhi; Evaluasi, Tenaga kesehatan jiwa; Rencana, Anak dan keluarga; Terapi relasi, Bermain, bicara; Kelas pengasuhan, Pengasuh belajar; Dampingan, Dipantau berkala.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lingkungan aman",
+    "gambar": "a caregiver giving a bowl of food to a child in a warm tidy room",
+    "d": "Kebutuhan terpenuhi"
+   },
+   {
+    "n": 2,
+    "h": "Evaluasi",
+    "gambar": "a female doctor talking gently with a child who draws on paper",
+    "d": "Tenaga kesehatan jiwa"
+   },
+   {
+    "n": 3,
+    "h": "Rencana",
+    "gambar": "two caregivers, a child and a doctor looking together at a plan on a clipboard",
+    "d": "Anak dan keluarga"
+   },
+   {
+    "n": 4,
+    "h": "Terapi relasi",
+    "gambar": "a caregiver and a child playing with puppets, a therapist watching",
+    "d": "Bermain, bicara"
+   },
+   {
+    "n": 5,
+    "h": "Kelas pengasuhan",
+    "gambar": "a small group of adults sitting in a parenting class listening to a teacher",
+    "d": "Pengasuh belajar"
+   },
+   {
+    "n": 6,
+    "h": "Dampingan",
+    "gambar": "a social worker visiting a home, greeting a mother and a child at the door",
+    "d": "Dipantau berkala"
+   }
+  ]
+ }
+]

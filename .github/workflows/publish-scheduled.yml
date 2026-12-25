@@ -116,6 +116,13 @@ jobs:
               exit 1
             fi
 
+            # Gate grafis (Syauqi 2026-12-25): gambar berupa tabel/kotak teks polos ditolak.
+            # Grafis hanya dari scripts/grafis (adegan bergambar, versi HP, tercatat di manifes).
+            if ! node scripts/check-grafis.js "$file"; then
+              echo "Grafis gate failed: $file memakai gaya lama. Baca scripts/grafis/README.md."
+              exit 1
+            fi
+
             # Inline image crop gate (cycle 80, 2026-10-19): gambar isi artikel wajib utuh,
             # object-fit cover hanya untuk hero dan kartu.
             if ! node scripts/check-inline-image-crop.js "$file"; then

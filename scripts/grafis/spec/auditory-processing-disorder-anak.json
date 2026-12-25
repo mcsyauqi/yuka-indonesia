@@ -1,0 +1,123 @@
+[
+ {
+  "id": "auditory-processing-disorder-tanda",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Telinganya mendengar, otaknya **kesulitan** mengolah",
+  "sumber": "Sumber: ASHA, NHS, dan KidsHealth",
+  "alt": "Ilustrasi \"Telinganya mendengar, otaknya kesulitan mengolah\": Di tempat bising, Cepat kewalahan; Instruksi panjang, Sering minta diulang (ucapan Hah? Diulang, Bu?); Bicara cepat, Bunyi mirip sulit dibedakan; Di kelas, Sulit mengeja dan membaca.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di tempat bising",
+    "gambar": "a child covering ears in a noisy canteen with many talking children",
+    "d": "Cepat kewalahan"
+   },
+   {
+    "n": 2,
+    "h": "Instruksi panjang",
+    "gambar": "a boy looking puzzled with a tilted head while a teacher gives instructions",
+    "d": "Sering minta diulang",
+    "b": "**Hah?** Diulang, Bu?"
+   },
+   {
+    "n": 3,
+    "h": "Bicara cepat",
+    "gambar": "a girl looking confused while listening to a man who talks fast on a phone speaker",
+    "d": "Bunyi mirip sulit dibedakan"
+   },
+   {
+    "n": 4,
+    "h": "Di kelas",
+    "gambar": "a school girl writing in a notebook, thinking hard, pencil at her chin",
+    "d": "Sulit mengeja dan membaca"
+   }
+  ]
+ },
+ {
+  "id": "auditory-processing-disorder-area",
+  "tata": "papan",
+  "tema": "navy",
+  "judul": "Lima **situasi** yang diperiksa audiolog",
+  "sumber": "Sumber: KidsHealth (Nemours)",
+  "alt": "Ilustrasi \"Lima situasi yang diperiksa audiolog\": Kelas ramai, Suara guru tenggelam; Suara teredam, Bagian kata hilang; Dua suara sekaligus, Dari kiri dan kanan; Bunyi mirip, Mat dan pat; Arah suara, Dari mana asalnya?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kelas ramai",
+    "gambar": "a teacher speaking in front of a very noisy classroom, a boy straining to hear",
+    "d": "Suara guru tenggelam"
+   },
+   {
+    "n": 2,
+    "h": "Suara teredam",
+    "gambar": "a teacher speaking behind a face mask, a girl leaning forward to listen",
+    "d": "Bagian kata hilang"
+   },
+   {
+    "n": 3,
+    "h": "Dua suara sekaligus",
+    "gambar": "a boy sitting between a teacher on the left and a friend on the right, both talking to him",
+    "d": "Dari kiri dan kanan"
+   },
+   {
+    "n": 4,
+    "h": "Bunyi mirip",
+    "gambar": "a child listening to two identical bells, one ringing high and one low",
+    "d": "Mat dan pat"
+   },
+   {
+    "n": 5,
+    "h": "Arah suara",
+    "gambar": "a girl with closed eyes turning her head to find a ringing phone in a room",
+    "d": "Dari mana asalnya?"
+   }
+  ]
+ },
+ {
+  "id": "auditory-processing-disorder-penanganan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dari tes di **ruang kedap** sampai kelas yang ramah",
+  "sumber": "Sumber: ASHA, NHS, dan KidsHealth",
+  "alt": "Ilustrasi \"Dari tes di ruang kedap sampai kelas yang ramah\": Tes audiolog, Kenali jenis kesulitannya; Ubah lingkungan, Duduk dekat guru, pakai mikrofon; Strategi, Latih memori dan perhatian; Latihan mendengar, Bersama terapis; Bantuan lain, Terapi wicara atau okupasi; Evaluasi, Sesuaikan program anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tes audiolog",
+    "gambar": "a child with headphones inside a soundproof booth, an audiologist outside at a console",
+    "d": "Kenali jenis kesulitannya"
+   },
+   {
+    "n": 2,
+    "h": "Ubah lingkungan",
+    "gambar": "a boy sitting at the front desk close to the teacher who wears a small microphone",
+    "d": "Duduk dekat guru, pakai mikrofon"
+   },
+   {
+    "n": 3,
+    "h": "Strategi",
+    "gambar": "a child playing a memory card game with a teacher",
+    "d": "Latih memori dan perhatian"
+   },
+   {
+    "n": 4,
+    "h": "Latihan mendengar",
+    "gambar": "a child with headphones doing listening exercises on a tablet with a therapist",
+    "d": "Bersama terapis"
+   },
+   {
+    "n": 5,
+    "h": "Bantuan lain",
+    "gambar": "a therapist and a child practicing speaking in front of a mirror",
+    "d": "Terapi wicara atau okupasi"
+   },
+   {
+    "n": 6,
+    "h": "Evaluasi",
+    "gambar": "a parent and a therapist looking at a progress chart with rising bars",
+    "d": "Sesuaikan program anak"
+   }
+  ]
+ }
+]

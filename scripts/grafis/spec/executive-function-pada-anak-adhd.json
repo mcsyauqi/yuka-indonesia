@@ -1,0 +1,150 @@
+[
+ {
+  "id": "executive-function-tiga-inti",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tiga **kendali** di kepala anak",
+  "sumber": "Sumber: Pusat Perkembangan Anak Harvard",
+  "alt": "Ilustrasi \"Tiga kendali di kepala anak\": Memori kerja, Ingat instruksi tiga langkah; Kontrol diri, Tetap mengerjakan PR walau ada TV; Fleksibel, Pindah dari main ke belajar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Memori kerja",
+    "gambar": "a girl with a thought cloud above her head containing three small pictures of a shoe, a bag and a water bottle",
+    "d": "Ingat instruksi tiga langkah"
+   },
+   {
+    "n": 2,
+    "h": "Kontrol diri",
+    "gambar": "a boy doing homework at a desk while a television is on behind him",
+    "d": "Tetap mengerjakan PR walau ada TV"
+   },
+   {
+    "n": 3,
+    "h": "Fleksibel",
+    "gambar": "a girl putting a toy into a box while reaching for a book with the other hand",
+    "d": "Pindah dari main ke belajar"
+   }
+  ]
+ },
+ {
+  "id": "executive-function-tanda",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Terlihat ceroboh, sebenarnya **sulit mengatur**",
+  "sumber": "Sumber: Berdasarkan gejala kurang perhatian menurut NIMH",
+  "alt": "Ilustrasi \"Terlihat ceroboh, sebenarnya sulit mengatur\": PR larut malam, Sulit mengatur waktu; Lupa buku, Sulit mengingat; Barang hilang, Sulit merawat barang; Berhenti di tengah, Sulit menuntaskan; Teralih suara luar, Sulit menjaga fokus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "PR larut malam",
+    "gambar": "a boy still doing homework late at night, moon in the window, clock on wall without numbers",
+    "d": "Sulit mengatur waktu"
+   },
+   {
+    "n": 2,
+    "h": "Lupa buku",
+    "gambar": "a school boy opening an empty backpack with a surprised face",
+    "d": "Sulit mengingat"
+   },
+   {
+    "n": 3,
+    "h": "Barang hilang",
+    "gambar": "a girl searching under a bed for lost things, bag and pencils scattered",
+    "d": "Sulit merawat barang"
+   },
+   {
+    "n": 4,
+    "h": "Berhenti di tengah",
+    "gambar": "a half finished drawing on a table while the child walks away",
+    "d": "Sulit menuntaskan"
+   },
+   {
+    "n": 5,
+    "h": "Teralih suara luar",
+    "gambar": "a boy at a desk looking out of the window at a bird",
+    "d": "Sulit menjaga fokus"
+   }
+  ]
+ },
+ {
+  "id": "executive-function-rumah",
+  "tata": "rumah",
+  "tema": "krem",
+  "judul": "Rumah bisa jadi **tempat latihan**",
+  "sumber": "Sumber: NIMH, CDC, dan Harvard",
+  "alt": "Ilustrasi \"Rumah bisa jadi tempat latihan\": Aturan jelas, Singkat, lalu puji; Pecah tugas, Satu langkah kecil; Tempel jadwal, Di tempat terlihat; Dampingi, Hadir saat bekerja; Main bersama, Latih menunggu giliran; Rutinitas tetap, Bisa ditebak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aturan jelas",
+    "gambar": "a mother kneeling and speaking to her son, giving a thumbs up",
+    "d": "Singkat, lalu puji"
+   },
+   {
+    "n": 2,
+    "h": "Pecah tugas",
+    "gambar": "a big stack of paper divided into small piles on a table, a girl smiling",
+    "d": "Satu langkah kecil"
+   },
+   {
+    "n": 3,
+    "h": "Tempel jadwal",
+    "gambar": "a boy sticking a picture checklist on the refrigerator door",
+    "d": "Di tempat terlihat"
+   },
+   {
+    "n": 4,
+    "h": "Dampingi",
+    "gambar": "a father sitting beside his son who is writing",
+    "d": "Hadir saat bekerja"
+   },
+   {
+    "n": 5,
+    "h": "Main bersama",
+    "gambar": "a family playing a board game on the floor",
+    "d": "Latih menunggu giliran"
+   },
+   {
+    "n": 6,
+    "h": "Rutinitas tetap",
+    "gambar": "a child in pajamas brushing teeth next to a picture schedule",
+    "d": "Bisa ditebak"
+   }
+  ]
+ },
+ {
+  "id": "executive-function-kelas",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Kelas yang **menopang**, bukan menegur",
+  "sumber": "Sumber: CDC untuk siswa ADHD",
+  "alt": "Ilustrasi \"Kelas yang menopang, bukan menegur\": Tugas pendek, Instruksi dicek ulang; Kurangi gangguan, Beri waktu istirahat; Pujian sering, Kabari orang tua; Latih merapikan, Dan merencanakan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tugas pendek",
+    "gambar": "a teacher pointing at a short picture list while a student nods",
+    "d": "Instruksi dicek ulang"
+   },
+   {
+    "n": 2,
+    "h": "Kurangi gangguan",
+    "gambar": "a quiet classroom corner with a single desk near the window and a plant",
+    "d": "Beri waktu istirahat"
+   },
+   {
+    "n": 3,
+    "h": "Pujian sering",
+    "gambar": "a teacher giving a yellow star sticker to a smiling boy",
+    "d": "Kabari orang tua"
+   },
+   {
+    "n": 4,
+    "h": "Latih merapikan",
+    "gambar": "a girl arranging her pencils and books neatly in a bag",
+    "d": "Dan merencanakan"
+   }
+  ]
+ }
+]

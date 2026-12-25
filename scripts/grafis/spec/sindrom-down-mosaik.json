@@ -1,0 +1,138 @@
+[
+ {
+  "id": "sindrom-down-mosaik-tiga-jenis",
+  "tata": "angka",
+  "tema": "lavender",
+  "judul": "Mosaik paling **jarang** dari tiga jenis sindrom Down",
+  "sumber": "Sumber: NDSS. Satu orang mewakili 1 persen kasus",
+  "alt": "Ilustrasi \"Mosaik paling jarang dari tiga jenis sindrom Down\": Trisomi 21, 95%, Kromosom tambahan di setiap sel; Translokasi, 3%, Menempel ke kromosom lain; Mosaik, 2%, Hanya di sebagian sel.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Trisomi 21",
+    "gambar": "a cluster of nine round cells, every cell containing three small yellow rod shaped chromosomes",
+    "d": "Kromosom tambahan di setiap sel",
+    "a": "95%",
+    "u": 0.95
+   },
+   {
+    "n": 2,
+    "h": "Translokasi",
+    "gambar": "a pair of navy rod shaped chromosomes, one of them with an extra small yellow piece attached on its end",
+    "d": "Menempel ke kromosom lain",
+    "a": "3%",
+    "u": 0.03
+   },
+   {
+    "n": 3,
+    "h": "Mosaik",
+    "gambar": "a cluster of nine round cells, some cells lavender with two small rods and some cells yellow with three small rods",
+    "d": "Hanya di sebagian sel",
+    "a": "2%",
+    "u": 0.02
+   }
+  ]
+ },
+ {
+  "id": "sindrom-down-mosaik-perbandingan",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Bedanya ada di **sel mana** kromosom itu berada",
+  "sumber": "Sumber: NDSS, NICHD, dan MedlinePlus Genetics",
+  "alt": "Ilustrasi \"Bedanya ada di sel mana kromosom itu berada\": Trisomi 21, Di semua sel. Jumlahnya 47; Translokasi, Sebagian, menempel. Jumlahnya tetap 46; Kaitan usia ibu, Ada pada trisomi 21 dan mosaik; Diturunkan?, Hanya sepertiga kasus translokasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Trisomi 21",
+    "gambar": "three identical yellow rod shaped chromosomes side by side, simple schematic",
+    "d": "Di semua sel. Jumlahnya 47"
+   },
+   {
+    "n": 2,
+    "h": "Translokasi",
+    "gambar": "a row of neatly paired rod shaped chromosomes of different heights laid out on a tray",
+    "d": "Sebagian, menempel. Jumlahnya tetap 46"
+   },
+   {
+    "n": 4,
+    "h": "Kaitan usia ibu",
+    "gambar": "a pregnant woman in a hijab sitting and talking with a female doctor",
+    "d": "Ada pada trisomi 21 dan mosaik"
+   },
+   {
+    "n": 3,
+    "h": "Diturunkan?",
+    "gambar": "a mother father and small child looking at a simple family tree picture with round portraits",
+    "d": "Hanya sepertiga kasus translokasi"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-down-mosaik-cara-terjadi",
+  "tata": "belah",
+  "tema": "navy",
+  "judul": "Dua jalan menuju sel yang **bercampur**",
+  "sumber": "Sumber: NICHD dan MedlinePlus Genetics",
+  "alt": "Ilustrasi \"Dua jalan menuju sel yang bercampur\": Awalnya biasa, Salah membelah, sebagian sel mendapat kromosom 21 tambahan; Awalnya sudah lebih, Sebagian sel kehilangan kromosom tambahan itu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Awalnya biasa",
+    "gambar": "simple schematic of one round cell splitting into two then four cells, one of the four cells is yellow and the others lavender",
+    "d": "Salah membelah, sebagian sel mendapat kromosom 21 tambahan"
+   },
+   {
+    "n": 2,
+    "h": "Awalnya sudah lebih",
+    "gambar": "simple schematic of one yellow round cell splitting into two then four cells, one of the four cells is lavender and the others yellow",
+    "d": "Sebagian sel kehilangan kromosom tambahan itu"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-down-mosaik-langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Setelah diagnosis, ini **langkah** berikutnya",
+  "sumber": "Sumber: CDC, NDSS, dan MedlinePlus Genetics",
+  "alt": "Ilustrasi \"Setelah diagnosis, ini langkah berikutnya\": Pastikan, Periksa kromosom (kariotipe); Konseling genetik, Pahami jenis dan peluang berikutnya; Cek kesehatan, Jantung, tiroid, dengar, lihat; Catat tumbuh kembang, Motorik, bicara, bahasa; Intervensi dini, Terapi sesuai kebutuhan; Sekolah dan komunitas, Tidak berjalan sendirian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pastikan",
+    "gambar": "a doctor showing a sheet with paired chromosomes picture to two parents",
+    "d": "Periksa kromosom (kariotipe)"
+   },
+   {
+    "n": 2,
+    "h": "Konseling genetik",
+    "gambar": "a couple talking with a female genetic counselor across a small desk",
+    "d": "Pahami jenis dan peluang berikutnya"
+   },
+   {
+    "n": 3,
+    "h": "Cek kesehatan",
+    "gambar": "a doctor listening to a smiling toddler's chest with a stethoscope",
+    "d": "Jantung, tiroid, dengar, lihat"
+   },
+   {
+    "n": 4,
+    "h": "Catat tumbuh kembang",
+    "gambar": "a mother writing in a notebook while her toddler stacks blocks",
+    "d": "Motorik, bicara, bahasa"
+   },
+   {
+    "n": 5,
+    "h": "Intervensi dini",
+    "gambar": "a therapist and a small child playing with a big ball on a mat",
+    "d": "Terapi sesuai kebutuhan"
+   },
+   {
+    "n": 6,
+    "h": "Sekolah dan komunitas",
+    "gambar": "a group of parents and children sitting together in a circle in a bright classroom",
+    "d": "Tidak berjalan sendirian"
+   }
+  ]
+ }
+]

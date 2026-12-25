@@ -1,0 +1,145 @@
+[
+ {
+  "id": "jantung-down-jenis",
+  "tata": "jantung",
+  "tema": "lavender",
+  "judul": "Lima **celah** yang mengubah aliran darah",
+  "sumber": "Sumber: Skema dari CDC dan Global Down Syndrome Foundation",
+  "alt": "Ilustrasi \"Lima celah yang mengubah aliran darah\": AVSD, Di tengah jantung dan katupnya; VSD, Di antara dua bilik bawah; ASD, Di antara dua serambi atas; PDA, Saluran janin yang tetap terbuka; Tetralogi Fallot, Gabungan empat kelainan.",
+  "panel": [
+   {
+    "jenis": "avsd",
+    "h": "AVSD",
+    "d": "Di tengah jantung dan katupnya"
+   },
+   {
+    "jenis": "vsd",
+    "h": "VSD",
+    "d": "Di antara dua bilik bawah"
+   },
+   {
+    "jenis": "asd",
+    "h": "ASD",
+    "d": "Di antara dua serambi atas"
+   },
+   {
+    "jenis": "pda",
+    "h": "PDA",
+    "d": "Saluran janin yang tetap terbuka"
+   },
+   {
+    "jenis": "tof",
+    "h": "Tetralogi Fallot",
+    "d": "Gabungan empat kelainan"
+   }
+  ]
+ },
+ {
+  "id": "jantung-down-tanda",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Jantung lelah terlihat saat bayi **menyusu**",
+  "sumber": "Tidak semua bayi menunjukkan gejala, jadi pemeriksaan tetap perlu",
+  "alt": "Ilustrasi \"Jantung lelah terlihat saat bayi menyusu\": Menyusu, Sering berhenti, berkeringat; Bernapas, Lebih cepat; Berat badan, Sulit naik; Segera ke IGD, Bibir kebiruan, sesak berat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menyusu",
+    "gambar": "a mother bottle feeding a baby who has stopped drinking, small sweat drops on forehead",
+    "d": "Sering berhenti, berkeringat"
+   },
+   {
+    "n": 2,
+    "h": "Bernapas",
+    "gambar": "a baby lying down breathing fast, small motion lines near the chest",
+    "d": "Lebih cepat"
+   },
+   {
+    "n": 3,
+    "h": "Berat badan",
+    "gambar": "a baby on a weighing scale, a nurse watching",
+    "d": "Sulit naik"
+   },
+   {
+    "n": 4,
+    "h": "Segera ke IGD",
+    "gambar": "a father carrying a child running to a hospital emergency entrance with an ambulance",
+    "d": "Bibir kebiruan, sesak berat"
+   }
+  ]
+ },
+ {
+  "id": "jantung-down-alur",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "USG jantung, **walau** bayi tampak sehat",
+  "sumber": "Gambaran umum, urutan nyata ditentukan dokter anak",
+  "alt": "Ilustrasi \"USG jantung, walau bayi tampak sehat\": Periksa bayi, Ukur saturasi oksigen; USG jantung, Ekokardiografi; Konsultasi, Dokter jantung anak; Rencana, Pantau, obat, atau tindakan; Tindakan, Saat dinilai paling aman; Kontrol rutin, Sampai dewasa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Periksa bayi",
+    "gambar": "a doctor examining a newborn, small sensor on the baby's foot",
+    "d": "Ukur saturasi oksigen"
+   },
+   {
+    "n": 2,
+    "h": "USG jantung",
+    "gambar": "a doctor doing heart ultrasound on a baby, screen showing a simple heart",
+    "d": "Ekokardiografi"
+   },
+   {
+    "n": 3,
+    "h": "Konsultasi",
+    "gambar": "two parents talking with a heart doctor who holds a heart model",
+    "d": "Dokter jantung anak"
+   },
+   {
+    "n": 4,
+    "h": "Rencana",
+    "gambar": "a doctor showing a treatment plan on a clipboard to parents",
+    "d": "Pantau, obat, atau tindakan"
+   },
+   {
+    "n": 5,
+    "h": "Tindakan",
+    "gambar": "a surgeon and a nurse in an operating room, blue drapes, no blood",
+    "d": "Saat dinilai paling aman"
+   },
+   {
+    "n": 6,
+    "h": "Kontrol rutin",
+    "gambar": "a teenager with Down syndrome smiling while a doctor listens to the heart",
+    "d": "Sampai dewasa"
+   }
+  ]
+ },
+ {
+  "id": "jantung-down-pertanyaan",
+  "tata": "obrolan",
+  "tema": "navy",
+  "judul": "Bawa **pertanyaan** ini ke dokter jantung",
+  "sumber": "Bawa daftar ini saat kontrol dan catat jawabannya",
+  "alt": "Ilustrasi \"Bawa pertanyaan ini ke dokter jantung\": Tentang kondisi, Seberapa besar lubangnya?; Tentang tindakan, Kapan waktu terbaik?; Tentang keseharian, Boleh olahraga apa?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tentang kondisi",
+    "gambar": "a doctor pointing to a heart model, mother holding a notebook",
+    "a": "Seberapa besar lubangnya?"
+   },
+   {
+    "n": 2,
+    "h": "Tentang tindakan",
+    "gambar": "parents looking at a calendar with a doctor",
+    "a": "Kapan waktu terbaik?"
+   },
+   {
+    "n": 3,
+    "h": "Tentang keseharian",
+    "gambar": "a child with Down syndrome playing ball with father in a park",
+    "a": "Boleh olahraga apa?"
+   }
+  ]
+ }
+]

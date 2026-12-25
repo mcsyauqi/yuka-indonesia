@@ -1,0 +1,116 @@
+[
+ {
+  "id": "dcd-usia",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Tandanya **berubah** seiring usia",
+  "sumber": "Sumber: NHS dan MedlinePlus",
+  "alt": "Ilustrasi \"Tandanya berubah seiring usia\": Bayi, Terlambat berguling dan duduk; Balita, Sulit menyusun balok; Usia sekolah, Ragu naik tangga. Diagnosis mulai 5 tahun; Remaja, Tugas tertulis makin berat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bayi",
+    "gambar": "a baby on a play mat trying to roll over",
+    "d": "Terlambat berguling dan duduk"
+   },
+   {
+    "n": 2,
+    "h": "Balita",
+    "gambar": "a toddler trying to stack wooden blocks that are falling",
+    "d": "Sulit menyusun balok"
+   },
+   {
+    "n": 3,
+    "h": "Usia sekolah",
+    "gambar": "a school child trying to climb stairs carefully while holding the rail",
+    "d": "Ragu naik tangga. Diagnosis mulai 5 tahun"
+   },
+   {
+    "n": 4,
+    "h": "Remaja",
+    "gambar": "a teenager looking tired at a desk full of written homework",
+    "d": "Tugas tertulis makin berat"
+   }
+  ]
+ },
+ {
+  "id": "dcd-ciri",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bukan malas, gerakannya **sulit dirangkai**",
+  "sumber": "Sumber: NHS dan MedlinePlus",
+  "alt": "Ilustrasi \"Bukan malas, gerakannya sulit dirangkai\": Menangkap bola, Motorik kasar; Memakai gunting, Motorik halus; Mengikat sepatu, Kegiatan harian; Ikut permainan tim, Sering dihindari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menangkap bola",
+    "gambar": "a boy missing a ball that flies past his hands",
+    "d": "Motorik kasar"
+   },
+   {
+    "n": 2,
+    "h": "Memakai gunting",
+    "gambar": "a girl holding scissors awkwardly while cutting paper",
+    "d": "Motorik halus"
+   },
+   {
+    "n": 3,
+    "h": "Mengikat sepatu",
+    "gambar": "a boy struggling to tie his shoelaces, sitting on a step",
+    "d": "Kegiatan harian"
+   },
+   {
+    "n": 4,
+    "h": "Ikut permainan tim",
+    "gambar": "a child sitting alone beside a field while other children play a team game",
+    "d": "Sering dihindari"
+   }
+  ]
+ },
+ {
+  "id": "dcd-langkah",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Kuasai satu kegiatan, **langkah demi langkah**",
+  "sumber": "Sumber: NHS",
+  "alt": "Ilustrasi \"Kuasai satu kegiatan, langkah demi langkah\": Pilih satu, Misalnya memakai baju; Pecah gerakannya, Langkah kecil yang jelas; Rencanakan, Sebelum bergerak; Ulangi tiap hari, Beri pujian; Sesuaikan bendanya, Pegangan pensil, sepatu perekat; Tetap aktif, Olahraga sesuai kemampuan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih satu",
+    "gambar": "a boy holding a shirt, looking at the buttons, thinking",
+    "d": "Misalnya memakai baju"
+   },
+   {
+    "n": 2,
+    "h": "Pecah gerakannya",
+    "gambar": "four small pictures on a wall showing steps of putting on a shirt, a boy looking at them",
+    "d": "Langkah kecil yang jelas"
+   },
+   {
+    "n": 3,
+    "h": "Rencanakan",
+    "gambar": "a teacher and a boy planning with picture cards on a table",
+    "d": "Sebelum bergerak"
+   },
+   {
+    "n": 4,
+    "h": "Ulangi tiap hari",
+    "gambar": "a mother clapping while her son buttons his own shirt",
+    "d": "Beri pujian"
+   },
+   {
+    "n": 5,
+    "h": "Sesuaikan bendanya",
+    "gambar": "a hand holding a pencil with a thick rubber grip, next to a shoe with velcro straps",
+    "d": "Pegangan pensil, sepatu perekat"
+   },
+   {
+    "n": 6,
+    "h": "Tetap aktif",
+    "gambar": "children swimming and cycling happily with a parent",
+    "d": "Olahraga sesuai kemampuan"
+   }
+  ]
+ }
+]

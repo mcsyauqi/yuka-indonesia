@@ -1,0 +1,121 @@
+[
+ {
+  "id": "sindrom-angelman-ciri",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Banyak **tersenyum**, tetapi butuh banyak dukungan",
+  "sumber": "Sumber: MedlinePlus dan NHS",
+  "alt": "Ilustrasi \"Banyak tersenyum, tetapi butuh banyak dukungan\": Perkembangan, Terlambat sejak 6 sampai 12 bulan; Gerak, Keseimbangan terganggu; Perilaku, Sering tertawa, bersemangat; Kesehatan, Kejang, sulit tidur.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Perkembangan",
+    "gambar": "a mother supporting a baby who is learning to sit on a play mat",
+    "d": "Terlambat sejak 6 sampai 12 bulan"
+   },
+   {
+    "n": 2,
+    "h": "Gerak",
+    "gambar": "a toddler walking with wide apart legs and raised arms, holding a parent's hand",
+    "d": "Keseimbangan terganggu"
+   },
+   {
+    "n": 3,
+    "h": "Perilaku",
+    "gambar": "a joyful laughing child flapping both hands",
+    "d": "Sering tertawa, bersemangat"
+   },
+   {
+    "n": 4,
+    "h": "Kesehatan",
+    "gambar": "a mother sitting beside a child's bed at night while the child is awake",
+    "d": "Kejang, sulit tidur"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-angelman-penyebab",
+  "tata": "angka",
+  "tema": "lavender",
+  "judul": "Kuncinya di satu gen dari **ibu**, UBE3A",
+  "sumber": "Sumber: MedlinePlus Genetics",
+  "alt": "Ilustrasi \"Kuncinya di satu gen dari ibu, UBE3A\": Bagian kromosom 15 ibu hilang, 70%, Delesi, sekitar 70 persen kasus; Gen UBE3A ibu tidak bekerja, 10-20%, Sekitar 10 sampai 20 persen; Dua-duanya dari ayah, Kecil, Persentase kecil; Belum diketahui, 10-15%, 10 sampai 15 persen kasus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bagian kromosom 15 ibu hilang",
+    "gambar": "a pair of rod shaped chromosomes, one navy and one yellow, the yellow one has a missing piece shown as a dashed empty gap",
+    "d": "Delesi, sekitar 70 persen kasus",
+    "a": "70%",
+    "u": 0.7
+   },
+   {
+    "n": 2,
+    "h": "Gen UBE3A ibu tidak bekerja",
+    "gambar": "a pair of rod shaped chromosomes, one navy and one yellow, the yellow one has a small coral band crossed out",
+    "d": "Sekitar 10 sampai 20 persen",
+    "a": "10-20%"
+   },
+   {
+    "n": 3,
+    "h": "Dua-duanya dari ayah",
+    "gambar": "a pair of identical navy rod shaped chromosomes side by side",
+    "d": "Persentase kecil",
+    "a": "Kecil"
+   },
+   {
+    "n": 4,
+    "h": "Belum diketahui",
+    "gambar": "a magnifying glass over a curled DNA strand",
+    "d": "10 sampai 15 persen kasus",
+    "a": "10-15%"
+   }
+  ]
+ },
+ {
+  "id": "sindrom-angelman-terapi",
+  "tata": "rumah",
+  "tema": "navy",
+  "judul": "Satu anak, satu **tim** pendukung",
+  "sumber": "Pilihan penanganan menurut NHS",
+  "alt": "Ilustrasi \"Satu anak, satu tim pendukung\": Tes genetik, Pastikan penyebabnya; Atasi kejang, Obat dari dokter saraf; Fisioterapi, Seimbang dan berjalan; Komunikasi, Isyarat, gambar, tablet; Terapi perilaku, Latih perhatian; Keluarga, Saling menguatkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tes genetik",
+    "gambar": "a nurse and a mother with a toddler, a small blood sample tube on a tray",
+    "d": "Pastikan penyebabnya"
+   },
+   {
+    "n": 2,
+    "h": "Atasi kejang",
+    "gambar": "a doctor giving medicine advice to a mother, a medicine bottle and spoon on the table",
+    "d": "Obat dari dokter saraf"
+   },
+   {
+    "n": 3,
+    "h": "Fisioterapi",
+    "gambar": "a physiotherapist helping a child walk between two parallel bars",
+    "d": "Seimbang dan berjalan"
+   },
+   {
+    "n": 4,
+    "h": "Komunikasi",
+    "gambar": "a child pointing at a picture card on a tablet, therapist smiling",
+    "d": "Isyarat, gambar, tablet"
+   },
+   {
+    "n": 5,
+    "h": "Terapi perilaku",
+    "gambar": "a therapist and a child sitting at a low table finishing a simple puzzle",
+    "d": "Latih perhatian"
+   },
+   {
+    "n": 6,
+    "h": "Keluarga",
+    "gambar": "a group of parents with children sitting together talking in a garden",
+    "d": "Saling menguatkan"
+   }
+  ]
+ }
+]

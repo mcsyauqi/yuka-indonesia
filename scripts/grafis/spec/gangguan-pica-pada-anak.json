@@ -1,0 +1,116 @@
+[
+ {
+  "id": "pica-benda",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Bukan makanan, tetapi **ingin dimakan**",
+  "sumber": "Sumber: MedlinePlus dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Bukan makanan, tetapi ingin dimakan\": Dari tanah, Tanah, pasir, kerikil, arang; Dari rumah, Kertas, kapur, sabun, serpihan cat; Kain dan rambut, Benang, tali, wol; Lainnya, Es batu, cangkang telur, ampas kopi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dari tanah",
+    "gambar": "a small pile of soil, sand, pebbles and charcoal",
+    "d": "Tanah, pasir, kerikil, arang"
+   },
+   {
+    "n": 2,
+    "h": "Dari rumah",
+    "gambar": "a sheet of paper, chalk sticks, a bar of soap and flakes of wall paint",
+    "d": "Kertas, kapur, sabun, serpihan cat"
+   },
+   {
+    "n": 3,
+    "h": "Kain dan rambut",
+    "gambar": "a ball of wool, a piece of cloth, a bundle of thread and hair strands",
+    "d": "Benang, tali, wol"
+   },
+   {
+    "n": 4,
+    "h": "Lainnya",
+    "gambar": "ice cubes, broken egg shells and coffee grounds in a small bowl",
+    "d": "Es batu, cangkang telur, ampas kopi"
+   }
+  ]
+ },
+ {
+  "id": "pica-wajar",
+  "tata": "tangga",
+  "tema": "krem",
+  "judul": "Bayi mengemut itu wajar, **sebulan** berulang tidak",
+  "sumber": "Sumber: MedlinePlus dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Bayi mengemut itu wajar, sebulan berulang tidak\": Bayi bereksplorasi, Awasi, singkirkan benda kecil; Berulang 1 bulan, Konsultasi dokter anak; Makan serpihan cat, Minta tes kadar timbal; Sakit perut, mual, Segera ke dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bayi bereksplorasi",
+    "gambar": "a baby sitting on a mat putting a soft toy in its mouth, mother watching",
+    "d": "Awasi, singkirkan benda kecil"
+   },
+   {
+    "n": 2,
+    "h": "Berulang 1 bulan",
+    "gambar": "a mother marking a wall calendar while a child holds a pebble",
+    "d": "Konsultasi dokter anak"
+   },
+   {
+    "n": 3,
+    "h": "Makan serpihan cat",
+    "gambar": "a wall with peeling paint flakes, a toddler reaching toward it",
+    "d": "Minta tes kadar timbal"
+   },
+   {
+    "n": 4,
+    "h": "Sakit perut, mual",
+    "gambar": "a child holding his stomach in pain, father beside him",
+    "d": "Segera ke dokter"
+   }
+  ]
+ },
+ {
+  "id": "pica-langkah",
+  "tata": "jalan",
+  "tema": "navy",
+  "judul": "Tangani dari **gizi** sampai kebiasaan",
+  "sumber": "Sumber: MedlinePlus dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Tangani dari gizi sampai kebiasaan\": Periksa medis, Anemia, zat besi, timbal; Perbaiki gizi, Sesuai arahan dokter; Atur rumah, Singkirkan pemicunya; Terapi perilaku, Puji saat makan biasa; Satu suara, Semua pengasuh sama; Pantau, Catat dan kontrol.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Periksa medis",
+    "gambar": "a nurse taking a small blood sample from a child's arm, mother holding him",
+    "d": "Anemia, zat besi, timbal"
+   },
+   {
+    "n": 2,
+    "h": "Perbaiki gizi",
+    "gambar": "a healthy plate with rice, fish, vegetables and fruit",
+    "d": "Sesuai arahan dokter"
+   },
+   {
+    "n": 3,
+    "h": "Atur rumah",
+    "gambar": "a father putting small objects into a high closed cupboard",
+    "d": "Singkirkan pemicunya"
+   },
+   {
+    "n": 4,
+    "h": "Terapi perilaku",
+    "gambar": "a therapist giving a thumbs up to a child eating a slice of fruit",
+    "d": "Puji saat makan biasa"
+   },
+   {
+    "n": 5,
+    "h": "Satu suara",
+    "gambar": "a grandmother, mother and father talking together around a child",
+    "d": "Semua pengasuh sama"
+   },
+   {
+    "n": 6,
+    "h": "Pantau",
+    "gambar": "a mother writing in a diary beside a calendar",
+    "d": "Catat dan kontrol"
+   }
+  ]
+ }
+]

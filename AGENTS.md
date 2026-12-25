@@ -102,6 +102,16 @@ foto itu dokumentasi kegiatan, kredit `Foto: Dokumentasi YUKA (Yayasan Ukhuwah K
 
 **Utang (per 2026-10-07, sesudah lanjutan cycle #74):** 22 artikel batch 2026-08-12 (pola UU 19) sudah dibungkus ulang lewat `scripts/rewrap-legacy-shell-2026-10-07.js`; hero 21 artikel itu memakai ULANG foto Dokumentasi kelompok/aktivitas yang sudah ada (keputusan Syauqi 2026-10-07, pengecualian aturan satu foto satu artikel; satu sumber foto berbeda per artikel). Mode tanpa hero sudah dihapus dari renderer dan validator. Foto anak menangis `cpao-anak-bermain-di-rumah-058.webp` sudah nol di artikel dan blog.html. Sisa 140 dari 259 artikel masih gagal sebagian penanda `check-article-skeleton.js` (52 hanya hero potret tanpa potongan, 83 kurang related/share/sources/tags, 20 varian tanpa hero dan tanpa footer-grid, 16 tanpa font Poppins); belum disentuh, menunggu keputusan Syauqi.
 
+### Grafis artikel dan daftar isi (WAJIB, Syauqi 2026-12-25)
+
+- **Grafis harus menjelaskan lewat gambar**, bukan tabel atau kotak teks polos ("grafis itu bisa membantu pembaca stay atau betah"). Berlaku untuk semua artikel. Satu-satunya pembuatnya `scripts/grafis/` (baca `scripts/grafis/README.md`): satu gagasan per grafis, judul berupa kesimpulan, susunan berbeda antar grafis, latar bergantian, adegan spesifik ke topik, kata sedikit. `scripts/lib/diagram-svg.js` sudah dimatikan.
+- Data yang memang tabel ditulis sebagai `<table>` HTML. Fakta di grafis sama persis dengan isi dan sumber artikel.
+- LIHAT tiap adegan dan tiap grafis sebelum dipasang. Nama berkas baru untuk tiap perubahan (`-g2`, `-g3`), jangan menimpa.
+- Gerbang: `node scripts/check-grafis.js artikel/<slug>.html`, dipanggil `renderArticlePage()`, `publish-scheduled.yml`, dan `article-skeleton-gate.yml` (artikel sejak 2026-10-10 di luar daftar tunggakan). Jangan dilonggarkan.
+- Sisa artikel lama: `node scripts/check-grafis.js --tunggakan` (daftar `scripts/grafis/tunggakan.json`, terbaru dulu).
+- **Daftar isi wajib ada dan menandai bagian yang sedang dibaca** di semua artikel. Penandanya `initDaftarIsiAktif()` di `assets/js/main.js`; artikel tanpa daftar isi mendapatkannya otomatis dari `scripts/redesign/pasang-desain.js`.
+- **Tata letak artikel (layar lebar):** kelompok daftar isi + jarak + artikel di tengah layar; daftar isi 220 sampai 280 px, jarak 40 sampai 72 px, artikel 680 sampai 860 px (sekarang 264 + 56 + 780).
+
 ### Standar mutu konten (WAJIB, gate 2026-10-09)
 
 Kerangka rapi saja tidak cukup. Ukur ulang 2026-10-09 menemukan 15 artikel YUKA rapi tapi tipis
@@ -126,7 +136,8 @@ Kerangka rapi saja tidak cukup. Ukur ulang 2026-10-09 menemukan 15 artikel YUKA 
    Asal-usul: `biaya-shadow-teacher-per-bulan` tayang 2026-10-20 dengan nol angka Rp.
 3. **Gambar isi**: gaya kanonik YUKA = foto Dokumentasi asli (`Dokumentasi/`), caption faktual + kredit
    `Foto: Dokumentasi YUKA (Yayasan Ukhuwah Kaffah Amanatullah).` Lihat dulu tiap foto sebelum dipakai.
-   Diagram/ilustrasi konsep boleh sebagai pelengkap, bukan pengganti foto.
+   Grafis konsep boleh sebagai pelengkap, hanya lewat `scripts/grafis/` (adegan bergambar); tabel atau kotak
+   teks sebagai gambar ditolak gerbang.
 4. **Gate yang memeriksanya** (jangan dilonggarkan, perluas artikelnya):
    - `renderArticlePage()` melempar `quality gate failed: ...` SEBELUM berkas ditulis. Pesan error
      menyebut kekurangannya; perluas isi lalu render ulang. Opsi `legacyRewrapReason` hanya untuk

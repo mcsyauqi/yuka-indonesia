@@ -1,0 +1,156 @@
+[
+ {
+  "id": "theory-of-mind-sally-anne",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Sally mencari di **keranjang**, bukan di kotak",
+  "sumber": "Sumber: Seattle Children's dan The Transmitter",
+  "alt": "Ilustrasi \"Sally mencari di keranjang, bukan di kotak\": Sally menyimpan, Kelereng di keranjang; Sally pergi, Ia tidak melihat; Anne memindahkan, Ke dalam kotak; Sally kembali, Ingin mengambilnya; Cari di mana?, Keranjang atau kotak?; Di keranjang, Ia tidak tahu isinya pindah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sally menyimpan",
+    "gambar": "a girl with a blue headband putting a marble into a yellow basket, a closed box beside",
+    "d": "Kelereng di keranjang"
+   },
+   {
+    "n": 2,
+    "h": "Sally pergi",
+    "gambar": "a girl with a blue headband walking out through a door, basket and box left behind",
+    "d": "Ia tidak melihat"
+   },
+   {
+    "n": 3,
+    "h": "Anne memindahkan",
+    "gambar": "a girl with a pink dress moving a marble from the basket into a box",
+    "d": "Ke dalam kotak"
+   },
+   {
+    "n": 4,
+    "h": "Sally kembali",
+    "gambar": "a girl with a blue headband coming back into the room through the door",
+    "d": "Ingin mengambilnya"
+   },
+   {
+    "n": 5,
+    "h": "Cari di mana?",
+    "gambar": "a yellow basket and a brown box side by side on the floor, a girl with a blue headband scratching her head",
+    "d": "Keranjang atau kotak?"
+   },
+   {
+    "n": 6,
+    "h": "Di keranjang",
+    "gambar": "a girl with a blue headband looking into an empty yellow basket",
+    "d": "Ia tidak tahu isinya pindah"
+   }
+  ]
+ },
+ {
+  "id": "theory-of-mind-tahap",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Memahami pikiran orang itu **bertahap**",
+  "sumber": "Urutan umum pada anak di negara Barat, dapat berbeda antarbudaya",
+  "alt": "Ilustrasi \"Memahami pikiran orang itu bertahap\": Keinginan berbeda, Aku pisang, kamu jeruk; Keyakinan berbeda, Hujan atau tidak?; Melihat berarti tahu, Ayah tidak lihat; Keyakinan keliru, Dikira kue masih ada; Perasaan tersembunyi, Tersenyum, padahal kecewa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keinginan berbeda",
+    "gambar": "a boy holding a banana and a girl holding an orange, both smiling",
+    "d": "Aku pisang, kamu jeruk"
+   },
+   {
+    "n": 2,
+    "h": "Keyakinan berbeda",
+    "gambar": "a sister holding an umbrella looking at the sky and a little brother without umbrella shrugging",
+    "d": "Hujan atau tidak?"
+   },
+   {
+    "n": 3,
+    "h": "Melihat berarti tahu",
+    "gambar": "a father with eyes covered by a blindfold beside a closed gift box, child smiling",
+    "d": "Ayah tidak lihat"
+   },
+   {
+    "n": 4,
+    "h": "Keyakinan keliru",
+    "gambar": "a mother thinking of a cake while an empty plate stands on the table",
+    "d": "Dikira kue masih ada"
+   },
+   {
+    "n": 5,
+    "h": "Perasaan tersembunyi",
+    "gambar": "a boy smiling politely with a small tear, holding an unwanted gift of socks",
+    "d": "Tersenyum, padahal kecewa"
+   }
+  ]
+ },
+ {
+  "id": "theory-of-mind-dua-arah",
+  "tata": "lapis",
+  "tema": "navy",
+  "judul": "Bukan hanya anak yang **belajar** memahami",
+  "sumber": "Terinspirasi gagasan double empathy dari Damian Milton",
+  "alt": "Ilustrasi \"Bukan hanya anak yang belajar memahami\": Anak, Boleh bertanya bila bingung; Orang dewasa, Tidak menatap bukan berarti tidak peduli; Teman, Beri waktu menjawab.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anak",
+    "gambar": "a boy raising his hand to ask a question to a friend",
+    "d": "Boleh bertanya bila bingung"
+   },
+   {
+    "n": 2,
+    "h": "Orang dewasa",
+    "gambar": "a father sitting beside a quiet child who looks at the floor while listening",
+    "d": "Tidak menatap bukan berarti tidak peduli"
+   },
+   {
+    "n": 3,
+    "h": "Teman",
+    "gambar": "two school friends talking, one waiting patiently, a toy dinosaur between them",
+    "d": "Beri waktu menjawab"
+   }
+  ]
+ },
+ {
+  "id": "theory-of-mind-kegiatan",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Sepuluh menit main, **melatih** membaca pikiran",
+  "sumber": "Pilih satu, lakukan santai, berhenti saat anak lelah",
+  "alt": "Ilustrasi \"Sepuluh menit main, melatih membaca pikiran\": Kotak rahasia, Siapa yang sudah melihat?; Jeda membaca, Tokoh ini tahu apa?; Boneka jari, Dua keinginan berbeda; Balon pikiran, Gambar isi kepalanya; Cerita hari ini, Apa yang kamu rasakan?.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kotak rahasia",
+    "gambar": "a child looking into a mystery box while another child waits outside",
+    "d": "Siapa yang sudah melihat?"
+   },
+   {
+    "n": 2,
+    "h": "Jeda membaca",
+    "gambar": "a mother pausing while reading a picture book with a child",
+    "d": "Tokoh ini tahu apa?"
+   },
+   {
+    "n": 3,
+    "h": "Boneka jari",
+    "gambar": "two hands with finger puppets, one a cat and one a rabbit",
+    "d": "Dua keinginan berbeda"
+   },
+   {
+    "n": 4,
+    "h": "Balon pikiran",
+    "gambar": "a child drawing a character with a thought cloud above its head",
+    "d": "Gambar isi kepalanya"
+   },
+   {
+    "n": 5,
+    "h": "Cerita hari ini",
+    "gambar": "a father and a child talking on the bed edge at bedtime",
+    "d": "Apa yang kamu rasakan?"
+   }
+  ]
+ }
+]

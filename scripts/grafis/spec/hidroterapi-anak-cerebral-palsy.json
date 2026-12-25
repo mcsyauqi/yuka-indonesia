@@ -1,0 +1,126 @@
+[
+ {
+  "id": "hidroterapi-cp-manfaat-air",
+  "tata": "kolam",
+  "tema": "biru",
+  "judul": "Air **menopang**, sekaligus melatih",
+  "sumber": "Sumber: Gorter dan Currie (2011) serta Xiang dkk. (2024)",
+  "alt": "Ilustrasi \"Air menopang, sekaligus melatih\": Daya apung, Tubuh terasa ringan; Tahanan air, Otot bekerja; Suasana main, Anak lebih semangat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Daya apung",
+    "gambar": "a child in a long sleeved navy swim shirt and shorts floating on his back in a pool supported by a therapist's hands",
+    "d": "Tubuh terasa ringan"
+   },
+   {
+    "n": 2,
+    "h": "Tahanan air",
+    "gambar": "a child in a long sleeved navy swim shirt pushing a foam board through water, small wave lines",
+    "d": "Otot bekerja"
+   },
+   {
+    "n": 3,
+    "h": "Suasana main",
+    "gambar": "a laughing child in a long sleeved swim shirt splashing in a pool with a ball and a therapist",
+    "d": "Anak lebih semangat"
+   }
+  ]
+ },
+ {
+  "id": "hidroterapi-cp-bukti",
+  "tata": "lapis",
+  "tema": "krem",
+  "judul": "Buktinya **menjanjikan**, belum kuat",
+  "sumber": "Tiga tinjauan terbaru tentang terapi akuatik dan cerebral palsy",
+  "alt": "Ilustrasi \"Buktinya menjanjikan, belum kuat\": Pauluka, 2025, 15 uji acak. Sebanding dengan latihan darat, kualitas bukti rendah; Tao, 2025, 16 uji acak. Lebih jelas bila lebih dari 10 minggu; Xiang, 2024, 18 artikel. Jalan dan kekuatan otot membaik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pauluka, 2025",
+    "gambar": "a child in a long sleeved swim shirt exercising in a pool, next to the pool another child stretching on a mat",
+    "d": "15 uji acak. Sebanding dengan latihan darat, kualitas bukti rendah"
+   },
+   {
+    "n": 2,
+    "h": "Tao, 2025",
+    "gambar": "a child in a long sleeved swim shirt walking in shallow water holding a rail",
+    "d": "16 uji acak. Lebih jelas bila lebih dari 10 minggu"
+   },
+   {
+    "n": 3,
+    "h": "Xiang, 2024",
+    "gambar": "a child walking happily beside a pool with a walker, therapist beside",
+    "d": "18 artikel. Jalan dan kekuatan otot membaik"
+   }
+  ]
+ },
+ {
+  "id": "hidroterapi-cp-keamanan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Aman **sebelum, saat, dan sesudah** kolam",
+  "sumber": "Hal yang perlu dibicarakan dengan dokter dan terapis",
+  "alt": "Ilustrasi \"Aman sebelum, saat, dan sesudah kolam\": Sebelum, Cek kulit, bahas riwayat kejang; Saat di kolam, Satu anak, satu pendamping; Sesudah, Keringkan dan hangatkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum",
+    "gambar": "a doctor checking the skin of a child's arm, mother beside",
+    "d": "Cek kulit, bahas riwayat kejang"
+   },
+   {
+    "n": 2,
+    "h": "Saat di kolam",
+    "gambar": "a therapist in a pool holding one child securely with both arms, both wearing long sleeved swim shirts",
+    "d": "Satu anak, satu pendamping"
+   },
+   {
+    "n": 3,
+    "h": "Sesudah",
+    "gambar": "a dressed child wrapped in a big yellow towel beside his mother near a pool",
+    "d": "Keringkan dan hangatkan"
+   }
+  ]
+ },
+ {
+  "id": "hidroterapi-cp-langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Mulai dari **tujuan**, bukan dari kolam",
+  "sumber": "Sumber: penelitian dan praktik rehabilitasi",
+  "alt": "Ilustrasi \"Mulai dari tujuan, bukan dari kolam\": Konsultasi, Dokter anak atau rehabilitasi medik; Tentukan tujuan, Berjalan atau keseimbangan; Cari terapis, Berpengalaman di air; Jalankan rutin, Padukan latihan darat; Evaluasi, Ukur kemajuannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konsultasi",
+    "gambar": "parents and a child in a wheelchair talking to a doctor",
+    "d": "Dokter anak atau rehabilitasi medik"
+   },
+   {
+    "n": 2,
+    "h": "Tentukan tujuan",
+    "gambar": "a therapist and a child looking at a picture of walking, balance and swimming goals",
+    "d": "Berjalan atau keseimbangan"
+   },
+   {
+    "n": 3,
+    "h": "Cari terapis",
+    "gambar": "a physiotherapist in swimwear with shorts and shirt greeting a family at a pool side",
+    "d": "Berpengalaman di air"
+   },
+   {
+    "n": 4,
+    "h": "Jalankan rutin",
+    "gambar": "a child in a long sleeved swim shirt exercising in water, a mat and a ball at the pool side",
+    "d": "Padukan latihan darat"
+   },
+   {
+    "n": 5,
+    "h": "Evaluasi",
+    "gambar": "a therapist measuring how far a child walks with a tape on the floor",
+    "d": "Ukur kemajuannya"
+   }
+  ]
+ }
+]

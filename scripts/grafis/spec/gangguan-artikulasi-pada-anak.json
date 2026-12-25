@@ -1,0 +1,115 @@
+[
+ {
+  "id": "gangguan-artikulasi-vs-fonologis",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang satu sulit **gerak**, yang satu salah **pola**",
+  "sumber": "Sumber: CHOP, ASHA, dan MedlinePlus",
+  "alt": "Ilustrasi \"Yang satu sulit gerak, yang satu salah pola\": Gangguan artikulasi, Bunyi tertentu sulit dibentuk, salah di banyak kata (ucapan lali); Gangguan fonologis, Pola yang keliru, padahal bunyinya bisa di kata lain (ucapan boo).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gangguan artikulasi",
+    "gambar": "a boy about six talking with his mouth open, pointing at his own lips with one finger",
+    "d": "Bunyi tertentu sulit dibentuk, salah di banyak kata",
+    "b": "**lali**",
+    "bk": "maksudnya \"lari\""
+   },
+   {
+    "n": 2,
+    "h": "Gangguan fonologis",
+    "gambar": "a girl about six with a ponytail talking happily while holding a closed yellow book against her chest",
+    "d": "Pola yang keliru, padahal bunyinya bisa di kata lain",
+    "b": "**boo**",
+    "bk": "maksudnya \"book\""
+   }
+  ]
+ },
+ {
+  "id": "gangguan-artikulasi-jenis-kesalahan",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Empat cara satu bunyi bisa **meleset**",
+  "sumber": "Sumber: ASHA dan CHOP. Contoh kata hanya ilustrasi",
+  "alt": "Ilustrasi \"Empat cara satu bunyi bisa meleset\": Diganti, Substitusi (ucapan lali!); Dihilangkan, Omisi (ucapan _apu); Menyimpang, Distorsi, \"s\" berdesis ke samping (ucapan sss); Ditambah, Adisi (ucapan bebiru).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Diganti",
+    "gambar": "a boy in a yellow shirt running fast to the right, mouth open talking",
+    "d": "Substitusi",
+    "b": "**l**a**l**i!",
+    "bk": "lari"
+   },
+   {
+    "n": 2,
+    "h": "Dihilangkan",
+    "gambar": "a girl holding a broom made of palm ribs, mouth open talking",
+    "d": "Omisi",
+    "b": "**_**apu",
+    "bk": "sapu"
+   },
+   {
+    "n": 3,
+    "h": "Menyimpang",
+    "gambar": "a boy talking with teeth close together, tongue tip slightly visible, close up of face",
+    "d": "Distorsi, \"s\" berdesis ke samping",
+    "b": "**sss**"
+   },
+   {
+    "n": 4,
+    "h": "Ditambah",
+    "gambar": "a girl holding up a blue ball, mouth open talking",
+    "d": "Adisi",
+    "b": "**be**biru",
+    "bk": "biru"
+   }
+  ]
+ },
+ {
+  "id": "gangguan-artikulasi-kapan-periksa",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Salah ucap wajar, sampai **batas usia** ini",
+  "sumber": "Sumber: MedlinePlus dan ASHA",
+  "alt": "Ilustrasi \"Salah ucap wajar, sampai batas usia ini\": 3 tahun, Kurang dari separuh ucapan dipahami orang baru; 4 tahun, Masih sulit dipahami; 6 tahun, Bunyi tertentu belum bisa; 7 tahun, Bunyi masih diganti atau hilang; Kapan saja, Malu atau enggan bicara; Mulai dari sini, Cek pendengaran, lalu terapis wicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "3 tahun",
+    "gambar": "a three year old child chatting to a woman neighbour who tilts her head confused",
+    "d": "Kurang dari separuh ucapan dipahami orang baru"
+   },
+   {
+    "n": 2,
+    "h": "4 tahun",
+    "gambar": "a four year old child explaining something to his father who cups a hand behind his ear",
+    "d": "Masih sulit dipahami"
+   },
+   {
+    "n": 3,
+    "h": "6 tahun",
+    "gambar": "a six year old school boy looking at his own mouth in a hand mirror",
+    "d": "Bunyi tertentu belum bisa"
+   },
+   {
+    "n": 4,
+    "h": "7 tahun",
+    "gambar": "a seven year old school girl reading a book aloud at a desk, looking unsure",
+    "d": "Bunyi masih diganti atau hilang"
+   },
+   {
+    "n": 5,
+    "h": "Kapan saja",
+    "gambar": "a shy school boy covering his mouth with his hand while two classmates sit on a bench behind him",
+    "d": "Malu atau enggan bicara"
+   },
+   {
+    "n": 6,
+    "h": "Mulai dari sini",
+    "gambar": "a child wearing big headphones for a hearing test, sitting beside a woman therapist in a hijab",
+    "d": "Cek pendengaran, lalu terapis wicara"
+   }
+  ]
+ }
+]

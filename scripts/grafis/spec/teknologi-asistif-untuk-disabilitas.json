@@ -1,0 +1,70 @@
+[
+ {
+  "id": "teknologi-asistif-contoh-fungsi",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Benda sederhana yang **membuka jalan**",
+  "sumber": "Sumber: Dikelompokkan oleh YUKA berdasarkan fungsi",
+  "alt": "Ilustrasi \"Benda sederhana yang membuka jalan\": Bergerak, Kursi roda, kaki palsu, tongkat putih; Mendengar dan melihat, Alat bantu dengar, kacamata, caption; Berkomunikasi, Pengenalan suara, penghasil suara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bergerak",
+    "gambar": "a wheelchair, a prosthetic leg and a white cane arranged together",
+    "d": "Kursi roda, kaki palsu, tongkat putih"
+   },
+   {
+    "n": 2,
+    "h": "Mendengar dan melihat",
+    "gambar": "a hearing aid, a pair of glasses and a tablet with caption lines",
+    "d": "Alat bantu dengar, kacamata, caption"
+   },
+   {
+    "n": 3,
+    "h": "Berkomunikasi",
+    "gambar": "a microphone, a smart phone with a timer circle and a speech device with picture buttons",
+    "d": "Pengenalan suara, penghasil suara"
+   }
+  ]
+ },
+ {
+  "id": "teknologi-asistif-lima-p",
+  "tata": "roda",
+  "tema": "kuning",
+  "judul": "Produk saja tidak cukup, **orang** di pusatnya",
+  "sumber": "Sumber: lembar fakta WHO tentang WHO-GATE 5P",
+  "alt": "Ilustrasi \"Produk saja tidak cukup, orang di pusatnya\": Orang, Pengguna dan keluarga; Kebijakan, Aturan dan dana; Produk, Aman dan terjangkau; Penyediaan, Disesuaikan, dirawat; Tenaga, Terlatih menilai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Orang",
+    "gambar": "a smiling boy in a wheelchair with his mother at the center",
+    "d": "Pengguna dan keluarga"
+   },
+   {
+    "n": 2,
+    "h": "Kebijakan",
+    "gambar": "a government building with a document and a stamp",
+    "d": "Aturan dan dana"
+   },
+   {
+    "n": 3,
+    "h": "Produk",
+    "gambar": "a sturdy wheelchair, a hearing aid and glasses on a display table",
+    "d": "Aman dan terjangkau"
+   },
+   {
+    "n": 4,
+    "h": "Penyediaan",
+    "gambar": "a technician adjusting a wheelchair for a girl",
+    "d": "Disesuaikan, dirawat"
+   },
+   {
+    "n": 5,
+    "h": "Tenaga",
+    "gambar": "a health worker training in a class with a wheelchair model",
+    "d": "Terlatih menilai"
+   }
+  ]
+ }
+]

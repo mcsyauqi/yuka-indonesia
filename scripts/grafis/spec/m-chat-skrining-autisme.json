@@ -1,0 +1,126 @@
+[
+ {
+  "id": "m-chat-jadwal",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Skrining punya **waktunya** sendiri",
+  "sumber": "Sumber: rekomendasi American Academy of Pediatrics",
+  "alt": "Ilustrasi \"Skrining punya waktunya sendiri\": 9, 18, 30 bulan, Skrining perkembangan umum; 18 dan 24 bulan, Skrining khusus autisme; Skrining tambahan, Lahir prematur, saudara autis, atau ada kekhawatiran.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "9, 18, 30 bulan",
+    "gambar": "a baby about nine months crawling on a mat, doctor holding a clipboard",
+    "d": "Skrining perkembangan umum"
+   },
+   {
+    "n": 2,
+    "h": "18 dan 24 bulan",
+    "gambar": "a toddler about eighteen months pointing at a toy car, a doctor observing",
+    "d": "Skrining khusus autisme"
+   },
+   {
+    "n": 3,
+    "h": "Skrining tambahan",
+    "gambar": "a very small baby in an incubator, mother looking through the glass",
+    "d": "Lahir prematur, saudara autis, atau ada kekhawatiran"
+   }
+  ]
+ },
+ {
+  "id": "m-chat-skor",
+  "tata": "skor",
+  "tema": "krem",
+  "judul": "Skor menentukan **langkah**, bukan diagnosis",
+  "sumber": "Sumber: pedoman penilaian resmi M-CHAT",
+  "alt": "Ilustrasi \"Skor menentukan langkah, bukan diagnosis\": 0-2, Ulang di usia 24 bulan bila belum 2 tahun; 3-7, Wawancara lanjutan; 8-20, Langsung rujuk.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "0-2",
+    "gambar": "a smiling toddler playing with his mother",
+    "d": "Ulang di usia 24 bulan bila belum 2 tahun"
+   },
+   {
+    "n": 2,
+    "h": "3-7",
+    "gambar": "a mother answering questions from a nurse holding a clipboard",
+    "d": "Wawancara lanjutan"
+   },
+   {
+    "n": 3,
+    "h": "8-20",
+    "gambar": "a doctor writing a referral letter for two parents with a toddler",
+    "d": "Langsung rujuk"
+   }
+  ]
+ },
+ {
+  "id": "m-chat-dua-tahap",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dua puluh pertanyaan, lalu **wawancara**",
+  "sumber": "Alur dari pedoman resmi M-CHAT",
+  "alt": "Ilustrasi \"Dua puluh pertanyaan, lalu wawancara\": 20 pertanyaan, Orang tua menjawab ya atau tidak; Hitung skor, Jumlahkan jawaban berisiko; Skor 3 sampai 7, Wawancara lanjutan; Bila positif, Intervensi dini dan evaluasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "20 pertanyaan",
+    "gambar": "a mother filling in a questionnaire form with a pen, toddler on her lap",
+    "d": "Orang tua menjawab ya atau tidak"
+   },
+   {
+    "n": 2,
+    "h": "Hitung skor",
+    "gambar": "a hand counting marks on a form with a pencil",
+    "d": "Jumlahkan jawaban berisiko"
+   },
+   {
+    "n": 3,
+    "h": "Skor 3 sampai 7",
+    "gambar": "a nurse interviewing a father and a mother",
+    "d": "Wawancara lanjutan"
+   },
+   {
+    "n": 5,
+    "h": "Bila positif",
+    "gambar": "a specialist playing on the floor with a toddler while parents watch",
+    "d": "Intervensi dini dan evaluasi"
+   }
+  ]
+ },
+ {
+  "id": "m-chat-setelah-skrining",
+  "tata": "tangga",
+  "tema": "navy",
+  "judul": "Intervensi boleh mulai **tanpa menunggu** diagnosis",
+  "sumber": "Sumber: pedoman M-CHAT, AAP, dan CDC",
+  "alt": "Ilustrasi \"Intervensi boleh mulai tanpa menunggu diagnosis\": Bawa hasilnya, Bahas dengan dokter anak; Rujukan, Dokter tumbuh kembang, psikolog; Intervensi dini, Boleh dimulai lebih dulu; Pantau terus, Skrining ulang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bawa hasilnya",
+    "gambar": "a mother handing a form to a pediatrician",
+    "d": "Bahas dengan dokter anak"
+   },
+   {
+    "n": 3,
+    "h": "Rujukan",
+    "gambar": "two parents and a toddler walking toward a clinic building",
+    "d": "Dokter tumbuh kembang, psikolog"
+   },
+   {
+    "n": 4,
+    "h": "Intervensi dini",
+    "gambar": "a therapist and a toddler playing with bubbles",
+    "d": "Boleh dimulai lebih dulu"
+   },
+   {
+    "n": 5,
+    "h": "Pantau terus",
+    "gambar": "a mother measuring her child's height on a wall chart, calendar beside",
+    "d": "Skrining ulang"
+   }
+  ]
+ }
+]

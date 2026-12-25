@@ -1,0 +1,70 @@
+[
+ {
+  "id": "cp-ataksik-ciri",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tubuh **goyah**, jarak terasa sulit ditebak",
+  "sumber": "Sumber: CDC, NINDS, dan NHS",
+  "alt": "Ilustrasi \"Tubuh goyah, jarak terasa sulit ditebak\": Keseimbangan, Kaki dibuka lebar; Koordinasi, Meraih tetapi meleset; Motorik halus, Tangan gemetar; Persepsi, Ragu di tangga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keseimbangan",
+    "gambar": "a child walking unsteadily with feet wide apart and arms out for balance",
+    "d": "Kaki dibuka lebar"
+   },
+   {
+    "n": 2,
+    "h": "Koordinasi",
+    "gambar": "a child reaching for a cup but the hand misses it, small motion lines",
+    "d": "Meraih tetapi meleset"
+   },
+   {
+    "n": 3,
+    "h": "Motorik halus",
+    "gambar": "a child trying to button a shirt with shaky hands",
+    "d": "Tangan gemetar"
+   },
+   {
+    "n": 4,
+    "h": "Persepsi",
+    "gambar": "a child hesitating at the top of a staircase holding the rail",
+    "d": "Ragu di tangga"
+   }
+  ]
+ },
+ {
+  "id": "cp-ataksik-jenis",
+  "tata": "belah4",
+  "tema": "kuning",
+  "judul": "Empat jenis, empat **cara bergerak**",
+  "sumber": "Sumber: Menurut CDC, NHS, dan NINDS",
+  "alt": "Ilustrasi \"Empat jenis, empat cara bergerak\": Spastik, Otot kaku, sekitar 80 persen; Diskinetik, Gerakan tak terkendali; Ataksik, Goyah dan canggung; Campuran, Lebih dari satu jenis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Spastik",
+    "gambar": "a child in leg braces walking stiffly on tiptoes with a walker",
+    "d": "Otot kaku, sekitar 80 persen"
+   },
+   {
+    "n": 2,
+    "h": "Diskinetik",
+    "gambar": "a child in a supportive chair with arms moving in curved motion lines",
+    "d": "Gerakan tak terkendali"
+   },
+   {
+    "n": 3,
+    "h": "Ataksik",
+    "gambar": "a child walking unsteadily with arms spread for balance",
+    "d": "Goyah dan canggung"
+   },
+   {
+    "n": 4,
+    "h": "Campuran",
+    "gambar": "a child in a wheelchair smiling with a therapist beside",
+    "d": "Lebih dari satu jenis"
+   }
+  ]
+ }
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "id": "conduct-disorder-vs-odd",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "ODD **membantah**, conduct disorder **melanggar** hak orang",
+  "sumber": "Sumber: CDC dan Cleveland Clinic",
+  "alt": "Ilustrasi \"ODD membantah, conduct disorder melanggar hak orang\": ODD, Mudah kesal pada orang dekat, biasanya sebelum 8 tahun; Conduct disorder, Agresi dan pelanggaran serius, umumnya masa remaja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "ODD",
+    "gambar": "a boy with crossed arms and a frown turning away from his mother at home",
+    "d": "Mudah kesal pada orang dekat, biasanya sebelum 8 tahun"
+   },
+   {
+    "n": 2,
+    "h": "Conduct disorder",
+    "gambar": "a teenage boy in a hoodie standing beside a broken window with a ball on the ground, looking away",
+    "d": "Agresi dan pelanggaran serius, umumnya masa remaja"
+   }
+  ]
+ },
+ {
+  "id": "conduct-disorder-perilaku-inti",
+  "tata": "kuadran",
+  "tema": "navy",
+  "judul": "Empat **pola** perilaku yang perlu dikenali",
+  "sumber": "Sumber: Cleveland Clinic dan CDC",
+  "alt": "Ilustrasi \"Empat pola perilaku yang perlu dikenali\": Agresi, Merundung, berkelahi; Merusak, Milik orang lain; Menipu, mencuri, Demi keuntungan; Melanggar berat, Membolos, kabur.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Agresi",
+    "gambar": "an angry school boy with clenched fists standing opposite a worried smaller boy",
+    "d": "Merundung, berkelahi"
+   },
+   {
+    "n": 2,
+    "h": "Merusak",
+    "gambar": "a broken flower pot and a cracked window with a ball lying beside",
+    "d": "Milik orang lain"
+   },
+   {
+    "n": 3,
+    "h": "Menipu, mencuri",
+    "gambar": "a hand taking a chocolate bar from a small shop shelf and hiding it in a jacket pocket",
+    "d": "Demi keuntungan"
+   },
+   {
+    "n": 4,
+    "h": "Melanggar berat",
+    "gambar": "an empty school desk with a chair, and a backpack boy walking away outside the window",
+    "d": "Membolos, kabur"
+   }
+  ]
+ },
+ {
+  "id": "conduct-disorder-faktor-risiko",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tidak lahir dari **satu sebab**",
+  "sumber": "Sumber: CDC, AACAP, dan Cleveland Clinic",
+  "alt": "Ilustrasi \"Tidak lahir dari satu sebab\": Biologis, Genetik, cedera otak; Keluarga, Pola asuh keras, penelantaran; Pengalaman, Trauma, gagal di sekolah; Lingkungan, Tekanan ekonomi, rawan kejahatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Biologis",
+    "gambar": "simple side view of a child's head with a visible brain in yellow",
+    "d": "Genetik, cedera otak"
+   },
+   {
+    "n": 2,
+    "h": "Keluarga",
+    "gambar": "two parents arguing in a living room while a child sits on the floor hugging knees",
+    "d": "Pola asuh keras, penelantaran"
+   },
+   {
+    "n": 3,
+    "h": "Pengalaman",
+    "gambar": "a sad boy sitting alone on school stairs holding a paper with a red cross mark",
+    "d": "Trauma, gagal di sekolah"
+   },
+   {
+    "n": 4,
+    "h": "Lingkungan",
+    "gambar": "a narrow street with a dim street lamp and old houses, a child walking alone",
+    "d": "Tekanan ekonomi, rawan kejahatan"
+   }
+  ]
+ },
+ {
+  "id": "conduct-disorder-langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dari **catatan** kecil menuju bantuan yang tepat",
+  "sumber": "Sumber: CDC, AACAP, dan CHOP",
+  "alt": "Ilustrasi \"Dari catatan kecil menuju bantuan yang tepat\": Catat polanya, Jenis, seberapa sering, di mana; Konsultasi, Dokter anak, psikolog, psikiater; Cek kondisi lain, ADHD, depresi, trauma; Terapi keluarga, Semua ikut belajar; Terapi anak, Kelola marah, pecahkan masalah; Kompak dengan sekolah, Rencana yang sama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat polanya",
+    "gambar": "a mother writing notes in a notebook next to a wall calendar",
+    "d": "Jenis, seberapa sering, di mana"
+   },
+   {
+    "n": 2,
+    "h": "Konsultasi",
+    "gambar": "two parents and a boy talking with a psychologist in an office with sofas",
+    "d": "Dokter anak, psikolog, psikiater"
+   },
+   {
+    "n": 3,
+    "h": "Cek kondisi lain",
+    "gambar": "a psychologist and a boy looking together at picture cards on a table",
+    "d": "ADHD, depresi, trauma"
+   },
+   {
+    "n": 4,
+    "h": "Terapi keluarga",
+    "gambar": "a family of four sitting in a circle talking with a therapist",
+    "d": "Semua ikut belajar"
+   },
+   {
+    "n": 5,
+    "h": "Terapi anak",
+    "gambar": "a boy taking a deep breath with a hand on his chest, a therapist beside him",
+    "d": "Kelola marah, pecahkan masalah"
+   },
+   {
+    "n": 6,
+    "h": "Kompak dengan sekolah",
+    "gambar": "a teacher and a mother shaking hands at a school gate with a boy between them",
+    "d": "Rencana yang sama"
+   }
+  ]
+ }
+]

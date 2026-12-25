@@ -1,0 +1,104 @@
+[
+ {
+  "id": "milestone-sosial-emosional-ringkasan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dari **senyum pertama** sampai bermain bersama",
+  "sumber": "Sumber: daftar milestone CDC",
+  "alt": "Ilustrasi \"Dari senyum pertama sampai bermain bersama\": 0 sampai 12 bulan, Tersenyum, lalu tepuk tangan bersama; 1 sampai 2 tahun, Menunjukkan kasih sayang; 2 sampai 3 tahun, Ikut bermain dengan anak lain.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "0 sampai 12 bulan",
+    "gambar": "a mother clapping hands with a laughing baby sitting on her lap",
+    "d": "Tersenyum, lalu tepuk tangan bersama"
+   },
+   {
+    "n": 2,
+    "h": "1 sampai 2 tahun",
+    "gambar": "a toddler hugging a teddy bear and looking back at his mother",
+    "d": "Menunjukkan kasih sayang"
+   },
+   {
+    "n": 3,
+    "h": "2 sampai 3 tahun",
+    "gambar": "two three year old children playing together with blocks",
+    "d": "Ikut bermain dengan anak lain"
+   }
+  ]
+ },
+ {
+  "id": "milestone-sosial-emosional-stimulasi",
+  "tata": "rumah",
+  "tema": "kuning",
+  "judul": "Emosi tumbuh lewat **main sehari-hari**",
+  "sumber": "Sumber: tips CDC untuk tiap usia",
+  "alt": "Ilustrasi \"Emosi tumbuh lewat main sehari-hari\": Balas senyumnya, Sejak bayi; Main pura-pura, Suapi boneka; Namai perasaan, Senang, sedih; Bergiliran, Berbagi dan menunggu; Aturan sedikit, Puji saat patuh; Batasi layar, Lebih banyak bicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Balas senyumnya",
+    "gambar": "a mother smiling face to face with a baby",
+    "d": "Sejak bayi"
+   },
+   {
+    "n": 2,
+    "h": "Main pura-pura",
+    "gambar": "a father and a toddler feeding a doll with a spoon",
+    "d": "Suapi boneka"
+   },
+   {
+    "n": 3,
+    "h": "Namai perasaan",
+    "gambar": "a mother and a child looking at two cards with a happy face and a sad face",
+    "d": "Senang, sedih"
+   },
+   {
+    "n": 4,
+    "h": "Bergiliran",
+    "gambar": "two children taking turns on a small slide",
+    "d": "Berbagi dan menunggu"
+   },
+   {
+    "n": 5,
+    "h": "Aturan sedikit",
+    "gambar": "a father giving a high five to a toddler who puts a toy in a box",
+    "d": "Puji saat patuh"
+   },
+   {
+    "n": 6,
+    "h": "Batasi layar",
+    "gambar": "a family playing on the floor while a phone lies turned off on a shelf",
+    "d": "Lebih banyak bicara"
+   }
+  ]
+ },
+ {
+  "id": "milestone-sosial-emosional-waspada",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Ragu? **Jangan menunggu**",
+  "sumber": "Sumber: Anjuran CDC Learn the Signs. Act Early.",
+  "alt": "Ilustrasi \"Ragu? Jangan menunggu\": Lihat tandanya, Milestone belum tercapai atau kemampuan hilang; Tanya dokter, Minta skrining perkembangan; Percaya diri Anda, Orang tua paling mengenal anaknya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lihat tandanya",
+    "gambar": "a mother watching her quiet toddler with a thoughtful face",
+    "d": "Milestone belum tercapai atau kemampuan hilang"
+   },
+   {
+    "n": 2,
+    "h": "Tanya dokter",
+    "gambar": "a pediatrician talking with a mother holding a toddler",
+    "d": "Minta skrining perkembangan"
+   },
+   {
+    "n": 3,
+    "h": "Percaya diri Anda",
+    "gambar": "a mother hugging her child warmly",
+    "d": "Orang tua paling mengenal anaknya"
+   }
+  ]
+ }
+]

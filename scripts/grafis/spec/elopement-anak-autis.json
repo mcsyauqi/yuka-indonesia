@@ -1,0 +1,162 @@
+[
+ {
+  "id": "elopement-pemicu",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Ia pergi karena **mengejar** atau **menghindar**",
+  "sumber": "Sumber: Cleveland Clinic, CDC, dan SPARK",
+  "alt": "Ilustrasi \"Ia pergi karena mengejar atau menghindar\": Mengejar, Kolam, toko, rel kereta; Menghindar, Suara keras, tugas sulit; Takut, Petir atau anjing; Rutinitas berubah, Pindah rumah, guru baru; Senang berlari, Tertawa saat dikejar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengejar",
+    "gambar": "a boy running toward a pond with fish",
+    "d": "Kolam, toko, rel kereta"
+   },
+   {
+    "n": 2,
+    "h": "Menghindar",
+    "gambar": "a girl covering ears running out of a noisy room",
+    "d": "Suara keras, tugas sulit"
+   },
+   {
+    "n": 3,
+    "h": "Takut",
+    "gambar": "a boy running away from a barking dog, lightning in the sky",
+    "d": "Petir atau anjing"
+   },
+   {
+    "n": 4,
+    "h": "Rutinitas berubah",
+    "gambar": "a boy looking at packed moving boxes in a house, uneasy",
+    "d": "Pindah rumah, guru baru"
+   },
+   {
+    "n": 5,
+    "h": "Senang berlari",
+    "gambar": "a boy laughing while running, a parent chasing behind",
+    "d": "Tertawa saat dikejar"
+   }
+  ]
+ },
+ {
+  "id": "elopement-lapisan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Empat **lapis pengaman**, bukan satu",
+  "sumber": "Tidak ada satu alat yang cukup, jadi gabungkan beberapa lapis",
+  "alt": "Ilustrasi \"Empat lapis pengaman, bukan satu\": Rumah, Kunci tinggi, bel pintu; Anak, Latihan kata berhenti; Identitas, Gelang dan baju cerah; Lingkungan, Tetangga ikut tahu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rumah",
+    "gambar": "a house front door with a high latch and a small bell alarm, a fenced garden",
+    "d": "Kunci tinggi, bel pintu"
+   },
+   {
+    "n": 2,
+    "h": "Anak",
+    "gambar": "a child learning to stop at a red stop hand sign held by a parent",
+    "d": "Latihan kata berhenti"
+   },
+   {
+    "n": 3,
+    "h": "Identitas",
+    "gambar": "a child's wrist with an identification bracelet, bright yellow shirt",
+    "d": "Gelang dan baju cerah"
+   },
+   {
+    "n": 4,
+    "h": "Lingkungan",
+    "gambar": "two neighbours talking over a fence, one holding a phone",
+    "d": "Tetangga ikut tahu"
+   }
+  ]
+ },
+ {
+  "id": "elopement-menit-pertama",
+  "tata": "jalan",
+  "tema": "navy",
+  "judul": "Menit pertama: **cek air** dulu",
+  "sumber": "Urutan kerja yang disepakati sebelum kejadian",
+  "alt": "Ilustrasi \"Menit pertama: cek air dulu\": Cek air, Kolam, sungai, selokan, sumur; Bagi tugas, Satu orang tetap di rumah; Minta bantuan, Hubungi layanan darurat; Kirim foto, Ciri dan cara komunikasi; Tempat favorit, Yang biasa ia tuju; Sambut tenang, Tanpa bentakan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cek air",
+    "gambar": "a father looking at a pond and a well near a house",
+    "d": "Kolam, sungai, selokan, sumur"
+   },
+   {
+    "n": 2,
+    "h": "Bagi tugas",
+    "gambar": "a mother staying at the door while two adults walk in different directions",
+    "d": "Satu orang tetap di rumah"
+   },
+   {
+    "n": 3,
+    "h": "Minta bantuan",
+    "gambar": "a woman making an urgent phone call",
+    "d": "Hubungi layanan darurat"
+   },
+   {
+    "n": 4,
+    "h": "Kirim foto",
+    "gambar": "a phone screen showing a photo of a smiling boy, hand sending it",
+    "d": "Ciri dan cara komunikasi"
+   },
+   {
+    "n": 5,
+    "h": "Tempat favorit",
+    "gambar": "two adults arriving at a playground with swings, looking around",
+    "d": "Yang biasa ia tuju"
+   },
+   {
+    "n": 6,
+    "h": "Sambut tenang",
+    "gambar": "a mother kneeling and hugging a child calmly",
+    "d": "Tanpa bentakan"
+   }
+  ]
+ },
+ {
+  "id": "elopement-catatan",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Satu catatan mengungkap **titik rawan**",
+  "sumber": "Contoh isian untuk latihan, bukan data anak",
+  "alt": "Ilustrasi \"Satu catatan mengungkap titik rawan\": Pintu samping, Sabtu sore; Tamu datang, Suasana ramai; Menutup telinga, Melirik pintu; Kolam tetangga, Ditemukan di sini; Pasang bel, Siapkan ruang tenang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pintu samping",
+    "gambar": "a side door of a house in the afternoon sun",
+    "d": "Sabtu sore"
+   },
+   {
+    "n": 2,
+    "h": "Tamu datang",
+    "gambar": "a living room full of guests, a child standing at the edge",
+    "d": "Suasana ramai"
+   },
+   {
+    "n": 3,
+    "h": "Menutup telinga",
+    "gambar": "a boy covering his ears and glancing at a door",
+    "d": "Melirik pintu"
+   },
+   {
+    "n": 4,
+    "h": "Kolam tetangga",
+    "gambar": "a small garden pond with fish next to a fence",
+    "d": "Ditemukan di sini"
+   },
+   {
+    "n": 5,
+    "h": "Pasang bel",
+    "gambar": "a father installing a small bell on a door",
+    "d": "Siapkan ruang tenang"
+   }
+  ]
+ }
+]

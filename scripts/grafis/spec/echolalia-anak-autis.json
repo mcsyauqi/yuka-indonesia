@@ -1,0 +1,114 @@
+[
+ {
+  "id": "echolalia-jenis",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Mengulang kata, belum tentu **tanpa maksud**",
+  "sumber": "Sumber: Cleveland Clinic dan NIDCD",
+  "alt": "Ilustrasi \"Mengulang kata, belum tentu tanpa maksud\": Langsung, Diulang saat itu juga (ucapan mau minum?); Tertunda, Dari TV, lagu, atau orang tua (ucapan (kalimat TV)); Komunikatif, Sebenarnya meminta sesuatu; Diubah sedikit, Tanda ia mulai mengolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Langsung",
+    "gambar": "a mother holding a glass of water toward a small boy who is talking",
+    "d": "Diulang saat itu juga",
+    "b": "**mau minum?**",
+    "bk": "ditanya \"mau minum?\""
+   },
+   {
+    "n": 2,
+    "h": "Tertunda",
+    "gambar": "a boy talking alone while playing with toy cars, a television in the background",
+    "d": "Dari TV, lagu, atau orang tua",
+    "b": "(kalimat TV)",
+    "bk": "jam atau hari kemudian"
+   },
+   {
+    "n": 3,
+    "h": "Komunikatif",
+    "gambar": "a girl pulling her father's hand and pointing at a biscuit jar",
+    "d": "Sebenarnya meminta sesuatu"
+   },
+   {
+    "n": 4,
+    "h": "Diubah sedikit",
+    "gambar": "a boy talking with a playful expression, music notes without text around him",
+    "d": "Tanda ia mulai mengolah"
+   }
+  ]
+ },
+ {
+  "id": "echolalia-periksa",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Wajar pada balita, **periksa** bila berlanjut",
+  "sumber": "Sumber: Cleveland Clinic, CDC, dan NIDCD",
+  "alt": "Ilustrasi \"Wajar pada balita, periksa bila berlanjut\": Mengulang kata baru, Bagian belajar bicara; Lewat 3 tahun, Konsultasi tenaga kesehatan; Bicara mundur, Segera periksakan; Ada tanda autisme lain, Dokter tumbuh kembang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengulang kata baru",
+    "gambar": "a mother pointing at a cat while her toddler repeats the word happily",
+    "d": "Bagian belajar bicara"
+   },
+   {
+    "n": 2,
+    "h": "Lewat 3 tahun",
+    "gambar": "a four year old boy talking while his parents look at each other thinking",
+    "d": "Konsultasi tenaga kesehatan"
+   },
+   {
+    "n": 3,
+    "h": "Bicara mundur",
+    "gambar": "a quiet toddler looking down, mother worried, toys on the floor",
+    "d": "Segera periksakan"
+   },
+   {
+    "n": 4,
+    "h": "Ada tanda autisme lain",
+    "gambar": "a doctor observing a child who lines up toy cars",
+    "d": "Dokter tumbuh kembang"
+   }
+  ]
+ },
+ {
+  "id": "echolalia-respons",
+  "tata": "obrolan",
+  "tema": "krem",
+  "judul": "Cari **maksudnya**, lalu contohkan kalimatnya",
+  "sumber": "Sumber: Cleveland Clinic",
+  "alt": "Ilustrasi \"Cari maksudnya, lalu contohkan kalimatnya\": Amati, Ia menunjuk apa?; Dengarkan, Senang, kesal, atau bertanya?; Tafsirkan, Haus atau ingin main?; Contohkan, Aku mau minum; Tanggapi, Penuhi tanpa menyalahkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "gambar": "a mother observing her son who points at a cup",
+    "d": "Ia menunjuk apa?"
+   },
+   {
+    "n": 2,
+    "h": "Dengarkan",
+    "gambar": "a father kneeling with a hand behind his ear listening to his daughter",
+    "d": "Senang, kesal, atau bertanya?"
+   },
+   {
+    "n": 4,
+    "h": "Tafsirkan",
+    "gambar": "a mother thinking with a finger on her chin, a cup and a ball floating in a thought cloud",
+    "d": "Haus atau ingin main?"
+   },
+   {
+    "n": 5,
+    "h": "Contohkan",
+    "gambar": "a mother showing a glass of water to her son and speaking slowly",
+    "a": "Aku mau minum"
+   },
+   {
+    "n": 6,
+    "h": "Tanggapi",
+    "gambar": "a mother handing a glass of water to a happy boy",
+    "d": "Penuhi tanpa menyalahkan"
+   }
+  ]
+ }
+]

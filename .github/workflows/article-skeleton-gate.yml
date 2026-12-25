@@ -18,6 +18,9 @@ on:
       - 'scripts/daily-cap.js'
       - 'scripts/check-inline-image-crop.js'
       - 'assets/css/**'
+      - 'scripts/grafis/**'
+      - 'scripts/check-grafis.js'
+      - 'assets/images/artikel/**'
   pull_request:
     paths:
       - 'artikel/**'
@@ -31,6 +34,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      # Desain, huruf, dan daftar isi terpasang di semua halaman (daftar isi wajib, Syauqi 2026-12-25)
+      - name: Desain dan daftar isi
+        run: node scripts/redesign/pasang-desain.js --cek
       - name: Footer, GA4, analytics
         run: node scripts/check-article-shell.js
       # Batas keras Syauqi 2026-10-19: maksimal 3 artikel per datePublished (tayang + antrean).
@@ -54,6 +60,11 @@ jobs:
         run: node scripts/check-article-duplicates.js --all
       - name: Mutu konten artikel baru sejak 2026-10-10
         run: node scripts/check-article-quality.js --since=2026-10-10
+      # Gate grafis (Syauqi 2026-12-25): tabel/kotak teks polos sebagai gambar ditolak.
+      - name: Grafis bergambar sejak 2026-10-10 (di luar tunggakan)
+        run: node scripts/check-grafis.js --since=2026-10-10
+      - name: Laporan sisa grafis gaya lama (tidak memblok)
+        run: node scripts/check-grafis.js --tunggakan | tail -n 1
       # Utang artikel lama: dilaporkan saja, tidak memblok.
       - name: Laporan utang mutu artikel lama (tidak memblok)
         run: node scripts/check-article-quality.js --all --warn-only | tail -n 3

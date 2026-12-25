@@ -92,6 +92,36 @@ function kepalaArtikel(html) {
   return html.slice(0, html.indexOf(h[0])) + baru + ekor;
 }
 
+/** Daftar isi wajib di semua artikel (Syauqi 2026-12-25): kalau belum ada, susun dari H2 di badan artikel. */
+function daftarIsi(badan) {
+  badan = badan.replace(/<(nav|div) class="table-of-contents"/g, '<$1 class="toc"');
+  const m = badan.match(/<article class="article-content"[^>]*>\s*<div class="article-body">[\s\S]*?<\/article>/);
+  if (!m || /class="[^"]*\btoc\b/.test(m[0])) return badan;
+  const pakai = new Set([...badan.matchAll(/\sid="([^"]+)"/g)].map((x) => x[1]));
+  const butir = [];
+  let isi = m[0].replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/g, (x, atr, teks, pos) => {
+    const t = teks.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    if (!t || /^(bacaan terkait|artikel terkait|sumber|referensi)/i.test(t) || /cta|related/i.test(atr) || /class="[^"]*(cta|ajakan|related)[^"]*"[^>]*>(?:(?!<\/div>|<\/section>)[\s\S]){0,250}$/.test(m[0].slice(Math.max(0, pos - 400), pos))) return x;
+    let id = (atr.match(/\sid="([^"]+)"/) || [])[1];
+    if (!id) {
+      const dasar = t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'bagian';
+      id = dasar;
+      for (let n = 2; pakai.has(id); n++) id = `${dasar}-${n}`;
+      pakai.add(id);
+      x = `<h2 id="${id}"${atr}>${teks}</h2>`;
+    }
+    butir.push(`<li><a href="#${id}">${t}</a></li>`);
+    return x;
+  });
+  if (butir.length < 3) return badan;
+  // Sesudah pembuka, tepat sebelum bagian pertama (section pembungkusnya ikut)
+  const h = isi.search(/<h2\b/);
+  const sebelum = isi.slice(0, h).match(/<section\b[^>]*>\s*$/);
+  const titik = sebelum ? h - sebelum[0].length : h;
+  isi = `${isi.slice(0, titik)}<div class="toc"><h3>Daftar Isi</h3><ol>${butir.join('')}</ol></div>\n${isi.slice(titik)}`;
+  return badan.replace(m[0], () => isi);
+}
+
 function pasang(html) {
   const simpan = [];
   const titip = (re) => { html = html.replace(re, (x) => `\u0001${simpan.push(x) - 1}\u0002`); };
@@ -124,6 +154,7 @@ function pasang(html) {
     });
   }
   badan = kepalaArtikel(badan);
+  if (artikel) badan = daftarIsi(badan);
   // Foto utama artikel ada di layar pertama, jadi dimuat lebih dulu
   badan = badan.replace(/(class="article-featured-image"[^>]*>(?:\s*<picture>[\s\S]*?)?\s*<img )(?![^>]*fetchpriority)/, '$1fetchpriority="high" ');
   // Tabel yang belum punya pembungkus geser
@@ -147,6 +178,7 @@ function sisaLama(html) {
   if (/fonts\.googleapis\.com/.test(html)) s.push('Google Fonts');
   if (/<style\b(?![^>]*data-tetap)/.test(html.replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g, ''))) s.push('<style> per halaman');
   if (/class="article-header"/.test(html) && !/class="ah-atas/.test(html)) s.push('kepala artikel lama');
+  if (/<article class="article-content"/.test(html) && (html.match(/<h2\b/g) || []).length > 4 && !/class="[^"]*\btoc\b/.test(html)) s.push('daftar isi');
   if (/animate-on-scroll|data-aos/.test(html)) s.push('animasi lama');
   if (!/<body class="yk"/.test(html)) s.push('kelas yk');
   return s;
