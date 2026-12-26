@@ -59,7 +59,8 @@
     "n": 2,
     "h": "Puskesmas",
     "d": "Atau dokter keluarga",
-    "gambar": "a nurse greeting mother and son at a clinic counter"
+    "gambar": "(adegan yang sama)",
+    "adegan": "obat-nonstimulan-urutan__1"
    },
    {
     "n": 3,
@@ -72,7 +73,8 @@
     "n": 4,
     "h": "Terapi",
     "d": "Sesuai indikasi medis",
-    "gambar": "therapist kneeling and playing with a boy"
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-rutinitas__1"
    }
   ]
  }
