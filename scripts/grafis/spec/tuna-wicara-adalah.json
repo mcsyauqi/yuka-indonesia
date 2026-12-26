@@ -1,65 +1,93 @@
 [
  {
-  "id": "wicara-tuna-cara",
-  "setelah": "cara-berkomunikasi",
-  "tata": "kuadran",
-  "tema": "lavender",
-  "judul": "Tidak bersuara, **bukan tidak punya pendapat**",
-  "sumber": "Cara berkomunikasi",
-  "alt": "Ilustrasi \"Tidak bersuara, bukan tidak punya pendapat\": Isyarat, Tangan dan wajah; Papan gambar, Menunjuk pilihan; Aplikasi bicara, Ketuk, lalu bersuara; Menulis, Di kertas atau ponsel.",
-  "caption": "Contoh cara berkomunikasi dengan penyandang tuna wicara.",
+  "id": "wicara-arti-tahap",
+  "setelah": "ciri-ciri",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Celoteh dulu, **kata menyusul**",
+  "sumber": "Tahap bicara yang perlu diperhatikan",
+  "alt": "Ilustrasi \"Celoteh dulu, kata menyusul\": 6 sampai 9 bulan, Mulai mengoceh; 12 sampai 15 bulan, Kata pertama; 2 tahun, Merangkai dua kata.",
+  "caption": "Tahap bicara yang perlu diperhatikan. Bila terlambat, periksakan pendengaran dan bicaranya.",
   "panel": [
    {
     "n": 1,
-    "h": "Isyarat",
-    "d": "Tangan dan wajah",
-    "gambar": "(adegan yang sama)",
-    "adegan": "jenis-dis-sensorik__4"
+    "h": "6 sampai 9 bulan",
+    "d": "Mulai mengoceh",
+    "gambar": "a happy baby babbling with tiny sound bubbles"
    },
    {
     "n": 2,
-    "h": "Papan gambar",
-    "d": "Menunjuk pilihan",
-    "gambar": "(adegan yang sama)",
-    "adegan": "autisme-level-dukungan__3"
+    "h": "12 sampai 15 bulan",
+    "d": "Kata pertama",
+    "gambar": "a toddler saying one word to his mother with one small speech bubble"
    },
    {
     "n": 3,
-    "h": "Aplikasi bicara",
-    "d": "Ketuk, lalu bersuara",
-    "gambar": "(adegan yang sama)",
-    "adegan": "autisme-dukungan__4"
-   },
-   {
-    "n": 4,
-    "h": "Menulis",
-    "d": "Di kertas atau ponsel",
-    "gambar": "a man showing written lines on a phone to a woman"
+    "h": "2 tahun",
+    "d": "Merangkai dua kata",
+    "gambar": "a toddler girl pointing at a cup with two small speech bubbles"
    }
   ]
  },
  {
-  "id": "wicara-tuna-sikap",
-  "setelah": "cara-berkomunikasi",
+  "id": "wicara-arti-beda",
+  "setelah": "perbedaan",
   "tata": "belah",
-  "tema": "kuning",
-  "judul": "Tunggu, **jangan ditebak terus**",
-  "sumber": "Sikap yang membantu",
-  "alt": "Ilustrasi \"Tunggu, jangan ditebak terus\": Menebak terus, Pesannya terpotong; Menunggu, Pesannya selesai.",
-  "caption": "Memberi waktu lebih membantu daripada menyelesaikan pesannya.",
+  "tema": "lavender",
+  "judul": "Yang satu di **telinga**, yang satu di **mulut**",
+  "sumber": "Tuna rungu dan tuna wicara",
+  "alt": "Ilustrasi \"Yang satu di telinga, yang satu di mulut\": Tuna rungu, Sulit mendengar, suara bisa keluar; Tuna wicara, Bisa mendengar, sulit mengucap.",
+  "caption": "Letak hambatan pada tuna rungu dan tuna wicara. Keduanya bisa terjadi bersamaan.",
   "panel": [
    {
     "n": 1,
-    "h": "Menebak terus",
-    "d": "Pesannya terpotong",
-    "gambar": "a woman interrupting a boy who tries to express something"
+    "h": "Tuna rungu",
+    "d": "Sulit mendengar, suara bisa keluar",
+    "gambar": "a boy with a hearing aid talking happily while cupping his ear"
    },
    {
     "n": 2,
-    "h": "Menunggu",
-    "d": "Pesannya selesai",
+    "h": "Tuna wicara",
+    "d": "Bisa mendengar, sulit mengucap",
+    "gambar": "a girl listening to music with headphones holding a blank card in front of her mouth"
+   }
+  ]
+ },
+ {
+  "id": "wicara-arti-jalan",
+  "setelah": "cara-berkomunikasi",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Pesan bisa keluar **tanpa suara**",
+  "sumber": "Cara menyampaikan pesan",
+  "alt": "Ilustrasi \"Pesan bisa keluar tanpa suara\": Isyarat, Tangan dan ekspresi; Papan gambar, Tinggal menunjuk; Aplikasi bicara, Dipilih, lalu bersuara; Tulisan, Kertas atau layar.",
+  "caption": "Empat cara penyandang tuna wicara menyampaikan pesan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Isyarat",
+    "d": "Tangan dan ekspresi",
     "gambar": "(adegan yang sama)",
-    "adegan": "cp-athetoid-dukungan__2"
+    "adegan": "isyarat-wajah__3"
+   },
+   {
+    "n": 2,
+    "h": "Papan gambar",
+    "d": "Tinggal menunjuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aac-rumah-cara__3"
+   },
+   {
+    "n": 3,
+    "h": "Aplikasi bicara",
+    "d": "Dipilih, lalu bersuara",
+    "gambar": "a boy touching a tablet that shows big pictures with sound waves"
+   },
+   {
+    "n": 4,
+    "h": "Tulisan",
+    "d": "Kertas atau layar",
+    "gambar": "a teenage girl writing a message on a small whiteboard for a friend"
    }
   ]
  }

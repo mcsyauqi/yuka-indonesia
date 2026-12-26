@@ -1,72 +1,120 @@
 [
  {
-  "id": "rungu-adalah-ciri",
-  "setelah": "ciri-ciri",
-  "tata": "tangga",
-  "tema": "lavender",
-  "judul": "Bayinya tenang sekali, **coba panggil**",
-  "sumber": "Ciri menurut usia",
-  "alt": "Ilustrasi \"Bayinya tenang sekali, coba panggil\": Bayi, Tidak kaget oleh suara keras; Usia dini, Terlambat bicara; Usia sekolah, Sering minta diulang.",
-  "caption": "Contoh ciri yang perlu diperiksakan. Kepastian didapat dari tes pendengaran.",
+  "id": "rungu-adalah-cegah",
+  "setelah": "penyebab",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Banyak yang **bisa dicegah** sejak awal",
+  "sumber": "Mencegah gangguan dengar pada anak",
+  "alt": "Ilustrasi \"Banyak yang bisa dicegah sejak awal\": Imunisasi, Misalnya melindungi dari rubella; Lahir terpantau, Ibu dan bayi diperiksa; Infeksi telinga, Diobati, jangan ditunggu; Volume, Dikecilkan, ada jedanya.",
+  "caption": "Empat langkah yang membantu mencegah gangguan pendengaran pada anak menurut WHO.",
   "panel": [
    {
     "n": 1,
-    "h": "Bayi",
-    "d": "Tidak kaget oleh suara keras",
-    "gambar": "(adegan yang sama)",
-    "adegan": "dis-rungu-tanda__1"
+    "h": "Imunisasi",
+    "d": "Misalnya melindungi dari rubella",
+    "gambar": "a nurse giving an injection to a woman in a clinic"
    },
    {
     "n": 2,
-    "h": "Usia dini",
-    "d": "Terlambat bicara",
-    "gambar": "(adegan yang sama)",
-    "adegan": "babbling-cooing-waspada__3"
+    "h": "Lahir terpantau",
+    "d": "Ibu dan bayi diperiksa",
+    "gambar": "a midwife checking a newborn baby next to its mother"
    },
    {
     "n": 3,
-    "h": "Usia sekolah",
-    "d": "Sering minta diulang",
+    "h": "Infeksi telinga",
+    "d": "Diobati, jangan ditunggu",
     "gambar": "(adegan yang sama)",
-    "adegan": "multisensori-vakt__2"
+    "adegan": "rungu-sembuh-letak__1"
+   },
+   {
+    "n": 4,
+    "h": "Volume",
+    "d": "Dikecilkan, ada jedanya",
+    "gambar": "a father lowering the volume of a tablet for a boy with headphones"
    }
   ]
  },
  {
-  "id": "rungu-adalah-komunikasi",
-  "setelah": "komunikasi",
-  "tata": "kuadran",
-  "tema": "kuning",
-  "judul": "Pesan sampai **lewat banyak cara**",
-  "sumber": "Cara berkomunikasi",
-  "alt": "Ilustrasi \"Pesan sampai lewat banyak cara\": Bahasa isyarat, Tangan dan wajah; Gerak bibir, Wajah terlihat jelas; Tulisan, Di kertas atau ponsel; Gambar, Menunjuk.",
-  "caption": "Contoh cara berkomunikasi dengan penyandang tuna rungu.",
+  "id": "rungu-adalah-tingkat",
+  "setelah": "klasifikasi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Makin tinggi angkanya, **makin sunyi**",
+  "sumber": "Derajat gangguan dengar",
+  "alt": "Ilustrasi \"Makin tinggi angkanya, makin sunyi\": 26 sampai 40 dB, Ringan: bisikan terlewat; 41 sampai 55 dB, Sedang: percakapan terpotong; 56 sampai 70 dB, Cukup berat: perlu suara keras; 71 sampai 90 dB, Berat: ucapan hampir hilang; 91 dB ke atas, Sangat berat: andalkan yang terlihat.",
+  "caption": "Derajat gangguan pendengaran menurut rentang desibel. Hanya pemeriksaan audiometri yang bisa memastikan.",
   "panel": [
    {
     "n": 1,
-    "h": "Bahasa isyarat",
-    "d": "Tangan dan wajah",
+    "h": "26 sampai 40 dB",
+    "d": "Ringan: bisikan terlewat",
     "gambar": "(adegan yang sama)",
-    "adegan": "tuna-rungu-wicara-beda__3"
+    "adegan": "trw-derajat__1"
    },
    {
     "n": 2,
-    "h": "Gerak bibir",
-    "d": "Wajah terlihat jelas",
-    "gambar": "a woman speaking clearly face to face with a man"
+    "h": "41 sampai 55 dB",
+    "d": "Sedang: percakapan terpotong",
+    "gambar": "a girl at a family dinner table looking puzzled while others talk"
    },
    {
     "n": 3,
-    "h": "Tulisan",
-    "d": "Di kertas atau ponsel",
-    "gambar": "a man showing written lines on a phone to a woman"
+    "h": "56 sampai 70 dB",
+    "d": "Cukup berat: perlu suara keras",
+    "gambar": "a boy with a hearing aid leaning toward a woman who speaks close to him"
    },
    {
     "n": 4,
-    "h": "Gambar",
-    "d": "Menunjuk",
+    "h": "71 sampai 90 dB",
+    "d": "Berat: ucapan hampir hilang",
     "gambar": "(adegan yang sama)",
-    "adegan": "liburan-abk-tas__1"
+    "adegan": "trw-derajat__3"
+   },
+   {
+    "n": 5,
+    "h": "91 dB ke atas",
+    "d": "Sangat berat: andalkan yang terlihat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bahasa-rungu-jalur__1"
+   }
+  ]
+ },
+ {
+  "id": "rungu-adalah-bicara",
+  "setelah": "komunikasi",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Pastikan ia **melihatmu dulu**",
+  "sumber": "Berbicara dengan teman Tuli",
+  "alt": "Ilustrasi \"Pastikan ia melihatmu dulu\": Berhadapan, Wajah sejajar, mulut terlihat; Cukup cahaya, Jangan membelakangi jendela; Cari tempat tenang, Jauh dari suara bising; Tuliskan, Kalau masih belum jelas.",
+  "caption": "Empat kebiasaan yang memudahkan komunikasi dengan penyandang tuna rungu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berhadapan",
+    "d": "Wajah sejajar, mulut terlihat",
+    "gambar": "a woman kneeling face to face with a boy with a hearing aid"
+   },
+   {
+    "n": 2,
+    "h": "Cukup cahaya",
+    "d": "Jangan membelakangi jendela",
+    "gambar": "a woman standing with her face lit by a lamp while talking to a girl"
+   },
+   {
+    "n": 3,
+    "h": "Cari tempat tenang",
+    "d": "Jauh dari suara bising",
+    "gambar": "a father and a girl with a hearing aid sitting on a quiet garden bench"
+   },
+   {
+    "n": 4,
+    "h": "Tuliskan",
+    "d": "Kalau masih belum jelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dis-rungu-akses__4"
    }
   ]
  }

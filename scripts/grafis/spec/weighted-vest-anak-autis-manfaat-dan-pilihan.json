@@ -1,64 +1,113 @@
 [
  {
-  "id": "vest-berhenti",
-  "setelah": "bantuan",
+  "id": "rompi-berat-bukti",
+  "setelah": "bukti",
   "tata": "papan",
   "tema": "lavender",
-  "judul": "Tidak nyaman? **Lepas sekarang**",
-  "sumber": "Tanda berhenti",
-  "alt": "Ilustrasi \"Tidak nyaman? Lepas sekarang\": Sesak atau pucat, Lepas dan cari bantuan; Sulit bergerak, Bebannya berlebihan; Panik, Ingin melepas.",
-  "caption": "Tanda untuk segera menghentikan pemakaian rompi berbeban.",
+  "judul": "Banyak dipakai, **sedikit buktinya**",
+  "sumber": "Hasil penelitian weighted vest",
+  "alt": "Ilustrasi \"Banyak dipakai, sedikit buktinya\": Tinjauan 2009, 7 penelitian: cenderung tidak efektif; 6 anak autis, 2011, Gerakan berulang tidak berkurang; 110 anak ADHD, 2014, Lebih fokus saat tes komputer; Tinjauan 2018, Bukti dinilai terbatas.",
+  "caption": "Ringkasan empat penelitian weighted vest. Pesertanya sedikit, jadi hasilnya belum bisa berlaku untuk semua anak.",
   "panel": [
    {
     "n": 1,
-    "h": "Sesak atau pucat",
-    "d": "Lepas dan cari bantuan",
-    "gambar": "(adegan yang sama)",
-    "adegan": "makanan-adhd-kafein__2"
+    "h": "Tinjauan 2009",
+    "d": "7 penelitian: cenderung tidak efektif",
+    "gambar": "a researcher reading a tall stack of seven papers at a desk"
    },
    {
     "n": 2,
-    "h": "Sulit bergerak",
-    "d": "Bebannya berlebihan",
-    "gambar": "a boy in a heavy vest struggling to stand"
+    "h": "6 anak autis, 2011",
+    "d": "Gerakan berulang tidak berkurang",
+    "gambar": "a boy wearing a thick blue vest flapping his hands in a classroom"
    },
    {
     "n": 3,
-    "h": "Panik",
-    "d": "Ingin melepas",
-    "gambar": "a boy pulling at his vest with a frightened face"
+    "h": "110 anak ADHD, 2014",
+    "d": "Lebih fokus saat tes komputer",
+    "gambar": "a girl wearing a thick blue vest looking at a computer screen"
+   },
+   {
+    "n": 4,
+    "h": "Tinjauan 2018",
+    "d": "Bukti dinilai terbatas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stem-cell-tanya__4"
    }
   ]
  },
  {
-  "id": "vest-coba",
-  "setelah": "asesmen",
-  "tata": "jalan",
+  "id": "rompi-berat-aman",
+  "setelah": "rumah",
+  "tata": "kuadran",
   "tema": "kuning",
-  "judul": "Anak boleh **bilang tidak**",
-  "sumber": "Sebelum mencoba",
-  "alt": "Ilustrasi \"Anak boleh bilang tidak\": Tanya terapis, Tujuan dan batasnya; Kenalkan, Biarkan menyentuh dulu; Pantau, Catat dan evaluasi.",
-  "caption": "Bukti manfaatnya masih terbatas. Pemakaian direncanakan bersama terapis okupasi.",
+  "judul": "Rompinya boleh, **asal bisa dilepas**",
+  "sumber": "Syarat saat mencoba",
+  "alt": "Ilustrasi \"Rompinya boleh, asal bisa dilepas\": Lepas sendiri, Anak bisa membukanya; Bergerak bebas, Lengan terangkat, napas lega; Tidak gerah, Keringat diperiksa; Ada yang melihat, Bukan hukuman, bukan penahan.",
+  "caption": "Empat syarat bila weighted vest dicoba dengan arahan terapis.",
   "panel": [
    {
     "n": 1,
-    "h": "Tanya terapis",
-    "d": "Tujuan dan batasnya",
-    "gambar": "(adegan yang sama)",
-    "adegan": "gdd-autis-menunggu__2"
+    "h": "Lepas sendiri",
+    "d": "Anak bisa membukanya",
+    "gambar": "a boy opening the front straps of his thick blue vest by himself"
    },
    {
     "n": 2,
-    "h": "Kenalkan",
-    "d": "Biarkan menyentuh dulu",
-    "gambar": "a boy touching a vest on a table"
+    "h": "Bergerak bebas",
+    "d": "Lengan terangkat, napas lega",
+    "gambar": "a girl wearing a thick blue vest raising both arms happily"
    },
    {
     "n": 3,
-    "h": "Pantau",
-    "d": "Catat dan evaluasi",
+    "h": "Tidak gerah",
+    "d": "Keringat diperiksa",
+    "gambar": "a mother wiping sweat from the forehead of a boy wearing a thick blue vest"
+   },
+   {
+    "n": 4,
+    "h": "Ada yang melihat",
+    "d": "Bukan hukuman, bukan penahan",
+    "gambar": "a therapist with a clipboard sitting beside a boy wearing a thick blue vest drawing"
+   }
+  ]
+ },
+ {
+  "id": "rompi-berat-dulu",
+  "setelah": "alternatif",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Coba yang **lebih ringan** dulu",
+  "sumber": "Sebelum membeli rompi",
+  "alt": "Ilustrasi \"Coba yang lebih ringan dulu\": Tempat, Sudut tenang; Jadwal, Tahu apa berikutnya; Gerak, Jeda mendorong dinding; Badan, Cek nyeri dan tidur.",
+  "caption": "Empat langkah yang bisa dicoba sebelum membeli weighted vest.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tempat",
+    "d": "Sudut tenang",
+    "gambar": "a boy sitting on a bean bag in a quiet corner with a small lamp"
+   },
+   {
+    "n": 2,
+    "h": "Jadwal",
+    "d": "Tahu apa berikutnya",
     "gambar": "(adegan yang sama)",
-    "adegan": "ciri-adhd-usia-periksa__1"
+    "adegan": "tips-autis-rutinitas__2"
+   },
+   {
+    "n": 3,
+    "h": "Gerak",
+    "d": "Jeda mendorong dinding",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mkh-urutan__2"
+   },
+   {
+    "n": 4,
+    "h": "Badan",
+    "d": "Cek nyeri dan tidur",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-abk-langkah__2"
    }
   ]
  }
