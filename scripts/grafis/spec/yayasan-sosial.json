@@ -1,7 +1,7 @@
 [
  {
   "id": "yayasan-sos-kelola",
-  "setelah": "bagaimana-menilai-program-sosial-yang-inklusif-2",
+  "setelah": "apa-yang-menunjukkan-tata-kelola-yang-sehat",
   "tata": "lapis",
   "tema": "lavender",
   "judul": "Yang mengurus dan yang mengawasi **jangan sama**",
@@ -31,7 +31,7 @@
  },
  {
   "id": "yayasan-sos-inklusif",
-  "setelah": "bagaimana-menilai-dampak-tanpa-terjebak-angka-besar-2",
+  "setelah": "bagaimana-menilai-program-sosial-yang-inklusif",
   "tata": "papan",
   "tema": "kuning",
   "judul": "Foto dan kisahnya **bukan milik kita**",
@@ -67,7 +67,7 @@
  },
  {
   "id": "yayasan-sos-dampak",
-  "setelah": "bagaimana-menerapkan-panduan-yayasan-sosial-secara-bertahap",
+  "setelah": "bagaimana-menilai-dampak-tanpa-terjebak-angka-besar",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Seribu paket itu **belum tentu** dampak",
