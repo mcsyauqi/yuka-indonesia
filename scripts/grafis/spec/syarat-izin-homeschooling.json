@@ -1,0 +1,65 @@
+[
+ {
+  "id": "izin-hs-bentuk",
+  "setelah": "bentuk",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Dua cukup mendaftar, **satu wajib izin**",
+  "sumber": "Tiga bentuk sekolahrumah",
+  "alt": "Ilustrasi \"Dua cukup mendaftar, satu wajib izin\": Tunggal, Satu keluarga, mendaftar; Majemuk, Beberapa keluarga, mendaftar; Komunitas, Wajib punya izin.",
+  "caption": "Status izin menurut Permendikbud 129 Tahun 2014.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tunggal",
+    "d": "Satu keluarga, mendaftar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-jalur__1"
+   },
+   {
+    "n": 2,
+    "h": "Majemuk",
+    "d": "Beberapa keluarga, mendaftar",
+    "gambar": "two mothers and three children learning at a table"
+   },
+   {
+    "n": 3,
+    "h": "Komunitas",
+    "d": "Wajib punya izin",
+    "gambar": "a small group of children studying with a tutor at home"
+   }
+  ]
+ },
+ {
+  "id": "izin-hs-langkah",
+  "setelah": "prosedur",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Berkasnya disiapkan **sebelum tahun ajaran**",
+  "sumber": "Mendaftar ke dinas",
+  "alt": "Ilustrasi \"Berkasnya disiapkan sebelum tahun ajaran\": Siapkan berkas, Identitas dan surat pernyataan; Datang ke dinas, Tanyakan alurnya; Simpan bukti, Tanda daftar.",
+  "caption": "Gambaran langkah mendaftar. Rinciannya mengikuti dinas setempat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Siapkan berkas",
+    "d": "Identitas dan surat pernyataan",
+    "gambar": "a mother arranging documents in a folder at a table"
+   },
+   {
+    "n": 2,
+    "h": "Datang ke dinas",
+    "d": "Tanyakan alurnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-ijazah__1"
+   },
+   {
+    "n": 3,
+    "h": "Simpan bukti",
+    "d": "Tanda daftar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bantuan-disabilitas-tindak-lanjut-20261008__1"
+   }
+  ]
+ }
+]

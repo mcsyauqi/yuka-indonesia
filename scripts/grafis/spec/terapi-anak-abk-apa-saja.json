@@ -1,0 +1,73 @@
+[
+ {
+  "id": "terapi-abk-empat",
+  "setelah": "jenis",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Bukan mana yang terbaik, **tapi mana yang perlu**",
+  "sumber": "Jenis dan tujuannya",
+  "alt": "Ilustrasi \"Bukan mana yang terbaik, tapi mana yang perlu\": Terapi wicara, Memahami dan menyampaikan; Terapi okupasi, Makan, berpakaian, menulis; Fisioterapi, Kekuatan dan keseimbangan; Intervensi perilaku, Komunikasi dan kemandirian.",
+  "caption": "Empat jenis terapi dan tujuan umumnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi wicara",
+    "d": "Memahami dan menyampaikan",
+    "gambar": "a speech therapist showing picture card to a toddler"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Makan, berpakaian, menulis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "di-dukungan__2"
+   },
+   {
+    "n": 3,
+    "h": "Fisioterapi",
+    "d": "Kekuatan dan keseimbangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-abk-jenis__3"
+   },
+   {
+    "n": 4,
+    "h": "Intervensi perilaku",
+    "d": "Komunikasi dan kemandirian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fragile-x-dukungan__1"
+   }
+  ]
+ },
+ {
+  "id": "terapi-abk-rumah",
+  "setelah": "kolaborasi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Sesinya satu jam, **harinya masih panjang**",
+  "sumber": "Latihan di rumah",
+  "alt": "Ilustrasi \"Sesinya satu jam, harinya masih panjang\": Tanya terapis, Dua atau tiga latihan; Selipkan, Saat mandi dan makan; Kabari sekolah, Caranya sama.",
+  "caption": "Cara meneruskan tujuan terapi dalam keseharian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanya terapis",
+    "d": "Dua atau tiga latihan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-anak-memilih__3"
+   },
+   {
+    "n": 2,
+    "h": "Selipkan",
+    "d": "Saat mandi dan makan",
+    "gambar": "a father helping a boy wash his hands"
+   },
+   {
+    "n": 3,
+    "h": "Kabari sekolah",
+    "d": "Caranya sama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__2"
+   }
+  ]
+ }
+]

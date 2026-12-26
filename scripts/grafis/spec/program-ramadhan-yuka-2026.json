@@ -1,0 +1,65 @@
+[
+ {
+  "id": "ramadhan-yuka-ibadah",
+  "setelah": "program-4-pendidikan-diniyah-ramadhan-yang-bermakna",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Belajar puasa **dengan caranya sendiri**",
+  "sumber": "Pendidikan diniyah",
+  "alt": "Ilustrasi \"Belajar puasa dengan caranya sendiri\": Puasa, Makna dan adabnya; Tarawih, Tata caranya; Zakat, Berbagi dengan sesama.",
+  "caption": "Kegiatan yang dibahas dalam program pendidikan diniyah Ramadhan. Ilustrasi, bukan foto kegiatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Puasa",
+    "d": "Makna dan adabnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-makan-abk-rumah__5"
+   },
+   {
+    "n": 2,
+    "h": "Tarawih",
+    "d": "Tata caranya",
+    "gambar": "a father and a son praying together at a mosque"
+   },
+   {
+    "n": 3,
+    "h": "Zakat",
+    "d": "Berbagi dengan sesama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "motorik-halus-komponen__4"
+   }
+  ]
+ },
+ {
+  "id": "ramadhan-yuka-kue",
+  "setelah": "program-5-bisnis-sosial-yang-memberdayakan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Satu loyang kue, **manfaatnya panjang**",
+  "sumber": "Bisnis sosial kue dan roti",
+  "alt": "Ilustrasi \"Satu loyang kue, manfaatnya panjang\": Membuat kue, Belajar bersama; Dipasok, Untuk MBG dan buka puasa; Hasilnya, Mendukung program.",
+  "caption": "Alur bisnis sosial kue dan roti yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Membuat kue",
+    "d": "Belajar bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__2"
+   },
+   {
+    "n": 2,
+    "h": "Dipasok",
+    "d": "Untuk MBG dan buka puasa",
+    "gambar": "a woman carrying a tray of bread to a mosque"
+   },
+   {
+    "n": 3,
+    "h": "Hasilnya",
+    "d": "Mendukung program",
+    "gambar": "a boy with Down syndrome counting coins with a teacher"
+   }
+  ]
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "play-date-siap",
+  "setelah": "sebelum",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Satu teman, **singkat, lalu selesai**",
+  "sumber": "Persiapan",
+  "alt": "Ilustrasi \"Satu teman, singkat, lalu selesai\": Pilih satu teman, Yang sudah dikenal; Ceritakan dulu, Siapa dan sampai kapan; Siapkan tempat, Mainan favorit disimpan.",
+  "caption": "Persiapan play date yang ringan. Durasi disesuaikan dengan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih satu teman",
+    "d": "Yang sudah dikenal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peer-tutor-model__2"
+   },
+   {
+    "n": 2,
+    "h": "Ceritakan dulu",
+    "d": "Siapa dan sampai kapan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "lebaran-anak-abk-komik__1"
+   },
+   {
+    "n": 3,
+    "h": "Siapkan tempat",
+    "d": "Mainan favorit disimpan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fisioterapi-rumah-siap__3"
+   }
+  ]
+ },
+ {
+  "id": "play-date-kewalahan",
+  "setelah": "kewalahan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Menepi sebentar **bukan gagal**",
+  "sumber": "Kalau anak kewalahan",
+  "alt": "Ilustrasi \"Menepi sebentar bukan gagal\": Tandanya, Menutup telinga, menjauh; Responsnya, Beri tempat tenang.",
+  "caption": "Tanda kewalahan dan respons yang membantu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tandanya",
+    "d": "Menutup telinga, menjauh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "lebaran-anak-abk-komik__3"
+   },
+   {
+    "n": 2,
+    "h": "Responsnya",
+    "d": "Beri tempat tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__3"
+   }
+  ]
+ }
+]

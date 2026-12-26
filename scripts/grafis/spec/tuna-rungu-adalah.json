@@ -1,0 +1,73 @@
+[
+ {
+  "id": "rungu-adalah-ciri",
+  "setelah": "ciri-ciri",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Bayinya tenang sekali, **coba panggil**",
+  "sumber": "Ciri menurut usia",
+  "alt": "Ilustrasi \"Bayinya tenang sekali, coba panggil\": Bayi, Tidak kaget oleh suara keras; Usia dini, Terlambat bicara; Usia sekolah, Sering minta diulang.",
+  "caption": "Contoh ciri yang perlu diperiksakan. Kepastian didapat dari tes pendengaran.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bayi",
+    "d": "Tidak kaget oleh suara keras",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dis-rungu-tanda__1"
+   },
+   {
+    "n": 2,
+    "h": "Usia dini",
+    "d": "Terlambat bicara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "babbling-cooing-waspada__3"
+   },
+   {
+    "n": 3,
+    "h": "Usia sekolah",
+    "d": "Sering minta diulang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "multisensori-vakt__2"
+   }
+  ]
+ },
+ {
+  "id": "rungu-adalah-komunikasi",
+  "setelah": "komunikasi",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Pesan sampai **lewat banyak cara**",
+  "sumber": "Cara berkomunikasi",
+  "alt": "Ilustrasi \"Pesan sampai lewat banyak cara\": Bahasa isyarat, Tangan dan wajah; Gerak bibir, Wajah terlihat jelas; Tulisan, Di kertas atau ponsel; Gambar, Menunjuk.",
+  "caption": "Contoh cara berkomunikasi dengan penyandang tuna rungu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa isyarat",
+    "d": "Tangan dan wajah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tuna-rungu-wicara-beda__3"
+   },
+   {
+    "n": 2,
+    "h": "Gerak bibir",
+    "d": "Wajah terlihat jelas",
+    "gambar": "a woman speaking clearly face to face with a man"
+   },
+   {
+    "n": 3,
+    "h": "Tulisan",
+    "d": "Di kertas atau ponsel",
+    "gambar": "a man showing written lines on a phone to a woman"
+   },
+   {
+    "n": 4,
+    "h": "Gambar",
+    "d": "Menunjuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "liburan-abk-tas__1"
+   }
+  ]
+ }
+]

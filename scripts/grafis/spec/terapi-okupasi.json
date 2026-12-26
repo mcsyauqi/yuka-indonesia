@@ -1,0 +1,80 @@
+[
+ {
+  "id": "okupasi-adalah-tahap",
+  "setelah": "proses",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tujuannya **bisa makan sendiri**",
+  "sumber": "Tahapan terapi okupasi",
+  "alt": "Ilustrasi \"Tujuannya bisa makan sendiri\": Asesmen, Apa yang belum bisa; Rencana, Tujuan yang dekat; Terapi, Berlatih kegiatan nyata; Evaluasi, Disesuaikan lagi.",
+  "caption": "Tahapan terapi okupasi untuk anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Apa yang belum bisa",
+    "gambar": "a therapist watching a boy putting pegs in a board"
+   },
+   {
+    "n": 2,
+    "h": "Rencana",
+    "d": "Tujuan yang dekat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-anak-memilih__3"
+   },
+   {
+    "n": 3,
+    "h": "Terapi",
+    "d": "Berlatih kegiatan nyata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "di-dukungan__2"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi",
+    "d": "Disesuaikan lagi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gdd-autis-menunggu__2"
+   }
+  ]
+ },
+ {
+  "id": "okupasi-adalah-siapa",
+  "setelah": "manfaat",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Pekerjaan anak itu **bermain dan mandiri**",
+  "sumber": "Kegiatan yang dilatih",
+  "alt": "Ilustrasi \"Pekerjaan anak itu bermain dan mandiri\": Makan, Memegang sendok; Berpakaian, Kancing dan resleting; Menulis, Memegang pensil; Bermain, Bersama teman.",
+  "caption": "Contoh kegiatan sehari-hari yang dilatih dalam terapi okupasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Makan",
+    "d": "Memegang sendok",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-tujuan__2"
+   },
+   {
+    "n": 2,
+    "h": "Berpakaian",
+    "d": "Kancing dan resleting",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-usia__5"
+   },
+   {
+    "n": 3,
+    "h": "Menulis",
+    "d": "Memegang pensil",
+    "gambar": "a girl holding a thick pencil at desk"
+   },
+   {
+    "n": 4,
+    "h": "Bermain",
+    "d": "Bersama teman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-istilah__3"
+   }
+  ]
+ }
+]

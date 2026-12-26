@@ -1,0 +1,68 @@
+[
+ {
+  "id": "disleksia-adalah-cara",
+  "setelah": "cara-membantu",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Matanya baik, **hurufnya yang sulit diurai**",
+  "sumber": "Membantu anak belajar",
+  "alt": "Ilustrasi \"Matanya baik, hurufnya yang sulit diurai\": Raba hurufnya, Multisensori; Dengar bukunya, Teknologi bantu; Bunyi dulu, Bertahap dan terstruktur.",
+  "caption": "Contoh cara belajar yang membantu anak dengan disleksia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Raba hurufnya",
+    "d": "Multisensori",
+    "gambar": "(adegan yang sama)",
+    "adegan": "multisensori-vakt__4"
+   },
+   {
+    "n": 2,
+    "h": "Dengar bukunya",
+    "d": "Teknologi bantu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kesulitan-belajar-multi__3"
+   },
+   {
+    "n": 3,
+    "h": "Bunyi dulu",
+    "d": "Bertahap dan terstruktur",
+    "gambar": "(adegan yang sama)",
+    "adegan": "multisensori-sesi__1"
+   }
+  ]
+ },
+ {
+  "id": "disleksia-adalah-jenis",
+  "setelah": "jenis",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Tiga kesulitan yang **sering tertukar**",
+  "sumber": "Gangguan belajar spesifik",
+  "alt": "Ilustrasi \"Tiga kesulitan yang sering tertukar\": Disleksia, Membaca; Disgrafia, Menulis; Diskalkulia, Berhitung.",
+  "caption": "Tiga jenis gangguan belajar spesifik yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Disleksia",
+    "d": "Membaca",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kesulitan-belajar-jenis__1"
+   },
+   {
+    "n": 2,
+    "h": "Disgrafia",
+    "d": "Menulis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-belajar-spesifik-subtipe__2"
+   },
+   {
+    "n": 3,
+    "h": "Diskalkulia",
+    "d": "Berhitung",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kesulitan-belajar-jenis__2"
+   }
+  ]
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ortu-inklusi-peran",
+  "setelah": "komunikasi-yang-efektif-dengan-pihak-sekolah-inklusi",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Bukan cuma **mengantar sampai gerbang**",
+  "sumber": "Peran orang tua",
+  "alt": "Ilustrasi \"Bukan cuma mengantar sampai gerbang\": Berbicara dengan guru, Secara rutin; Mendampingi di rumah, Mengulang dengan santai; Membela haknya, Meminta akomodasi; Bekerja sama, Guru dan terapis.",
+  "caption": "Peran orang tua dalam pendidikan inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berbicara dengan guru",
+    "d": "Secara rutin",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-keluarga__1"
+   },
+   {
+    "n": 2,
+    "h": "Mendampingi di rumah",
+    "d": "Mengulang dengan santai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "executive-function-tiga-inti__2"
+   },
+   {
+    "n": 3,
+    "h": "Membela haknya",
+    "d": "Meminta akomodasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "uu-8-kerangka-hak__4"
+   },
+   {
+    "n": 4,
+    "h": "Bekerja sama",
+    "d": "Guru dan terapis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "conduct-disorder-langkah__4"
+   }
+  ]
+ },
+ {
+  "id": "ortu-inklusi-pujian",
+  "setelah": "membangun-kepercayaan-diri-dan-harga-diri-anak-berkebutuhan-",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "\"Pintar\" itu enak, **tapi kurang jelas**",
+  "sumber": "Pujian yang spesifik",
+  "alt": "Ilustrasi \"\"Pintar\" itu enak, tapi kurang jelas\": Anak mencoba; Sebut usahanya (ucapan \"Kamu mencoba tiga kali\"); Ia bangga.",
+  "caption": "Contoh memuji usaha anak dengan spesifik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anak mencoba",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dcd-ciri__3"
+   },
+   {
+    "n": 2,
+    "h": "Sebut usahanya",
+    "gambar": "a mother smiling at a boy with tied shoes",
+    "b": "\"Kamu **mencoba tiga kali**\""
+   },
+   {
+    "n": 3,
+    "h": "Ia bangga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "social-story-langkah__3"
+   }
+  ]
+ }
+]

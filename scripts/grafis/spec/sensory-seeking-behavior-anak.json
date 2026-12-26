@@ -1,0 +1,73 @@
+[
+ {
+  "id": "seeking-contoh",
+  "setelah": "contoh",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Lompat, putar, gigit: **tubuhnya mencari**",
+  "sumber": "Contoh perilaku",
+  "alt": "Ilustrasi \"Lompat, putar, gigit: tubuhnya mencari\": Melompat, Terus-menerus; Berputar, Tanpa pusing; Menggigit benda, Kalung kunyah atau kerah; Mengetuk, Meja atau dinding.",
+  "caption": "Contoh perilaku yang mungkin terlihat. Ini bukan daftar diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Melompat",
+    "d": "Terus-menerus",
+    "gambar": "(adegan yang sama)",
+    "adegan": "contoh-mk-adaptasi__4"
+   },
+   {
+    "n": 2,
+    "h": "Berputar",
+    "d": "Tanpa pusing",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sensory-diet-catat__4"
+   },
+   {
+    "n": 3,
+    "h": "Menggigit benda",
+    "d": "Kalung kunyah atau kerah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimming-jenis__4"
+   },
+   {
+    "n": 4,
+    "h": "Mengetuk",
+    "d": "Meja atau dinding",
+    "gambar": "a boy tapping a table with his fingers"
+   }
+  ]
+ },
+ {
+  "id": "seeking-harian",
+  "setelah": "harian",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Mendorong belanjaan **sudah termasuk latihan**",
+  "sumber": "Kegiatan harian",
+  "alt": "Ilustrasi \"Mendorong belanjaan sudah termasuk latihan\": Membawa belanjaan, Yang ringan; Menguleni adonan, Tangan menekan; Menyiram tanaman, Mengangkat gembor.",
+  "caption": "Kegiatan rumah yang memberi pengalaman gerak dan tenaga otot.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Membawa belanjaan",
+    "d": "Yang ringan",
+    "gambar": "a boy carrying a grocery bag"
+   },
+   {
+    "n": 2,
+    "h": "Menguleni adonan",
+    "d": "Tangan menekan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__2"
+   },
+   {
+    "n": 3,
+    "h": "Menyiram tanaman",
+    "d": "Mengangkat gembor",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kurikulum-fungsional-ranah__6"
+   }
+  ]
+ }
+]

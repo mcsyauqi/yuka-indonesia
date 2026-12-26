@@ -1,0 +1,67 @@
+[
+ {
+  "id": "latihan-halus-tingkat",
+  "setelah": "latihan-usia",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Meremas dulu, **menggunting nanti**",
+  "sumber": "Latihan menurut usia",
+  "alt": "Ilustrasi \"Meremas dulu, menggunting nanti\": 1-2 tahun, Meremas adonan; 2-4 tahun, Meronce manik besar; 4-6 tahun, Menggunting garis.",
+  "caption": "Contoh latihan motorik halus dari yang mudah ke yang lebih sulit.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "1-2 tahun",
+    "d": "Meremas adonan",
+    "gambar": "a toddler squeezing playdough"
+   },
+   {
+    "n": 2,
+    "h": "2-4 tahun",
+    "d": "Meronce manik besar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "motorik-halus-usia__5"
+   },
+   {
+    "n": 3,
+    "h": "4-6 tahun",
+    "d": "Menggunting garis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-lapis__3"
+   }
+  ]
+ },
+ {
+  "id": "latihan-halus-rumah",
+  "setelah": "tips",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Latihannya ada **di dapur dan jemuran**",
+  "sumber": "Bagian dari rutinitas",
+  "alt": "Ilustrasi \"Latihannya ada di dapur dan jemuran\": Menguleni adonan, Jari dan telapak; Menjepit jemuran, Jempol dan telunjuk; Mengancingkan baju, Dua tangan bekerja.",
+  "caption": "Latihan motorik halus yang menyatu dengan kegiatan harian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menguleni adonan",
+    "d": "Jari dan telapak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__2"
+   },
+   {
+    "n": 2,
+    "h": "Menjepit jemuran",
+    "d": "Jempol dan telunjuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mkh-rutinitas__1"
+   },
+   {
+    "n": 3,
+    "h": "Mengancingkan baju",
+    "d": "Dua tangan bekerja",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-usia__5"
+   }
+  ]
+ }
+]

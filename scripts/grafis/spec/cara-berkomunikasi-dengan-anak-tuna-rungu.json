@@ -1,0 +1,67 @@
+[
+ {
+  "id": "komunikasi-tuli-awal",
+  "setelah": "perhatian",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Lihat dulu wajahnya, **baru bicara**",
+  "sumber": "Memulai percakapan",
+  "alt": "Ilustrasi \"Lihat dulu wajahnya, baru bicara\": Sentuh lembut, Di bahu, tidak mengagetkan; Saling melihat, Wajah terkena cahaya; Sampaikan, Isyarat, tulisan, atau bicara.",
+  "caption": "Cara menarik perhatian anak tuna rungu sebelum menyampaikan pesan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sentuh lembut",
+    "d": "Di bahu, tidak mengagetkan",
+    "gambar": "a mother gently touching the shoulder of a boy who is facing away"
+   },
+   {
+    "n": 2,
+    "h": "Saling melihat",
+    "d": "Wajah terkena cahaya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-dukung__1"
+   },
+   {
+    "n": 3,
+    "h": "Sampaikan",
+    "d": "Isyarat, tulisan, atau bicara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "slb-huruf__2"
+   }
+  ]
+ },
+ {
+  "id": "komunikasi-tuli-kelas",
+  "setelah": "sekolah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bukan bicara lebih keras, **tapi lebih terlihat**",
+  "sumber": "Di sekolah",
+  "alt": "Ilustrasi \"Bukan bicara lebih keras, tapi lebih terlihat\": Duduk di depan, Melihat wajah guru; Instruksi tertulis, Dan gambar; Cek pemahaman, Minta anak mengulang.",
+  "caption": "Contoh penyesuaian komunikasi di kelas bagi anak tuna rungu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk di depan",
+    "d": "Melihat wajah guru",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-dukung__2"
+   },
+   {
+    "n": 2,
+    "h": "Instruksi tertulis",
+    "d": "Dan gambar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "metode-prompt-dua-arti__2"
+   },
+   {
+    "n": 3,
+    "h": "Cek pemahaman",
+    "d": "Minta anak mengulang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-dukung__4"
+   }
+  ]
+ }
+]

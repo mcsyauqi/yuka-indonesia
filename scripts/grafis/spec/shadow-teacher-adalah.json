@@ -1,0 +1,74 @@
+[
+ {
+  "id": "shadow-adalah-tugas",
+  "setelah": "tugas",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Dekat, **tapi tidak mengerjakan**",
+  "sumber": "Tugas shadow teacher",
+  "alt": "Ilustrasi \"Dekat, tapi tidak mengerjakan\": Belajar, Menjembatani pelajaran; Emosi, Membantu menenangkan; Berteman, Mengajak bermain bersama; Mencatat, Memberi kabar orang tua.",
+  "caption": "Empat dari tugas shadow teacher yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belajar",
+    "d": "Menjembatani pelajaran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "biaya-shadow-teacher-per-bulan-fading__1"
+   },
+   {
+    "n": 2,
+    "h": "Emosi",
+    "d": "Membantu menenangkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "social-story-kalimat__5"
+   },
+   {
+    "n": 3,
+    "h": "Berteman",
+    "d": "Mengajak bermain bersama",
+    "gambar": "a teacher helping a boy join two friends playing"
+   },
+   {
+    "n": 4,
+    "h": "Mencatat",
+    "d": "Memberi kabar orang tua",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-kerangka__4"
+   }
+  ]
+ },
+ {
+  "id": "shadow-adalah-beda",
+  "setelah": "perbedaan",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Tiga orang, **tiga kedudukan**",
+  "sumber": "Shadow teacher, GPK, terapis",
+  "alt": "Ilustrasi \"Tiga orang, tiga kedudukan\": Shadow teacher, Mendampingi satu anak; GPK, Mendukung sekolah dan kelas; Terapis, Menangani bidang tertentu.",
+  "caption": "Beda ringkas tiga pendamping anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Shadow teacher",
+    "d": "Mendampingi satu anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "co-teaching-peran__1"
+   },
+   {
+    "n": 2,
+    "h": "GPK",
+    "d": "Mendukung sekolah dan kelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-dukungan__1"
+   },
+   {
+    "n": 3,
+    "h": "Terapis",
+    "d": "Menangani bidang tertentu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-down-mosaik-langkah__5"
+   }
+  ]
+ }
+]

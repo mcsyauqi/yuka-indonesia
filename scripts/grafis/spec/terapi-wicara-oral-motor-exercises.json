@@ -1,0 +1,60 @@
+[
+ {
+  "id": "oral-motor-beda",
+  "setelah": "rencana",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Meniup **belum tentu melatih bicara**",
+  "sumber": "Latihan mulut dan latihan bicara",
+  "alt": "Ilustrasi \"Meniup belum tentu melatih bicara\": Tanpa bicara, Meniup, menjulurkan lidah; Terkait bicara, Mengucapkan bunyi dan kata.",
+  "caption": "ASHA membedakan latihan yang langsung terkait bicara dari latihan gerak mulut tanpa bicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanpa bicara",
+    "d": "Meniup, menjulurkan lidah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-abk-jenis__1"
+   },
+   {
+    "n": 2,
+    "h": "Terkait bicara",
+    "d": "Mengucapkan bunyi dan kata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-wicara-beda__2"
+   }
+  ]
+ },
+ {
+  "id": "oral-motor-rujuk",
+  "setelah": "bantuan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Sering tersedak? **Hentikan, periksakan**",
+  "sumber": "Tanda perlu rujukan",
+  "alt": "Ilustrasi \"Sering tersedak? Hentikan, periksakan\": Sering tersedak, Saat makan; Batuk saat minum, Berulang; Berat sulit naik, Dipantau tenaga kesehatan.",
+  "caption": "Tanda yang perlu segera dirujuk ke tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sering tersedak",
+    "d": "Saat makan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aplikasi-ai-wicara-periksa__4"
+   },
+   {
+    "n": 2,
+    "h": "Batuk saat minum",
+    "d": "Berulang",
+    "gambar": "a boy coughing holding a cup"
+   },
+   {
+    "n": 3,
+    "h": "Berat sulit naik",
+    "d": "Dipantau tenaga kesehatan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-makan-abk-ranah__2"
+   }
+  ]
+ }
+]

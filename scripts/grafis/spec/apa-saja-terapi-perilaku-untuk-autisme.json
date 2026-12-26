@@ -1,0 +1,61 @@
+[
+ {
+  "id": "terapi-perilaku-fungsi",
+  "setelah": "fungsi",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Perilakunya **membawa pesan**",
+  "sumber": "Mencari fungsi perilaku",
+  "alt": "Ilustrasi \"Perilakunya membawa pesan\": Yang terlihat, Anak menutup telinga; Yang dibutuhkan, Tempat lebih tenang.",
+  "caption": "Dukungan perilaku positif berupaya memahami mengapa perilaku muncul.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Yang terlihat",
+    "d": "Anak menutup telinga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adaptasi-ujian-ruang__1"
+   },
+   {
+    "n": 2,
+    "h": "Yang dibutuhkan",
+    "d": "Tempat lebih tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pdd-sekolah__4"
+   }
+  ]
+ },
+ {
+  "id": "terapi-perilaku-ragam",
+  "setelah": "terstruktur",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Namanya beda-beda, **cara mainnya juga**",
+  "sumber": "Ragam pendekatan",
+  "alt": "Ilustrasi \"Namanya beda-beda, cara mainnya juga\": DTT, Langkah kecil, umpan balik jelas; NDBI, Belajar saat bermain; Komunikasi fungsional, Meminta dengan cara lain.",
+  "caption": "Contoh beberapa pendekatan perilaku. Pemilihannya mengikuti asesmen dan kebutuhan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "DTT",
+    "d": "Langkah kecil, umpan balik jelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "prt-beda-aba__2"
+   },
+   {
+    "n": 2,
+    "h": "NDBI",
+    "d": "Belajar saat bermain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aba-floortime__2"
+   },
+   {
+    "n": 3,
+    "h": "Komunikasi fungsional",
+    "d": "Meminta dengan cara lain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-autis-bidang__1"
+   }
+  ]
+ }
+]

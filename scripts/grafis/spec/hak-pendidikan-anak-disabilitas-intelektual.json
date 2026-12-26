@@ -1,0 +1,67 @@
+[
+ {
+  "id": "hak-di-pilihan",
+  "setelah": "pilihan",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Jalurnya tiga, **haknya sama**",
+  "sumber": "Pilihan layanan",
+  "alt": "Ilustrasi \"Jalurnya tiga, haknya sama\": Sekolah inklusi, Belajar bersama; SLB, Kelas khusus; Kesetaraan, Lewat jalur nonformal.",
+  "caption": "Pilihan layanan pendidikan bagi anak disabilitas intelektual.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah inklusi",
+    "d": "Belajar bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-prinsip__3"
+   },
+   {
+    "n": 2,
+    "h": "SLB",
+    "d": "Kelas khusus",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-jalur__1"
+   },
+   {
+    "n": 3,
+    "h": "Kesetaraan",
+    "d": "Lewat jalur nonformal",
+    "gambar": "a teenage girl with Down syndrome studying with a tutor"
+   }
+  ]
+ },
+ {
+  "id": "hak-di-ditolak",
+  "setelah": "ditolak",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Minta alasannya **secara tertulis**",
+  "sumber": "Bila anak ditolak",
+  "alt": "Ilustrasi \"Minta alasannya secara tertulis\": Alasan tertulis, Simpan jawabannya; Bertemu sekolah, Bawa dokumen anak; Ajukan akomodasi, Sebut kebutuhannya.",
+  "caption": "Langkah saat hak pendidikan anak ditolak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Alasan tertulis",
+    "d": "Simpan jawabannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__1"
+   },
+   {
+    "n": 2,
+    "h": "Bertemu sekolah",
+    "d": "Bawa dokumen anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "rapor-abk-alur__6"
+   },
+   {
+    "n": 3,
+    "h": "Ajukan akomodasi",
+    "d": "Sebut kebutuhannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__3"
+   }
+  ]
+ }
+]

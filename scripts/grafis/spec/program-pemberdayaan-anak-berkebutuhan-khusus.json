@@ -1,0 +1,81 @@
+[
+ {
+  "id": "berdaya-abk-tahap",
+  "setelah": "filosofi",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dimulai kecil, **berlanjut sampai dewasa**",
+  "sumber": "Program menurut usia",
+  "alt": "Ilustrasi \"Dimulai kecil, berlanjut sampai dewasa\": Usia dini, Terapi dan bermain; Usia sekolah, Belajar dan mandiri; Remaja, Keterampilan kerja; Dewasa, Bekerja dengan dukungan.",
+  "caption": "Gambaran program pemberdayaan menurut tahap usia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Usia dini",
+    "d": "Terapi dan bermain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-down-mosaik-langkah__5"
+   },
+   {
+    "n": 2,
+    "h": "Usia sekolah",
+    "d": "Belajar dan mandiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dcd-langkah__3"
+   },
+   {
+    "n": 3,
+    "h": "Remaja",
+    "d": "Keterampilan kerja",
+    "gambar": "(adegan yang sama)",
+    "adegan": "intelektual-target__4"
+   },
+   {
+    "n": 4,
+    "h": "Dewasa",
+    "d": "Bekerja dengan dukungan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "supported-employment-beda__2"
+   }
+  ]
+ },
+ {
+  "id": "berdaya-abk-hidup",
+  "setelah": "keterampilan-hidup",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Bisa masak nasi **juga pelajaran**",
+  "sumber": "Keterampilan hidup",
+  "alt": "Ilustrasi \"Bisa masak nasi juga pelajaran\": Merawat diri, Mandi, berpakaian; Di rumah, Memasak, mencuci; Di luar rumah, Berbelanja; Mengatur waktu, Jadwal dan jam.",
+  "caption": "Contoh keterampilan hidup yang dilatih.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Merawat diri",
+    "d": "Mandi, berpakaian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tunagrahita-tingkat-ranah__3"
+   },
+   {
+    "n": 2,
+    "h": "Di rumah",
+    "d": "Memasak, mencuci",
+    "gambar": "(adegan yang sama)",
+    "adegan": "belajar-memasak-untuk-anak-berkebutuhan-khusus-diagram__5"
+   },
+   {
+    "n": 3,
+    "h": "Di luar rumah",
+    "d": "Berbelanja",
+    "gambar": "a girl handing money to a shopkeeper"
+   },
+   {
+    "n": 4,
+    "h": "Mengatur waktu",
+    "d": "Jadwal dan jam",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jenis-dis-mental__3"
+   }
+  ]
+ }
+]

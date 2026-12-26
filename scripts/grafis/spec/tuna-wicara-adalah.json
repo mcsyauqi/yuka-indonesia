@@ -1,0 +1,65 @@
+[
+ {
+  "id": "wicara-tuna-cara",
+  "setelah": "cara-berkomunikasi",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tidak bersuara, **bukan tidak punya pendapat**",
+  "sumber": "Cara berkomunikasi",
+  "alt": "Ilustrasi \"Tidak bersuara, bukan tidak punya pendapat\": Isyarat, Tangan dan wajah; Papan gambar, Menunjuk pilihan; Aplikasi bicara, Ketuk, lalu bersuara; Menulis, Di kertas atau ponsel.",
+  "caption": "Contoh cara berkomunikasi dengan penyandang tuna wicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Isyarat",
+    "d": "Tangan dan wajah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jenis-dis-sensorik__4"
+   },
+   {
+    "n": 2,
+    "h": "Papan gambar",
+    "d": "Menunjuk pilihan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-level-dukungan__3"
+   },
+   {
+    "n": 3,
+    "h": "Aplikasi bicara",
+    "d": "Ketuk, lalu bersuara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dukungan__4"
+   },
+   {
+    "n": 4,
+    "h": "Menulis",
+    "d": "Di kertas atau ponsel",
+    "gambar": "a man showing written lines on a phone to a woman"
+   }
+  ]
+ },
+ {
+  "id": "wicara-tuna-sikap",
+  "setelah": "cara-berkomunikasi",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tunggu, **jangan ditebak terus**",
+  "sumber": "Sikap yang membantu",
+  "alt": "Ilustrasi \"Tunggu, jangan ditebak terus\": Menebak terus, Pesannya terpotong; Menunggu, Pesannya selesai.",
+  "caption": "Memberi waktu lebih membantu daripada menyelesaikan pesannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menebak terus",
+    "d": "Pesannya terpotong",
+    "gambar": "a woman interrupting a boy who tries to express something"
+   },
+   {
+    "n": 2,
+    "h": "Menunggu",
+    "d": "Pesannya selesai",
+    "gambar": "a woman listening patiently to a boy with a communication board"
+   }
+  ]
+ }
+]

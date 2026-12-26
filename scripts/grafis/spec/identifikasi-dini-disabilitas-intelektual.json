@@ -1,0 +1,67 @@
+[
+ {
+  "id": "identifikasi-di-tahap",
+  "setelah": "tiga-lapis",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Diamati, disaring, **baru dipastikan**",
+  "sumber": "Tiga tahap",
+  "alt": "Ilustrasi \"Diamati, disaring, baru dipastikan\": Pemantauan, Orang tua sehari-hari; Skrining, Memakai alat resmi; Evaluasi, Oleh tenaga profesional.",
+  "caption": "Beda pemantauan, skrining, dan evaluasi diagnostik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pemantauan",
+    "d": "Orang tua sehari-hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-kapan-bertindak__1"
+   },
+   {
+    "n": 2,
+    "h": "Skrining",
+    "d": "Memakai alat resmi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-kapan-bertindak__4"
+   },
+   {
+    "n": 3,
+    "h": "Evaluasi",
+    "d": "Oleh tenaga profesional",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-jadwal-pemantauan__4"
+   }
+  ]
+ },
+ {
+  "id": "identifikasi-di-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tidak perlu menunggu **labelnya keluar**",
+  "sumber": "Langkah orang tua",
+  "alt": "Ilustrasi \"Tidak perlu menunggu labelnya keluar\": Catat konkret, Apa yang bisa, apa yang belum; Pakai KPSP, Sesuai usia anak; Konsultasi, Puskesmas atau dokter.",
+  "caption": "Langkah praktis bila ada yang perlu diperhatikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat konkret",
+    "d": "Apa yang bisa, apa yang belum",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-halus-catat__2"
+   },
+   {
+    "n": 2,
+    "h": "Pakai KPSP",
+    "d": "Sesuai usia anak",
+    "gambar": "a father looking at a checklist beside a toddler playing"
+   },
+   {
+    "n": 3,
+    "h": "Konsultasi",
+    "d": "Puskesmas atau dokter",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-waspada__2"
+   }
+  ]
+ }
+]

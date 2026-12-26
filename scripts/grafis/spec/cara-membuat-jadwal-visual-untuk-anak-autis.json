@@ -1,0 +1,60 @@
+[
+ {
+  "id": "jadwal-visual-buat",
+  "setelah": "asesmen",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tiga gambar dulu, **jangan langsung sepuluh**",
+  "sumber": "Membuat jadwal visual",
+  "alt": "Ilustrasi \"Tiga gambar dulu, jangan langsung sepuluh\": Pilih kegiatan, Tiga sampai lima yang nyata; Tempel sejajar mata, Mudah dilihat anak; Tandai yang selesai, Pindahkan kartunya.",
+  "caption": "Langkah membuat jadwal visual pertama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih kegiatan",
+    "d": "Tiga sampai lima yang nyata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pecs-komunikasi-autis-fase__4"
+   },
+   {
+    "n": 2,
+    "h": "Tempel sejajar mata",
+    "d": "Mudah dilihat anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jenis-dis-mental__3"
+   },
+   {
+    "n": 3,
+    "h": "Tandai yang selesai",
+    "d": "Pindahkan kartunya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-review-20261009__4"
+   }
+  ]
+ },
+ {
+  "id": "jadwal-visual-transisi",
+  "setelah": "penyebab",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tahu yang berikutnya, **lebih siap berpindah**",
+  "sumber": "Saat berganti kegiatan",
+  "alt": "Ilustrasi \"Tahu yang berikutnya, lebih siap berpindah\": Mendadak, Diajak pergi tanpa tanda; Ada tandanya, Melihat gambar lebih dulu.",
+  "caption": "Perubahan mendadak dapat membuat transisi sulit bagi sebagian anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mendadak",
+    "d": "Diajak pergi tanpa tanda",
+    "gambar": "a boy crying while father pulls his hand to leave"
+   },
+   {
+    "n": 2,
+    "h": "Ada tandanya",
+    "d": "Melihat gambar lebih dulu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "reward-autis-beda__2"
+   }
+  ]
+ }
+]

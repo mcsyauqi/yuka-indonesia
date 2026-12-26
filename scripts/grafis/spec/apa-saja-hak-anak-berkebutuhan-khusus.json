@@ -1,0 +1,75 @@
+[
+ {
+  "id": "hak-abk-akomodasi",
+  "setelah": "akomodasi",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Aturannya ada, **bentuknya begini**",
+  "sumber": "Akomodasi yang layak",
+  "alt": "Ilustrasi \"Aturannya ada, bentuknya begini\": Masuk sekolah, Seleksi yang menyesuaikan; Cara belajar, Waktu dan materi luwes; Penilaian, Bentuk ujian disesuaikan.",
+  "caption": "Contoh bentuk akomodasi yang layak di sekolah menurut PP 13/2020.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Masuk sekolah",
+    "d": "Seleksi yang menyesuaikan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "indikator-keberhasilan-sekolah-inklusi-dimensi__2"
+   },
+   {
+    "n": 2,
+    "h": "Cara belajar",
+    "d": "Waktu dan materi luwes",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pdd-sekolah__3"
+   },
+   {
+    "n": 3,
+    "h": "Penilaian",
+    "d": "Bentuk ujian disesuaikan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adaptasi-ujian-bentuk__3"
+   }
+  ]
+ },
+ {
+  "id": "hak-abk-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Ditolak sekolah? **Jangan berhenti di gerbang**",
+  "sumber": "Bila hak anak tidak dipenuhi",
+  "alt": "Ilustrasi \"Ditolak sekolah? Jangan berhenti di gerbang\": Kumpulkan dokumen, Hasil asesmen anak; Ajak bicara sekolah, Minta pertemuan; Tulis permintaan, Bila belum ada jalan; Ke dinas pendidikan, Sampaikan resmi.",
+  "caption": "Urutan langkah yang dapat ditempuh orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kumpulkan dokumen",
+    "d": "Hasil asesmen anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sd-smp-linimasa__1"
+   },
+   {
+    "n": 2,
+    "h": "Ajak bicara sekolah",
+    "d": "Minta pertemuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-langkah__5"
+   },
+   {
+    "n": 3,
+    "h": "Tulis permintaan",
+    "d": "Bila belum ada jalan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__3"
+   },
+   {
+    "n": 4,
+    "h": "Ke dinas pendidikan",
+    "d": "Sampaikan resmi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__1"
+   }
+  ]
+ }
+]

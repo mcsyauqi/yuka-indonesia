@@ -1,0 +1,74 @@
+[
+ {
+  "id": "art-trauma-prinsip",
+  "setelah": "aman",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tidak harus cerita, **boleh memilih**",
+  "sumber": "Prinsip trauma-informed",
+  "alt": "Ilustrasi \"Tidak harus cerita, boleh memilih\": Aman, Ruang yang tenang; Memilih, Warna dan alatnya; Berhenti, Kapan pun ia mau; Ditemani, Tanpa dipaksa bicara.",
+  "caption": "Prinsip aman, pilihan, dan kendali dalam kegiatan seni.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aman",
+    "d": "Ruang yang tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-sensory-20261009__4"
+   },
+   {
+    "n": 2,
+    "h": "Memilih",
+    "d": "Warna dan alatnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ptsd-anak-rumah__3"
+   },
+   {
+    "n": 3,
+    "h": "Berhenti",
+    "d": "Kapan pun ia mau",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aac-rumah-kata__1"
+   },
+   {
+    "n": 4,
+    "h": "Ditemani",
+    "d": "Tanpa dipaksa bicara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mutisme-selektif-tangga__1"
+   }
+  ]
+ },
+ {
+  "id": "art-trauma-tanpa-kata",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Gambarnya **bukan alat menebak**",
+  "sumber": "Cara anak menunjukkan kebutuhan",
+  "alt": "Ilustrasi \"Gambarnya bukan alat menebak\": Warna, Yang dipilih atau dihindari; Jarak, Mendekat atau menjauh; Diulang, Karena merasa nyaman.",
+  "caption": "Anak dapat menunjukkan kenyamanan tanpa bercerita. Maknanya tidak ditebak dari satu gambar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Warna",
+    "d": "Yang dipilih atau dihindari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-rumah__2"
+   },
+   {
+    "n": 2,
+    "h": "Jarak",
+    "d": "Mendekat atau menjauh",
+    "gambar": "a shy boy sitting far from a table with paint"
+   },
+   {
+    "n": 3,
+    "h": "Diulang",
+    "d": "Karena merasa nyaman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-rumah__1"
+   }
+  ]
+ }
+]

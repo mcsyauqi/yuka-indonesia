@@ -1,0 +1,75 @@
+[
+ {
+  "id": "disabilitas-ragam",
+  "setelah": "jenis",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tidak semuanya **terlihat dari luar**",
+  "sumber": "Empat ragam disabilitas",
+  "alt": "Ilustrasi \"Tidak semuanya terlihat dari luar\": Fisik, Gerak tubuh; Sensorik, Penglihatan atau pendengaran; Intelektual, Berpikir dan belajar; Mental, Pikiran, emosi, perilaku.",
+  "caption": "Ragam disabilitas menurut UU Nomor 8 Tahun 2016.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisik",
+    "d": "Gerak tubuh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-map-20261009__5"
+   },
+   {
+    "n": 2,
+    "h": "Sensorik",
+    "d": "Penglihatan atau pendengaran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-dukung__1"
+   },
+   {
+    "n": 3,
+    "h": "Intelektual",
+    "d": "Berpikir dan belajar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengukur-kemajuan-belajar-anak-disabilitas-intelektual-ranah__1"
+   },
+   {
+    "n": 4,
+    "h": "Mental",
+    "d": "Pikiran, emosi, perilaku",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dewasa-asesmen__3"
+   }
+  ]
+ },
+ {
+  "id": "disabilitas-dukung",
+  "setelah": "dukungan",
+  "tata": "papan",
+  "tema": "navy",
+  "judul": "Dukungannya datang **dari banyak pintu**",
+  "sumber": "Program dukungan",
+  "alt": "Ilustrasi \"Dukungannya datang dari banyak pintu\": Kunjungan sosial, Pendataan dan rehabilitasi; Kartu penyandang disabilitas, Membantu akses program; Alat bantu, Sesuai kebutuhan.",
+  "caption": "Contoh bentuk dukungan pemerintah dan masyarakat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kunjungan sosial",
+    "d": "Pendataan dan rehabilitasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-map-20261009__1"
+   },
+   {
+    "n": 2,
+    "h": "Kartu penyandang disabilitas",
+    "d": "Membantu akses program",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kartu-dis-fungsi__2"
+   },
+   {
+    "n": 3,
+    "h": "Alat bantu",
+    "d": "Sesuai kebutuhan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-match-20261009__1"
+   }
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "daksa-adalah-akses",
+  "setelah": "pendidikan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Kelasnya bisa dimasuki, **belajarnya jalan**",
+  "sumber": "Aksesibilitas di sekolah",
+  "alt": "Ilustrasi \"Kelasnya bisa dimasuki, belajarnya jalan\": Bidang miring, Masuk tanpa diangkat; Meja yang pas, Lutut bisa masuk; Toilet lebar, Ada pegangan; Alat bantu tulis, Atau komputer.",
+  "caption": "Contoh aksesibilitas fisik dan alat bantu belajar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bidang miring",
+    "d": "Masuk tanpa diangkat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-ragam__1"
+   },
+   {
+    "n": 2,
+    "h": "Meja yang pas",
+    "d": "Lutut bisa masuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pekerjaan-disabilitas-akomodasi__3"
+   },
+   {
+    "n": 3,
+    "h": "Toilet lebar",
+    "d": "Ada pegangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "liburan-abk-tanya__2"
+   },
+   {
+    "n": 4,
+    "h": "Alat bantu tulis",
+    "d": "Atau komputer",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-sekolah__3"
+   }
+  ]
+ },
+ {
+  "id": "daksa-adalah-jenis",
+  "setelah": "jenis",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tangannya sehat, **sinyalnya terganggu**",
+  "sumber": "Dua kelompok",
+  "alt": "Ilustrasi \"Tangannya sehat, sinyalnya terganggu\": Ortopedi, Tulang, otot, sendi; Saraf, Otak atau saraf.",
+  "caption": "Dua kelompok tuna daksa menurut letak gangguannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ortopedi",
+    "d": "Tulang, otot, sendi",
+    "gambar": "a young woman with a prosthetic leg walking"
+   },
+   {
+    "n": 2,
+    "h": "Saraf",
+    "d": "Otak atau saraf",
+    "gambar": "a boy with cerebral palsy in a supportive chair"
+   }
+  ]
+ }
+]

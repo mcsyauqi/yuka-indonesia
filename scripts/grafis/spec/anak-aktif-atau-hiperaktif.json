@@ -1,0 +1,60 @@
+[
+ {
+  "id": "aktif-hiper-beda",
+  "setelah": "beda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bisa berhenti, atau **sulit berhenti di mana pun**",
+  "sumber": "Aktif dan hiperaktif",
+  "alt": "Ilustrasi \"Bisa berhenti, atau sulit berhenti di mana pun\": Aktif, Bisa berhenti saat perlu; Perlu dicek, Sulit diam di rumah dan sekolah.",
+  "caption": "Pola yang menetap di beberapa tempat menjadi alasan untuk mengamati lebih serius, bukan diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aktif",
+    "d": "Bisa berhenti saat perlu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mk-adalah-main__2"
+   },
+   {
+    "n": 2,
+    "h": "Perlu dicek",
+    "d": "Sulit diam di rumah dan sekolah",
+    "gambar": "a boy climbing on a classroom desk while teacher looks worried"
+   }
+  ]
+ },
+ {
+  "id": "aktif-hiper-lain",
+  "setelah": "penyebab-lain",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Kadang yang bicara **bukan ADHD**",
+  "sumber": "Sebab lain anak tampak hiperaktif",
+  "alt": "Ilustrasi \"Kadang yang bicara bukan ADHD\": Stres, Di sekolah atau rumah; Kurang tidur, Jadi gelisah; Perubahan besar, Butuh waktu menyesuaikan.",
+  "caption": "Tidak semua anak yang tampak sangat aktif mengalami ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Stres",
+    "d": "Di sekolah atau rumah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ptsd-anak-gejala__2"
+   },
+   {
+    "n": 2,
+    "h": "Kurang tidur",
+    "d": "Jadi gelisah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hiperaktif-catat__1"
+   },
+   {
+    "n": 3,
+    "h": "Perubahan besar",
+    "d": "Butuh waktu menyesuaikan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "elopement-pemicu__4"
+   }
+  ]
+ }
+]

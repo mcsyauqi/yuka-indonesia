@@ -1,0 +1,72 @@
+[
+ {
+  "id": "perda-diy-langkah",
+  "setelah": "orang-tua",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Aturannya ada, **pakai dengan tenang**",
+  "sumber": "Yang bisa dilakukan",
+  "alt": "Ilustrasi \"Aturannya ada, pakai dengan tenang\": Baca pasalnya, Perda DIY 5/2022; Bicara dengan sekolah, Sampaikan kebutuhan anak; Tanya dinas, Bantuan dan layanan; Simpan jawaban, Tertulis.",
+  "caption": "Langkah praktis bagi orang tua di DIY.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Baca pasalnya",
+    "d": "Perda DIY 5/2022",
+    "gambar": "a woman reading a page on a laptop with a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Bicara dengan sekolah",
+    "d": "Sampaikan kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-keluarga__1"
+   },
+   {
+    "n": 3,
+    "h": "Tanya dinas",
+    "d": "Bantuan dan layanan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-ijazah__1"
+   },
+   {
+    "n": 4,
+    "h": "Simpan jawaban",
+    "d": "Tertulis",
+    "gambar": "a mother arranging documents in a folder at a table"
+   }
+  ]
+ },
+ {
+  "id": "perda-diy-susunan",
+  "setelah": "uu8",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Dari undang-undang **sampai ke sekolah**",
+  "sumber": "Susunan aturan",
+  "alt": "Ilustrasi \"Dari undang-undang sampai ke sekolah\": UU 8/2016, Berlaku nasional; Perda DIY 5/2022, Berlaku di DIY; Pergub DIY 87/2024, Aturan pelaksananya.",
+  "caption": "Urutan aturan yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "UU 8/2016",
+    "d": "Berlaku nasional",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-disabilitas-internasional-linimasa__6"
+   },
+   {
+    "n": 2,
+    "h": "Perda DIY 5/2022",
+    "d": "Berlaku di DIY",
+    "gambar": "a thinner law book on a desk with a pen"
+   },
+   {
+    "n": 3,
+    "h": "Pergub DIY 87/2024",
+    "d": "Aturan pelaksananya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dis-rungu-akses__4"
+   }
+  ]
+ }
+]

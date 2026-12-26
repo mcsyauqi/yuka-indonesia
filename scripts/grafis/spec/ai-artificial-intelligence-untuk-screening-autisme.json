@@ -1,0 +1,60 @@
+[
+ {
+  "id": "ai-screening-batas",
+  "setelah": "jawaban",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Aplikasi menandai, **manusia yang menilai**",
+  "sumber": "AI bukan alat diagnosis",
+  "alt": "Ilustrasi \"Aplikasi menandai, manusia yang menilai\": Aplikasi, Menemukan pola yang perlu dicek; Dokter, Memeriksa dan menyimpulkan.",
+  "caption": "Hasil AI adalah bahan pertanyaan, bukan diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aplikasi",
+    "d": "Menemukan pola yang perlu dicek",
+    "gambar": "mother holding a phone with a simple chart while toddler plays"
+   },
+   {
+    "n": 2,
+    "h": "Dokter",
+    "d": "Memeriksa dan menyimpulkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "penyebab-autis-evaluasi__2"
+   }
+  ]
+ },
+ {
+  "id": "ai-screening-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Hasilnya muncul, **jangan panik dulu**",
+  "sumber": "Setelah hasil screening",
+  "alt": "Ilustrasi \"Hasilnya muncul, jangan panik dulu\": Simpan hasilnya, Bersama contoh perilaku; Hubungi layanan, Kesehatan atau tumbuh kembang; Bawa riwayat anak, Ceritakan kesehariannya.",
+  "caption": "Langkah setelah aplikasi menampilkan hasil yang perlu evaluasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Simpan hasilnya",
+    "d": "Bersama contoh perilaku",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pdd-dokumen__2"
+   },
+   {
+    "n": 2,
+    "h": "Hubungi layanan",
+    "d": "Kesehatan atau tumbuh kembang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kartu-dis-lacak__4"
+   },
+   {
+    "n": 3,
+    "h": "Bawa riwayat anak",
+    "d": "Ceritakan kesehariannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pdd-dokumen__3"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "wicara-adalah-tahap",
+  "setelah": "proses",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dinilai dulu, **baru dilatih**",
+  "sumber": "Tahapan terapi wicara",
+  "alt": "Ilustrasi \"Dinilai dulu, baru dilatih\": Asesmen, Bicara dan pemahaman; Rencana, Tujuan untuk anak ini; Sesi terapi, Lewat permainan; Latihan di rumah, Bersama keluarga.",
+  "caption": "Tahapan terapi wicara untuk anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Bicara dan pemahaman",
+    "gambar": "a speech therapist observing a child with toys and clipboard"
+   },
+   {
+    "n": 2,
+    "h": "Rencana",
+    "d": "Tujuan untuk anak ini",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__3"
+   },
+   {
+    "n": 3,
+    "h": "Sesi terapi",
+    "d": "Lewat permainan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "speech-sembuh-penyebab__3"
+   },
+   {
+    "n": 4,
+    "h": "Latihan di rumah",
+    "d": "Bersama keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "speech-delay-latihan-rutinitas__6"
+   }
+  ]
+ },
+ {
+  "id": "wicara-adalah-pilih",
+  "setelah": "tips",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Anaknya nyaman, **izinnya jelas**",
+  "sumber": "Memilih terapis",
+  "alt": "Ilustrasi \"Anaknya nyaman, izinnya jelas\": Izin praktik, Minta ditunjukkan; Pengalaman, Dengan kebutuhan anak; Cara mendekati anak, Lihat satu sesi.",
+  "caption": "Hal yang diperiksa saat memilih terapis wicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Izin praktik",
+    "d": "Minta ditunjukkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__1"
+   },
+   {
+    "n": 2,
+    "h": "Pengalaman",
+    "d": "Dengan kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ccpt-ortu__1"
+   },
+   {
+    "n": 3,
+    "h": "Cara mendekati anak",
+    "d": "Lihat satu sesi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__4"
+   }
+  ]
+ }
+]

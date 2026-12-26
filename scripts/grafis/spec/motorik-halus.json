@@ -1,0 +1,73 @@
+[
+ {
+  "id": "motorik-halus-usia",
+  "setelah": "tahapan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Dari membuka tangan **sampai menggunting**",
+  "sumber": "Tahapan 0-6 tahun",
+  "alt": "Ilustrasi \"Dari membuka tangan sampai menggunting\": Bayi, Tangan mulai membuka; Batita, Menyusun balok; Prasekolah, Menggunting dan menggambar.",
+  "caption": "Gambaran umum tahapan. Setiap anak punya kecepatannya sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bayi",
+    "d": "Tangan mulai membuka",
+    "gambar": "(adegan yang sama)",
+    "adegan": "motorik-halus-usia__1"
+   },
+   {
+    "n": 2,
+    "h": "Batita",
+    "d": "Menyusun balok",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-down-mosaik-langkah__4"
+   },
+   {
+    "n": 3,
+    "h": "Prasekolah",
+    "d": "Menggunting dan menggambar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kegiatan-halus-sesi__4"
+   }
+  ]
+ },
+ {
+  "id": "motorik-halus-main",
+  "setelah": "permainan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Mainnya biasa, **jarinya bekerja**",
+  "sumber": "Permainan stimulasi",
+  "alt": "Ilustrasi \"Mainnya biasa, jarinya bekerja\": Konstruksi, Menyusun dan memasang; Kolase, Merobek dan menempel; Air dan pasir, Menuang dan menyendok; Kartu dan papan, Mengambil dan membalik.",
+  "caption": "Contoh permainan yang melatih motorik halus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konstruksi",
+    "d": "Menyusun dan memasang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__2"
+   },
+   {
+    "n": 2,
+    "h": "Kolase",
+    "d": "Merobek dan menempel",
+    "gambar": "a girl gluing torn paper on a page"
+   },
+   {
+    "n": 3,
+    "h": "Air dan pasir",
+    "d": "Menuang dan menyendok",
+    "gambar": "a child scooping sand into a bucket"
+   },
+   {
+    "n": 4,
+    "h": "Kartu dan papan",
+    "d": "Mengambil dan membalik",
+    "gambar": "(adegan yang sama)",
+    "adegan": "multisensori-sesi__1"
+   }
+  ]
+ }
+]

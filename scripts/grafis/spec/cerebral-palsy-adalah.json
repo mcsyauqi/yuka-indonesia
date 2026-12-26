@@ -1,0 +1,66 @@
+[
+ {
+  "id": "cp-adalah-terapi",
+  "setelah": "penanganan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tidak disembuhkan, **tapi bisa makin mandiri**",
+  "sumber": "Bentuk dukungan",
+  "alt": "Ilustrasi \"Tidak disembuhkan, tapi bisa makin mandiri\": Fisioterapi, Gerak dan keseimbangan; Terapi okupasi, Makan, berpakaian, menulis; Terapi wicara, Bicara, makan, dan menelan.",
+  "caption": "Penanganan membantu fungsi dan kemandirian anak dengan cerebral palsy, disusun oleh tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Fisioterapi",
+    "d": "Gerak dan keseimbangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "duchenne-tim__2"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Makan, berpakaian, menulis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-tujuan__2"
+   },
+   {
+    "n": 3,
+    "h": "Terapi wicara",
+    "d": "Bicara, makan, dan menelan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-wicara-beda__2"
+   }
+  ]
+ },
+ {
+  "id": "cp-adalah-tanda",
+  "setelah": "gejala",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Tandanya **berubah sesuai usia**",
+  "sumber": "Tanda yang diperiksakan",
+  "alt": "Ilustrasi \"Tandanya berubah sesuai usia\": Bayi, Tubuh sangat kaku atau lemas; Balita, Terlambat duduk atau berjalan; Usia sekolah, Sulit menulis atau berjalan jauh.",
+  "caption": "Contoh tanda yang perlu diperiksakan. Hanya dokter yang dapat memastikan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bayi",
+    "d": "Tubuh sangat kaku atau lemas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-kasar-usia__2"
+   },
+   {
+    "n": 2,
+    "h": "Balita",
+    "d": "Terlambat duduk atau berjalan",
+    "gambar": "a toddler sitting on mat while other toddler walks"
+   },
+   {
+    "n": 3,
+    "h": "Usia sekolah",
+    "d": "Sulit menulis atau berjalan jauh",
+    "gambar": "a girl with leg brace holding a pencil at desk"
+   }
+  ]
+ }
+]

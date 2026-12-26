@@ -1,0 +1,66 @@
+[
+ {
+  "id": "plb-ptn-belajar",
+  "setelah": "kurikulum",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Bukan cuma **belajar sabar**",
+  "sumber": "Yang dipelajari",
+  "alt": "Ilustrasi \"Bukan cuma belajar sabar\": Asesmen, Mengenali kebutuhan belajar; Media adaptif, Alat yang bisa dipakai semua; Praktik mengajar, Bersama peserta didik.",
+  "caption": "Contoh isi kurikulum pendidikan khusus menurut artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Mengenali kebutuhan belajar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__1"
+   },
+   {
+    "n": 2,
+    "h": "Media adaptif",
+    "d": "Alat yang bisa dipakai semua",
+    "gambar": "a young woman making tactile picture cards at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Praktik mengajar",
+    "d": "Bersama peserta didik",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__4"
+   }
+  ]
+ },
+ {
+  "id": "plb-ptn-pilih",
+  "setelah": "memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Pilih dua atau tiga, **lalu bandingkan**",
+  "sumber": "Memilih kampus",
+  "alt": "Ilustrasi \"Pilih dua atau tiga, lalu bandingkan\": Tujuanmu, Mengajar, media, atau riset; Baca kurikulumnya, Di laman resmi prodi; Tanya kampus, Biaya, jalur, dan akses.",
+  "caption": "Cara membandingkan program studi tanpa mengejar label terbaik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tujuanmu",
+    "d": "Mengajar, media, atau riset",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tahap-perkembangan-piaget-empat__4"
+   },
+   {
+    "n": 2,
+    "h": "Baca kurikulumnya",
+    "d": "Di laman resmi prodi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kurikulum-homeschooling-standar-nasional-skk__3"
+   },
+   {
+    "n": 3,
+    "h": "Tanya kampus",
+    "d": "Biaya, jalur, dan akses",
+    "gambar": "a teenage girl asking a staff member at a counter"
+   }
+  ]
+ }
+]

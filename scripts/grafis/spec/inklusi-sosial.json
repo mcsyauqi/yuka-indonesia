@@ -1,0 +1,67 @@
+[
+ {
+  "id": "inklusi-sosial-beda",
+  "setelah": "vs-eksklusi",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Diundang saja **belum cukup**",
+  "sumber": "Inklusi dan eksklusi",
+  "alt": "Ilustrasi \"Diundang saja belum cukup\": Eksklusi, Hanya bisa melihat dari luar; Inklusi, Ikut bermain dan memilih.",
+  "caption": "Eksklusi menutup kesempatan, inklusi membuka akses dan partisipasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Eksklusi",
+    "d": "Hanya bisa melihat dari luar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-sosial-tiga__1"
+   },
+   {
+    "n": 2,
+    "h": "Inklusi",
+    "d": "Ikut bermain dan memilih",
+    "gambar": "(adegan yang sama)",
+    "adegan": "empati-abk-bukan-kasihan__4"
+   }
+  ]
+ },
+ {
+  "id": "inklusi-sosial-prinsip",
+  "setelah": "prinsip",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Masuk, ikut, **dan didengar**",
+  "sumber": "Prinsip inklusi sosial",
+  "alt": "Ilustrasi \"Masuk, ikut, dan didengar\": Kesetaraan, Kesempatan yang adil; Partisipasi, Ikut mengambil keputusan; Tanpa diskriminasi, Tidak ditolak; Aksesibilitas, Bisa dijangkau semua.",
+  "caption": "Empat prinsip inklusi sosial yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kesetaraan",
+    "d": "Kesempatan yang adil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-sosial-layanan__4"
+   },
+   {
+    "n": 2,
+    "h": "Partisipasi",
+    "d": "Ikut mengambil keputusan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "uu-8-kerangka-hak__4"
+   },
+   {
+    "n": 3,
+    "h": "Tanpa diskriminasi",
+    "d": "Tidak ditolak",
+    "gambar": "a principal welcoming a boy with crutches at a school gate"
+   },
+   {
+    "n": 4,
+    "h": "Aksesibilitas",
+    "d": "Bisa dijangkau semua",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fasilitas-pendidikan-cek__3"
+   }
+  ]
+ }
+]

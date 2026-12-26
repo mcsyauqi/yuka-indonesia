@@ -1,0 +1,73 @@
+[
+ {
+  "id": "hiper-adalah-usia",
+  "setelah": "ciri-ciri",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Geraknya sama, **bentuknya berubah**",
+  "sumber": "Ciri menurut usia",
+  "alt": "Ilustrasi \"Geraknya sama, bentuknya berubah\": Balita, Berlari dan memanjat terus; Usia SD, Sulit duduk di kelas; Remaja, Gelisah di dalam.",
+  "caption": "Contoh ciri menurut tahap usia. Penilaian tetap oleh tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Balita",
+    "d": "Berlari dan memanjat terus",
+    "gambar": "a toddler climbing on a sofa with mother reaching"
+   },
+   {
+    "n": 2,
+    "h": "Usia SD",
+    "d": "Sulit duduk di kelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-akomodasi__3"
+   },
+   {
+    "n": 3,
+    "h": "Remaja",
+    "d": "Gelisah di dalam",
+    "gambar": "a teenage boy tapping his foot at a desk looking restless"
+   }
+  ]
+ },
+ {
+  "id": "hiper-adalah-rumah",
+  "setelah": "penanganan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bukan disuruh diam, **tapi dibantu mengatur**",
+  "sumber": "Di rumah dan sekolah",
+  "alt": "Ilustrasi \"Bukan disuruh diam, tapi dibantu mengatur\": Rutinitas tetap, Urutan yang sama; Instruksi singkat, Satu per satu; Waktu bergerak, Setiap hari; Duduk di depan, Dekat guru.",
+  "caption": "Contoh strategi yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rutinitas tetap",
+    "d": "Urutan yang sama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-autis-nyata__2"
+   },
+   {
+    "n": 2,
+    "h": "Instruksi singkat",
+    "d": "Satu per satu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-langkah__2"
+   },
+   {
+    "n": 3,
+    "h": "Waktu bergerak",
+    "d": "Setiap hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-mulai__3"
+   },
+   {
+    "n": 4,
+    "h": "Duduk di depan",
+    "d": "Dekat guru",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adhd-adalah-kelas__1"
+   }
+  ]
+ }
+]

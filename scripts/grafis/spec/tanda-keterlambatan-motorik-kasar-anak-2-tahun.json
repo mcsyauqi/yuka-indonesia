@@ -1,0 +1,66 @@
+[
+ {
+  "id": "kasar-2th-bisa",
+  "setelah": "kemampuan-usia-2-tahun",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Dua tahun: **tendang, lari, naik tangga**",
+  "sumber": "Kemampuan usia 2 tahun",
+  "alt": "Ilustrasi \"Dua tahun: tendang, lari, naik tangga\": Menendang bola, Dengan satu kaki; Berlari, Walau masih goyah; Naik beberapa anak tangga, Dengan atau tanpa bantuan.",
+  "caption": "Kemampuan gerak kasar dalam daftar tonggak usia 2 tahun milik CDC.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menendang bola",
+    "d": "Dengan satu kaki",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mk-adalah-main__1"
+   },
+   {
+    "n": 2,
+    "h": "Berlari",
+    "d": "Walau masih goyah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-kasar-rentang__5"
+   },
+   {
+    "n": 3,
+    "h": "Naik beberapa anak tangga",
+    "d": "Dengan atau tanpa bantuan",
+    "gambar": "a toddler climbing stairs holding a hand"
+   }
+  ]
+ },
+ {
+  "id": "kasar-2th-amati",
+  "setelah": "mengamati-di-rumah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Rekam sebentar, **lalu periksakan**",
+  "sumber": "Mengamati di rumah",
+  "alt": "Ilustrasi \"Rekam sebentar, lalu periksakan\": Biarkan bermain, Tanpa disuruh-suruh; Rekam singkat, Dari depan dan samping; Bawa ke Puskesmas, Tunjukkan catatannya.",
+  "caption": "Cara mengamati gerak anak tanpa mengujinya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Biarkan bermain",
+    "d": "Tanpa disuruh-suruh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "respite-care-bentuk__3"
+   },
+   {
+    "n": 2,
+    "h": "Rekam singkat",
+    "d": "Dari depan dan samping",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-kapan-bertindak__2"
+   },
+   {
+    "n": 3,
+    "h": "Bawa ke Puskesmas",
+    "d": "Tunjukkan catatannya",
+    "gambar": "a nurse talking with a mother and toddler holding a form"
+   }
+  ]
+ }
+]

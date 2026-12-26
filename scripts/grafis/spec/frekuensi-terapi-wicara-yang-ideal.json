@@ -1,0 +1,75 @@
+[
+ {
+  "id": "frekuensi-wicara-tujuan",
+  "setelah": "tujuan-bermakna",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tanya **untuk apa**, baru berapa kali",
+  "sumber": "Menentukan jadwal",
+  "alt": "Ilustrasi \"Tanya untuk apa, baru berapa kali\": Asesmen, Apa yang dibutuhkan; Tujuan, Misalnya meminta minum; Jadwal, Disesuaikan keluarga; Evaluasi, Diubah bila perlu.",
+  "caption": "Jumlah sesi mengikuti tujuan dan asesmen, bukan angka yang sama untuk semua anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Apa yang dibutuhkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__1"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan",
+    "d": "Misalnya meminta minum",
+    "gambar": "(adegan yang sama)",
+    "adegan": "metode-prompt-rumah__4"
+   },
+   {
+    "n": 3,
+    "h": "Jadwal",
+    "d": "Disesuaikan keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-mulai__5"
+   },
+   {
+    "n": 4,
+    "h": "Evaluasi",
+    "d": "Diubah bila perlu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "nmt-abk-sesi__4"
+   }
+  ]
+ },
+ {
+  "id": "frekuensi-wicara-rumah",
+  "setelah": "dukungan-rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Rumah bukan klinik, **cukup ajak mengobrol**",
+  "sumber": "Dukungan sehari-hari",
+  "alt": "Ilustrasi \"Rumah bukan klinik, cukup ajak mengobrol\": Saat makan, Sebut nama makanannya; Saat berpakaian, Tunjuk dan sebut; Saat bermain, Tunggu gilirannya.",
+  "caption": "Dukungan komunikasi dalam kegiatan harian, bukan pengganti terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Saat makan",
+    "d": "Sebut nama makanannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__1"
+   },
+   {
+    "n": 2,
+    "h": "Saat berpakaian",
+    "d": "Tunjuk dan sebut",
+    "gambar": "(adegan yang sama)",
+    "adegan": "self-dressing-bantuan__2"
+   },
+   {
+    "n": 3,
+    "h": "Saat bermain",
+    "d": "Tunggu gilirannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mainan-edukatif-giliran__1"
+   }
+  ]
+ }
+]

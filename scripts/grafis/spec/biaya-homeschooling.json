@@ -1,0 +1,66 @@
+[
+ {
+  "id": "biaya-hs-jalur",
+  "setelah": "tiga-jalur",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tiga jalur, **tiga cara membayar**",
+  "sumber": "Jalur homeschooling",
+  "alt": "Ilustrasi \"Tiga jalur, tiga cara membayar\": Mandiri, Orang tua merancang sendiri; Komunitas, Kelas kecil bersama; Lembaga, Program dan jadwal tersedia.",
+  "caption": "Tiga model homeschooling dan pengelolanya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mandiri",
+    "d": "Orang tua merancang sendiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-jalur__1"
+   },
+   {
+    "n": 2,
+    "h": "Komunitas",
+    "d": "Kelas kecil bersama",
+    "gambar": "small group of children studying with a tutor at home"
+   },
+   {
+    "n": 3,
+    "h": "Lembaga",
+    "d": "Program dan jadwal tersedia",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-ragam__1"
+   }
+  ]
+ },
+ {
+  "id": "biaya-hs-anggaran",
+  "setelah": "tips",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Mulai dari anaknya, **bukan brosurnya**",
+  "sumber": "Mengatur anggaran",
+  "alt": "Ilustrasi \"Mulai dari anaknya, bukan brosurnya\": Kebutuhan anak, Struktur atau teman bermain; Bandingkan, Lebih dari satu lembaga; Sisihkan dana terapi, Bila anak membutuhkannya.",
+  "caption": "Urutan menyusun anggaran homeschooling.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kebutuhan anak",
+    "d": "Struktur atau teman bermain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__4"
+   },
+   {
+    "n": 2,
+    "h": "Bandingkan",
+    "d": "Lebih dari satu lembaga",
+    "gambar": "a woman looking at two brochures"
+   },
+   {
+    "n": 3,
+    "h": "Sisihkan dana terapi",
+    "d": "Bila anak membutuhkannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "review-autis-tanya__3"
+   }
+  ]
+ }
+]

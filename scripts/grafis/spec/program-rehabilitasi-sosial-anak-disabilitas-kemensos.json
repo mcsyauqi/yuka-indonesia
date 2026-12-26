@@ -1,0 +1,72 @@
+[
+ {
+  "id": "atensi-akses",
+  "setelah": "akses",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Mulai dari **dinas sosial terdekat**",
+  "sumber": "Mencari akses",
+  "alt": "Ilustrasi \"Mulai dari dinas sosial terdekat\": Catat kebutuhan, Anak dan keluarga; Datang ke dinas, Tanyakan ATENSI; Asesmen, Petugas menilai kebutuhan; Rencana layanan, Keluarga ikut menentukan.",
+  "caption": "Gambaran mencari akses layanan rehabilitasi sosial.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat kebutuhan",
+    "d": "Anak dan keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "uu-8-langkah__1"
+   },
+   {
+    "n": 2,
+    "h": "Datang ke dinas",
+    "d": "Tanyakan ATENSI",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-ijazah__1"
+   },
+   {
+    "n": 3,
+    "h": "Asesmen",
+    "d": "Petugas menilai kebutuhan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-map-20261009__1"
+   },
+   {
+    "n": 4,
+    "h": "Rencana layanan",
+    "d": "Keluarga ikut menentukan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dukungan-keluarga-peran__6"
+   }
+  ]
+ },
+ {
+  "id": "atensi-waspada",
+  "setelah": "aman",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bantuan resmi **tidak minta OTP**",
+  "sumber": "Waspada penipuan",
+  "alt": "Ilustrasi \"Bantuan resmi tidak minta OTP\": Minta uang, Untuk menjamin bantuan; Minta kode OTP, Atau kata sandi; Minta foto dokumen, Lewat pesan pribadi.",
+  "caption": "Tanda yang perlu dicurigai saat ada tawaran bantuan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Minta uang",
+    "d": "Untuk menjamin bantuan",
+    "gambar": "a stranger asking for money from a doubtful woman"
+   },
+   {
+    "n": 2,
+    "h": "Minta kode OTP",
+    "d": "Atau kata sandi",
+    "gambar": "a hand covering a phone screen with a padlock"
+   },
+   {
+    "n": 3,
+    "h": "Minta foto dokumen",
+    "d": "Lewat pesan pribadi",
+    "gambar": "a doubtful woman looking at her phone with an identity card in hand"
+   }
+  ]
+ }
+]

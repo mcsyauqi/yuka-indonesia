@@ -1,0 +1,75 @@
+[
+ {
+  "id": "banding-adhd-mirip",
+  "setelah": "kemungkinan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Sama-sama tidak fokus, **sebabnya bisa lain**",
+  "sumber": "Yang ikut diperiksa",
+  "alt": "Ilustrasi \"Sama-sama tidak fokus, sebabnya bisa lain\": Kurang tidur, Mudah marah, sulit fokus; Pendengaran, Tidak menangkap instruksi; Penglihatan, Papan tulis buram; Cemas, Pikirannya penuh khawatir.",
+  "caption": "Kondisi yang perlu dipertimbangkan sebelum menyimpulkan ADHD.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurang tidur",
+    "d": "Mudah marah, sulit fokus",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hiperaktif-catat__1"
+   },
+   {
+    "n": 2,
+    "h": "Pendengaran",
+    "d": "Tidak menangkap instruksi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-beda__2"
+   },
+   {
+    "n": 3,
+    "h": "Penglihatan",
+    "d": "Papan tulis buram",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-materi__1"
+   },
+   {
+    "n": 4,
+    "h": "Cemas",
+    "d": "Pikirannya penuh khawatir",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tourette-syndrome-penyerta__2"
+   }
+  ]
+ },
+ {
+  "id": "banding-adhd-siap",
+  "setelah": "data",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Catatan kecil, **jawaban lebih cepat**",
+  "sumber": "Data untuk konsultasi",
+  "alt": "Ilustrasi \"Catatan kecil, jawaban lebih cepat\": Catat kejadian, Kapan, di mana, berapa lama; Tidur dan makan, Pola sehari-hari; Catatan guru, Bandingkan dengan rumah.",
+  "caption": "Yang disiapkan orang tua sebelum konsultasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat kejadian",
+    "d": "Kapan, di mana, berapa lama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-bahasa-evaluasi__1"
+   },
+   {
+    "n": 2,
+    "h": "Tidur dan makan",
+    "d": "Pola sehari-hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "obat-nonstimulan-urutan__3"
+   },
+   {
+    "n": 3,
+    "h": "Catatan guru",
+    "d": "Bandingkan dengan rumah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-abk-sebelum-masuk-sekolah-alur__6"
+   }
+  ]
+ }
+]

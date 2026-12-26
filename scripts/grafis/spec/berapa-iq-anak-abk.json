@@ -1,0 +1,60 @@
+[
+ {
+  "id": "iq-abk-angka",
+  "setelah": "mengapa",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Satu angka **tidak memuat satu anak**",
+  "sumber": "Yang tidak diukur tes IQ",
+  "alt": "Ilustrasi \"Satu angka tidak memuat satu anak\": Yang diukur, Penalaran dan pemecahan masalah; Yang tidak terlihat, Kreativitas dan ketekunan.",
+  "caption": "IQ mengukur kemampuan tertentu dalam kondisi standar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Yang diukur",
+    "d": "Penalaran dan pemecahan masalah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "diagnosis-adhd-proses__4"
+   },
+   {
+    "n": 2,
+    "h": "Yang tidak terlihat",
+    "d": "Kreativitas dan ketekunan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-apa__4"
+   }
+  ]
+ },
+ {
+  "id": "iq-abk-dukungan",
+  "setelah": "dukungan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dari angka ke **hal yang bisa dilakukan**",
+  "sumber": "Dari hasil ke dukungan",
+  "alt": "Ilustrasi \"Dari angka ke hal yang bisa dilakukan\": Hasil tes, Dijelaskan psikolog; Tujuan kecil, Yang bisa diamati; Dicoba bersama, Rumah dan sekolah.",
+  "caption": "Hasil pengukuran berarti jika diterjemahkan menjadi rencana dukungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hasil tes",
+    "d": "Dijelaskan psikolog",
+    "gambar": "psychologist explaining paper to mother and father"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan kecil",
+    "d": "Yang bisa diamati",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengukur-kemajuan-belajar-anak-disabilitas-intelektual-ranah__3"
+   },
+   {
+    "n": 3,
+    "h": "Dicoba bersama",
+    "d": "Rumah dan sekolah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "penyebab-autis-evaluasi__4"
+   }
+  ]
+ }
+]

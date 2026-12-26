@@ -1,0 +1,73 @@
+[
+ {
+  "id": "slb-singkatan-fungsi",
+  "setelah": "fungsi",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Di SLB juga belajar **naik angkot**",
+  "sumber": "Fungsi SLB",
+  "alt": "Ilustrasi \"Di SLB juga belajar naik angkot\": Akademik, Membaca, berhitung; Komunikasi, Isyarat, gambar, bicara; Kemandirian, Kegiatan sehari-hari; Sosial, Berteman dan bekerja sama.",
+  "caption": "Contoh fungsi SLB bagi peserta didik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akademik",
+    "d": "Membaca, berhitung",
+    "gambar": "a teacher helping three children in a small classroom"
+   },
+   {
+    "n": 2,
+    "h": "Komunikasi",
+    "d": "Isyarat, gambar, bicara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "slb-huruf__2"
+   },
+   {
+    "n": 3,
+    "h": "Kemandirian",
+    "d": "Kegiatan sehari-hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-usia__5"
+   },
+   {
+    "n": 4,
+    "h": "Sosial",
+    "d": "Berteman dan bekerja sama",
+    "gambar": "children with various disabilities playing together"
+   }
+  ]
+ },
+ {
+  "id": "slb-singkatan-nilai",
+  "setelah": "kunjungan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Datang dengan **daftar pertanyaan**",
+  "sumber": "Menilai SLB",
+  "alt": "Ilustrasi \"Datang dengan daftar pertanyaan\": Jenjangnya, Dari kelas berapa; Cara belajarnya, Lihat satu pelajaran; Keamanannya, Akses dan pengawasan.",
+  "caption": "Contoh hal yang ditanyakan sebelum mendaftar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jenjangnya",
+    "d": "Dari kelas berapa",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-adhd-usia-periksa__2"
+   },
+   {
+    "n": 2,
+    "h": "Cara belajarnya",
+    "d": "Lihat satu pelajaran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__4"
+   },
+   {
+    "n": 3,
+    "h": "Keamanannya",
+    "d": "Akses dan pengawasan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fasilitas-pendidikan-cek__3"
+   }
+  ]
+ }
+]

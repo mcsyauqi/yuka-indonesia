@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hipotonia-tanda",
+  "setelah": "tanda-hipotonia",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Terasa lunglai **saat digendong**",
+  "sumber": "Tanda untuk dokter",
+  "alt": "Ilustrasi \"Terasa lunglai saat digendong\": Seperti boneka kain, Lengan dan kaki terkulai; Kepala mudah jatuh, Kontrolnya lemah; Terlambat duduk, Dibanding tonggak usianya.",
+  "caption": "Contoh tanda pada bayi yang perlu disampaikan ke dokter. Hipotonia adalah gejala, bukan diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Seperti boneka kain",
+    "d": "Lengan dan kaki terkulai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-abk-balita__2"
+   },
+   {
+    "n": 2,
+    "h": "Kepala mudah jatuh",
+    "d": "Kontrolnya lemah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-kasar-usia__2"
+   },
+   {
+    "n": 3,
+    "h": "Terlambat duduk",
+    "d": "Dibanding tonggak usianya",
+    "gambar": "a baby leaning and falling while sitting on a mat"
+   }
+  ]
+ },
+ {
+  "id": "hipotonia-fisio",
+  "setelah": "apa-yang-dilakukan-fisioterapis",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Terapisnya melatih **orang tuanya juga**",
+  "sumber": "Yang dilakukan fisioterapis",
+  "alt": "Ilustrasi \"Terapisnya melatih orang tuanya juga\": Evaluasi, Gerak dan posisi; Ajari keluarga, Cara menggendong dan duduk; Latihan, Lewat permainan.",
+  "caption": "Gambaran kegiatan fisioterapi untuk anak hipotonia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Evaluasi",
+    "d": "Gerak dan posisi",
+    "gambar": "a physiotherapist checking a toddler sitting on a mat"
+   },
+   {
+    "n": 2,
+    "h": "Ajari keluarga",
+    "d": "Cara menggendong dan duduk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "di-dukungan__4"
+   },
+   {
+    "n": 3,
+    "h": "Latihan",
+    "d": "Lewat permainan",
+    "gambar": "a therapist and a small child playing with a big ball on a mat"
+   }
+  ]
+ }
+]

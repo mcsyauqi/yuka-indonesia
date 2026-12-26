@@ -1,0 +1,65 @@
+[
+ {
+  "id": "floor-time-ikut",
+  "setelah": "prinsip",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Anak yang memimpin, **kita yang menyusul**",
+  "sumber": "Mengikuti inisiatif anak",
+  "alt": "Ilustrasi \"Anak yang memimpin, kita yang menyusul\": Ikuti minatnya; Tambah sedikit (ucapan \"Wah, jalannya tertutup\"); Tunggu balasannya (ucapan \"Tabrak!\").",
+  "caption": "Contoh mengikuti minat anak lalu memperpanjang interaksinya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ikuti minatnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aba-floortime__2"
+   },
+   {
+    "n": 2,
+    "h": "Tambah sedikit",
+    "gambar": "a father putting a block in front of a toy car on floor with a boy",
+    "b": "\"Wah, **jalannya tertutup**\""
+   },
+   {
+    "n": 3,
+    "h": "Tunggu balasannya",
+    "gambar": "a boy laughing with a toy while father smiles beside him",
+    "b": "\"**Tabrak!**\""
+   }
+  ]
+ },
+ {
+  "id": "floor-time-siap",
+  "setelah": "cara",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Lantai, mainan, **dan waktu penuh**",
+  "sumber": "Menyiapkan sesi",
+  "alt": "Ilustrasi \"Lantai, mainan, dan waktu penuh\": Tempat aman, Tidak banyak gangguan; Mainan terbuka, Bola, buku, boneka; Hadir penuh, Ponsel disimpan.",
+  "caption": "Persiapan sebelum sesi floor time di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tempat aman",
+    "d": "Tidak banyak gangguan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fisioterapi-rumah-siap__3"
+   },
+   {
+    "n": 2,
+    "h": "Mainan terbuka",
+    "d": "Bola, buku, boneka",
+    "gambar": "(adegan yang sama)",
+    "adegan": "baca-monte-rumah__1"
+   },
+   {
+    "n": 3,
+    "h": "Hadir penuh",
+    "d": "Ponsel disimpan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-stimulasi__6"
+   }
+  ]
+ }
+]

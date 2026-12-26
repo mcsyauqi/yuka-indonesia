@@ -1,0 +1,68 @@
+[
+ {
+  "id": "abk-seperti-label",
+  "setelah": "bukan-label",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Namanya dulu, **baru kebutuhannya**",
+  "sumber": "ABK bukan label nilai",
+  "alt": "Ilustrasi \"Namanya dulu, baru kebutuhannya\": Hanya label, Yang terlihat keterbatasannya; Anak utuh, Punya minat dan kemampuan.",
+  "caption": "Anak lebih luas daripada kebutuhan khususnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hanya label",
+    "d": "Yang terlihat keterbatasannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peer-tutor-martabat__1"
+   },
+   {
+    "n": 2,
+    "h": "Anak utuh",
+    "d": "Punya minat dan kemampuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-ai-terampil__4"
+   }
+  ]
+ },
+ {
+  "id": "abk-seperti-amati",
+  "setelah": "asesmen",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Catat dulu, **jangan mendiagnosis**",
+  "sumber": "Mengenali kebutuhan anak",
+  "alt": "Ilustrasi \"Catat dulu, jangan mendiagnosis\": Amati, Di rumah, sekolah, tempat bermain; Catat kekuatannya, Kegiatan yang disukai; Diskusikan, Dengan guru dan dokter; Rancang dukungan, Dari hasil asesmen.",
+  "caption": "Pengamatan keluarga membantu profesional, tetapi bukan diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "d": "Di rumah, sekolah, tempat bermain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-waspada__1"
+   },
+   {
+    "n": 2,
+    "h": "Catat kekuatannya",
+    "d": "Kegiatan yang disukai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-rumah__4"
+   },
+   {
+    "n": 3,
+    "h": "Diskusikan",
+    "d": "Dengan guru dan dokter",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-keluarga__1"
+   },
+   {
+    "n": 4,
+    "h": "Rancang dukungan",
+    "d": "Dari hasil asesmen",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pcp-langkah__2"
+   }
+  ]
+ }
+]

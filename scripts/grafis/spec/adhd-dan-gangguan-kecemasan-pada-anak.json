@@ -1,0 +1,67 @@
+[
+ {
+  "id": "adhd-cemas-mirip",
+  "setelah": "tumpang",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Sama-sama **tidak fokus**, alasannya beda",
+  "sumber": "Gejala yang tumpang tindih",
+  "alt": "Ilustrasi \"Sama-sama tidak fokus, alasannya beda\": ADHD, Perhatian mudah berpindah; Kecemasan, Pikiran penuh rasa khawatir.",
+  "caption": "Gejala ADHD dan kecemasan bisa sulit dibedakan, karena itu penilaian profesional diperlukan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "ADHD",
+    "d": "Perhatian mudah berpindah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "executive-function-tanda__5"
+   },
+   {
+    "n": 2,
+    "h": "Kecemasan",
+    "d": "Pikiran penuh rasa khawatir",
+    "gambar": "a worried girl at desk with a dark scribble cloud above her head"
+   }
+  ]
+ },
+ {
+  "id": "adhd-cemas-rumah",
+  "setelah": "rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Hari yang **bisa ditebak** lebih tenang",
+  "sumber": "Strategi di rumah",
+  "alt": "Ilustrasi \"Hari yang bisa ditebak lebih tenang\": Jadwal harian, Rutinitas yang sama; Instruksi pendek, Satu per satu; Puji usahanya, Bukan hanya hasil; Dengarkan, Kekhawatirannya.",
+  "caption": "Langkah di rumah tidak menggantikan penanganan profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jadwal harian",
+    "d": "Rutinitas yang sama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jenis-dis-mental__3"
+   },
+   {
+    "n": 2,
+    "h": "Instruksi pendek",
+    "d": "Satu per satu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-langkah__2"
+   },
+   {
+    "n": 3,
+    "h": "Puji usahanya",
+    "d": "Bukan hanya hasil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengajar-disleksia-lancar__4"
+   },
+   {
+    "n": 4,
+    "h": "Dengarkan",
+    "d": "Kekhawatirannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mental-remaja-abk-rumah__1"
+   }
+  ]
+ }
+]

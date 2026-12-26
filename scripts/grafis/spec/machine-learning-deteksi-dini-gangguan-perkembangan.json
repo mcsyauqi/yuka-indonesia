@@ -1,0 +1,57 @@
+[
+ {
+  "id": "ml-deteksi-peran",
+  "setelah": "apa-itu",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Mesin memberi tanda, **dokter yang memutuskan**",
+  "sumber": "Batas teknologi",
+  "alt": "Ilustrasi \"Mesin memberi tanda, dokter yang memutuskan\": Komputer, Mencari pola dari data; Tenaga profesional, Melihat anaknya langsung.",
+  "caption": "Model komputer mengenali pola data. Diagnosis tetap dilakukan tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komputer",
+    "d": "Mencari pola dari data",
+    "gambar": "a computer screen showing simple dots and lines pattern"
+   },
+   {
+    "n": 2,
+    "h": "Tenaga profesional",
+    "d": "Melihat anaknya langsung",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-jadwal-pemantauan__4"
+   }
+  ]
+ },
+ {
+  "id": "ml-deteksi-waspada",
+  "setelah": "bantuan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Diagnosis instan? **Tutup aplikasinya**",
+  "sumber": "Tanda perlu waspada",
+  "alt": "Ilustrasi \"Diagnosis instan? Tutup aplikasinya\": Janji instan, Hasil dalam hitungan detik; Minta data sensitif, Tanpa penjelasan privasi; Mengganti dokter, Menyuruh berhenti konsultasi.",
+  "caption": "Ciri aplikasi yang perlu diwaspadai orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Janji instan",
+    "d": "Hasil dalam hitungan detik",
+    "gambar": "a father looking doubtful at a phone with an exclamation bubble"
+   },
+   {
+    "n": 2,
+    "h": "Minta data sensitif",
+    "d": "Tanpa penjelasan privasi",
+    "gambar": "a hand covering a phone screen with a padlock"
+   },
+   {
+    "n": 3,
+    "h": "Mengganti dokter",
+    "d": "Menyuruh berhenti konsultasi",
+    "gambar": "a mother choosing to walk to a doctor and leaving a phone on table"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "speech-delay-usia",
+  "setelah": "tanda",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Umur setahun **sudah ada tandanya**",
+  "sumber": "Tanda menurut usia",
+  "alt": "Ilustrasi \"Umur setahun sudah ada tandanya\": 0-12 bulan, Belum mengoceh; 12-24 bulan, Kata masih sangat sedikit; 24-36 bulan, Ucapan sulit dipahami.",
+  "caption": "Contoh tanda yang perlu diperiksakan. Hanya tenaga profesional yang dapat menilai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "0-12 bulan",
+    "d": "Belum mengoceh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-jendela-motorik-who__1"
+   },
+   {
+    "n": 2,
+    "h": "12-24 bulan",
+    "d": "Kata masih sangat sedikit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "macam-terapi-keluhan__1"
+   },
+   {
+    "n": 3,
+    "h": "24-36 bulan",
+    "d": "Ucapan sulit dipahami",
+    "gambar": "a toddler talking with mixed bubbles while mother looks confused"
+   }
+  ]
+ },
+ {
+  "id": "speech-delay-stimulasi",
+  "setelah": "penanganan",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Ajak ngobrol, **bukan kasih tontonan**",
+  "sumber": "Stimulasi di rumah",
+  "alt": "Ilustrasi \"Ajak ngobrol, bukan kasih tontonan\": Bacakan buku, Tunjuk gambarnya; Bernyanyi, Lagu yang diulang; Sebut namanya, Benda sehari-hari; Tunggu, Beri waktu menjawab.",
+  "caption": "Contoh stimulasi bahasa di rumah, melengkapi pemeriksaan profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bacakan buku",
+    "d": "Tunjuk gambarnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "speech-delay-latihan-rutinitas__6"
+   },
+   {
+    "n": 2,
+    "h": "Bernyanyi",
+    "d": "Lagu yang diulang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-regresif-langkah__5"
+   },
+   {
+    "n": 3,
+    "h": "Sebut namanya",
+    "d": "Benda sehari-hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "esdm-ranah__3"
+   },
+   {
+    "n": 4,
+    "h": "Tunggu",
+    "d": "Beri waktu menjawab",
+    "gambar": "(adegan yang sama)",
+    "adegan": "metode-prompt-tingkat__3"
+   }
+  ]
+ }
+]

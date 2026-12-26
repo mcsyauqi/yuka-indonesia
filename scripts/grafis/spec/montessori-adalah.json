@@ -1,0 +1,63 @@
+[
+ {
+  "id": "montessori-adalah-prinsip",
+  "setelah": "prinsip",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Raknya rendah, **anaknya bebas memilih**",
+  "sumber": "Prinsip Montessori",
+  "alt": "Ilustrasi \"Raknya rendah, anaknya bebas memilih\": Anak memilih, Kegiatan yang ia minati; Ruang yang disiapkan, Rapi dan terjangkau; Belajar sendiri, Guru mengamati.",
+  "caption": "Tiga prinsip dasar metode Montessori.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anak memilih",
+    "d": "Kegiatan yang ia minati",
+    "gambar": "a girl choosing a tray from a low shelf"
+   },
+   {
+    "n": 2,
+    "h": "Ruang yang disiapkan",
+    "d": "Rapi dan terjangkau",
+    "gambar": "a low shelf with a few wooden toys in trays"
+   },
+   {
+    "n": 3,
+    "h": "Belajar sendiri",
+    "d": "Guru mengamati",
+    "gambar": "a boy working on a mat while a teacher watches from behind"
+   }
+  ]
+ },
+ {
+  "id": "montessori-adalah-rumah",
+  "setelah": "di-rumah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tidak perlu beli **alat mahal**",
+  "sumber": "Mulai di rumah",
+  "alt": "Ilustrasi \"Tidak perlu beli alat mahal\": Rak rendah, Beberapa pilihan saja; Ajak pekerjaan rumah, Menuang, menyapu; Tunggu, Biarkan ia selesai.",
+  "caption": "Menerapkan prinsip Montessori dengan benda yang ada di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rak rendah",
+    "d": "Beberapa pilihan saja",
+    "gambar": "a mother placing trays on a low shelf"
+   },
+   {
+    "n": 2,
+    "h": "Ajak pekerjaan rumah",
+    "d": "Menuang, menyapu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ajar-mandiri-pecah__3"
+   },
+   {
+    "n": 3,
+    "h": "Tunggu",
+    "d": "Biarkan ia selesai",
+    "gambar": "a mother waiting while a girl puts on her shoes"
+   }
+  ]
+ }
+]

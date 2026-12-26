@@ -1,0 +1,74 @@
+[
+ {
+  "id": "rubrik-abk-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tentukan dulu **apa yang dinilai**",
+  "sumber": "Menyusun rubrik",
+  "alt": "Ilustrasi \"Tentukan dulu apa yang dinilai\": Kondisi awal, Lihat hasil asesmen; Pilih aspek, Yang bisa diamati; Tulis tingkatannya, Dari dibantu sampai mandiri; Pakai dan tinjau, Bersama guru pendamping.",
+  "caption": "Langkah ringkas menyusun rubrik penilaian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kondisi awal",
+    "d": "Lihat hasil asesmen",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-penting-hambatan__3"
+   },
+   {
+    "n": 2,
+    "h": "Pilih aspek",
+    "d": "Yang bisa diamati",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__3"
+   },
+   {
+    "n": 3,
+    "h": "Tulis tingkatannya",
+    "d": "Dari dibantu sampai mandiri",
+    "gambar": "a teacher drawing three steps on a paper"
+   },
+   {
+    "n": 4,
+    "h": "Pakai dan tinjau",
+    "d": "Bersama guru pendamping",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pcp-langkah__2"
+   }
+  ]
+ },
+ {
+  "id": "rubrik-abk-cara",
+  "setelah": "akomodasi",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tujuannya sama, **cara menjawabnya boleh beda**",
+  "sumber": "Menyesuaikan penilaian",
+  "alt": "Ilustrasi \"Tujuannya sama, cara menjawabnya boleh beda\": Lisan, Guru mendengarkan; Praktik, Menunjukkan langsung; Gambar, Memilih atau menunjuk.",
+  "caption": "Contoh menyesuaikan cara penilaian tanpa mengubah tujuannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lisan",
+    "d": "Guru mendengarkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-istilah__1"
+   },
+   {
+    "n": 2,
+    "h": "Praktik",
+    "d": "Menunjukkan langsung",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-akademik-beda__1"
+   },
+   {
+    "n": 3,
+    "h": "Gambar",
+    "d": "Memilih atau menunjuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimming-langkah-aman__3"
+   }
+  ]
+ }
+]

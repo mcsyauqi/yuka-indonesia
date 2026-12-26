@@ -1,0 +1,66 @@
+[
+ {
+  "id": "hs-adalah-bentuk",
+  "setelah": "bentuk-dan-model-belajar",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Rumahnya satu, **bentuknya banyak**",
+  "sumber": "Bentuk homeschooling",
+  "alt": "Ilustrasi \"Rumahnya satu, bentuknya banyak\": Satu keluarga, Orang tua mendampingi; Beberapa keluarga, Bergantian mengajar; Komunitas, Kelas kecil bersama.",
+  "caption": "Bentuk belajar homeschooling menurut siapa yang belajar bersama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Satu keluarga",
+    "d": "Orang tua mendampingi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-jalur__1"
+   },
+   {
+    "n": 2,
+    "h": "Beberapa keluarga",
+    "d": "Bergantian mengajar",
+    "gambar": "two mothers and three children learning at a table"
+   },
+   {
+    "n": 3,
+    "h": "Komunitas",
+    "d": "Kelas kecil bersama",
+    "gambar": "a small group of children studying with a tutor at home"
+   }
+  ]
+ },
+ {
+  "id": "hs-adalah-mulai",
+  "setelah": "cara-memulai-30-hari",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Satu bulan pertama **untuk mengenal ritmenya**",
+  "sumber": "Memulai 30 hari",
+  "alt": "Ilustrasi \"Satu bulan pertama untuk mengenal ritmenya\": Amati anak, Kapan paling siap belajar; Coba jadwal, Pendek dan luwes; Tinjau, Apa yang diubah.",
+  "caption": "Gambaran memulai homeschooling secara bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati anak",
+    "d": "Kapan paling siap belajar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-mulai__1"
+   },
+   {
+    "n": 2,
+    "h": "Coba jadwal",
+    "d": "Pendek dan luwes",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dukungan-keluarga-peran__1"
+   },
+   {
+    "n": 3,
+    "h": "Tinjau",
+    "d": "Apa yang diubah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__4"
+   }
+  ]
+ }
+]

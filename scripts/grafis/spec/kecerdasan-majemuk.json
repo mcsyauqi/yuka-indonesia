@@ -1,0 +1,73 @@
+[
+ {
+  "id": "kecerdasan-majemuk-jenis",
+  "setelah": "9-jenis",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Pintarnya **tidak satu macam**",
+  "sumber": "Contoh jenis kecerdasan",
+  "alt": "Ilustrasi \"Pintarnya tidak satu macam\": Linguistik, Kata dan cerita; Musikal, Nada dan irama; Kinestetik, Gerak tubuh; Naturalistik, Tumbuhan dan hewan.",
+  "caption": "Empat contoh dari sembilan jenis kecerdasan menurut Howard Gardner.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Linguistik",
+    "d": "Kata dan cerita",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bi-abk-tahapan__6"
+   },
+   {
+    "n": 2,
+    "h": "Musikal",
+    "d": "Nada dan irama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-disabilitas-internasional-ide-kegiatan__3"
+   },
+   {
+    "n": 3,
+    "h": "Kinestetik",
+    "d": "Gerak tubuh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "seni-disabilitas-ide__4"
+   },
+   {
+    "n": 4,
+    "h": "Naturalistik",
+    "d": "Tumbuhan dan hewan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adhd-singkatan-huruf__1"
+   }
+  ]
+ },
+ {
+  "id": "kecerdasan-majemuk-kenali",
+  "setelah": "identifikasi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Lihat apa yang **dilakukannya tanpa disuruh**",
+  "sumber": "Mengenali minat anak",
+  "alt": "Ilustrasi \"Lihat apa yang dilakukannya tanpa disuruh\": Amati, Saat ia bebas memilih; Tawarkan, Kegiatan yang beragam; Dukung, Beri waktu dan alatnya.",
+  "caption": "Cara mengenali kecenderungan anak dari kegiatan sehari-hari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "d": "Saat ia bebas memilih",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-slb-pilih__1"
+   },
+   {
+    "n": 2,
+    "h": "Tawarkan",
+    "d": "Kegiatan yang beragam",
+    "gambar": "a father offering a ball and a paint set to a boy"
+   },
+   {
+    "n": 3,
+    "h": "Dukung",
+    "d": "Beri waktu dan alatnya",
+    "gambar": "a girl painting while mother smiles beside her"
+   }
+  ]
+ }
+]

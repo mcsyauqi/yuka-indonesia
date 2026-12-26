@@ -1,0 +1,75 @@
+[
+ {
+  "id": "sensorik-beda",
+  "setelah": "pola",
+  "tata": "belah4",
+  "tema": "lavender",
+  "judul": "Suara yang sama, **rasanya beda**",
+  "sumber": "Pola respons",
+  "alt": "Ilustrasi \"Suara yang sama, rasanya beda\": Sangat terganggu, Menutup telinga; Kurang menyadari, Tidak menoleh; Mencari gerakan, Berputar, melompat; Menghindari tekstur, Menolak lengket.",
+  "caption": "Contoh respons terhadap rangsangan. Pola ini dipahami, bukan dijadikan daftar diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sangat terganggu",
+    "d": "Menutup telinga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "picky-eater-alasan__4"
+   },
+   {
+    "n": 2,
+    "h": "Kurang menyadari",
+    "d": "Tidak menoleh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-tanda__1"
+   },
+   {
+    "n": 3,
+    "h": "Mencari gerakan",
+    "d": "Berputar, melompat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "contoh-mk-adaptasi__4"
+   },
+   {
+    "n": 4,
+    "h": "Menghindari tekstur",
+    "d": "Menolak lengket",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sensory-diet-catat__2"
+   }
+  ]
+ },
+ {
+  "id": "sensorik-atur",
+  "setelah": "dukungan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Ubah ruangannya dulu, **bukan memaksa anaknya**",
+  "sumber": "Penyesuaian lingkungan",
+  "alt": "Ilustrasi \"Ubah ruangannya dulu, bukan memaksa anaknya\": Kurangi suara, Matikan yang tidak perlu; Beri pilihan, Mau yang mana; Sediakan jeda, Tempat menepi.",
+  "caption": "Contoh penyesuaian yang mengikuti pilihan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurangi suara",
+    "d": "Matikan yang tidak perlu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-ai-rumah__3"
+   },
+   {
+    "n": 2,
+    "h": "Beri pilihan",
+    "d": "Mau yang mana",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-review-20261009__3"
+   },
+   {
+    "n": 3,
+    "h": "Sediakan jeda",
+    "d": "Tempat menepi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-autis-nyata__3"
+   }
+  ]
+ }
+]

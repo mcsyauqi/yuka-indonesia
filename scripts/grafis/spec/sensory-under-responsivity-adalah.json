@@ -1,0 +1,66 @@
+[
+ {
+  "id": "under-contoh",
+  "setelah": "contoh",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Dipanggil diam, **belum tentu tidak peduli**",
+  "sumber": "Contoh perilaku",
+  "alt": "Ilustrasi \"Dipanggil diam, belum tentu tidak peduli\": Tidak menoleh, Saat dipanggil; Tidak terasa, Sisa makanan di wajah; Terlihat lambat, Perlu waktu lebih lama.",
+  "caption": "Contoh pola respons yang lambat. Pendengaran dan kondisi lain tetap perlu diperiksa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidak menoleh",
+    "d": "Saat dipanggil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-regresif-pembeda__1"
+   },
+   {
+    "n": 2,
+    "h": "Tidak terasa",
+    "d": "Sisa makanan di wajah",
+    "gambar": "a boy with food on his cheek who does not notice"
+   },
+   {
+    "n": 3,
+    "h": "Terlihat lambat",
+    "d": "Perlu waktu lebih lama",
+    "gambar": "a boy sitting quietly while other children move"
+   }
+  ]
+ },
+ {
+  "id": "under-bantu",
+  "setelah": "rumah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Matikan TV, **baru panggil namanya**",
+  "sumber": "Dukungan di rumah",
+  "alt": "Ilustrasi \"Matikan TV, baru panggil namanya\": Kurangi suara, Latar yang tenang; Dekati, Di depan wajahnya; Tunggu, Beri waktu merespons.",
+  "caption": "Perubahan sederhana sebelum memberi instruksi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurangi suara",
+    "d": "Latar yang tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-sensory-20261009__2"
+   },
+   {
+    "n": 2,
+    "h": "Dekati",
+    "d": "Di depan wajahnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-emosional-kalimat__2"
+   },
+   {
+    "n": 3,
+    "h": "Tunggu",
+    "d": "Beri waktu merespons",
+    "gambar": "(adegan yang sama)",
+    "adegan": "metode-prompt-tingkat__3"
+   }
+  ]
+ }
+]

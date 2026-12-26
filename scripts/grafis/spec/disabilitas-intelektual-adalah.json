@@ -1,0 +1,72 @@
+[
+ {
+  "id": "di-adalah-adaptif",
+  "setelah": "pengertian",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Bukan cuma **nilai pelajaran**",
+  "sumber": "Perilaku adaptif",
+  "alt": "Ilustrasi \"Bukan cuma nilai pelajaran\": Belajar, Butuh waktu dan contoh; Bergaul, Memahami aturan main; Merawat diri, Makan, mandi, berpakaian; Mengatur uang, Belanja kecil.",
+  "caption": "Disabilitas intelektual dinilai dari fungsi intelektual dan perilaku adaptif, bukan skor IQ saja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belajar",
+    "d": "Butuh waktu dan contoh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-pilihan__2"
+   },
+   {
+    "n": 2,
+    "h": "Bergaul",
+    "d": "Memahami aturan main",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengukur-kemajuan-belajar-anak-disabilitas-intelektual-ranah__2"
+   },
+   {
+    "n": 3,
+    "h": "Merawat diri",
+    "d": "Makan, mandi, berpakaian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tunagrahita-tingkat-ranah__3"
+   },
+   {
+    "n": 4,
+    "h": "Mengatur uang",
+    "d": "Belanja kecil",
+    "gambar": "a girl with Down syndrome paying at a small shop"
+   }
+  ]
+ },
+ {
+  "id": "di-adalah-dukungan",
+  "setelah": "klasifikasi",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Dukungannya yang **diukur**, bukan anaknya",
+  "sumber": "Tingkat dukungan",
+  "alt": "Ilustrasi \"Dukungannya yang diukur, bukan anaknya\": Sewaktu-waktu, Saat ada perubahan; Terbatas, Untuk kegiatan tertentu; Terus-menerus, Setiap hari.",
+  "caption": "Klasifikasi menurut tingkat dukungan yang dibutuhkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sewaktu-waktu",
+    "d": "Saat ada perubahan",
+    "gambar": "a teacher briefly helping a teenage boy with Down syndrome"
+   },
+   {
+    "n": 2,
+    "h": "Terbatas",
+    "d": "Untuk kegiatan tertentu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "intelektual-pilihan__1"
+   },
+   {
+    "n": 3,
+    "h": "Terus-menerus",
+    "d": "Setiap hari",
+    "gambar": "a caregiver helping a young man in a wheelchair eat"
+   }
+  ]
+ }
+]

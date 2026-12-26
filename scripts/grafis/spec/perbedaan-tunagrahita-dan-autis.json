@@ -1,0 +1,61 @@
+[
+ {
+  "id": "beda-grahita-autis",
+  "setelah": "tabel",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang satu belajar pelan, **yang satu berbeda cara**",
+  "sumber": "Perbedaan ringkas",
+  "alt": "Ilustrasi \"Yang satu belajar pelan, yang satu berbeda cara\": Disabilitas intelektual, Kemampuan belajar dan adaptif; Autisme, Komunikasi sosial dan pola perilaku.",
+  "caption": "Gambaran umum untuk memahami istilah, bukan daftar diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Disabilitas intelektual",
+    "d": "Kemampuan belajar dan adaptif",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kurikulum-fungsional-ranah__1"
+   },
+   {
+    "n": 2,
+    "h": "Autisme",
+    "d": "Komunikasi sosial dan pola perilaku",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-level-dua-area__2"
+   }
+  ]
+ },
+ {
+  "id": "beda-grahita-autis-nilai",
+  "setelah": "asesmen",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tidak cukup **satu tes, satu kunjungan**",
+  "sumber": "Cara profesional menilai",
+  "alt": "Ilustrasi \"Tidak cukup satu tes, satu kunjungan\": Riwayat, Perkembangan sejak kecil; Pengamatan, Cara berkomunikasi; Tes, Kecerdasan dan kemandirian.",
+  "caption": "Tahap yang dilakukan tim profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Riwayat",
+    "d": "Perkembangan sejak kecil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mental-remaja-abk-rumah__4"
+   },
+   {
+    "n": 2,
+    "h": "Pengamatan",
+    "d": "Cara berkomunikasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-slb-pilih__1"
+   },
+   {
+    "n": 3,
+    "h": "Tes",
+    "d": "Kecerdasan dan kemandirian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-williams-langkah__5"
+   }
+  ]
+ }
+]

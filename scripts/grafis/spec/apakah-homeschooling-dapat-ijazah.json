@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ijazah-hs-paket",
+  "setelah": "mengenal-paket-a,-b,-dan-c",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Tiga anak tangga, **tiga ijazah**",
+  "sumber": "Paket A, B, dan C",
+  "alt": "Ilustrasi \"Tiga anak tangga, tiga ijazah\": Paket A, Setara SD; Paket B, Setara SMP; Paket C, Setara SMA.",
+  "caption": "Jenjang pendidikan kesetaraan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Paket A",
+    "d": "Setara SD",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-jenjang__2"
+   },
+   {
+    "n": 2,
+    "h": "Paket B",
+    "d": "Setara SMP",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-jenjang__3"
+   },
+   {
+    "n": 3,
+    "h": "Paket C",
+    "d": "Setara SMA",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-jenjang__4"
+   }
+  ]
+ },
+ {
+  "id": "ijazah-hs-cek",
+  "setelah": "memilih-pkbm-atau-pendamping",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tanya dulu, **baru daftar**",
+  "sumber": "Memilih lembaga",
+  "alt": "Ilustrasi \"Tanya dulu, baru daftar\": Status lembaga, Terdaftar resmi; Data anak, Tercatat di jalur yang jelas; Jadwal asesmen, Dan dokumennya; Simpan rapor, Semua bukti belajar.",
+  "caption": "Hal yang ditanyakan sebelum mendaftar ke PKBM.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Status lembaga",
+    "d": "Terdaftar resmi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kartu-dis-lacak__1"
+   },
+   {
+    "n": 2,
+    "h": "Data anak",
+    "d": "Tercatat di jalur yang jelas",
+    "gambar": "an officer writing on a form at desk with a boy and father"
+   },
+   {
+    "n": 3,
+    "h": "Jadwal asesmen",
+    "d": "Dan dokumennya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kartu-dis-lacak__3"
+   },
+   {
+    "n": 4,
+    "h": "Simpan rapor",
+    "d": "Semua bukti belajar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pdd-dokumen__2"
+   }
+  ]
+ }
+]

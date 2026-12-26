@@ -1,0 +1,68 @@
+[
+ {
+  "id": "cemas-anak-tubuh",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Bukan bilang takut, **tapi sakit perut**",
+  "sumber": "Tanda yang diperhatikan",
+  "alt": "Ilustrasi \"Bukan bilang takut, tapi sakit perut\": Sakit perut, Terutama di pagi hari; Sulit tidur, Atau mimpi buruk; Menempel, Tidak mau ditinggal; Murung, Menarik diri.",
+  "caption": "Anak kecil sering menunjukkan cemas lewat tubuh dan perilaku.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sakit perut",
+    "d": "Terutama di pagi hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pica-wajar__4"
+   },
+   {
+    "n": 2,
+    "h": "Sulit tidur",
+    "d": "Atau mimpi buruk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ptsd-anak-gejala__1"
+   },
+   {
+    "n": 3,
+    "h": "Menempel",
+    "d": "Tidak mau ditinggal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ptsd-anak-gejala__2"
+   },
+   {
+    "n": 4,
+    "h": "Murung",
+    "d": "Menarik diri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tunalaras-dua__2"
+   }
+  ]
+ },
+ {
+  "id": "cemas-anak-wajar",
+  "setelah": "pengertian",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Takutnya lewat, **atau menetap**",
+  "sumber": "Wajar dan perlu bantuan",
+  "alt": "Ilustrasi \"Takutnya lewat, atau menetap\": Wajar, Reda setelah ditenangkan; Perlu bantuan, Mengganggu sekolah dan tidur.",
+  "caption": "Semua anak pernah takut. Yang menetap dan mengganggu kegiatan perlu dibicarakan dengan tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Wajar",
+    "d": "Reda setelah ditenangkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ptsd-anak-rumah__2"
+   },
+   {
+    "n": 2,
+    "h": "Perlu bantuan",
+    "d": "Mengganggu sekolah dan tidur",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ptsd-anak-kapan__2"
+   }
+  ]
+ }
+]

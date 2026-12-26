@@ -1,0 +1,68 @@
+[
+ {
+  "id": "slb-adalah-program",
+  "setelah": "kurikulum",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Bukan hanya **pelajaran di buku**",
+  "sumber": "Program di SLB",
+  "alt": "Ilustrasi \"Bukan hanya pelajaran di buku\": Akademik, Membaca dan berhitung; Kekhususan, Sesuai hambatannya; Vokasi, Keterampilan kerja.",
+  "caption": "Tiga kelompok program di SLB yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Akademik",
+    "d": "Membaca dan berhitung",
+    "gambar": "(adegan yang sama)",
+    "adegan": "multisensori-sesi__1"
+   },
+   {
+    "n": 2,
+    "h": "Kekhususan",
+    "d": "Sesuai hambatannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "disabilitas-ragam__4"
+   },
+   {
+    "n": 3,
+    "h": "Vokasi",
+    "d": "Keterampilan kerja",
+    "gambar": "(adegan yang sama)",
+    "adegan": "intelektual-target__4"
+   }
+  ]
+ },
+ {
+  "id": "slb-adalah-pilih",
+  "setelah": "memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Kunjungi **lebih dari satu**",
+  "sumber": "Memilih SLB",
+  "alt": "Ilustrasi \"Kunjungi lebih dari satu\": Asesmen anak, Kebutuhannya apa; Kunjungi sekolah, Lihat kelasnya; Tanya gurunya, Program dan pengalaman.",
+  "caption": "Langkah memilih SLB.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen anak",
+    "d": "Kebutuhannya apa",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-akademik-beda__2"
+   },
+   {
+    "n": 2,
+    "h": "Kunjungi sekolah",
+    "d": "Lihat kelasnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__4"
+   },
+   {
+    "n": 3,
+    "h": "Tanya gurunya",
+    "d": "Program dan pengalaman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mutisme-selektif-tangga__5"
+   }
+  ]
+ }
+]

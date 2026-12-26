@@ -1,0 +1,73 @@
+[
+ {
+  "id": "biaya-abk-rumus",
+  "setelah": "hitung",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tarif sekali datang **belum cerita sebulan**",
+  "sumber": "Memperkirakan biaya bulanan",
+  "alt": "Ilustrasi \"Tarif sekali datang belum cerita sebulan\": Tindakan, Semua yang dilakukan hari itu; Pendaftaran, Tiap kali datang; Kali kunjungan, Dalam sebulan.",
+  "caption": "Perkiraan biaya per bulan = tarif semua tindakan dalam satu kunjungan ditambah pendaftaran, dikali jumlah kunjungan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tindakan",
+    "d": "Semua yang dilakukan hari itu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-evaluasi__3"
+   },
+   {
+    "n": 2,
+    "h": "Pendaftaran",
+    "d": "Tiap kali datang",
+    "gambar": "a woman paying at a clinic counter"
+   },
+   {
+    "n": 3,
+    "h": "Kali kunjungan",
+    "d": "Dalam sebulan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "obat-nonstimulan-urutan__2"
+   }
+  ]
+ },
+ {
+  "id": "biaya-abk-hemat",
+  "setelah": "hemat",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Biayanya keluar, **hasilnya dijaga**",
+  "sumber": "Agar biaya tidak sia-sia",
+  "alt": "Ilustrasi \"Biayanya keluar, hasilnya dijaga\": Mulai dari asesmen, Terapinya tepat sasaran; Rincian tertulis, Minta sebelum mulai; Latihan di rumah, Melanjutkan sesi; Catat kemajuan, Untuk evaluasi.",
+  "caption": "Cara menjaga program terapi tetap berguna.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mulai dari asesmen",
+    "d": "Terapinya tepat sasaran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "obat-nonstimulan-urutan__1"
+   },
+   {
+    "n": 2,
+    "h": "Rincian tertulis",
+    "d": "Minta sebelum mulai",
+    "gambar": "a hand holding paper with a list beside coins"
+   },
+   {
+    "n": 3,
+    "h": "Latihan di rumah",
+    "d": "Melanjutkan sesi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "review-autis-hasil__1"
+   },
+   {
+    "n": 4,
+    "h": "Catat kemajuan",
+    "d": "Untuk evaluasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-bahasa-evaluasi__1"
+   }
+  ]
+ }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "abd-sekolah-jarak",
+  "setelah": "kelas",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Alatnya menyala, **jaraknya tetap berpengaruh**",
+  "sumber": "Posisi di kelas",
+  "alt": "Ilustrasi \"Alatnya menyala, jaraknya tetap berpengaruh\": Jauh dan bising, Suara guru tenggelam; Dekat dan tenang, Wajah guru terlihat.",
+  "caption": "Alat bantu dengar bekerja paling baik ketika sumber suara dekat dan suasana tidak bising.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jauh dan bising",
+    "d": "Suara guru tenggelam",
+    "gambar": "a girl with hearing aid sitting at the back of noisy classroom"
+   },
+   {
+    "n": 2,
+    "h": "Dekat dan tenang",
+    "d": "Wajah guru terlihat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-dukung__2"
+   }
+  ]
+ },
+ {
+  "id": "abd-sekolah-cek",
+  "setelah": "cek",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Satu menit cek, **seharian mendengar**",
+  "sumber": "Cek harian",
+  "alt": "Ilustrasi \"Satu menit cek, seharian mendengar\": Lihat luarnya, Tidak retak atau basah; Cetakan bersih, Bebas kotoran; Baterai cukup, Terisi atau baru; Pasang dan coba, Panggil namanya.",
+  "caption": "Pengecekan singkat sebelum alat dipakai, sesuai cara yang diajarkan audiolog.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lihat luarnya",
+    "d": "Tidak retak atau basah",
+    "gambar": "a hand holding a small hearing aid under a lamp"
+   },
+   {
+    "n": 2,
+    "h": "Cetakan bersih",
+    "d": "Bebas kotoran",
+    "gambar": "a hand wiping a hearing aid ear mold with a soft cloth"
+   },
+   {
+    "n": 3,
+    "h": "Baterai cukup",
+    "d": "Terisi atau baru",
+    "gambar": "a small hearing aid beside round button batteries"
+   },
+   {
+    "n": 4,
+    "h": "Pasang dan coba",
+    "d": "Panggil namanya",
+    "gambar": "mother talking face to face with a boy with hearing aid"
+   }
+  ]
+ }
+]

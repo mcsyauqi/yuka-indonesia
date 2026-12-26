@@ -1,0 +1,64 @@
+[
+ {
+  "id": "selfcare-ortu-dasar",
+  "setelah": "asesmen",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Yang merawat **juga perlu dirawat**",
+  "sumber": "Kebutuhan dasar",
+  "alt": "Ilustrasi \"Yang merawat juga perlu dirawat\": Tidur, Bergantian menjaga; Makan, Bukan sisa piring anak; Waktu sendiri, Walau sebentar; Teman bicara, Yang mau mendengar.",
+  "caption": "Kebutuhan dasar orang tua yang perlu dicek.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tidur",
+    "d": "Bergantian menjaga",
+    "gambar": "a mother sleeping while father holds the child"
+   },
+   {
+    "n": 2,
+    "h": "Makan",
+    "d": "Bukan sisa piring anak",
+    "gambar": "a mother eating a warm meal at a table"
+   },
+   {
+    "n": 3,
+    "h": "Waktu sendiri",
+    "d": "Walau sebentar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gdd-autis-menunggu__4"
+   },
+   {
+    "n": 4,
+    "h": "Teman bicara",
+    "d": "Yang mau mendengar",
+    "gambar": "two mothers talking warmly with cups of tea"
+   }
+  ]
+ },
+ {
+  "id": "selfcare-ortu-minta",
+  "setelah": "rumah",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "\"Tolong dong\" **terlalu umum**",
+  "sumber": "Meminta bantuan",
+  "alt": "Ilustrasi \"\"Tolong dong\" terlalu umum\": Terlalu umum, Orang lain bingung; Spesifik, Siapa, apa, jam berapa.",
+  "caption": "Permintaan yang spesifik lebih mudah dipenuhi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu umum",
+    "d": "Orang lain bingung",
+    "gambar": "a tired mother sighing and a father looking confused"
+   },
+   {
+    "n": 2,
+    "h": "Spesifik",
+    "d": "Siapa, apa, jam berapa",
+    "gambar": "(adegan yang sama)",
+    "adegan": "conduct-disorder-langkah__1"
+   }
+  ]
+ }
+]

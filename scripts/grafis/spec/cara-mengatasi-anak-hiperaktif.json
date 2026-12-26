@@ -1,0 +1,65 @@
+[
+ {
+  "id": "atasi-hiper-instruksi",
+  "setelah": "instruksi",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Pendek, dekat, **satu saja**",
+  "sumber": "Memberi instruksi",
+  "alt": "Ilustrasi \"Pendek, dekat, satu saja\": Dekati dulu; Tunggu (ucapan \"...\"); Puji yang spesifik.",
+  "caption": "Contoh memberi instruksi singkat lalu memuji perilaku yang tepat.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dekati dulu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "social-skills-rumah-prinsip__1"
+   },
+   {
+    "n": 2,
+    "h": "Tunggu",
+    "gambar": "a boy putting toy cars into a box while father waits",
+    "b": "\"...\""
+   },
+   {
+    "n": 3,
+    "h": "Puji yang spesifik",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-stimulasi__5"
+   }
+  ]
+ },
+ {
+  "id": "atasi-hiper-meledak",
+  "setelah": "emosi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Suaranya turun, **bukan ikut naik**",
+  "sumber": "Saat anak meledak",
+  "alt": "Ilustrasi \"Suaranya turun, bukan ikut naik\": Aman dulu, Jauhkan benda berbahaya; Turunkan suara, Kalimat sangat pendek; Beri tempat, Dan waktu untuk tenang.",
+  "caption": "Langkah ketika anak menangis, berteriak, atau sulit berhenti.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Aman dulu",
+    "d": "Jauhkan benda berbahaya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stres-orang-tua-cepat__1"
+   },
+   {
+    "n": 2,
+    "h": "Turunkan suara",
+    "d": "Kalimat sangat pendek",
+    "gambar": "(adegan yang sama)",
+    "adegan": "playground-kewalahan__3"
+   },
+   {
+    "n": 3,
+    "h": "Beri tempat",
+    "d": "Dan waktu untuk tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__3"
+   }
+  ]
+ }
+]

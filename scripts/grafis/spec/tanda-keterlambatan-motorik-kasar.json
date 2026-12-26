@@ -1,0 +1,73 @@
+[
+ {
+  "id": "telat-kasar-tanda",
+  "setelah": "segera",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Terlalu lemas, **atau terlalu kaku**",
+  "sumber": "Yang segera diperiksa",
+  "alt": "Ilustrasi \"Terlalu lemas, atau terlalu kaku\": Lemas, Kepala sulit ditahan; Kaku, Tungkai sulit ditekuk; Kemampuan hilang, Dulu bisa, kini tidak.",
+  "caption": "Contoh tanda yang perlu segera diperiksakan ke dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lemas",
+    "d": "Kepala sulit ditahan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-kasar-usia__2"
+   },
+   {
+    "n": 2,
+    "h": "Kaku",
+    "d": "Tungkai sulit ditekuk",
+    "gambar": "a baby lying with stiff straight legs"
+   },
+   {
+    "n": 3,
+    "h": "Kemampuan hilang",
+    "d": "Dulu bisa, kini tidak",
+    "gambar": "a worried mother beside a toddler sitting who used to walk"
+   }
+  ]
+ },
+ {
+  "id": "telat-kasar-rumah",
+  "setelah": "rumah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Beri lantai, **bukan sesi latihan**",
+  "sumber": "Dukungan di rumah",
+  "alt": "Ilustrasi \"Beri lantai, bukan sesi latihan\": Tengkurap, Saat bangun dan diawasi; Meraih, Mainan agak jauh; Berpegangan, Perabot yang kokoh; Bermain luar, Tanah datar.",
+  "caption": "Kesempatan bergerak sehari-hari, mengikuti saran tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tengkurap",
+    "d": "Saat bangun dan diawasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-usia__1"
+   },
+   {
+    "n": 2,
+    "h": "Meraih",
+    "d": "Mainan agak jauh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-jendela-motorik-who__3"
+   },
+   {
+    "n": 3,
+    "h": "Berpegangan",
+    "d": "Perabot yang kokoh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "telat-jalan-walker__2"
+   },
+   {
+    "n": 4,
+    "h": "Bermain luar",
+    "d": "Tanah datar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-regresif-kemampuan__3"
+   }
+  ]
+ }
+]

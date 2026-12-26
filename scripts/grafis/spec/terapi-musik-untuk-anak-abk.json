@@ -1,0 +1,75 @@
+[
+ {
+  "id": "musik-abk-aktivitas",
+  "setelah": "aktivitas",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Lagunya berhenti, **anaknya melanjutkan**",
+  "sumber": "Aktivitas dalam sesi",
+  "alt": "Ilustrasi \"Lagunya berhenti, anaknya melanjutkan\": Bernyanyi dengan jeda, Anak mengisi suara; Bergiliran, Menabuh bergantian; Bergerak, Mengikuti irama; Memilih lagu, Menunjuk gambarnya.",
+  "caption": "Contoh aktivitas dalam sesi terapi musik.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bernyanyi dengan jeda",
+    "d": "Anak mengisi suara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "nmt-abk-teknik__3"
+   },
+   {
+    "n": 2,
+    "h": "Bergiliran",
+    "d": "Menabuh bergantian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-musik-adhd-rumah__4"
+   },
+   {
+    "n": 3,
+    "h": "Bergerak",
+    "d": "Mengikuti irama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "seni-disabilitas-ide__4"
+   },
+   {
+    "n": 4,
+    "h": "Memilih lagu",
+    "d": "Menunjuk gambarnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "cp-athetoid-dukungan__1"
+   }
+  ]
+ },
+ {
+  "id": "musik-abk-rumah",
+  "setelah": "rumah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Lima menit, **volumenya pelan**",
+  "sumber": "Musik di rumah",
+  "alt": "Ilustrasi \"Lima menit, volumenya pelan\": Tunggu siap, Anak tidak sedang lelah; Mulai pelan, Lagu yang dikenal; Berhenti bila tak nyaman, Beri tempat tenang.",
+  "caption": "Rutinitas musik singkat yang aman di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tunggu siap",
+    "d": "Anak tidak sedang lelah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "social-story-langkah__6"
+   },
+   {
+    "n": 2,
+    "h": "Mulai pelan",
+    "d": "Lagu yang dikenal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "playground-kewalahan__3"
+   },
+   {
+    "n": 3,
+    "h": "Berhenti bila tak nyaman",
+    "d": "Beri tempat tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__3"
+   }
+  ]
+ }
+]

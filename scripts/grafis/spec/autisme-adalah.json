@@ -1,0 +1,82 @@
+[
+ {
+  "id": "autisme-adalah-ciri",
+  "setelah": "ciri-ciri",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tandanya ada **di keseharian**",
+  "sumber": "Ciri yang diamati",
+  "alt": "Ilustrasi \"Tandanya ada di keseharian\": Komunikasi, Terlambat bicara, mengulang kata; Interaksi, Sulit memulai main bersama; Perilaku, Menyusun benda berulang; Usia dini, Tidak menoleh saat dipanggil.",
+  "caption": "Contoh ciri dalam komunikasi, interaksi, dan perilaku. Ciri ini bukan alat diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunikasi",
+    "d": "Terlambat bicara, mengulang kata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "echolalia-periksa__3"
+   },
+   {
+    "n": 2,
+    "h": "Interaksi",
+    "d": "Sulit memulai main bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-emosional-batas__3"
+   },
+   {
+    "n": 3,
+    "h": "Perilaku",
+    "d": "Menyusun benda berulang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "echolalia-periksa__4"
+   },
+   {
+    "n": 4,
+    "h": "Usia dini",
+    "d": "Tidak menoleh saat dipanggil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "penyebab-autis-evaluasi__1"
+   }
+  ]
+ },
+ {
+  "id": "autisme-adalah-terapi",
+  "setelah": "penanganan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bukan mengubah anaknya, **membuka jalannya**",
+  "sumber": "Penanganan dan dukungan",
+  "alt": "Ilustrasi \"Bukan mengubah anaknya, membuka jalannya\": Terapi wicara, Cara menyampaikan maksud; Terapi okupasi, Keterampilan harian; Sensori integrasi, Mengolah rangsangan; Life skill, Mandiri sedikit demi sedikit.",
+  "caption": "Contoh dukungan bagi anak autis. Programnya disusun profesional sesuai kebutuhan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi wicara",
+    "d": "Cara menyampaikan maksud",
+    "gambar": "(adegan yang sama)",
+    "adegan": "prt-beda-aba__2"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Keterampilan harian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-wicara-beda__1"
+   },
+   {
+    "n": 3,
+    "h": "Sensori integrasi",
+    "d": "Mengolah rangsangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "si-tantangan__2"
+   },
+   {
+    "n": 4,
+    "h": "Life skill",
+    "d": "Mandiri sedikit demi sedikit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-akomodasi__4"
+   }
+  ]
+ }
+]

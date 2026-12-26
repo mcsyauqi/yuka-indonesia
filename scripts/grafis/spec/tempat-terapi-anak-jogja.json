@@ -1,0 +1,66 @@
+[
+ {
+  "id": "terapi-jogja-jalur",
+  "setelah": "jalur",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tiga pintu, **mulai dari dokter**",
+  "sumber": "Tiga jalur layanan",
+  "alt": "Ilustrasi \"Tiga pintu, mulai dari dokter\": Rumah sakit, Diperiksa dokter lebih dulu; Klinik terapi, Periksa izin terapisnya; Sekolah atau yayasan, Terapi sambil belajar.",
+  "caption": "Tiga jalur layanan terapi anak di Yogyakarta. Ilustrasi, bukan gambar tempat tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rumah sakit",
+    "d": "Diperiksa dokter lebih dulu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-waspada__2"
+   },
+   {
+    "n": 2,
+    "h": "Klinik terapi",
+    "d": "Periksa izin terapisnya",
+    "gambar": "a therapist standing at the door of a small clinic"
+   },
+   {
+    "n": 3,
+    "h": "Sekolah atau yayasan",
+    "d": "Terapi sambil belajar",
+    "gambar": "a therapist and a boy at a table in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "terapi-jogja-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Catat kata yang **sudah bisa diucapkan**",
+  "sumber": "Sebelum mendaftar",
+  "alt": "Ilustrasi \"Catat kata yang sudah bisa diucapkan\": Catat contohnya, Bawa Buku KIA; Periksa ke dokter, Puskesmas atau dokter anak; Asesmen, Tujuannya disusun.",
+  "caption": "Langkah sebelum mendaftarkan anak terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Catat contohnya",
+    "d": "Bawa Buku KIA",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-adhd-usia-periksa__1"
+   },
+   {
+    "n": 2,
+    "h": "Periksa ke dokter",
+    "d": "Puskesmas atau dokter anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-abk-langkah__3"
+   },
+   {
+    "n": 3,
+    "h": "Asesmen",
+    "d": "Tujuannya disusun",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-penuh-parsial-keputusan__1"
+   }
+  ]
+ }
+]

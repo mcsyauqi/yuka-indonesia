@@ -1,0 +1,60 @@
+[
+ {
+  "id": "zat-besi-periksa",
+  "setelah": "laboratorium",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Lemas dan pucat? **Cek darah, bukan tebak**",
+  "sumber": "Menuju pemeriksaan",
+  "alt": "Ilustrasi \"Lemas dan pucat? Cek darah, bukan tebak\": Perhatikan, Mudah lelah, pucat; Ceritakan, Pola makan dan riwayat; Periksa darah, Bila dokter menganjurkan.",
+  "caption": "Kekurangan zat besi dipastikan lewat pemeriksaan tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Perhatikan",
+    "d": "Mudah lelah, pucat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-makan-abk-bahaya__4"
+   },
+   {
+    "n": 2,
+    "h": "Ceritakan",
+    "d": "Pola makan dan riwayat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-tanda__4"
+   },
+   {
+    "n": 3,
+    "h": "Periksa darah",
+    "d": "Bila dokter menganjurkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-angelman-terapi__1"
+   }
+  ]
+ },
+ {
+  "id": "zat-besi-suplemen",
+  "setelah": "keamanan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Suplemen **bukan camilan pintar**",
+  "sumber": "Batas suplemen",
+  "alt": "Ilustrasi \"Suplemen bukan camilan pintar\": Jangan, Memberi sendiri tanpa periksa; Lakukan, Tanya dokter, simpan terkunci.",
+  "caption": "Suplemen zat besi dipakai sesuai anjuran tenaga kesehatan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jangan",
+    "d": "Memberi sendiri tanpa periksa",
+    "gambar": "a mother giving a pill to a child with a big red cross"
+   },
+   {
+    "n": 2,
+    "h": "Lakukan",
+    "d": "Tanya dokter, simpan terkunci",
+    "gambar": "(adegan yang sama)",
+    "adegan": "suplemen-adhd-langkah__5"
+   }
+  ]
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "beda-autis-adhd-sama",
+  "setelah": "perbedaan-gejala",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Sama-sama sulit fokus, **alasannya beda**",
+  "sumber": "Autis dan ADHD",
+  "alt": "Ilustrasi \"Sama-sama sulit fokus, alasannya beda\": Autis, Larut dalam satu minat; ADHD, Mudah teralihkan.",
+  "caption": "Gambaran umum perbedaan. Keduanya bisa terjadi bersamaan dan dinilai oleh tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Autis",
+    "d": "Larut dalam satu minat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-istilah__2"
+   },
+   {
+    "n": 2,
+    "h": "ADHD",
+    "d": "Mudah teralihkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adhd-singkatan-huruf__1"
+   }
+  ]
+ },
+ {
+  "id": "beda-autis-adhd-periksa",
+  "setelah": "diagnosis",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Jangan menebak, **bawa catatannya**",
+  "sumber": "Menuju diagnosis",
+  "alt": "Ilustrasi \"Jangan menebak, bawa catatannya\": Skrining, Dokter anak bertanya; Evaluasi, Pengamatan dan tes; Rencana dukungan, Sesuai kebutuhan anak.",
+  "caption": "Alur umum pemeriksaan oleh tenaga profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Skrining",
+    "d": "Dokter anak bertanya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-waspada__2"
+   },
+   {
+    "n": 2,
+    "h": "Evaluasi",
+    "d": "Pengamatan dan tes",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-williams-langkah__5"
+   },
+   {
+    "n": 3,
+    "h": "Rencana dukungan",
+    "d": "Sesuai kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-anak-memilih__3"
+   }
+  ]
+ }
+]

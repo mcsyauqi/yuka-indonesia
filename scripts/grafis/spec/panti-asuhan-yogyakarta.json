@@ -1,0 +1,69 @@
+[
+ {
+  "id": "panti-jogja-bantu",
+  "setelah": "cara-membantu",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Uang bukan **satu-satunya bantuan**",
+  "sumber": "Cara membantu",
+  "alt": "Ilustrasi \"Uang bukan satu-satunya bantuan\": Dana, Ke rekening resmi lembaga; Barang, Tanyakan kebutuhannya; Relawan, Mengajar dan menemani; Mengajak orang lain, Kabar yang benar.",
+  "caption": "Bentuk bantuan yang dibahas di artikel ini. Ilustrasi, bukan gambar panti tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dana",
+    "d": "Ke rekening resmi lembaga",
+    "gambar": "a hand putting money into a donation box"
+   },
+   {
+    "n": 2,
+    "h": "Barang",
+    "d": "Tanyakan kebutuhannya",
+    "gambar": "a woman carrying a box of books and clothes"
+   },
+   {
+    "n": 3,
+    "h": "Relawan",
+    "d": "Mengajar dan menemani",
+    "gambar": "a young woman reading a book to a group of children"
+   },
+   {
+    "n": 4,
+    "h": "Mengajak orang lain",
+    "d": "Kabar yang benar",
+    "gambar": "a man showing a poster to two friends"
+   }
+  ]
+ },
+ {
+  "id": "panti-jogja-pilih",
+  "setelah": "tips-memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Datang, tanya, **lihat laporannya**",
+  "sumber": "Sebelum berdonasi",
+  "alt": "Ilustrasi \"Datang, tanya, lihat laporannya\": Legalitas, Izin yang masih berlaku; Laporan keuangan, Dibuka untuk donatur; Kunjungan, Buat janji dulu.",
+  "caption": "Pemeriksaan sebelum memilih lembaga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Legalitas",
+    "d": "Izin yang masih berlaku",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__1"
+   },
+   {
+    "n": 2,
+    "h": "Laporan keuangan",
+    "d": "Dibuka untuk donatur",
+    "gambar": "a woman reading a simple report with a chart"
+   },
+   {
+    "n": 3,
+    "h": "Kunjungan",
+    "d": "Buat janji dulu",
+    "gambar": "a man and woman visiting a small house greeted by a caretaker"
+   }
+  ]
+ }
+]

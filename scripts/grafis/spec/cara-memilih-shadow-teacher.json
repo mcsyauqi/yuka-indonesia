@@ -1,0 +1,66 @@
+[
+ {
+  "id": "pilih-shadow-langkah",
+  "setelah": "sekolah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bicara dengan sekolah **sebelum merekrut**",
+  "sumber": "Langkah memilih",
+  "alt": "Ilustrasi \"Bicara dengan sekolah sebelum merekrut\": Cek kebutuhan, Apa yang belum bisa diikuti; Bicara dengan sekolah, Apa yang diizinkan; Wawancara, Bersama wakil sekolah; Masa percobaan, Lihat langsung di kelas.",
+  "caption": "Urutan awal memilih shadow teacher.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cek kebutuhan",
+    "d": "Apa yang belum bisa diikuti",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-keluarga__1"
+   },
+   {
+    "n": 2,
+    "h": "Bicara dengan sekolah",
+    "d": "Apa yang diizinkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-langkah__5"
+   },
+   {
+    "n": 3,
+    "h": "Wawancara",
+    "d": "Bersama wakil sekolah",
+    "gambar": "parents interviewing a young woman at a table"
+   },
+   {
+    "n": 4,
+    "h": "Masa percobaan",
+    "d": "Lihat langsung di kelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__4"
+   }
+  ]
+ },
+ {
+  "id": "pilih-shadow-arah",
+  "setelah": "evaluasi",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Yang bagus justru **makin jarang dibutuhkan**",
+  "sumber": "Arah pendampingan",
+  "alt": "Ilustrasi \"Yang bagus justru makin jarang dibutuhkan\": Tanda bahaya, Tugas dikerjakan pendamping; Arah yang baik, Anak mencoba sendiri.",
+  "caption": "Pendampingan yang baik membuat anak makin mandiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanda bahaya",
+    "d": "Tugas dikerjakan pendamping",
+    "gambar": "a woman writing on the worksheet of a boy who looks bored"
+   },
+   {
+    "n": 2,
+    "h": "Arah yang baik",
+    "d": "Anak mencoba sendiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-kerangka__4"
+   }
+  ]
+ }
+]

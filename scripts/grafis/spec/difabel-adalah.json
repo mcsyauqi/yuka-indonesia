@@ -1,0 +1,68 @@
+[
+ {
+  "id": "difabel-hambatan",
+  "setelah": "tantangan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bukan kakinya yang menghalangi, **tapi tangganya**",
+  "sumber": "Hambatan dan akses",
+  "alt": "Ilustrasi \"Bukan kakinya yang menghalangi, tapi tangganya\": Belum aksesibel, Berhenti di depan tangga; Aksesibel, Masuk seperti yang lain.",
+  "caption": "Lingkungan yang belum aksesibel membatasi difabel.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belum aksesibel",
+    "d": "Berhenti di depan tangga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jenis-dis-fisik__1"
+   },
+   {
+    "n": 2,
+    "h": "Aksesibel",
+    "d": "Masuk seperti yang lain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "disabilitas-hambatan__2"
+   }
+  ]
+ },
+ {
+  "id": "difabel-hak",
+  "setelah": "hak",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Haknya bukan **belas kasihan**",
+  "sumber": "Hak menurut UU 8/2016",
+  "alt": "Ilustrasi \"Haknya bukan belas kasihan\": Pendidikan, Belajar bersama; Pekerjaan, Sesuai kemampuan; Kesehatan, Layanan yang terjangkau; Akses, Bangunan dan informasi.",
+  "caption": "Contoh hak difabel yang dijamin UU Nomor 8 Tahun 2016.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pendidikan",
+    "d": "Belajar bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-alur__4"
+   },
+   {
+    "n": 2,
+    "h": "Pekerjaan",
+    "d": "Sesuai kemampuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pekerjaan-disabilitas-akomodasi__3"
+   },
+   {
+    "n": 3,
+    "h": "Kesehatan",
+    "d": "Layanan yang terjangkau",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-map-20261009__3"
+   },
+   {
+    "n": 4,
+    "h": "Akses",
+    "d": "Bangunan dan informasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tuna-netra-akses__4"
+   }
+  ]
+ }
+]

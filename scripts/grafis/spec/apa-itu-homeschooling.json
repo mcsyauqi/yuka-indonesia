@@ -1,0 +1,60 @@
+[
+ {
+  "id": "homeschooling-beda",
+  "setelah": "beda-homeschooling-dan-sekolah-formal",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Belajarnya sama, **ruangnya beda**",
+  "sumber": "Homeschooling dan sekolah formal",
+  "alt": "Ilustrasi \"Belajarnya sama, ruangnya beda\": Sekolah formal, Jadwal dari sekolah; Homeschooling, Keluarga yang mengatur.",
+  "caption": "Perbedaan ruang dan pengatur jadwal antara sekolah formal dan homeschooling.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah formal",
+    "d": "Jadwal dari sekolah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "token-economy-papan__1"
+   },
+   {
+    "n": 2,
+    "h": "Homeschooling",
+    "d": "Keluarga yang mengatur",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-pilihan__3"
+   }
+  ]
+ },
+ {
+  "id": "homeschooling-sosial",
+  "setelah": "sosialisasi-dan-pengalaman-nyata",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Belajar di rumah, **bukan di rumah terus**",
+  "sumber": "Sosialisasi dan pengalaman nyata",
+  "alt": "Ilustrasi \"Belajar di rumah, bukan di rumah terus\": Teman sebaya, Bermain bersama; Tetangga dan komunitas, Ikut kegiatan; Tempat umum, Belajar dari dunia nyata.",
+  "caption": "Contoh ruang bertemu orang lain bagi anak homeschooling.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Teman sebaya",
+    "d": "Bermain bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "keterampilan-sosial-anak-langkah__3"
+   },
+   {
+    "n": 2,
+    "h": "Tetangga dan komunitas",
+    "d": "Ikut kegiatan",
+    "gambar": "children planting in a garden with adults"
+   },
+   {
+    "n": 3,
+    "h": "Tempat umum",
+    "d": "Belajar dari dunia nyata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pecs-komunikasi-autis-sesi__6"
+   }
+  ]
+ }
+]

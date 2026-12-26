@@ -1,0 +1,60 @@
+[
+ {
+  "id": "slow-learner-ajar",
+  "setelah": "cara-mengajar",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Pelan, diulang, **lalu bisa**",
+  "sumber": "Cara mengajar",
+  "alt": "Ilustrasi \"Pelan, diulang, lalu bisa\": Pecah materinya, Satu bagian dulu; Pakai benda, Bisa disentuh; Ulangi, Sedikit setiap hari.",
+  "caption": "Contoh cara mengajar anak slow learner.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pecah materinya",
+    "d": "Satu bagian dulu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "apa-motorik-halus-momen__4"
+   },
+   {
+    "n": 2,
+    "h": "Pakai benda",
+    "d": "Bisa disentuh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-akademik-beda__1"
+   },
+   {
+    "n": 3,
+    "h": "Ulangi",
+    "d": "Sedikit setiap hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ujian-abk-latihan__3"
+   }
+  ]
+ },
+ {
+  "id": "slow-learner-rumah",
+  "setelah": "peran-orang-tua",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Bandingkan dengan **dirinya kemarin**",
+  "sumber": "Peran orang tua",
+  "alt": "Ilustrasi \"Bandingkan dengan dirinya kemarin\": Membandingkan, Anak merasa gagal; Menghargai usaha, Anak mau mencoba lagi.",
+  "caption": "Cara orang tua mendampingi anak slow learner.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Membandingkan",
+    "d": "Anak merasa gagal",
+    "gambar": "a mother pointing at another child while a boy looks sad"
+   },
+   {
+    "n": 2,
+    "h": "Menghargai usaha",
+    "d": "Anak mau mencoba lagi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "musik-abk-kegiatan__1"
+   }
+  ]
+ }
+]

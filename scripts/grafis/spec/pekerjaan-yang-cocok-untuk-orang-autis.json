@@ -1,0 +1,71 @@
+[
+ {
+  "id": "kerja-autis-bidang",
+  "setelah": "pilihan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Cocoknya dari minat, **bukan dari label**",
+  "sumber": "Contoh bidang kerja",
+  "alt": "Ilustrasi \"Cocoknya dari minat, bukan dari label\": Data dan administrasi, Aturan yang jelas; Merawat tanaman, Rutinitas tenang; Desain dan gambar, Detail visual; Mengemas barang, Langkah berurutan.",
+  "caption": "Contoh bidang yang dapat dieksplorasi. Setiap orang autis berbeda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Data dan administrasi",
+    "d": "Aturan yang jelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pekerjaan-disabilitas-akomodasi__2"
+   },
+   {
+    "n": 2,
+    "h": "Merawat tanaman",
+    "d": "Rutinitas tenang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "wirausaha-disabilitas-ide__2"
+   },
+   {
+    "n": 3,
+    "h": "Desain dan gambar",
+    "d": "Detail visual",
+    "gambar": "a young woman drawing on a tablet at a desk"
+   },
+   {
+    "n": 4,
+    "h": "Mengemas barang",
+    "d": "Langkah berurutan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aging-autism-tahap__2"
+   }
+  ]
+ },
+ {
+  "id": "kerja-autis-ruang",
+  "setelah": "lingkungan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Instruksi tertulis, **kerja jadi lancar**",
+  "sumber": "Akomodasi kerja",
+  "alt": "Ilustrasi \"Instruksi tertulis, kerja jadi lancar\": Instruksi tertulis, Bisa dibaca ulang; Ruang tenang, Untuk jeda; Jadwal tetap, Perubahan diberi tahu.",
+  "caption": "Contoh penyesuaian di tempat kerja.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Instruksi tertulis",
+    "d": "Bisa dibaca ulang",
+    "gambar": "a young man reading a checklist at his desk"
+   },
+   {
+    "n": 2,
+    "h": "Ruang tenang",
+    "d": "Untuk jeda",
+    "gambar": "a young woman with headphones sitting in a quiet room"
+   },
+   {
+    "n": 3,
+    "h": "Jadwal tetap",
+    "d": "Perubahan diberi tahu",
+    "gambar": "a supervisor pointing at a wall calendar to a young man"
+   }
+  ]
+ }
+]

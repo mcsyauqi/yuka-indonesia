@@ -1,0 +1,75 @@
+[
+ {
+  "id": "tunaganda-kebutuhan",
+  "setelah": "kebutuhan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Dua hambatan, **satu rencana**",
+  "sumber": "Kebutuhan anak",
+  "alt": "Ilustrasi \"Dua hambatan, satu rencana\": Kesehatan, Pemeriksaan berkala; Komunikasi, Sentuhan, gambar, benda; Mobilitas, Alat bantu yang pas; Belajar, Sesuai kemampuan.",
+  "caption": "Empat aspek kebutuhan anak tunaganda yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kesehatan",
+    "d": "Pemeriksaan berkala",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-rett-tim__3"
+   },
+   {
+    "n": 2,
+    "h": "Komunikasi",
+    "d": "Sentuhan, gambar, benda",
+    "gambar": "(adegan yang sama)",
+    "adegan": "netra-rungu-isyarat__1"
+   },
+   {
+    "n": 3,
+    "h": "Mobilitas",
+    "d": "Alat bantu yang pas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "skoliosis-cp-dukungan__2"
+   },
+   {
+    "n": 4,
+    "h": "Belajar",
+    "d": "Sesuai kemampuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "cp-athetoid-dukungan__1"
+   }
+  ]
+ },
+ {
+  "id": "tunaganda-ppi",
+  "setelah": "pendidikan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Satu tim, **satu tujuan kecil**",
+  "sumber": "Metode pendidikan",
+  "alt": "Ilustrasi \"Satu tim, satu tujuan kecil\": Kumpulkan tim, Guru, terapis, keluarga; Pilih satu tujuan, Yang paling berguna; Pakai banyak indra, Raba, dengar, lihat.",
+  "caption": "Gambaran menyusun pembelajaran untuk anak tunaganda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kumpulkan tim",
+    "d": "Guru, terapis, keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "conduct-disorder-langkah__4"
+   },
+   {
+    "n": 2,
+    "h": "Pilih satu tujuan",
+    "d": "Yang paling berguna",
+    "gambar": "(adegan yang sama)",
+    "adegan": "co-teaching-rencana__3"
+   },
+   {
+    "n": 3,
+    "h": "Pakai banyak indra",
+    "d": "Raba, dengar, lihat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-seni-sesuai__4"
+   }
+  ]
+ }
+]

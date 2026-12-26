@@ -1,0 +1,61 @@
+[
+ {
+  "id": "kasar-halus-dua",
+  "setelah": "pengertian",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Badannya berlari, **jarinya menjumput**",
+  "sumber": "Dua jenis gerak",
+  "alt": "Ilustrasi \"Badannya berlari, jarinya menjumput\": Motorik kasar, Seluruh tubuh; Motorik halus, Tangan dan jari.",
+  "caption": "Motorik kasar memakai otot besar, motorik halus memakai otot kecil tangan dan jari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Motorik kasar",
+    "d": "Seluruh tubuh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mk-adalah-unsur__4"
+   },
+   {
+    "n": 2,
+    "h": "Motorik halus",
+    "d": "Tangan dan jari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "motorik-halus-usia__5"
+   }
+  ]
+ },
+ {
+  "id": "kasar-halus-sekaligus",
+  "setelah": "aktivitas-ganda",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Satu kegiatan, **dua-duanya terlatih**",
+  "sumber": "Melatih keduanya",
+  "alt": "Ilustrasi \"Satu kegiatan, dua-duanya terlatih\": Memasak bersama, Mengambil, mengaduk; Berkebun, Menggali dan menyiram; Menjemur baju, Meraih dan menjepit.",
+  "caption": "Kegiatan yang memadukan gerak tubuh dan jari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Memasak bersama",
+    "d": "Mengambil, mengaduk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__2"
+   },
+   {
+    "n": 2,
+    "h": "Berkebun",
+    "d": "Menggali dan menyiram",
+    "gambar": "(adegan yang sama)",
+    "adegan": "vokasional-tahapan__1"
+   },
+   {
+    "n": 3,
+    "h": "Menjemur baju",
+    "d": "Meraih dan menjepit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mkh-rutinitas__1"
+   }
+  ]
+ }
+]

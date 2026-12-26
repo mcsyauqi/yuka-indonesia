@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ied-anak-saat",
+  "setelah": "rumah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Di puncak marah, **kata-kata tidak masuk**",
+  "sumber": "Saat anak meledak",
+  "alt": "Ilustrasi \"Di puncak marah, kata-kata tidak masuk\": Singkirkan bahaya, Benda tajam dan keras; Sedikit bicara, Suara tetap rendah; Beri ruang, Tetap diawasi.",
+  "caption": "Respons singkat, konsisten, dan aman di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Singkirkan bahaya",
+    "d": "Benda tajam dan keras",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stres-orang-tua-cepat__1"
+   },
+   {
+    "n": 2,
+    "h": "Sedikit bicara",
+    "d": "Suara tetap rendah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mental-remaja-abk-rumah__1"
+   },
+   {
+    "n": 3,
+    "h": "Beri ruang",
+    "d": "Tetap diawasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__3"
+   }
+  ]
+ },
+ {
+  "id": "ied-anak-catat",
+  "setelah": "tanda",
+  "tata": "papan",
+  "tema": "navy",
+  "judul": "Catat **sebelum, saat, dan sesudahnya**",
+  "sumber": "Pola yang diamati",
+  "alt": "Ilustrasi \"Catat sebelum, saat, dan sesudahnya\": Sebelum, Lapar, lelah, suara ramai; Saat, Apa yang dilakukan, berapa lama; Sesudah, Bagaimana ia tenang lagi.",
+  "caption": "Pola ini dibawa saat konsultasi, bukan untuk mendiagnosis sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum",
+    "d": "Lapar, lelah, suara ramai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tantrum-triggers__4"
+   },
+   {
+    "n": 2,
+    "h": "Saat",
+    "d": "Apa yang dilakukan, berapa lama",
+    "gambar": "an angry boy stomping his feet with swirling lines"
+   },
+   {
+    "n": 3,
+    "h": "Sesudah",
+    "d": "Bagaimana ia tenang lagi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-tanda__2"
+   }
+  ]
+ }
+]

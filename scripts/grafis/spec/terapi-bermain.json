@@ -1,0 +1,81 @@
+[
+ {
+  "id": "terapi-main-tahap",
+  "setelah": "proses",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Percaya dulu, **baru bercerita**",
+  "sumber": "Tahapan terapi bermain",
+  "alt": "Ilustrasi \"Percaya dulu, baru bercerita\": Asesmen, Mengenal kebutuhan anak; Membangun hubungan, Anak merasa aman; Bereksplorasi, Lewat boneka dan mainan; Penutup, Berpisah pelan-pelan.",
+  "caption": "Gambaran tahapan terapi bermain bersama terapis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Mengenal kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "iq-anak-rentang__1"
+   },
+   {
+    "n": 2,
+    "h": "Membangun hubungan",
+    "d": "Anak merasa aman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ccpt-prinsip__1"
+   },
+   {
+    "n": 3,
+    "h": "Bereksplorasi",
+    "d": "Lewat boneka dan mainan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ccpt-sesi__2"
+   },
+   {
+    "n": 4,
+    "h": "Penutup",
+    "d": "Berpisah pelan-pelan",
+    "gambar": "a girl waving goodbye to a therapist at a door"
+   }
+  ]
+ },
+ {
+  "id": "terapi-main-rumah",
+  "setelah": "aktivitas-rumah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Di rumah cukup **bermain bersama**",
+  "sumber": "Aktivitas di rumah",
+  "alt": "Ilustrasi \"Di rumah cukup bermain bersama\": Plastisin, Meremas dan membentuk; Bermain peran, Dokter, penjual, guru; Bermain air, Menuang dan mengisi; Menyusun balok, Bergantian.",
+  "caption": "Kegiatan bermain di rumah, bukan pengganti terapi profesional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Plastisin",
+    "d": "Meremas dan membentuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-minggu__1"
+   },
+   {
+    "n": 2,
+    "h": "Bermain peran",
+    "d": "Dokter, penjual, guru",
+    "gambar": "(adegan yang sama)",
+    "adegan": "anak-autis-dokter-gigi-tujuh-langkah__3"
+   },
+   {
+    "n": 3,
+    "h": "Bermain air",
+    "d": "Menuang dan mengisi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ajar-mandiri-pecah__3"
+   },
+   {
+    "n": 4,
+    "h": "Menyusun balok",
+    "d": "Bergantian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__2"
+   }
+  ]
+ }
+]

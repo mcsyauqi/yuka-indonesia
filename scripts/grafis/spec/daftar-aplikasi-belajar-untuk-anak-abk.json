@@ -1,0 +1,65 @@
+[
+ {
+  "id": "aplikasi-abk-tujuan",
+  "setelah": "tabel-lima-aplikasi-dan-platform-yang-perlu-diperiksa",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tanya dulu **mau dipakai untuk apa**",
+  "sumber": "Memilih aplikasi",
+  "alt": "Ilustrasi \"Tanya dulu mau dipakai untuk apa\": Belajar umum, Khan Academy Kids, GCompris; Membuat buku, Book Creator; Alat komunikasi, Cboard dan Avaz.",
+  "caption": "Kelompok fungsi lima aplikasi yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Belajar umum",
+    "d": "Khan Academy Kids, GCompris",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-autis-nyata__4"
+   },
+   {
+    "n": 2,
+    "h": "Membuat buku",
+    "d": "Book Creator",
+    "gambar": "a boy drawing a picture book at a desk"
+   },
+   {
+    "n": 3,
+    "h": "Alat komunikasi",
+    "d": "Cboard dan Avaz",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dukungan__4"
+   }
+  ]
+ },
+ {
+  "id": "aplikasi-abk-cek",
+  "setelah": "cek-biaya-privasi-dan-offline-sebelum-mengandalkan-aplikasi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Coba dulu, **jangan langsung langganan**",
+  "sumber": "Sebelum dipakai",
+  "alt": "Ilustrasi \"Coba dulu, jangan langsung langganan\": Tautan resmi, Bukan berkas modifikasi; Izin aplikasi, Kamera, mikrofon, akun; Coba bersama, Anak boleh berhenti.",
+  "caption": "Pemeriksaan sebelum mengandalkan satu aplikasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tautan resmi",
+    "d": "Bukan berkas modifikasi",
+    "gambar": "a mother looking at a phone carefully"
+   },
+   {
+    "n": 2,
+    "h": "Izin aplikasi",
+    "d": "Kamera, mikrofon, akun",
+    "gambar": "a hand covering a phone screen with a padlock"
+   },
+   {
+    "n": 3,
+    "h": "Coba bersama",
+    "d": "Anak boleh berhenti",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aplikasi-aac-rumah__2"
+   }
+  ]
+ }
+]

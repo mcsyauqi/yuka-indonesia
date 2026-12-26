@@ -1,0 +1,64 @@
+[
+ {
+  "id": "vest-berhenti",
+  "setelah": "bantuan",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tidak nyaman? **Lepas sekarang**",
+  "sumber": "Tanda berhenti",
+  "alt": "Ilustrasi \"Tidak nyaman? Lepas sekarang\": Sesak atau pucat, Lepas dan cari bantuan; Sulit bergerak, Bebannya berlebihan; Panik, Ingin melepas.",
+  "caption": "Tanda untuk segera menghentikan pemakaian rompi berbeban.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sesak atau pucat",
+    "d": "Lepas dan cari bantuan",
+    "gambar": "a pale boy holding his chest with his mother"
+   },
+   {
+    "n": 2,
+    "h": "Sulit bergerak",
+    "d": "Bebannya berlebihan",
+    "gambar": "a boy in a heavy vest struggling to stand"
+   },
+   {
+    "n": 3,
+    "h": "Panik",
+    "d": "Ingin melepas",
+    "gambar": "a boy pulling at his vest with a frightened face"
+   }
+  ]
+ },
+ {
+  "id": "vest-coba",
+  "setelah": "asesmen",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Anak boleh **bilang tidak**",
+  "sumber": "Sebelum mencoba",
+  "alt": "Ilustrasi \"Anak boleh bilang tidak\": Tanya terapis, Tujuan dan batasnya; Kenalkan, Biarkan menyentuh dulu; Pantau, Catat dan evaluasi.",
+  "caption": "Bukti manfaatnya masih terbatas. Pemakaian direncanakan bersama terapis okupasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanya terapis",
+    "d": "Tujuan dan batasnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gdd-autis-menunggu__2"
+   },
+   {
+    "n": 2,
+    "h": "Kenalkan",
+    "d": "Biarkan menyentuh dulu",
+    "gambar": "a boy touching a vest on a table"
+   },
+   {
+    "n": 3,
+    "h": "Pantau",
+    "d": "Catat dan evaluasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-adhd-usia-periksa__1"
+   }
+  ]
+ }
+]

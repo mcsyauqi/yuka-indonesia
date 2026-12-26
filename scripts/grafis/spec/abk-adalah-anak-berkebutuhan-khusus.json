@@ -1,0 +1,82 @@
+[
+ {
+  "id": "abk-adalah-nyata",
+  "setelah": "seperti-apa",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tidak ada satu **wajah ABK**",
+  "sumber": "Gambaran sehari-hari",
+  "alt": "Ilustrasi \"Tidak ada satu wajah ABK\": Di rumah, Belum menoleh saat dipanggil; Di kelas, Paham kalau dijelaskan satu per satu; Saat bergaul, Ingin berteman, belum tahu caranya; Yang terlihat, Kursi roda, alat bantu dengar.",
+  "caption": "Sebagian kebutuhan khusus terlihat dari luar, sebagian baru tampak saat anak belajar atau bergaul.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di rumah",
+    "d": "Belum menoleh saat dipanggil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "penyebab-autis-evaluasi__1"
+   },
+   {
+    "n": 2,
+    "h": "Di kelas",
+    "d": "Paham kalau dijelaskan satu per satu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adaptasi-ujian-bentuk__1"
+   },
+   {
+    "n": 3,
+    "h": "Saat bergaul",
+    "d": "Ingin berteman, belum tahu caranya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asperger-tanda__3"
+   },
+   {
+    "n": 4,
+    "h": "Yang terlihat",
+    "d": "Kursi roda, alat bantu dengar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-tanda__3"
+   }
+  ]
+ },
+ {
+  "id": "abk-adalah-dukung",
+  "setelah": "mendukung",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Mulai dari **kebutuhannya**, bukan labelnya",
+  "sumber": "Langkah mendukung",
+  "alt": "Ilustrasi \"Mulai dari kebutuhannya, bukan labelnya\": Asesmen, Kenali kebutuhannya; Lingkungan belajar, Pilih yang sesuai; Bersama GPK, Guru pendamping khusus; Terapi yang cocok, Sesuai kebutuhan anak.",
+  "caption": "Langkah mendukung anak berkebutuhan khusus menurut urutan di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Kenali kebutuhannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-langkah__1"
+   },
+   {
+    "n": 2,
+    "h": "Lingkungan belajar",
+    "d": "Pilih yang sesuai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-langkah__2"
+   },
+   {
+    "n": 3,
+    "h": "Bersama GPK",
+    "d": "Guru pendamping khusus",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-prinsip__4"
+   },
+   {
+    "n": 4,
+    "h": "Terapi yang cocok",
+    "d": "Sesuai kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-wicara-beda__2"
+   }
+  ]
+ }
+]

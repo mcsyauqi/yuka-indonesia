@@ -1,0 +1,52 @@
+[
+ {
+  "id": "genetik-autisme-gen",
+  "setelah": "gen-risiko",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bukan satu gen, **tapi lebih dari seratus**",
+  "sumber": "Gen yang terkait",
+  "alt": "Ilustrasi \"Bukan satu gen, tapi lebih dari seratus\": Anggapan lama, Satu penyebab tunggal; Temuan penelitian, Banyak faktor bersama.",
+  "caption": "NICHD menyebut lebih dari 100 gen terkait autisme. Tidak ada satu gen penyebab tunggal.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Anggapan lama",
+    "d": "Satu penyebab tunggal",
+    "gambar": "a big single puzzle block with a question mark"
+   },
+   {
+    "n": 2,
+    "h": "Temuan penelitian",
+    "d": "Banyak faktor bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fragile-x-cgg__2"
+   }
+  ]
+ },
+ {
+  "id": "genetik-autisme-bukan",
+  "setelah": "bukan-penyebab",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bukan vaksin, **bukan salah ibu**",
+  "sumber": "Yang bukan penyebab",
+  "alt": "Ilustrasi \"Bukan vaksin, bukan salah ibu\": Vaksin, Tidak menyebabkan autisme; Pola asuh, Tidak menyebabkan autisme.",
+  "caption": "Hal yang menurut bukti ilmiah tidak menyebabkan autisme.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Vaksin",
+    "d": "Tidak menyebabkan autisme",
+    "gambar": "a doctor giving a vaccine to a toddler on mother's lap"
+   },
+   {
+    "n": 2,
+    "h": "Pola asuh",
+    "d": "Tidak menyebabkan autisme",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sensory-diet-jadwal__4"
+   }
+  ]
+ }
+]

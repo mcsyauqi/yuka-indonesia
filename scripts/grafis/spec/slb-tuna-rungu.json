@@ -1,0 +1,66 @@
+[
+ {
+  "id": "slb-rungu-program",
+  "setelah": "kurikulum",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Belajar isyarat, **belajar irama**",
+  "sumber": "Program kekhususan",
+  "alt": "Ilustrasi \"Belajar isyarat, belajar irama\": Bina komunikasi, Isyarat, tulisan, bicara; Persepsi bunyi dan irama, Lewat getaran; Belajar visual, Gambar dan contoh.",
+  "caption": "Contoh isi program kekhususan bagi peserta didik tuna rungu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bina komunikasi",
+    "d": "Isyarat, tulisan, bicara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "slb-huruf__2"
+   },
+   {
+    "n": 2,
+    "h": "Persepsi bunyi dan irama",
+    "d": "Lewat getaran",
+    "gambar": "a deaf child touching a drum to feel the vibration"
+   },
+   {
+    "n": 3,
+    "h": "Belajar visual",
+    "d": "Gambar dan contoh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "multisensori-sesi__1"
+   }
+  ]
+ },
+ {
+  "id": "slb-rungu-pilih",
+  "setelah": "memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Lihat cara gurunya **berbicara dengan murid**",
+  "sumber": "Memilih SLB-B",
+  "alt": "Ilustrasi \"Lihat cara gurunya berbicara dengan murid\": Kunjungi dua sekolah, Dengan daftar yang sama; Tanya bahasanya, Isyarat apa yang dipakai; Siapkan berkas, Termasuk hasil tes dengar.",
+  "caption": "Langkah memilih sekolah untuk anak tuna rungu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kunjungi dua sekolah",
+    "d": "Dengan daftar yang sama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__4"
+   },
+   {
+    "n": 2,
+    "h": "Tanya bahasanya",
+    "d": "Isyarat apa yang dipakai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tuna-rungu-wicara-beda__3"
+   },
+   {
+    "n": 3,
+    "h": "Siapkan berkas",
+    "d": "Termasuk hasil tes dengar",
+    "gambar": "a mother arranging documents in a folder at a table"
+   }
+  ]
+ }
+]

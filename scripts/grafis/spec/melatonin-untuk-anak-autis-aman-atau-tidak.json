@@ -1,0 +1,68 @@
+[
+ {
+  "id": "melatonin-urutan",
+  "setelah": "pedoman-aan",
+  "tata": "tangga",
+  "tema": "navy",
+  "judul": "Botolnya **bukan langkah pertama**",
+  "sumber": "Urutan pertimbangan",
+  "alt": "Ilustrasi \"Botolnya bukan langkah pertama\": Cari penyebabnya, Tidak nyaman, cemas, kebiasaan; Atur rutinitas, Strategi perilaku dulu; Bicara dengan dokter, Sebelum memberi apa pun.",
+  "caption": "Urutan yang dibahas di artikel ini. Keputusan memakai melatonin bersama dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cari penyebabnya",
+    "d": "Tidak nyaman, cemas, kebiasaan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bullying-tanda__3"
+   },
+   {
+    "n": 2,
+    "h": "Atur rutinitas",
+    "d": "Strategi perilaku dulu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-tidur-anak-adhd-jadwal__4"
+   },
+   {
+    "n": 3,
+    "h": "Bicara dengan dokter",
+    "d": "Sebelum memberi apa pun",
+    "gambar": "(adegan yang sama)",
+    "adegan": "makanan-adhd-kafein__4"
+   }
+  ]
+ },
+ {
+  "id": "melatonin-catat",
+  "setelah": "catatan-konsultasi",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Catatan pendek **sudah cukup**",
+  "sumber": "Dibawa saat konsultasi",
+  "alt": "Ilustrasi \"Catatan pendek sudah cukup\": Jam tidur, Mulai dan terbangun; Sebelum tidur, Layar, makan, kegiatan; Pagi harinya, Segar atau mengantuk.",
+  "caption": "Hal yang dapat diamati dan dicatat orang tua.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jam tidur",
+    "d": "Mulai dan terbangun",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ccpt-ortu__2"
+   },
+   {
+    "n": 2,
+    "h": "Sebelum tidur",
+    "d": "Layar, makan, kegiatan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-tidur-anak-adhd-tenang__1"
+   },
+   {
+    "n": 3,
+    "h": "Pagi harinya",
+    "d": "Segar atau mengantuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hiperaktif-catat__1"
+   }
+  ]
+ }
+]

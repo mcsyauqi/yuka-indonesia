@@ -1,0 +1,59 @@
+[
+ {
+  "id": "bisindo-sibi-asal",
+  "setelah": "beda-mendasar",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Satu tumbuh, **satu disusun**",
+  "sumber": "Bahasa dan sistem isyarat",
+  "alt": "Ilustrasi \"Satu tumbuh, satu disusun\": Bisindo, Dari percakapan komunitas Tuli; SIBI, Mengikuti susunan bahasa Indonesia.",
+  "caption": "Bisindo tumbuh dari komunitas Tuli. SIBI adalah sistem isyarat yang mengikuti bahasa Indonesia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bisindo",
+    "d": "Dari percakapan komunitas Tuli",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bahasa-rungu-jalur__1"
+   },
+   {
+    "n": 2,
+    "h": "SIBI",
+    "d": "Mengikuti susunan bahasa Indonesia",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dis-sensorik-jalur__1"
+   }
+  ]
+ },
+ {
+  "id": "bisindo-sibi-pilih",
+  "setelah": "sekolah-keluarga",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tanya **bahasa yang dipakai anak**",
+  "sumber": "Memilih dukungan",
+  "alt": "Ilustrasi \"Tanya bahasa yang dipakai anak\": Amati anak, Cara ia menyampaikan pesan; Bicara dengan orang Tuli, Belajar dari penggunanya; Belajar bersama, Seluruh keluarga.",
+  "caption": "Cara memilih dukungan komunikasi bagi anak Tuli.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati anak",
+    "d": "Cara ia menyampaikan pesan",
+    "gambar": "a mother watching a deaf boy signing"
+   },
+   {
+    "n": 2,
+    "h": "Bicara dengan orang Tuli",
+    "d": "Belajar dari penggunanya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tuna-rungu-wicara-beda__3"
+   },
+   {
+    "n": 3,
+    "h": "Belajar bersama",
+    "d": "Seluruh keluarga",
+    "gambar": "a family learning sign language together at home"
+   }
+  ]
+ }
+]

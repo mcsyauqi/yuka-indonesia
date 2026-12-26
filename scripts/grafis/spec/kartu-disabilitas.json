@@ -7,7 +7,6 @@
   "judul": "Pulang jangan **tangan kosong**",
   "sumber": "Memeriksa proses pengajuan",
   "alt": "Ilustrasi \"Pulang jangan tangan kosong\": Nama unit, Siapa yang menangani; Nomor tanda terima, Bukti pengajuan; Estimasi, Kapan bisa dicek lagi; Kanal pengaduan, Kalau ada kendala.",
-  "caption": "Informasi yang diminta dan dicatat saat mengajukan kartu disabilitas.",
   "panel": [
    {
     "n": 1,
@@ -43,7 +42,6 @@
   "judul": "Belum punya kartu, **haknya tetap ada**",
   "sumber": "Fungsi kartu disabilitas",
   "alt": "Ilustrasi \"Belum punya kartu, haknya tetap ada\": Kartunya, Membantu identifikasi untuk program tertentu; Haknya, Tetap ada walau data masih diproses.",
-  "caption": "Kartu membantu identifikasi, tetapi bukan syarat untuk memiliki hak.",
   "panel": [
    {
     "n": 1,
@@ -67,7 +65,6 @@
   "judul": "Empat hal yang **jangan disebar**",
   "sumber": "Data sensitif",
   "alt": "Ilustrasi \"Empat hal yang jangan disebar\": KTP dan KK, Identitas keluarga; Diagnosis, Catatan kesehatan; Nomor telepon, Bisa disalahgunakan; Foto, Termasuk foto anak.",
-  "caption": "Contoh data sensitif yang hanya dikirim lewat kanal resmi.",
   "panel": [
    {
     "n": 1,

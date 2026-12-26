@@ -1,0 +1,72 @@
+[
+ {
+  "id": "wisata-abk-siap",
+  "setelah": "tips-praktis-menyelenggarakan-wisata-edukasi-untuk-abk",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Lihat fotonya **sebelum berangkat**",
+  "sumber": "Persiapan wisata",
+  "alt": "Ilustrasi \"Lihat fotonya sebelum berangkat\": Survei tempat, Toilet, jalan, tempat teduh; Ceritakan, Dengan foto dan urutan; Bagi pendamping, Siapa bersama siapa; Sesudahnya, Ceritakan kembali.",
+  "caption": "Persiapan wisata edukasi. Ilustrasi, bukan gambar tempat sebenarnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Survei tempat",
+    "d": "Toilet, jalan, tempat teduh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-disabilitas-internasional-ide-kegiatan__2"
+   },
+   {
+    "n": 2,
+    "h": "Ceritakan",
+    "d": "Dengan foto dan urutan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sor-potong-rambut__1"
+   },
+   {
+    "n": 3,
+    "h": "Bagi pendamping",
+    "d": "Siapa bersama siapa",
+    "gambar": "(adegan yang sama)",
+    "adegan": "co-teaching-enam__3"
+   },
+   {
+    "n": 4,
+    "h": "Sesudahnya",
+    "d": "Ceritakan kembali",
+    "gambar": "(adegan yang sama)",
+    "adegan": "karyawisata-untuk-anak-berkebutuhan-khusus-diagram__4"
+   }
+  ]
+ },
+ {
+  "id": "wisata-abk-manfaat",
+  "setelah": "mengapa-wisata-edukasi-abk-sangat-penting",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Pelajaran yang **bisa disentuh**",
+  "sumber": "Manfaat wisata",
+  "alt": "Ilustrasi \"Pelajaran yang bisa disentuh\": Indra, Melihat dan meraba; Bergaul, Menyapa orang baru; Mandiri, Membawa barang sendiri.",
+  "caption": "Contoh hal yang dilatih saat wisata edukasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Indra",
+    "d": "Melihat dan meraba",
+    "gambar": "a girl touching a stone wall with her hand"
+   },
+   {
+    "n": 2,
+    "h": "Bergaul",
+    "d": "Menyapa orang baru",
+    "gambar": "a boy greeting a guide with a hat"
+   },
+   {
+    "n": 3,
+    "h": "Mandiri",
+    "d": "Membawa barang sendiri",
+    "gambar": "a boy with a backpack walking with his teacher"
+   }
+  ]
+ }
+]

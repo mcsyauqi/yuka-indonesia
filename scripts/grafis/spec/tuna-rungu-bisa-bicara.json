@@ -1,0 +1,61 @@
+[
+ {
+  "id": "rungu-bicara-bahasa",
+  "setelah": "bahasa",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Bahasa dulu, **suara menyusul**",
+  "sumber": "Bahasa dan bicara",
+  "alt": "Ilustrasi \"Bahasa dulu, suara menyusul\": Bahasa, Isyarat, tulisan, gambar; Bicara, Menghasilkan bunyi kata.",
+  "caption": "Bahasa dan bicara tidak sama. Akses bahasa tidak perlu menunggu anak bisa berbicara.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bahasa",
+    "d": "Isyarat, tulisan, gambar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tuna-rungu-wicara-beda__3"
+   },
+   {
+    "n": 2,
+    "h": "Bicara",
+    "d": "Menghasilkan bunyi kata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-wicara-beda__2"
+   }
+  ]
+ },
+ {
+  "id": "rungu-bicara-rumah",
+  "setelah": "rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Panggil dari depan, **bukan dari dapur**",
+  "sumber": "Kebiasaan keluarga",
+  "alt": "Ilustrasi \"Panggil dari depan, bukan dari dapur\": Tatap muka, Wajah kena cahaya; Kurangi bising, Matikan televisi; Baca bersama, Sambil menunjuk.",
+  "caption": "Kebiasaan yang membantu komunikasi di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tatap muka",
+    "d": "Wajah kena cahaya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-dukung__1"
+   },
+   {
+    "n": 2,
+    "h": "Kurangi bising",
+    "d": "Matikan televisi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-ai-rumah__3"
+   },
+   {
+    "n": 3,
+    "h": "Baca bersama",
+    "d": "Sambil menunjuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "speech-sembuh-mulai__2"
+   }
+  ]
+ }
+]

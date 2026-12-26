@@ -1,0 +1,63 @@
+[
+ {
+  "id": "nyebrang-abk-urut",
+  "setelah": "rutinitas",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Berhenti, lihat, dengar, **baru jalan**",
+  "sumber": "Urutan yang sama setiap kali",
+  "alt": "Ilustrasi \"Berhenti, lihat, dengar, baru jalan\": Berhenti (ucapan \"Berhenti dulu\"); Lihat (ucapan \"Ada motor?\"); Menyeberang (ucapan \"Aman, ayo\").",
+  "caption": "Urutan pendek yang diulang dengan pendamping.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berhenti",
+    "gambar": "a mother and a boy standing at the curb before a zebra crossing holding hands",
+    "b": "\"**Berhenti** dulu\""
+   },
+   {
+    "n": 2,
+    "h": "Lihat",
+    "gambar": "a boy turning his head to look at the road beside his mother",
+    "b": "\"Ada **motor**?\""
+   },
+   {
+    "n": 3,
+    "h": "Menyeberang",
+    "gambar": "a mother and a boy crossing a zebra crossing holding hands",
+    "b": "\"**Aman**, ayo\""
+   }
+  ]
+ },
+ {
+  "id": "nyebrang-abk-tahap",
+  "setelah": "tahapan",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Latihannya mulai **dari halaman**",
+  "sumber": "Tahapan latihan",
+  "alt": "Ilustrasi \"Latihannya mulai dari halaman\": Di rumah, Kartu gambar dan lakban; Tempat tertutup, Halaman tanpa kendaraan; Jalan sepi, Tetap digandeng.",
+  "caption": "Latihan dimulai dari tempat paling terkendali, selalu bersama pendamping.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di rumah",
+    "d": "Kartu gambar dan lakban",
+    "gambar": "(adegan yang sama)",
+    "adegan": "main-kasar-rumah__1"
+   },
+   {
+    "n": 2,
+    "h": "Tempat tertutup",
+    "d": "Halaman tanpa kendaraan",
+    "gambar": "a teacher and a boy practicing on a painted crossing in a schoolyard"
+   },
+   {
+    "n": 3,
+    "h": "Jalan sepi",
+    "d": "Tetap digandeng",
+    "gambar": "a father and a boy standing by a quiet street holding hands"
+   }
+  ]
+ }
+]

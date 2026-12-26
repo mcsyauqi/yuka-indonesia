@@ -1,0 +1,67 @@
+[
+ {
+  "id": "tes-psikolog-biaya",
+  "setelah": "faktor",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tarifnya **per komponen**, bukan satu paket",
+  "sumber": "Yang menentukan biaya",
+  "alt": "Ilustrasi \"Tarifnya per komponen, bukan satu paket\": Konsultasi, Pertemuan awal; Tes, Jenis alat yang dipakai; Laporan, Hasil tertulis.",
+  "caption": "Komponen yang dapat memengaruhi total biaya. Angkanya ada di tabel artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Konsultasi",
+    "d": "Pertemuan awal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "digital-therapeutics-adhd-posisi__1"
+   },
+   {
+    "n": 2,
+    "h": "Tes",
+    "d": "Jenis alat yang dipakai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-williams-langkah__5"
+   },
+   {
+    "n": 3,
+    "h": "Laporan",
+    "d": "Hasil tertulis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dewasa-asesmen__4"
+   }
+  ]
+ },
+ {
+  "id": "tes-psikolog-tanya",
+  "setelah": "kapan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tanya totalnya **sebelum duduk**",
+  "sumber": "Sebelum mendaftar",
+  "alt": "Ilustrasi \"Tanya totalnya sebelum duduk\": Pastikan keperluannya, Sekolah atau kesulitan anak; Telepon dulu, Minta rincian biaya; Siapkan anak, Ceritakan apa adanya.",
+  "caption": "Langkah sebelum membuat janji tes psikologi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pastikan keperluannya",
+    "d": "Sekolah atau kesulitan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "uu-8-langkah__1"
+   },
+   {
+    "n": 2,
+    "h": "Telepon dulu",
+    "d": "Minta rincian biaya",
+    "gambar": "a mother talking on the phone and taking notes"
+   },
+   {
+    "n": 3,
+    "h": "Siapkan anak",
+    "d": "Ceritakan apa adanya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tantrum-recovery__3"
+   }
+  ]
+ }
+]

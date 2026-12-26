@@ -1,0 +1,74 @@
+[
+ {
+  "id": "main-abk-tahap",
+  "setelah": "tahapan-parten",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Main sendiri dulu, **itu bukan masalah**",
+  "sumber": "Tahapan bermain sosial",
+  "alt": "Ilustrasi \"Main sendiri dulu, itu bukan masalah\": Sendiri, Asyik dengan mainannya; Melihat, Memperhatikan teman; Berdampingan, Sama mainannya, tidak bersama; Bersama, Berbagi tujuan.",
+  "caption": "Empat dari enam tahap bermain sosial menurut Parten (1932).",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sendiri",
+    "d": "Asyik dengan mainannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "joint-attention-tanda__1"
+   },
+   {
+    "n": 2,
+    "h": "Melihat",
+    "d": "Memperhatikan teman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adhd-autis-evaluasi__2"
+   },
+   {
+    "n": 3,
+    "h": "Berdampingan",
+    "d": "Sama mainannya, tidak bersama",
+    "gambar": "two toddlers playing side by side with separate toys"
+   },
+   {
+    "n": 4,
+    "h": "Bersama",
+    "d": "Berbagi tujuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kurikulum-fungsional-ranah__5"
+   }
+  ]
+ },
+ {
+  "id": "main-abk-damping",
+  "setelah": "cara-mendampingi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Tambah **satu hal kecil saja**",
+  "sumber": "Mendampingi anak",
+  "alt": "Ilustrasi \"Tambah satu hal kecil saja\": Amati, Tahapnya sekarang; Ikuti minatnya, Mainkan yang ia suka; Tambah satu unsur, Misalnya bergiliran.",
+  "caption": "Cara membantu anak menuju tahap bermain berikutnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "d": "Tahapnya sekarang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hs-formal-putuskan__1"
+   },
+   {
+    "n": 2,
+    "h": "Ikuti minatnya",
+    "d": "Mainkan yang ia suka",
+    "gambar": "(adegan yang sama)",
+    "adegan": "social-skills-rumah-prinsip__1"
+   },
+   {
+    "n": 3,
+    "h": "Tambah satu unsur",
+    "d": "Misalnya bergiliran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mainan-edukatif-giliran__1"
+   }
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "uang-disabilitas-tiga",
+  "setelah": "asesmen",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tiga amplop, **satu keputusan**",
+  "sumber": "Anggaran sederhana",
+  "alt": "Ilustrasi \"Tiga amplop, satu keputusan\": Kebutuhan, Makan dan transportasi; Pilihan, Yang disukai; Simpanan, Untuk nanti.",
+  "caption": "Anggaran sederhana dengan tiga kelompok.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kebutuhan",
+    "d": "Makan dan transportasi",
+    "gambar": "an envelope with rice bowl and bus picture and coins"
+   },
+   {
+    "n": 2,
+    "h": "Pilihan",
+    "d": "Yang disukai",
+    "gambar": "a young woman with Down syndrome choosing a snack at a shop"
+   },
+   {
+    "n": 3,
+    "h": "Simpanan",
+    "d": "Untuk nanti",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asuransi-disabilitas-cek-polis__3"
+   }
+  ]
+ },
+ {
+  "id": "uang-disabilitas-risiko",
+  "setelah": "bantuan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "PIN itu **rahasia, siapa pun yang meminta**",
+  "sumber": "Tanda risiko",
+  "alt": "Ilustrasi \"PIN itu rahasia, siapa pun yang meminta\": Waspada, Memaksa meminta PIN; Dukungan, Membantu, bukan mengambil alih.",
+  "caption": "Contoh tanda risiko eksploitasi keuangan dan dukungan yang menghormati.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Waspada",
+    "d": "Memaksa meminta PIN",
+    "gambar": "a man asking for a bank card from a worried young man"
+   },
+   {
+    "n": 2,
+    "h": "Dukungan",
+    "d": "Membantu, bukan mengambil alih",
+    "gambar": "(adegan yang sama)",
+    "adegan": "wirausaha-disabilitas-uang__3"
+   }
+  ]
+ }
+]

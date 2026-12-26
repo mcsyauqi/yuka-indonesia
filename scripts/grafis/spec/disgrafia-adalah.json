@@ -1,0 +1,66 @@
+[
+ {
+  "id": "disgrafia-beda",
+  "setelah": "beda",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Kadang berantakan, **atau selalu kesulitan**",
+  "sumber": "Tulisan kurang rapi dan disgrafia",
+  "alt": "Ilustrasi \"Kadang berantakan, atau selalu kesulitan\": Sesekali, Terburu-buru atau lelah; Menetap, Mengganggu belajarnya.",
+  "caption": "Kesulitan menulis yang menetap dan mengganggu belajar perlu dievaluasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sesekali",
+    "d": "Terburu-buru atau lelah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ujian-abk-latihan__3"
+   },
+   {
+    "n": 2,
+    "h": "Menetap",
+    "d": "Mengganggu belajarnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kesulitan-belajar-jenis__3"
+   }
+  ]
+ },
+ {
+  "id": "disgrafia-bantu",
+  "setelah": "sekolah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Nilai idenya, **bukan tulisannya**",
+  "sumber": "Dukungan di sekolah",
+  "alt": "Ilustrasi \"Nilai idenya, bukan tulisannya\": Mengetik, Bila tulisan jadi penghalang; Menjawab lisan, Guru mendengarkan; Catatan ringkas, Tidak menyalin panjang; Pensil yang pas, Pegangan lebih tebal.",
+  "caption": "Contoh dukungan agar anak dapat menunjukkan pengetahuannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mengetik",
+    "d": "Bila tulisan jadi penghalang",
+    "gambar": "a boy typing on a laptop at a school desk"
+   },
+   {
+    "n": 2,
+    "h": "Menjawab lisan",
+    "d": "Guru mendengarkan",
+    "gambar": "a boy speaking to a teacher who listens with clipboard"
+   },
+   {
+    "n": 3,
+    "h": "Catatan ringkas",
+    "d": "Tidak menyalin panjang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ujian-abk-latihan__2"
+   },
+   {
+    "n": 4,
+    "h": "Pensil yang pas",
+    "d": "Pegangan lebih tebal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-sekolah__3"
+   }
+  ]
+ }
+]

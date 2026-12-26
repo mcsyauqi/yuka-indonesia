@@ -1,0 +1,72 @@
+[
+ {
+  "id": "penyebab-rungu-waktu",
+  "setelah": "ringkasan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Penyebabnya bisa datang **kapan saja**",
+  "sumber": "Menurut waktu terjadinya",
+  "alt": "Ilustrasi \"Penyebabnya bisa datang kapan saja\": Dalam kandungan, Genetik, rubela, CMV; Saat lahir, Misalnya asfiksia; Masa anak, Meningitis, infeksi telinga; Usia berapa pun, Suara keras, cedera.",
+  "caption": "Contoh penyebab menurut waktu terjadinya, dirangkum dari WHO dan CDC.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dalam kandungan",
+    "d": "Genetik, rubela, CMV",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-down-mosaik-perbandingan__4"
+   },
+   {
+    "n": 2,
+    "h": "Saat lahir",
+    "d": "Misalnya asfiksia",
+    "gambar": "a newborn baby in a hospital crib with a nurse"
+   },
+   {
+    "n": 3,
+    "h": "Masa anak",
+    "d": "Meningitis, infeksi telinga",
+    "gambar": "a boy holding his ear in pain with his mother"
+   },
+   {
+    "n": 4,
+    "h": "Usia berapa pun",
+    "d": "Suara keras, cedera",
+    "gambar": "a teenage boy with headphones and loud sound waves"
+   }
+  ]
+ },
+ {
+  "id": "penyebab-rungu-periksa",
+  "setelah": "curiga",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Telinganya diperiksa **sejak bayi**",
+  "sumber": "Bila orang tua curiga",
+  "alt": "Ilustrasi \"Telinganya diperiksa sejak bayi\": Amati, Apakah menoleh saat dipanggil; Periksa ke dokter, Ceritakan contohnya; Tes pendengaran, Sesuai usia anak.",
+  "caption": "Langkah bila anak diduga mengalami gangguan pendengaran.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati",
+    "d": "Apakah menoleh saat dipanggil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-regresif-pembeda__1"
+   },
+   {
+    "n": 2,
+    "h": "Periksa ke dokter",
+    "d": "Ceritakan contohnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-abk-langkah__2"
+   },
+   {
+    "n": 3,
+    "h": "Tes pendengaran",
+    "d": "Sesuai usia anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-regresif-langkah__4"
+   }
+  ]
+ }
+]

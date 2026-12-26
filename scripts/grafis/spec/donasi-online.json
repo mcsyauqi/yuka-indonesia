@@ -1,0 +1,63 @@
+[
+ {
+  "id": "donasi-online-aman",
+  "setelah": "tips-memilih",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tidak perlu buru-buru **untuk berbuat baik**",
+  "sumber": "Memilih lembaga",
+  "alt": "Ilustrasi \"Tidak perlu buru-buru untuk berbuat baik\": Legalitas, Izin dan pengurusnya; Laporan, Penggunaan dana; Kunjungi, Lihat kegiatannya.",
+  "caption": "Pemeriksaan sebelum berdonasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Legalitas",
+    "d": "Izin dan pengurusnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__1"
+   },
+   {
+    "n": 2,
+    "h": "Laporan",
+    "d": "Penggunaan dana",
+    "gambar": "a woman reading a simple report with a chart"
+   },
+   {
+    "n": 3,
+    "h": "Kunjungi",
+    "d": "Lihat kegiatannya",
+    "gambar": "a man and woman visiting a small school building greeted by a teacher"
+   }
+  ]
+ },
+ {
+  "id": "donasi-online-bentuk",
+  "setelah": "jenis-donasi",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Yang diberikan **tidak selalu uang**",
+  "sumber": "Bentuk donasi",
+  "alt": "Ilustrasi \"Yang diberikan tidak selalu uang\": Uang, Sekali atau rutin; Barang, Buku dan alat belajar; Keahlian, Waktu dan ilmu.",
+  "caption": "Beberapa bentuk donasi yang disebut di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Uang",
+    "d": "Sekali atau rutin",
+    "gambar": "a zakat box on a table with coins"
+   },
+   {
+    "n": 2,
+    "h": "Barang",
+    "d": "Buku dan alat belajar",
+    "gambar": "a box of books and school supplies"
+   },
+   {
+    "n": 3,
+    "h": "Keahlian",
+    "d": "Waktu dan ilmu",
+    "gambar": "a woman teaching crafts to children at a table"
+   }
+  ]
+ }
+]

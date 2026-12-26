@@ -1,0 +1,60 @@
+[
+ {
+  "id": "layar-autis-rencana",
+  "setelah": "asesmen",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Selesainya **sudah tahu dari awal**",
+  "sumber": "Rencana memakai layar",
+  "alt": "Ilustrasi \"Selesainya sudah tahu dari awal\": Sepakati, Kapan dan berapa lama; Pasang timer, Anak bisa melihatnya; Kegiatan berikutnya, Sudah disiapkan.",
+  "caption": "Rencana sederhana saat anak memakai layar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sepakati",
+    "d": "Kapan dan berapa lama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aplikasi-aac-rumah__2"
+   },
+   {
+    "n": 2,
+    "h": "Pasang timer",
+    "d": "Anak bisa melihatnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jadwal-adhd-belajar__3"
+   },
+   {
+    "n": 3,
+    "h": "Kegiatan berikutnya",
+    "d": "Sudah disiapkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "reward-autis-beda__2"
+   }
+  ]
+ },
+ {
+  "id": "layar-autis-fungsi",
+  "setelah": "sekolah",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Tablet ini **suaranya**, jangan disita",
+  "sumber": "Hiburan atau alat bicara",
+  "alt": "Ilustrasi \"Tablet ini suaranya, jangan disita\": Hiburan, Ada batas waktunya; Alat komunikasi, Selalu tersedia.",
+  "caption": "Bila tablet adalah alat komunikasi, tablet itu tidak diperlakukan sebagai hiburan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Hiburan",
+    "d": "Ada batas waktunya",
+    "gambar": "a boy watching a cartoon on a tablet on a sofa"
+   },
+   {
+    "n": 2,
+    "h": "Alat komunikasi",
+    "d": "Selalu tersedia",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dukungan__4"
+   }
+  ]
+ }
+]

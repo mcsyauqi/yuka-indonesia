@@ -1,0 +1,68 @@
+[
+ {
+  "id": "gpk-tugas",
+  "setelah": "tugas",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bukan pengasuh, **penyusun jalannya**",
+  "sumber": "Tugas GPK",
+  "alt": "Ilustrasi \"Bukan pengasuh, penyusun jalannya\": Asesmen, Mengenali kebutuhan; Menyusun PPI, Tujuan dan caranya; Mendampingi guru kelas, Menyesuaikan pelajaran; Mengajar anak, Sesuai program.",
+  "caption": "Tugas guru pendidikan khusus di sekolah inklusi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Mengenali kebutuhan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__1"
+   },
+   {
+    "n": 2,
+    "h": "Menyusun PPI",
+    "d": "Tujuan dan caranya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__3"
+   },
+   {
+    "n": 3,
+    "h": "Mendampingi guru kelas",
+    "d": "Menyesuaikan pelajaran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-dukungan__1"
+   },
+   {
+    "n": 4,
+    "h": "Mengajar anak",
+    "d": "Sesuai program",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-ragam__4"
+   }
+  ]
+ },
+ {
+  "id": "gpk-shadow",
+  "setelah": "perbedaan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Satu untuk sekolah, **satu untuk satu anak**",
+  "sumber": "GPK dan shadow teacher",
+  "alt": "Ilustrasi \"Satu untuk sekolah, satu untuk satu anak\": GPK, Bagian dari layanan sekolah; Shadow teacher, Mendampingi satu anak.",
+  "caption": "Perbedaan ringkas GPK dan shadow teacher.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "GPK",
+    "d": "Bagian dari layanan sekolah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-jalur__1"
+   },
+   {
+    "n": 2,
+    "h": "Shadow teacher",
+    "d": "Mendampingi satu anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "biaya-shadow-teacher-per-bulan-fading__1"
+   }
+  ]
+ }
+]

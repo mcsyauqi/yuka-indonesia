@@ -1,0 +1,67 @@
+[
+ {
+  "id": "terapis-sd-mitos",
+  "setelah": "mitos",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "\"Nanti juga bisa\" **bisa jadi terlambat**",
+  "sumber": "Mitos dan fakta",
+  "alt": "Ilustrasi \"\"Nanti juga bisa\" bisa jadi terlambat\": Mitos, Anak laki-laki memang telat; Lebih aman, Periksakan sejak ada tanda.",
+  "caption": "Satu mitos yang dibahas di artikel ini dan langkah yang lebih aman.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mitos",
+    "d": "Anak laki-laki memang telat",
+    "gambar": "a grandmother waving hand calmly beside a silent toddler"
+   },
+   {
+    "n": 2,
+    "h": "Lebih aman",
+    "d": "Periksakan sejak ada tanda",
+    "gambar": "(adegan yang sama)",
+    "adegan": "joint-attention-tanda__3"
+   }
+  ]
+ },
+ {
+  "id": "terapis-sd-rumah",
+  "setelah": "tips",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Rumah tempat **kata dipakai**",
+  "sumber": "Dukungan di rumah",
+  "alt": "Ilustrasi \"Rumah tempat kata dipakai\": Banyak bicara, Saat beraktivitas; Bacakan buku, Setiap hari; Bernyanyi, Lagu dan sajak; Batasi layar, Ganti dengan bermain.",
+  "caption": "Cara orang tua mendukung terapi di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Banyak bicara",
+    "d": "Saat beraktivitas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tiga-pilar-siapa__1"
+   },
+   {
+    "n": 2,
+    "h": "Bacakan buku",
+    "d": "Setiap hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "speech-delay-latihan-rutinitas__6"
+   },
+   {
+    "n": 3,
+    "h": "Bernyanyi",
+    "d": "Lagu dan sajak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-regresif-langkah__5"
+   },
+   {
+    "n": 4,
+    "h": "Batasi layar",
+    "d": "Ganti dengan bermain",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-ai-rumah__3"
+   }
+  ]
+ }
+]

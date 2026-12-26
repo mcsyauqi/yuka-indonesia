@@ -1,0 +1,68 @@
+[
+ {
+  "id": "terapis-solo-jalur",
+  "setelah": "rujukan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Bawa tujuannya, **bukan cuma keluhannya**",
+  "sumber": "Mencari layanan di Solo",
+  "alt": "Ilustrasi \"Bawa tujuannya, bukan cuma keluhannya\": Tulis tujuan, Satu kegiatan yang sulit; Puskesmas atau dokter, Minta arahan; Cek terapisnya, Nama dan registrasinya.",
+  "caption": "Jalur mencari layanan terapi. Ilustrasi, bukan gambar fasilitas tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tulis tujuan",
+    "d": "Satu kegiatan yang sulit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__3"
+   },
+   {
+    "n": 2,
+    "h": "Puskesmas atau dokter",
+    "d": "Minta arahan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-abk-langkah__3"
+   },
+   {
+    "n": 3,
+    "h": "Cek terapisnya",
+    "d": "Nama dan registrasinya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ccpt-ortu__1"
+   }
+  ]
+ },
+ {
+  "id": "terapis-solo-kemajuan",
+  "setelah": "evaluasi",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Kemajuan itu terlihat **di rumah**",
+  "sumber": "Menilai kemajuan",
+  "alt": "Ilustrasi \"Kemajuan itu terlihat di rumah\": Lebih sering meminta, Dengan kata atau gambar; Bantuan berkurang, Mulai mencoba sendiri; Lebih nyaman, Ikut kegiatan keluarga.",
+  "caption": "Contoh kemajuan yang dapat diamati di luar ruang terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lebih sering meminta",
+    "d": "Dengan kata atau gambar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "review-autis-hasil__1"
+   },
+   {
+    "n": 2,
+    "h": "Bantuan berkurang",
+    "d": "Mulai mencoba sendiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "self-dressing-urutan__3"
+   },
+   {
+    "n": 3,
+    "h": "Lebih nyaman",
+    "d": "Ikut kegiatan keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-makan-abk-rumah__5"
+   }
+  ]
+ }
+]

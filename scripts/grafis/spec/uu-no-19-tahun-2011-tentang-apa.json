@@ -1,0 +1,75 @@
+[
+ {
+  "id": "uu19-jalur",
+  "setelah": "aturan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dari PBB **sampai ke ruang kelas**",
+  "sumber": "Hubungan antaraturan",
+  "alt": "Ilustrasi \"Dari PBB sampai ke ruang kelas\": CRPD, Konvensi PBB; UU 19/2011, Indonesia mengesahkannya; UU 8/2016, Hak penyandang disabilitas; PP 13/2020, Akomodasi di pendidikan.",
+  "caption": "Hubungan UU 19/2011 dengan aturan lain yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "CRPD",
+    "d": "Konvensi PBB",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-sos-inklusif__1"
+   },
+   {
+    "n": 2,
+    "h": "UU 19/2011",
+    "d": "Indonesia mengesahkannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-disabilitas-internasional-linimasa__6"
+   },
+   {
+    "n": 3,
+    "h": "UU 8/2016",
+    "d": "Hak penyandang disabilitas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "uu-8-kerangka-hak__1"
+   },
+   {
+    "n": 4,
+    "h": "PP 13/2020",
+    "d": "Akomodasi di pendidikan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-penuh-parsial-spektrum__1"
+   }
+  ]
+ },
+ {
+  "id": "uu19-langkah",
+  "setelah": "langkah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tulis, kirim, **simpan salinannya**",
+  "sumber": "Bila belum aksesibel",
+  "alt": "Ilustrasi \"Tulis, kirim, simpan salinannya\": Tulis hambatannya, Contoh yang jelas; Sampaikan, Ke sekolah atau dinas; Simpan jawaban, Tanggal dan nama.",
+  "caption": "Langkah orang tua saat layanan belum aksesibel.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tulis hambatannya",
+    "d": "Contoh yang jelas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__3"
+   },
+   {
+    "n": 2,
+    "h": "Sampaikan",
+    "d": "Ke sekolah atau dinas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "buat-kartu-data__2"
+   },
+   {
+    "n": 3,
+    "h": "Simpan jawaban",
+    "d": "Tanggal dan nama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__1"
+   }
+  ]
+ }
+]

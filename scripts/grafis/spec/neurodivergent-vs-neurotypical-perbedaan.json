@@ -1,0 +1,58 @@
+[
+ {
+  "id": "neuro-beda",
+  "setelah": "apa-itu",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Cara berpikirnya beda, **bukan rusak**",
+  "sumber": "Dua istilah",
+  "alt": "Ilustrasi \"Cara berpikirnya beda, bukan rusak\": Neurotypical, Sesuai pola yang dianggap umum; Neurodivergent, Polanya berbeda.",
+  "caption": "Neurodivergent dan neurotypical adalah istilah tentang cara kerja otak, bukan diagnosis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Neurotypical",
+    "d": "Sesuai pola yang dianggap umum",
+    "gambar": "a girl reading a book calmly with a straight line above her head"
+   },
+   {
+    "n": 2,
+    "h": "Neurodivergent",
+    "d": "Polanya berbeda",
+    "gambar": "a boy with a colorful curly line above his head smiling"
+   }
+  ]
+ },
+ {
+  "id": "neuro-dukung",
+  "setelah": "rumah",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Dukungannya **tidak harus menunggu diagnosis**",
+  "sumber": "Di rumah dan sekolah",
+  "alt": "Ilustrasi \"Dukungannya tidak harus menunggu diagnosis\": Instruksi jelas, Dan waktu memproses; Jeda sensorik, Tempat menepi; Pilihan komunikasi, Gambar, tulis, bicara.",
+  "caption": "Contoh dukungan yang bisa dimulai lebih dulu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Instruksi jelas",
+    "d": "Dan waktu memproses",
+    "gambar": "a mother holding up one finger while a girl listens"
+   },
+   {
+    "n": 2,
+    "h": "Jeda sensorik",
+    "d": "Tempat menepi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-autis-nyata__3"
+   },
+   {
+    "n": 3,
+    "h": "Pilihan komunikasi",
+    "d": "Gambar, tulis, bicara",
+    "gambar": "(adegan yang sama)",
+    "adegan": "liburan-abk-tas__1"
+   }
+  ]
+ }
+]

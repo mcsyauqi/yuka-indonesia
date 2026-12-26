@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ajar-autis-kelas",
+  "setelah": "strategi",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Kelasnya terbaca, **anaknya tenang**",
+  "sumber": "Strategi di kelas",
+  "alt": "Ilustrasi \"Kelasnya terbaca, anaknya tenang\": Jadwal visual, Tahu yang berikutnya; Batas area, Tempat tiap kegiatan; Contoh langsung, Bukan hanya kata; Tugas dipecah, Satu per satu.",
+  "caption": "Empat dari strategi yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jadwal visual",
+    "d": "Tahu yang berikutnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "jenis-dis-mental__3"
+   },
+   {
+    "n": 2,
+    "h": "Batas area",
+    "d": "Tempat tiap kegiatan",
+    "gambar": "a classroom with colored floor areas for reading and playing"
+   },
+   {
+    "n": 3,
+    "h": "Contoh langsung",
+    "d": "Bukan hanya kata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "intelektual-info__3"
+   },
+   {
+    "n": 4,
+    "h": "Tugas dipecah",
+    "d": "Satu per satu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-autis-bidang__1"
+   }
+  ]
+ },
+ {
+  "id": "ajar-autis-respons",
+  "setelah": "tabel-tantangan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Bukan nakal, **mungkin bingung**",
+  "sumber": "Membaca perilaku",
+  "alt": "Ilustrasi \"Bukan nakal, mungkin bingung\": Yang terlihat, Menolak mengerjakan; Yang ditanyakan, Apa yang terlalu sulit.",
+  "caption": "Perilaku sering menjadi cara anak menyampaikan sesuatu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Yang terlihat",
+    "d": "Menolak mengerjakan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "conduct-disorder-vs-odd__1"
+   },
+   {
+    "n": 2,
+    "h": "Yang ditanyakan",
+    "d": "Apa yang terlalu sulit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "social-story-kalimat__5"
+   }
+  ]
+ }
+]

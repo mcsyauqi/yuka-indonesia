@@ -1,0 +1,63 @@
+[
+ {
+  "id": "laundry-abk-urut",
+  "setelah": "analisis",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Satu keranjang, **satu langkah**",
+  "sumber": "Urutan yang bisa dipelajari",
+  "alt": "Ilustrasi \"Satu keranjang, satu langkah\": Pilah, Dua kelompok dulu; Cek saku, Kosongkan isinya; Jemur, Rak yang terjangkau; Lipat, Simpan di tempatnya.",
+  "caption": "Contoh memecah kegiatan mencuci menjadi langkah kecil.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilah",
+    "d": "Dua kelompok dulu",
+    "gambar": "a girl with Down syndrome sorting towels and socks into two baskets"
+   },
+   {
+    "n": 2,
+    "h": "Cek saku",
+    "d": "Kosongkan isinya",
+    "gambar": "a boy checking the pocket of a pair of trousers"
+   },
+   {
+    "n": 3,
+    "h": "Jemur",
+    "d": "Rak yang terjangkau",
+    "gambar": "(adegan yang sama)",
+    "adegan": "metode-monte-rumah__1"
+   },
+   {
+    "n": 4,
+    "h": "Lipat",
+    "d": "Simpan di tempatnya",
+    "gambar": "a boy folding a shirt on a table"
+   }
+  ]
+ },
+ {
+  "id": "laundry-abk-aman",
+  "setelah": "mesin",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Yang ini **tetap tugas orang dewasa**",
+  "sumber": "Batas yang aman",
+  "alt": "Ilustrasi \"Yang ini tetap tugas orang dewasa\": Orang dewasa, Mesin, listrik, dan deterjen; Anak, Memilah, menjemur, melipat.",
+  "caption": "Pembagian tugas yang aman saat belajar mencuci.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Orang dewasa",
+    "d": "Mesin, listrik, dan deterjen",
+    "gambar": "a mother pressing a button on a washing machine"
+   },
+   {
+    "n": 2,
+    "h": "Anak",
+    "d": "Memilah, menjemur, melipat",
+    "gambar": "a girl with Down syndrome folding a towel"
+   }
+  ]
+ }
+]

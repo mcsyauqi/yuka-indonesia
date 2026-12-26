@@ -1,0 +1,75 @@
+[
+ {
+  "id": "hs-abk-cocok",
+  "setelah": "mengapa-cocok",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Jadwalnya mengikuti anak, **bukan sebaliknya**",
+  "sumber": "Mengapa bisa cocok",
+  "alt": "Ilustrasi \"Jadwalnya mengikuti anak, bukan sebaliknya\": Materi disesuaikan, Sesuai kemampuan; Suasana tenang, Lebih aman dan nyaman; Waktu luwes, Bisa berhenti sejenak; Bersama terapi, Tidak bertabrakan jadwal.",
+  "caption": "Alasan homeschooling dapat cocok bagi sebagian anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Materi disesuaikan",
+    "d": "Sesuai kemampuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-jawaban__4"
+   },
+   {
+    "n": 2,
+    "h": "Suasana tenang",
+    "d": "Lebih aman dan nyaman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-cocok__1"
+   },
+   {
+    "n": 3,
+    "h": "Waktu luwes",
+    "d": "Bisa berhenti sejenak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-rumah__5"
+   },
+   {
+    "n": 4,
+    "h": "Bersama terapi",
+    "d": "Tidak bertabrakan jadwal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-down-mosaik-langkah__5"
+   }
+  ]
+ },
+ {
+  "id": "hs-abk-mulai",
+  "setelah": "tips",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Kenali anaknya, **baru susun pelajarannya**",
+  "sumber": "Menjalankan homeschooling",
+  "alt": "Ilustrasi \"Kenali anaknya, baru susun pelajarannya\": Asesmen, Kebutuhan anak; Rencana belajar, Tujuan yang kecil; Rutinitas, Tetap dan terlihat.",
+  "caption": "Langkah menjalankan homeschooling untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-abk-jenis__4"
+   },
+   {
+    "n": 2,
+    "h": "Rencana belajar",
+    "d": "Tujuan yang kecil",
+    "gambar": "(adegan yang sama)",
+    "adegan": "okupasi-cp-rumah__4"
+   },
+   {
+    "n": 3,
+    "h": "Rutinitas",
+    "d": "Tetap dan terlihat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "piramida-si-rumah__4"
+   }
+  ]
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "slb-terdekat-cari",
+  "setelah": "tips-memilih",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Dekat saja **belum tentu cocok**",
+  "sumber": "Mencari SLB",
+  "alt": "Ilustrasi \"Dekat saja belum tentu cocok\": Cari datanya, Peta dan data resmi; Cocokkan jenisnya, Sesuai kebutuhan anak; Kunjungi, Bersama anak.",
+  "caption": "Langkah mencari SLB yang sesuai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cari datanya",
+    "d": "Peta dan data resmi",
+    "gambar": "a woman searching on a laptop with a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Cocokkan jenisnya",
+    "d": "Sesuai kebutuhan anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terima-diagnosis-90-hari__1"
+   },
+   {
+    "n": 3,
+    "h": "Kunjungi",
+    "d": "Bersama anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "transisi-tk-sd-siap__1"
+   }
+  ]
+ },
+ {
+  "id": "slb-terdekat-lain",
+  "setelah": "alternatif",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tidak ada SLB dekat? **Masih ada jalan**",
+  "sumber": "Pilihan lain",
+  "alt": "Ilustrasi \"Tidak ada SLB dekat? Masih ada jalan\": Sekolah inklusi, Belajar bersama; Homeschooling, Didampingi keluarga; Pusat terapi, Untuk usia dini.",
+  "caption": "Alternatif yang dapat dipertimbangkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sekolah inklusi",
+    "d": "Belajar bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-alur__4"
+   },
+   {
+    "n": 2,
+    "h": "Homeschooling",
+    "d": "Didampingi keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "homeschooling-vs-inklusi-jalur__1"
+   },
+   {
+    "n": 3,
+    "h": "Pusat terapi",
+    "d": "Untuk usia dini",
+    "gambar": "(adegan yang sama)",
+    "adegan": "di-dukungan__4"
+   }
+  ]
+ }
+]

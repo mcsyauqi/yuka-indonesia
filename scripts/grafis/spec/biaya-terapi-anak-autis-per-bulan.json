@@ -1,0 +1,79 @@
+[
+ {
+  "id": "biaya-autis-pos",
+  "setelah": "komponen",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Yang dibayar **bukan cuma terapinya**",
+  "sumber": "Komponen biaya",
+  "alt": "Ilustrasi \"Yang dibayar bukan cuma terapinya\": Di awal, Dokter dan asesmen; Tiap kunjungan, Tarif tindakan; Berkala, Kontrol dan evaluasi; Pendukung, Ongkos dan waktu.",
+  "caption": "Empat pos biaya terapi anak autis.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Di awal",
+    "d": "Dokter dan asesmen",
+    "gambar": "(adegan yang sama)",
+    "adegan": "echolalia-periksa__4"
+   },
+   {
+    "n": 2,
+    "h": "Tiap kunjungan",
+    "d": "Tarif tindakan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "prt-beda-aba__1"
+   },
+   {
+    "n": 3,
+    "h": "Berkala",
+    "d": "Kontrol dan evaluasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "obat-nonstimulan-tanya__2"
+   },
+   {
+    "n": 4,
+    "h": "Pendukung",
+    "d": "Ongkos dan waktu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "melatih-anak-abk-naik-transportasi-umum-diagram__1"
+   }
+  ]
+ },
+ {
+  "id": "biaya-autis-bpjs",
+  "setelah": "bpjs",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Mulainya **dari Puskesmas**",
+  "sumber": "Alur dengan BPJS Kesehatan",
+  "alt": "Ilustrasi \"Mulainya dari Puskesmas\": Cek kepesertaan, Pastikan aktif; Puskesmas, Atau dokter keluarga; Dokter spesialis, Memeriksa di rumah sakit; Terapi, Sesuai indikasi medis.",
+  "caption": "Alur umum memakai BPJS Kesehatan yang dijelaskan di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cek kepesertaan",
+    "d": "Pastikan aktif",
+    "gambar": "a woman checking phone at home with a plain card"
+   },
+   {
+    "n": 2,
+    "h": "Puskesmas",
+    "d": "Atau dokter keluarga",
+    "gambar": "a nurse greeting mother and son at a clinic counter"
+   },
+   {
+    "n": 3,
+    "h": "Dokter spesialis",
+    "d": "Memeriksa di rumah sakit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-jawaban__3"
+   },
+   {
+    "n": 4,
+    "h": "Terapi",
+    "d": "Sesuai indikasi medis",
+    "gambar": "therapist kneeling and playing with a boy"
+   }
+  ]
+ }
+]

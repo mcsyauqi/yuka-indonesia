@@ -1,0 +1,65 @@
+[
+ {
+  "id": "salur-donasi-cek",
+  "setelah": "transfer",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Cek dulu, **baru tekan bayar**",
+  "sumber": "Sebelum mengirim donasi",
+  "alt": "Ilustrasi \"Cek dulu, baru tekan bayar\": Buka kanal resmi, Bukan dari tautan kiriman; Cocokkan nama, Penerima dan tujuannya; Simpan buktinya, Lalu minta konfirmasi.",
+  "caption": "Pemeriksaan sebelum menekan tombol bayar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Buka kanal resmi",
+    "d": "Bukan dari tautan kiriman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-check-20261009__3"
+   },
+   {
+    "n": 2,
+    "h": "Cocokkan nama",
+    "d": "Penerima dan tujuannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-check-20261009__4"
+   },
+   {
+    "n": 3,
+    "h": "Simpan buktinya",
+    "d": "Lalu minta konfirmasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kartu-dis-lacak__2"
+   }
+  ]
+ },
+ {
+  "id": "salur-donasi-bentuk",
+  "setelah": "bentuk",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Uang, barang, **atau waktu**?",
+  "sumber": "Memilih bentuk bantuan",
+  "alt": "Ilustrasi \"Uang, barang, atau waktu?\": Uang, Pengadaan terkoordinasi; Barang, Sesuai yang diminta; Keterampilan, Mengajar dan menemani.",
+  "caption": "Pilih bentuk bantuan setelah mengetahui kebutuhan penerima.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Uang",
+    "d": "Pengadaan terkoordinasi",
+    "gambar": "coins and an envelope on a desk"
+   },
+   {
+    "n": 2,
+    "h": "Barang",
+    "d": "Sesuai yang diminta",
+    "gambar": "a box of books and school supplies"
+   },
+   {
+    "n": 3,
+    "h": "Keterampilan",
+    "d": "Mengajar dan menemani",
+    "gambar": "a woman teaching crafts to children at a table"
+   }
+  ]
+ }
+]

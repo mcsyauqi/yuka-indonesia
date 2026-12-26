@@ -1,0 +1,57 @@
+[
+ {
+  "id": "pbs-pola",
+  "setelah": "asesmen-fungsi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Lihat **sebelum dan sesudahnya**",
+  "sumber": "Memahami fungsi perilaku",
+  "alt": "Ilustrasi \"Lihat sebelum dan sesudahnya\": Sebelum, Apa yang memicu; Saat, Apa yang dilakukan anak; Sesudah, Apa yang ia dapatkan.",
+  "caption": "Pola yang dicatat dalam asesmen perilaku fungsional.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum",
+    "d": "Apa yang memicu",
+    "gambar": "a teacher giving a thick worksheet to a boy"
+   },
+   {
+    "n": 2,
+    "h": "Saat",
+    "d": "Apa yang dilakukan anak",
+    "gambar": "a boy pushing papers off his desk"
+   },
+   {
+    "n": 3,
+    "h": "Sesudah",
+    "d": "Apa yang ia dapatkan",
+    "gambar": "a boy sitting outside the classroom looking relieved"
+   }
+  ]
+ },
+ {
+  "id": "pbs-ganti",
+  "setelah": "rencana",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Bukan dihentikan, **tapi diganti caranya**",
+  "sumber": "Cara baru menyampaikan",
+  "alt": "Ilustrasi \"Bukan dihentikan, tapi diganti caranya\": Sebelumnya, Melempar kertas; Yang diajarkan, Menunjukkan kartu jeda.",
+  "caption": "PBS mengajarkan cara lain yang lebih aman untuk menyampaikan kebutuhan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelumnya",
+    "d": "Melempar kertas",
+    "gambar": "an angry boy throwing crumpled paper"
+   },
+   {
+    "n": 2,
+    "h": "Yang diajarkan",
+    "d": "Menunjukkan kartu jeda",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pdd-sekolah__1"
+   }
+  ]
+ }
+]

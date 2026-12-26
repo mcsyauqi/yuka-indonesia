@@ -1,0 +1,66 @@
+[
+ {
+  "id": "deteksi-tumbang-ukur",
+  "setelah": "pengertian",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Tubuhnya diukur, **kemampuannya dilihat**",
+  "sumber": "Dua hal yang dipantau",
+  "alt": "Ilustrasi \"Tubuhnya diukur, kemampuannya dilihat\": Berat dan tinggi, Dicatat di Buku KIA; Lingkar kepala, Diukur berkala; Kemampuan, Bergerak, bicara, bergaul.",
+  "caption": "Pertumbuhan berkaitan dengan ukuran tubuh, perkembangan dengan kemampuan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berat dan tinggi",
+    "d": "Dicatat di Buku KIA",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-jadwal-pemantauan__2"
+   },
+   {
+    "n": 2,
+    "h": "Lingkar kepala",
+    "d": "Diukur berkala",
+    "gambar": "a midwife measuring a baby's head with a tape"
+   },
+   {
+    "n": 3,
+    "h": "Kemampuan",
+    "d": "Bergerak, bicara, bergaul",
+    "gambar": "a toddler stacking blocks while a midwife watches"
+   }
+  ]
+ },
+ {
+  "id": "deteksi-tumbang-lanjut",
+  "setelah": "langkah-7",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Hasil meragukan **bukan berarti menunggu**",
+  "sumber": "Tindak lanjut",
+  "alt": "Ilustrasi \"Hasil meragukan bukan berarti menunggu\": Stimulasi, Bermain dan mengobrol di rumah; Periksa ulang, Bersama tenaga kesehatan; Rujukan, Bila ada tanda bahaya.",
+  "caption": "Tindak lanjut yang umum setelah skrining.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Stimulasi",
+    "d": "Bermain dan mengobrol di rumah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hanen-owl__1"
+   },
+   {
+    "n": 2,
+    "h": "Periksa ulang",
+    "d": "Bersama tenaga kesehatan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-kapan-bertindak__4"
+   },
+   {
+    "n": 3,
+    "h": "Rujukan",
+    "d": "Bila ada tanda bahaya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-jadwal-pemantauan__4"
+   }
+  ]
+ }
+]

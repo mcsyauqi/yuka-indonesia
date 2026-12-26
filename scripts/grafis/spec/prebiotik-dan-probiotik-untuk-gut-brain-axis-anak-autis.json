@@ -1,0 +1,59 @@
+[
+ {
+  "id": "probiotik-bukti",
+  "setelah": "bukti",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Ada hubungannya, **belum jadi obatnya**",
+  "sumber": "Bukti saat ini",
+  "alt": "Ilustrasi \"Ada hubungannya, belum jadi obatnya\": Yang diteliti, Usus dan otak saling berkirim sinyal; Yang belum terbukti, Mengubah ciri autisme.",
+  "caption": "Data yang tersedia belum memberi bukti kuat bahwa probiotik memperbaiki ciri autisme.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Yang diteliti",
+    "d": "Usus dan otak saling berkirim sinyal",
+    "gambar": "a simple drawing of a brain and a belly connected with a line"
+   },
+   {
+    "n": 2,
+    "h": "Yang belum terbukti",
+    "d": "Mengubah ciri autisme",
+    "gambar": "a bottle of capsules with a question mark"
+   }
+  ]
+ },
+ {
+  "id": "probiotik-konsultasi",
+  "setelah": "konsultasi",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Perutnya sakit? **Itu diperiksa**",
+  "sumber": "Bahan konsultasi",
+  "alt": "Ilustrasi \"Perutnya sakit? Itu diperiksa\": Keluhannya, Sembelit, diare, nyeri; Makanannya, Yang dimakan dan ditolak; Produk yang dipakai, Bawa kemasannya.",
+  "caption": "Catatan yang membantu konsultasi. Tanda bahaya tidak boleh ditunda.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Keluhannya",
+    "d": "Sembelit, diare, nyeri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pica-wajar__4"
+   },
+   {
+    "n": 2,
+    "h": "Makanannya",
+    "d": "Yang dimakan dan ditolak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-adhd-usia-periksa__1"
+   },
+   {
+    "n": 3,
+    "h": "Produk yang dipakai",
+    "d": "Bawa kemasannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gut-autisme-langkah__4"
+   }
+  ]
+ }
+]

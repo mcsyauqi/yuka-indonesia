@@ -1,0 +1,74 @@
+[
+ {
+  "id": "grahita-adalah-hidup",
+  "setelah": "lifeskills",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Pelajaran pentingnya **bisa mandi sendiri**",
+  "sumber": "Keterampilan hidup",
+  "alt": "Ilustrasi \"Pelajaran pentingnya bisa mandi sendiri\": Merawat diri, Mandi dan berpakaian; Di rumah, Menyapu, melipat; Bergaul, Menyapa dan bergiliran; Bekerja, Tugas sederhana.",
+  "caption": "Empat kelompok keterampilan hidup yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Merawat diri",
+    "d": "Mandi dan berpakaian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tunagrahita-tingkat-ranah__3"
+   },
+   {
+    "n": 2,
+    "h": "Di rumah",
+    "d": "Menyapu, melipat",
+    "gambar": "a girl with Down syndrome sweeping the floor"
+   },
+   {
+    "n": 3,
+    "h": "Bergaul",
+    "d": "Menyapa dan bergiliran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "di-sekolah__1"
+   },
+   {
+    "n": 4,
+    "h": "Bekerja",
+    "d": "Tugas sederhana",
+    "gambar": "(adegan yang sama)",
+    "adegan": "intelektual-target__4"
+   }
+  ]
+ },
+ {
+  "id": "grahita-adalah-ajar",
+  "setelah": "pendidikan",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Contohkan, bantu, **lalu lepas pelan**",
+  "sumber": "Prinsip mengajar",
+  "alt": "Ilustrasi \"Contohkan, bantu, lalu lepas pelan\": Contohkan, Satu gerakan; Bantu, Tangan di atas tangan; Lepas, Puji usahanya.",
+  "caption": "Prinsip mengajarkan satu keterampilan secara bertahap.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Contohkan",
+    "d": "Satu gerakan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "intelektual-info__3"
+   },
+   {
+    "n": 2,
+    "h": "Bantu",
+    "d": "Tangan di atas tangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ajar-mandiri-bantuan__1"
+   },
+   {
+    "n": 3,
+    "h": "Lepas",
+    "d": "Puji usahanya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "musik-abk-kegiatan__1"
+   }
+  ]
+ }
+]

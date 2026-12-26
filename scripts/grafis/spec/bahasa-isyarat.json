@@ -1,0 +1,78 @@
+[
+ {
+  "id": "bahasa-isyarat-unsur",
+  "setelah": "pengertian",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Tangannya bicara, **wajahnya ikut**",
+  "sumber": "Komponen bahasa isyarat",
+  "alt": "Ilustrasi \"Tangannya bicara, wajahnya ikut\": Tangan, Bentuk dan geraknya; Wajah, Memberi nada; Tubuh, Arah dan posisinya; Mata, Saling melihat.",
+  "caption": "Bahasa isyarat memakai bentuk dan gerak tangan, ekspresi wajah, serta posisi tubuh. Gambar tidak menunjukkan kosakata tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tangan",
+    "d": "Bentuk dan geraknya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-dukungan__4"
+   },
+   {
+    "n": 2,
+    "h": "Wajah",
+    "d": "Memberi nada",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-tanda__2"
+   },
+   {
+    "n": 3,
+    "h": "Tubuh",
+    "d": "Arah dan posisinya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-disabilitas-internasional-ide-kegiatan__1"
+   },
+   {
+    "n": 4,
+    "h": "Mata",
+    "d": "Saling melihat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-level-dua-area__1"
+   }
+  ]
+ },
+ {
+  "id": "bahasa-isyarat-belajar",
+  "setelah": "cara-belajar",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Aplikasi membantu, **teman Tuli mengajarkan**",
+  "sumber": "Cara belajar",
+  "alt": "Ilustrasi \"Aplikasi membantu, teman Tuli mengajarkan\": Komunitas Tuli, Belajar dari pemakainya; Kursus, Ada yang membimbing; Sumber digital, Untuk mengulang; Praktik, Setiap hari.",
+  "caption": "Jalur belajar bahasa isyarat yang disebut di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Komunitas Tuli",
+    "d": "Belajar dari pemakainya",
+    "gambar": "a group of young adults signing together at a table"
+   },
+   {
+    "n": 2,
+    "h": "Kursus",
+    "d": "Ada yang membimbing",
+    "gambar": "a teacher signing in front of adults in a class"
+   },
+   {
+    "n": 3,
+    "h": "Sumber digital",
+    "d": "Untuk mengulang",
+    "gambar": "a girl watching a video of a signing person on tablet"
+   },
+   {
+    "n": 4,
+    "h": "Praktik",
+    "d": "Setiap hari",
+    "gambar": "mother and daughter signing to each other at home"
+   }
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "ijazah-slb-dokumen",
+  "setelah": "dokumen",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tiga kertas, **tiga guna**",
+  "sumber": "Ijazah, rapor, surat keterangan",
+  "alt": "Ilustrasi \"Tiga kertas, tiga guna\": Ijazah, Tanda kelulusan; Rapor, Catatan hasil belajar; Surat keterangan, Menjelaskan hal tertentu.",
+  "caption": "Beda tiga dokumen pendidikan yang sering tertukar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ijazah",
+    "d": "Tanda kelulusan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "anggaran-pendidikan-khusus-hak__1"
+   },
+   {
+    "n": 2,
+    "h": "Rapor",
+    "d": "Catatan hasil belajar",
+    "gambar": "a mother and a boy opening a report book"
+   },
+   {
+    "n": 3,
+    "h": "Surat keterangan",
+    "d": "Menjelaskan hal tertentu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__1"
+   }
+  ]
+ },
+ {
+  "id": "ijazah-slb-setelah",
+  "setelah": "lanjut",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Lulus SLB **bukan garis akhir**",
+  "sumber": "Setelah lulus",
+  "alt": "Ilustrasi \"Lulus SLB bukan garis akhir\": Kuliah atau kursus, Bila persyaratannya cocok; Bekerja, Sesuai minat; Usaha sendiri, Bersama keluarga.",
+  "caption": "Contoh pilihan setelah lulus dari SLB.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kuliah atau kursus",
+    "d": "Bila persyaratannya cocok",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-match-20261009__3"
+   },
+   {
+    "n": 2,
+    "h": "Bekerja",
+    "d": "Sesuai minat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pekerjaan-disabilitas-kekuatan__2"
+   },
+   {
+    "n": 3,
+    "h": "Usaha sendiri",
+    "d": "Bersama keluarga",
+    "gambar": "a young woman with Down syndrome selling cookies at a small stall"
+   }
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "magang-abk-tahap",
+  "setelah": "orientasi",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tanya dulu **ia mau belajar apa**",
+  "sumber": "Tahapan magang",
+  "alt": "Ilustrasi \"Tanya dulu ia mau belajar apa\": Kenali minat, Dan kebutuhan dukungannya; Lihat tempatnya, Tugas nyata dan aman; Latihan bertahap, Satu tugas dulu; Tinjau bersama, Apa yang diubah.",
+  "caption": "Tahapan magang yang dimulai dari pilihan peserta.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kenali minat",
+    "d": "Dan kebutuhan dukungannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mental-remaja-abk-rumah__3"
+   },
+   {
+    "n": 2,
+    "h": "Lihat tempatnya",
+    "d": "Tugas nyata dan aman",
+    "gambar": "a teacher visiting a small workshop with an owner"
+   },
+   {
+    "n": 3,
+    "h": "Latihan bertahap",
+    "d": "Satu tugas dulu",
+    "gambar": "a trainer showing a teenage girl how to fold boxes"
+   },
+   {
+    "n": 4,
+    "h": "Tinjau bersama",
+    "d": "Apa yang diubah",
+    "gambar": "a teenage boy, his mother and a teacher talking at a table"
+   }
+  ]
+ },
+ {
+  "id": "magang-abk-hak",
+  "setelah": "keselamatan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Boleh bertanya, **boleh berhenti**",
+  "sumber": "Perlindungan peserta",
+  "alt": "Ilustrasi \"Boleh bertanya, boleh berhenti\": Alat pelindung, Sesuai tugasnya; Orang yang dihubungi, Saat butuh bantuan; Jeda, Waktu untuk istirahat.",
+  "caption": "Hal yang disepakati sebelum magang dimulai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Alat pelindung",
+    "d": "Sesuai tugasnya",
+    "gambar": "a young man in a wheelchair wearing safety glasses at a workbench"
+   },
+   {
+    "n": 2,
+    "h": "Orang yang dihubungi",
+    "d": "Saat butuh bantuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kuota-disabilitas-alur__3"
+   },
+   {
+    "n": 3,
+    "h": "Jeda",
+    "d": "Waktu untuk istirahat",
+    "gambar": "a young man sitting on a bench drinking water"
+   }
+  ]
+ }
+]

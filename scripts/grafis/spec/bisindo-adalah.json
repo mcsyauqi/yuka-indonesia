@@ -1,0 +1,64 @@
+[
+ {
+  "id": "bisindo-asal",
+  "setelah": "perbedaan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang satu **tumbuh**, yang satu **disusun**",
+  "sumber": "BISINDO dan SIBI",
+  "alt": "Ilustrasi \"Yang satu tumbuh, yang satu disusun\": BISINDO, Tumbuh di komunitas Tuli; SIBI, Disusun untuk sekolah.",
+  "caption": "BISINDO berkembang di komunitas Tuli, SIBI disusun sebagai sistem isyarat. Gambar tidak menunjukkan kosakata tertentu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "BISINDO",
+    "d": "Tumbuh di komunitas Tuli",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hari-disabilitas-internasional-ide-kegiatan__1"
+   },
+   {
+    "n": 2,
+    "h": "SIBI",
+    "d": "Disusun untuk sekolah",
+    "gambar": "a teacher signing in front of students in class"
+   }
+  ]
+ },
+ {
+  "id": "bisindo-belajar",
+  "setelah": "belajar",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Dari abjad jari **sampai mengobrol**",
+  "sumber": "Langkah belajar",
+  "alt": "Ilustrasi \"Dari abjad jari sampai mengobrol\": Alfabet isyarat, Kenali dulu; Kosakata dasar, Sapaan dan kata harian; Komunitas Tuli, Bertemu pemakainya; Sumber daring, Untuk mengulang.",
+  "caption": "Langkah belajar BISINDO untuk pemula.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Alfabet isyarat",
+    "d": "Kenali dulu",
+    "gambar": "a girl looking at a poster with hand pictures"
+   },
+   {
+    "n": 2,
+    "h": "Kosakata dasar",
+    "d": "Sapaan dan kata harian",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sst-autis-dilatih__1"
+   },
+   {
+    "n": 3,
+    "h": "Komunitas Tuli",
+    "d": "Bertemu pemakainya",
+    "gambar": "a group of young adults signing together at a table"
+   },
+   {
+    "n": 4,
+    "h": "Sumber daring",
+    "d": "Untuk mengulang",
+    "gambar": "a girl watching a video of a signing person on tablet"
+   }
+  ]
+ }
+]

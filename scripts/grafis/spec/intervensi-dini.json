@@ -1,0 +1,82 @@
+[
+ {
+  "id": "intervensi-dini-mulai",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Ragu sedikit, **periksa sekarang**",
+  "sumber": "Memulai intervensi dini",
+  "alt": "Ilustrasi \"Ragu sedikit, periksa sekarang\": Amati di rumah, Catat yang berubah; Konsultasi, Dokter anak atau Puskesmas; Asesmen, Kebutuhannya dipetakan; Program, Terapi dan latihan di rumah.",
+  "caption": "Langkah memulai intervensi dini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amati di rumah",
+    "d": "Catat yang berubah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hs-formal-putuskan__1"
+   },
+   {
+    "n": 2,
+    "h": "Konsultasi",
+    "d": "Dokter anak atau Puskesmas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-waspada__2"
+   },
+   {
+    "n": 3,
+    "h": "Asesmen",
+    "d": "Kebutuhannya dipetakan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-williams-langkah__5"
+   },
+   {
+    "n": 4,
+    "h": "Program",
+    "d": "Terapi dan latihan di rumah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-down-mosaik-langkah__5"
+   }
+  ]
+ },
+ {
+  "id": "intervensi-dini-jenis",
+  "setelah": "jenis",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Terapinya mengikuti **kebutuhan anak**",
+  "sumber": "Jenis intervensi dini",
+  "alt": "Ilustrasi \"Terapinya mengikuti kebutuhan anak\": Terapi wicara, Komunikasi; Terapi okupasi, Kegiatan sehari-hari; Sensori integrasi, Mengolah rangsangan; Terapi bermain, Belajar lewat permainan.",
+  "caption": "Contoh jenis intervensi dini yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi wicara",
+    "d": "Komunikasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "macam-terapi-keluhan__1"
+   },
+   {
+    "n": 2,
+    "h": "Terapi okupasi",
+    "d": "Kegiatan sehari-hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "di-dukungan__2"
+   },
+   {
+    "n": 3,
+    "h": "Sensori integrasi",
+    "d": "Mengolah rangsangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "fragile-x-dukungan__3"
+   },
+   {
+    "n": 4,
+    "h": "Terapi bermain",
+    "d": "Belajar lewat permainan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-abk-jenis__4"
+   }
+  ]
+ }
+]

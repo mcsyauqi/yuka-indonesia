@@ -1,0 +1,80 @@
+[
+ {
+  "id": "pend-khusus-layanan",
+  "setelah": "jenis-layanan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Sekolahnya **tidak cuma satu bentuk**",
+  "sumber": "Jenis layanan",
+  "alt": "Ilustrasi \"Sekolahnya tidak cuma satu bentuk\": SLB, Kelas khusus; Sekolah inklusif, Belajar bersama; Kelas khusus, Di sekolah reguler; Di rumah, Bila anak tak bisa ke sekolah.",
+  "caption": "Contoh bentuk layanan pendidikan khusus di Indonesia.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "SLB",
+    "d": "Kelas khusus",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sekolah-luar-biasa-jalur__1"
+   },
+   {
+    "n": 2,
+    "h": "Sekolah inklusif",
+    "d": "Belajar bersama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-alur__4"
+   },
+   {
+    "n": 3,
+    "h": "Kelas khusus",
+    "d": "Di sekolah reguler",
+    "gambar": "a teacher helping three children in a small classroom"
+   },
+   {
+    "n": 4,
+    "h": "Di rumah",
+    "d": "Bila anak tak bisa ke sekolah",
+    "gambar": "a teacher visiting a boy studying at home in bed"
+   }
+  ]
+ },
+ {
+  "id": "pend-khusus-ppi",
+  "setelah": "ppi",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Rencananya ditulis **untuk satu anak**",
+  "sumber": "Menyusun PPI",
+  "alt": "Ilustrasi \"Rencananya ditulis untuk satu anak\": Asesmen, Kemampuan saat ini; Tujuan, Kecil dan terukur; Laksanakan, Sesuai cara belajarnya; Tinjau, Bersama orang tua.",
+  "caption": "Langkah ringkas menyusun Program Pembelajaran Individual.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Asesmen",
+    "d": "Kemampuan saat ini",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-penting-hambatan__3"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan",
+    "d": "Kecil dan terukur",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__3"
+   },
+   {
+    "n": 3,
+    "h": "Laksanakan",
+    "d": "Sesuai cara belajarnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dcd-langkah__3"
+   },
+   {
+    "n": 4,
+    "h": "Tinjau",
+    "d": "Bersama orang tua",
+    "gambar": "(adegan yang sama)",
+    "adegan": "rapor-abk-alur__6"
+   }
+  ]
+ }
+]

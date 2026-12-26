@@ -1,0 +1,73 @@
+[
+ {
+  "id": "penyandang-kartu",
+  "setelah": "kartu-disabilitas",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Datang ke dinas **dengan berkas lengkap**",
+  "sumber": "Mengurus kartu",
+  "alt": "Ilustrasi \"Datang ke dinas dengan berkas lengkap\": Siapkan berkas, Identitas dan surat keterangan; Datang ke dinas, Dinas sosial setempat; Periksa data, Sebelum disahkan; Terima kartu, Simpan salinannya.",
+  "caption": "Gambaran umum mengurus Kartu Penyandang Disabilitas. Rinciannya mengikuti daerah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Siapkan berkas",
+    "d": "Identitas dan surat keterangan",
+    "gambar": "a mother arranging documents in a folder at a table"
+   },
+   {
+    "n": 2,
+    "h": "Datang ke dinas",
+    "d": "Dinas sosial setempat",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kartu-dis-fungsi__2"
+   },
+   {
+    "n": 3,
+    "h": "Periksa data",
+    "d": "Sebelum disahkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "buat-kartu-alur__2"
+   },
+   {
+    "n": 4,
+    "h": "Terima kartu",
+    "d": "Simpan salinannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-abk-sebelum-masuk-sekolah-berkas__4"
+   }
+  ]
+ },
+ {
+  "id": "penyandang-peran",
+  "setelah": "peran-masyarakat",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bantuan terbaik: **singkirkan hambatannya**",
+  "sumber": "Peran masyarakat",
+  "alt": "Ilustrasi \"Bantuan terbaik: singkirkan hambatannya\": Bangun akses, Bidang miring, jalan rata; Beli karyanya, Dukung usahanya; Tanya dulu, Sebelum menolong.",
+  "caption": "Contoh peran masyarakat bagi penyandang disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bangun akses",
+    "d": "Bidang miring, jalan rata",
+    "gambar": "(adegan yang sama)",
+    "adegan": "slb-kunjungi__2"
+   },
+   {
+    "n": 2,
+    "h": "Beli karyanya",
+    "d": "Dukung usahanya",
+    "gambar": "a customer buying food from a seller in a wheelchair"
+   },
+   {
+    "n": 3,
+    "h": "Tanya dulu",
+    "d": "Sebelum menolong",
+    "gambar": "(adegan yang sama)",
+    "adegan": "disabilitas-hormat__2"
+   }
+  ]
+ }
+]

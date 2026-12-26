@@ -1,0 +1,71 @@
+[
+ {
+  "id": "pilih-yayasan-langkah",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Datang dulu, **daftar kemudian**",
+  "sumber": "Langkah memilih",
+  "alt": "Ilustrasi \"Datang dulu, daftar kemudian\": Riset awal, Legalitas dan programnya; Kunjungi, Lihat kelas dan suasananya; Coba dulu, Amati respons anak; Putuskan bersama, Tinjau setiap bulan.",
+  "caption": "Langkah memilih yayasan untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Riset awal",
+    "d": "Legalitas dan programnya",
+    "gambar": "a woman searching on a laptop with a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Kunjungi",
+    "d": "Lihat kelas dan suasananya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "transisi-tk-sd-siap__1"
+   },
+   {
+    "n": 3,
+    "h": "Coba dulu",
+    "d": "Amati respons anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-tanda-bantuan__1"
+   },
+   {
+    "n": 4,
+    "h": "Putuskan bersama",
+    "d": "Tinjau setiap bulan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__4"
+   }
+  ]
+ },
+ {
+  "id": "pilih-yayasan-bahaya",
+  "setelah": "red-flags",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Dilarang melihat kelas? **Tanyakan alasannya**",
+  "sumber": "Tanda bahaya",
+  "alt": "Ilustrasi \"Dilarang melihat kelas? Tanyakan alasannya\": Tanpa izin resmi, Tidak mau menunjukkan; Janji sembuh, Hasil yang terlalu pasti; Tertutup, Orang tua tidak boleh melihat.",
+  "caption": "Contoh tanda yang perlu diwaspadai.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanpa izin resmi",
+    "d": "Tidak mau menunjukkan",
+    "gambar": "a woman refusing to show papers to parents"
+   },
+   {
+    "n": 2,
+    "h": "Janji sembuh",
+    "d": "Hasil yang terlalu pasti",
+    "gambar": "a man making a big promise with a megaphone to doubtful mother"
+   },
+   {
+    "n": 3,
+    "h": "Tertutup",
+    "d": "Orang tua tidak boleh melihat",
+    "gambar": "a closed door with a mother standing outside looking worried"
+   }
+  ]
+ }
+]

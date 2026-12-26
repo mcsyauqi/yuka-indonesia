@@ -1,0 +1,73 @@
+[
+ {
+  "id": "masak-abk-mulai",
+  "setelah": "panduan-langkah-demi-langkah-memulai-terapi-memasak-di-rumah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Resepnya tiga langkah, **bukan tiga belas**",
+  "sumber": "Memulai di rumah",
+  "alt": "Ilustrasi \"Resepnya tiga langkah, bukan tiga belas\": Dapur aman, Pisau dan kompor dijauhkan; Pilih resep, Sedikit langkah; Kartu bergambar, Tempel berurutan; Masak bersama, Anak kebagian tugas.",
+  "caption": "Langkah memulai kegiatan memasak bersama anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dapur aman",
+    "d": "Pisau dan kompor dijauhkan",
+    "gambar": "a mother putting a knife away on a high shelf"
+   },
+   {
+    "n": 2,
+    "h": "Pilih resep",
+    "d": "Sedikit langkah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "odd-langkah__3"
+   },
+   {
+    "n": 3,
+    "h": "Kartu bergambar",
+    "d": "Tempel berurutan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hafiz-cara__4"
+   },
+   {
+    "n": 4,
+    "h": "Masak bersama",
+    "d": "Anak kebagian tugas",
+    "gambar": "(adegan yang sama)",
+    "adegan": "belajar-memasak-untuk-anak-berkebutuhan-khusus-diagram__5"
+   }
+  ]
+ },
+ {
+  "id": "masak-abk-latih",
+  "setelah": "mengapa-terapi-memasak-begitu-efektif-untuk-anak-berkebutuha",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Mengaduk **melatih tangannya**",
+  "sumber": "Yang dilatih",
+  "alt": "Ilustrasi \"Mengaduk melatih tangannya\": Tangan, Mengaduk dan menguleni; Indra, Mencium dan mencicipi; Bergiliran, Menunggu dan berbagi.",
+  "caption": "Contoh kemampuan yang terlatih saat memasak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tangan",
+    "d": "Mengaduk dan menguleni",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-rumah__1"
+   },
+   {
+    "n": 2,
+    "h": "Indra",
+    "d": "Mencium dan mencicipi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-makan-abk-rumah__4"
+   },
+   {
+    "n": 3,
+    "h": "Bergiliran",
+    "d": "Menunggu dan berbagi",
+    "gambar": "two children taking turns stirring a bowl"
+   }
+  ]
+ }
+]

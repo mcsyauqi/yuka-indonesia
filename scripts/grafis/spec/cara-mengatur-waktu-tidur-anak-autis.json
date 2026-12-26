@@ -1,0 +1,81 @@
+[
+ {
+  "id": "tidur-autis-malam",
+  "setelah": "rutinitas",
+  "tata": "jalan",
+  "tema": "navy",
+  "judul": "Malamnya **berurutan**, tidurnya menyusul",
+  "sumber": "Rutinitas malam",
+  "alt": "Ilustrasi \"Malamnya berurutan, tidurnya menyusul\": Kegiatan tenang, Setelah makan malam; Mandi dan sikat gigi, Urutannya tetap; Lihat kartunya, Satu per satu; Tidur, Jam yang sama.",
+  "caption": "Contoh rutinitas malam dengan jadwal visual.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kegiatan tenang",
+    "d": "Setelah makan malam",
+    "gambar": "a boy and mother doing a puzzle under a lamp"
+   },
+   {
+    "n": 2,
+    "h": "Mandi dan sikat gigi",
+    "d": "Urutannya tetap",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-mulai__2"
+   },
+   {
+    "n": 3,
+    "h": "Lihat kartunya",
+    "d": "Satu per satu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-steps-20261009__1"
+   },
+   {
+    "n": 4,
+    "h": "Tidur",
+    "d": "Jam yang sama",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-rencana__3"
+   }
+  ]
+ },
+ {
+  "id": "tidur-autis-kamar",
+  "setelah": "kamar",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Kamarnya **ikut mengantuk**",
+  "sumber": "Kamar yang ramah indra",
+  "alt": "Ilustrasi \"Kamarnya ikut mengantuk\": Gelap, Tirai yang menghalangi cahaya; Hening, Pintu rapat, radio mati; Tanpa label, Baju dan sprei tidak gatal; Tanpa layar, Gawai disimpan.",
+  "caption": "Penyesuaian kamar untuk anak dengan kepekaan sensori.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gelap",
+    "d": "Tirai yang menghalangi cahaya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-sensory-20261009__1"
+   },
+   {
+    "n": 2,
+    "h": "Hening",
+    "d": "Pintu rapat, radio mati",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-sensory-20261009__2"
+   },
+   {
+    "n": 3,
+    "h": "Tanpa label",
+    "d": "Baju dan sprei tidak gatal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "morning-sensory-20261009__3"
+   },
+   {
+    "n": 4,
+    "h": "Tanpa layar",
+    "d": "Gawai disimpan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-sosial-emosional-stimulasi__6"
+   }
+  ]
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "pasangan-abk-beban",
+  "setelah": "peran",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Yang tak terlihat **juga berat**",
+  "sumber": "Membagi beban",
+  "alt": "Ilustrasi \"Yang tak terlihat juga berat\": Terlihat, Mengantar, memandikan, menyuapi; Tak terlihat, Mengingat jadwal dan obat.",
+  "caption": "Beban mengingat, menjadwalkan, dan mengkhawatirkan juga perlu dibagi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlihat",
+    "d": "Mengantar, memandikan, menyuapi",
+    "gambar": "a father helping his son put on shoes"
+   },
+   {
+    "n": 2,
+    "h": "Tak terlihat",
+    "d": "Mengingat jadwal dan obat",
+    "gambar": "a mother thinking with calendar and pill box in a thought cloud"
+   }
+  ]
+ },
+ {
+  "id": "pasangan-abk-waktu",
+  "setelah": "waktu",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Dua puluh menit **sudah berarti**",
+  "sumber": "Menjaga waktu berdua",
+  "alt": "Ilustrasi \"Dua puluh menit sudah berarti\": Teh di teras, Setelah anak tidur; Jalan sebentar, Sambil mengobrol; Satu pujian, Untuk hari ini.",
+  "caption": "Waktu berdua tidak harus mahal atau jauh.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Teh di teras",
+    "d": "Setelah anak tidur",
+    "gambar": "(adegan yang sama)",
+    "adegan": "respite-care-rencana__3"
+   },
+   {
+    "n": 2,
+    "h": "Jalan sebentar",
+    "d": "Sambil mengobrol",
+    "gambar": "a couple walking together on a path in the evening"
+   },
+   {
+    "n": 3,
+    "h": "Satu pujian",
+    "d": "Untuk hari ini",
+    "gambar": "a couple smiling at each other in the kitchen"
+   }
+  ]
+ }
+]

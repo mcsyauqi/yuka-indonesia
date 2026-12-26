@@ -1,0 +1,68 @@
+[
+ {
+  "id": "hs-bandung-tanya",
+  "setelah": "akses,-lokasi,-dan-rutinitas",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tanya langsung, **jangan dari kabar**",
+  "sumber": "Sebelum mendaftar",
+  "alt": "Ilustrasi \"Tanya langsung, jangan dari kabar\": Kontak terkini, Dari situs resminya; Biaya tertulis, Minta rinciannya; Kunjungi, Lihat cara belajarnya.",
+  "caption": "Hal yang ditanyakan langsung ke lembaga sebelum mendaftar. Ilustrasi, bukan gambar tempat sebenarnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kontak terkini",
+    "d": "Dari situs resminya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-check-20261009__3"
+   },
+   {
+    "n": 2,
+    "h": "Biaya tertulis",
+    "d": "Minta rinciannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bantuan-disabilitas-tindak-lanjut-20261008__1"
+   },
+   {
+    "n": 3,
+    "h": "Kunjungi",
+    "d": "Lihat cara belajarnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__4"
+   }
+  ]
+ },
+ {
+  "id": "hs-bandung-inklusif",
+  "setelah": "kecocokan-untuk-anak-inklusif",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Cocok untuk anak lain **belum tentu untuknya**",
+  "sumber": "Kecocokan untuk anak",
+  "alt": "Ilustrasi \"Cocok untuk anak lain belum tentu untuknya\": Pendamping, Ada atau tidak; Ritme belajar, Bisa disesuaikan; Suasana, Tidak terlalu ramai.",
+  "caption": "Hal yang dicek untuk anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pendamping",
+    "d": "Ada atau tidak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-pilih__2"
+   },
+   {
+    "n": 2,
+    "h": "Ritme belajar",
+    "d": "Bisa disesuaikan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-akomodasi__2"
+   },
+   {
+    "n": 3,
+    "h": "Suasana",
+    "d": "Tidak terlalu ramai",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adaptasi-ujian-ruang__1"
+   }
+  ]
+ }
+]

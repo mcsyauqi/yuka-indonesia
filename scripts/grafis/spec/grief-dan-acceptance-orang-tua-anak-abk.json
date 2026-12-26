@@ -1,0 +1,58 @@
+[
+ {
+  "id": "grief-orangtua-langkah",
+  "setelah": "tahapan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Sedihnya boleh, **sendiriannya jangan**",
+  "sumber": "Memberi ruang pada perasaan",
+  "alt": "Ilustrasi \"Sedihnya boleh, sendiriannya jangan\": Beri nama, Sedih, marah, takut; Beri ruang, Pasangan bisa berbeda; Cari teman, Komunitas dan keluarga.",
+  "caption": "Langkah kecil mengenali perasaan tanpa menilai diri sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Beri nama",
+    "d": "Sedih, marah, takut",
+    "gambar": "a sad mother sitting on sofa with a small rain cloud above"
+   },
+   {
+    "n": 2,
+    "h": "Beri ruang",
+    "d": "Pasangan bisa berbeda",
+    "gambar": "a father and a mother sitting on a porch quietly"
+   },
+   {
+    "n": 3,
+    "h": "Cari teman",
+    "d": "Komunitas dan keluarga",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-keluarga__3"
+   }
+  ]
+ },
+ {
+  "id": "grief-orangtua-terima",
+  "setelah": "acceptance",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Menerima bukan **berhenti berharap**",
+  "sumber": "Arti acceptance",
+  "alt": "Ilustrasi \"Menerima bukan berhenti berharap\": Bukan ini, Menyerah pada keadaan; Tetapi ini, Melihat dan mendukung.",
+  "caption": "Acceptance lebih dekat dengan melihat anak apa adanya sambil terus mendukungnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bukan ini",
+    "d": "Menyerah pada keadaan",
+    "gambar": "a father sitting with head down in a dark room"
+   },
+   {
+    "n": 2,
+    "h": "Tetapi ini",
+    "d": "Melihat dan mendukung",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-mulai__1"
+   }
+  ]
+ }
+]

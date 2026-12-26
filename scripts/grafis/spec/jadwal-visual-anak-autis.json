@@ -1,0 +1,61 @@
+[
+ {
+  "id": "jadwal-autis-pagi",
+  "setelah": "contoh-rutinitas",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Paginya punya **urutan yang terlihat**",
+  "sumber": "Contoh jadwal pagi",
+  "alt": "Ilustrasi \"Paginya punya urutan yang terlihat\": Mandi; Pakai baju; Sarapan; Berangkat.",
+  "caption": "Contoh rutinitas pagi di rumah. Untuk pemula, cukup beberapa kartu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mandi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "dukungan-keluarga-peran__2"
+   },
+   {
+    "n": 2,
+    "h": "Pakai baju",
+    "gambar": "a boy putting on a shirt by himself"
+   },
+   {
+    "n": 3,
+    "h": "Sarapan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-langkah__1"
+   },
+   {
+    "n": 4,
+    "h": "Berangkat",
+    "gambar": "a boy with a backpack leaving the house with his mother"
+   }
+  ]
+ },
+ {
+  "id": "jadwal-autis-salah",
+  "setelah": "kesalahan",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Belasan gambar **malah membingungkan**",
+  "sumber": "Kesalahan yang umum",
+  "alt": "Ilustrasi \"Belasan gambar malah membingungkan\": Terlalu panjang, Anak kewalahan; Pendek dulu, Tambah pelan-pelan.",
+  "caption": "Jadwal yang terlalu panjang sulit diikuti anak yang baru belajar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terlalu panjang",
+    "d": "Anak kewalahan",
+    "gambar": "a boy confused in front of a wall full of many picture cards"
+   },
+   {
+    "n": 2,
+    "h": "Pendek dulu",
+    "d": "Tambah pelan-pelan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "token-economy-alur__1"
+   }
+  ]
+ }
+]

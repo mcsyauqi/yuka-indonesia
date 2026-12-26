@@ -1,0 +1,60 @@
+[
+ {
+  "id": "terapi-musik-beda",
+  "setelah": "perbandingan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Sama-sama bernyanyi, **tujuannya beda**",
+  "sumber": "Terapi dan musik di rumah",
+  "alt": "Ilustrasi \"Sama-sama bernyanyi, tujuannya beda\": Terapi musik, Terapis, tujuan, evaluasi; Musik di rumah, Bersenang-senang bersama.",
+  "caption": "Musik di rumah tetap bernilai walaupun bukan terapi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Terapi musik",
+    "d": "Terapis, tujuan, evaluasi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terapi-musik-adhd-beda__2"
+   },
+   {
+    "n": 2,
+    "h": "Musik di rumah",
+    "d": "Bersenang-senang bersama",
+    "gambar": "a family singing together on a sofa"
+   }
+  ]
+ },
+ {
+  "id": "terapi-musik-setuju",
+  "setelah": "keamanan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Menutup telinga **juga jawaban**",
+  "sumber": "Membaca persetujuan anak",
+  "alt": "Ilustrasi \"Menutup telinga juga jawaban\": Mendekat, Ingin ikut; Menutup telinga, Terlalu keras; Menjauh, Beri jeda.",
+  "caption": "Contoh tanda anak bersedia atau ingin berhenti.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Mendekat",
+    "d": "Ingin ikut",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengajar-disleksia-urutan__3"
+   },
+   {
+    "n": 2,
+    "h": "Menutup telinga",
+    "d": "Terlalu keras",
+    "gambar": "(adegan yang sama)",
+    "adegan": "integrasi-sensorik-rumah-amati__1"
+   },
+   {
+    "n": 3,
+    "h": "Menjauh",
+    "d": "Beri jeda",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-ragam__5"
+   }
+  ]
+ }
+]

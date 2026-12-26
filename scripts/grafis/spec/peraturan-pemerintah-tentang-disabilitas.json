@@ -1,0 +1,68 @@
+[
+ {
+  "id": "pp-disabilitas-peta",
+  "setelah": "peta-aturan",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Tiga PP, **tiga urusan**",
+  "sumber": "Peta peraturan",
+  "alt": "Ilustrasi \"Tiga PP, tiga urusan\": PP 13/2020, Akomodasi di pendidikan; PP 52/2019, Kesejahteraan sosial; PP 70/2019, Perencanaan dan evaluasi hak.",
+  "caption": "Tiga peraturan pemerintah yang dibahas di artikel ini.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "PP 13/2020",
+    "d": "Akomodasi di pendidikan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-alur__4"
+   },
+   {
+    "n": 2,
+    "h": "PP 52/2019",
+    "d": "Kesejahteraan sosial",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-map-20261009__1"
+   },
+   {
+    "n": 3,
+    "h": "PP 70/2019",
+    "d": "Perencanaan dan evaluasi hak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-sosial-layanan__4"
+   }
+  ]
+ },
+ {
+  "id": "pp-disabilitas-langkah",
+  "setelah": "praktis",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Sebut kebutuhannya, **bukan cuma diagnosisnya**",
+  "sumber": "Untuk orang tua",
+  "alt": "Ilustrasi \"Sebut kebutuhannya, bukan cuma diagnosisnya\": Tulis kebutuhan, Contoh: instruksi tertulis; Bertemu sekolah, Bicarakan bentuk dukungan; Tinjau lagi, Apakah sudah membantu.",
+  "caption": "Langkah membicarakan akomodasi dengan sekolah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tulis kebutuhan",
+    "d": "Contoh: instruksi tertulis",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terima-diagnosis-90-hari__1"
+   },
+   {
+    "n": 2,
+    "h": "Bertemu sekolah",
+    "d": "Bicarakan bentuk dukungan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "peran-ayah-bentuk__3"
+   },
+   {
+    "n": 3,
+    "h": "Tinjau lagi",
+    "d": "Apakah sudah membantu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-akademik-beda__4"
+   }
+  ]
+ }
+]

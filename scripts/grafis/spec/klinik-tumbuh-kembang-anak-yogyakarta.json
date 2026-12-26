@@ -1,0 +1,72 @@
+[
+ {
+  "id": "klinik-tumbang-alur",
+  "setelah": "alur",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Tidak harus langsung **ke rumah sakit besar**",
+  "sumber": "Alur pemeriksaan",
+  "alt": "Ilustrasi \"Tidak harus langsung ke rumah sakit besar\": Rumah dan Posyandu, Isi ceklis perkembangan; Puskesmas, Pemeriksaan awal; Rujukan, Dokter atau rumah sakit; Terapi, Bila dibutuhkan.",
+  "caption": "Alur umum dari pemantauan sampai terapi. Tiap fasilitas punya prosedurnya sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Rumah dan Posyandu",
+    "d": "Isi ceklis perkembangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-abk-langkah__3"
+   },
+   {
+    "n": 2,
+    "h": "Puskesmas",
+    "d": "Pemeriksaan awal",
+    "gambar": "a nurse talking with a mother and toddler holding a form"
+   },
+   {
+    "n": 3,
+    "h": "Rujukan",
+    "d": "Dokter atau rumah sakit",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asuransi-disabilitas-alur-jkn__3"
+   },
+   {
+    "n": 4,
+    "h": "Terapi",
+    "d": "Bila dibutuhkan",
+    "gambar": "a therapist and a toddler playing with blocks on a mat"
+   }
+  ]
+ },
+ {
+  "id": "klinik-tumbang-bawa",
+  "setelah": "persiapan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Bawa catatannya, **bukan cuma cemasnya**",
+  "sumber": "Kunjungan pertama",
+  "alt": "Ilustrasi \"Bawa catatannya, bukan cuma cemasnya\": Buku KIA, Atau catatan perkembangan; Video singkat, Perilaku di rumah; Daftar pertanyaan, Yang paling mengganggu.",
+  "caption": "Yang disiapkan sebelum kunjungan pertama.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Buku KIA",
+    "d": "Atau catatan perkembangan",
+    "gambar": "a mother holding a small health book with a toddler"
+   },
+   {
+    "n": 2,
+    "h": "Video singkat",
+    "d": "Perilaku di rumah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-kapan-bertindak__2"
+   },
+   {
+    "n": 3,
+    "h": "Daftar pertanyaan",
+    "d": "Yang paling mengganggu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "terima-diagnosis-90-hari__1"
+   }
+  ]
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "yayasan-sosial-peran",
+  "setelah": "layanan",
+  "tata": "kuadran",
+  "tema": "lavender",
+  "judul": "Yayasan juga menopang **orang tuanya**",
+  "sumber": "Peran yayasan",
+  "alt": "Ilustrasi \"Yayasan juga menopang orang tuanya\": Pendidikan, Belajar sesuai kemampuan; Terapi, Bersama tenaga ahli; Keluarga, Berbagi dan belajar; Keterampilan, Bekal mandiri.",
+  "caption": "Contoh layanan yayasan sosial anak berkebutuhan khusus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pendidikan",
+    "d": "Belajar sesuai kemampuan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__3"
+   },
+   {
+    "n": 2,
+    "h": "Terapi",
+    "d": "Bersama tenaga ahli",
+    "gambar": "a therapist and a small child playing with a big ball on a mat"
+   },
+   {
+    "n": 3,
+    "h": "Keluarga",
+    "d": "Berbagi dan belajar",
+    "gambar": "(adegan yang sama)",
+    "adegan": "tips-autis-keluarga__3"
+   },
+   {
+    "n": 4,
+    "h": "Keterampilan",
+    "d": "Bekal mandiri",
+    "gambar": "a girl with Down syndrome cooking with her mother"
+   }
+  ]
+ },
+ {
+  "id": "yayasan-sosial-cek",
+  "setelah": "memilih",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Percaya boleh, **periksa dulu**",
+  "sumber": "Memilih yayasan",
+  "alt": "Ilustrasi \"Percaya boleh, periksa dulu\": Izinnya, Akta dan izin operasional; Rekam jejak, Tanya keluarga lain; Kunjungi, Lihat kegiatannya.",
+  "caption": "Pemeriksaan sebelum menitipkan anak atau berdonasi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Izinnya",
+    "d": "Akta dan izin operasional",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yatim-lembaga__1"
+   },
+   {
+    "n": 2,
+    "h": "Rekam jejak",
+    "d": "Tanya keluarga lain",
+    "gambar": "two mothers talking warmly with cups of tea"
+   },
+   {
+    "n": 3,
+    "h": "Kunjungi",
+    "d": "Lihat kegiatannya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__4"
+   }
+  ]
+ }
+]

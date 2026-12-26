@@ -1,0 +1,65 @@
+[
+ {
+  "id": "telat-halus-usia",
+  "setelah": "ringkasan",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Perhatikan **apa yang dilakukan tangannya**",
+  "sumber": "Tanda menurut usia",
+  "alt": "Ilustrasi \"Perhatikan apa yang dilakukan tangannya\": 0-12 bulan, Belum meraih benda; 1-3 tahun, Sulit memegang sendok; 3-5 tahun, Sulit menggambar atau menggunting.",
+  "caption": "Contoh tanda yang perlu dibicarakan dengan dokter, bukan untuk mendiagnosis sendiri.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "0-12 bulan",
+    "d": "Belum meraih benda",
+    "gambar": "(adegan yang sama)",
+    "adegan": "sindrom-rett-tahap__1"
+   },
+   {
+    "n": 2,
+    "h": "1-3 tahun",
+    "d": "Sulit memegang sendok",
+    "gambar": "a toddler dropping a spoon at a table"
+   },
+   {
+    "n": 3,
+    "h": "3-5 tahun",
+    "d": "Sulit menggambar atau menggunting",
+    "gambar": "a boy struggling to cut paper with scissors"
+   }
+  ]
+ },
+ {
+  "id": "telat-halus-periksa",
+  "setelah": "asesmen",
+  "tata": "jalan",
+  "tema": "kuning",
+  "judul": "Khawatir? **Jangan ditunggu**",
+  "sumber": "Menuju pemeriksaan",
+  "alt": "Ilustrasi \"Khawatir? Jangan ditunggu\": Pantau, Catat contohnya; Skrining, Bersama tenaga kesehatan; Evaluasi, Dokter atau terapis okupasi.",
+  "caption": "Alur umum pemeriksaan motorik halus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pantau",
+    "d": "Catat contohnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ciri-adhd-usia-periksa__1"
+   },
+   {
+    "n": 2,
+    "h": "Skrining",
+    "d": "Bersama tenaga kesehatan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "milestone-anak-kapan-bertindak__4"
+   },
+   {
+    "n": 3,
+    "h": "Evaluasi",
+    "d": "Dokter atau terapis okupasi",
+    "gambar": "a therapist watching a boy putting pegs in a board"
+   }
+  ]
+ }
+]

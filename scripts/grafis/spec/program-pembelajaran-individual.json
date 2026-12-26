@@ -1,0 +1,75 @@
+[
+ {
+  "id": "ppi-langkah",
+  "setelah": "cara-membuat",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Disusun bersama, **bukan oleh satu guru**",
+  "sumber": "Langkah membuat PPI",
+  "alt": "Ilustrasi \"Disusun bersama, bukan oleh satu guru\": Bentuk tim, Guru, orang tua, ahli; Asesmen, Kemampuan sekarang; Tulis tujuan, Jangka panjang dan pendek; Tinjau, Ubah bila perlu.",
+  "caption": "Langkah ringkas membuat PPI.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bentuk tim",
+    "d": "Guru, orang tua, ahli",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-langkah__2"
+   },
+   {
+    "n": 2,
+    "h": "Asesmen",
+    "d": "Kemampuan sekarang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-penting-hambatan__3"
+   },
+   {
+    "n": 3,
+    "h": "Tulis tujuan",
+    "d": "Jangka panjang dan pendek",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pelatihan-guru-inklusi-magang__3"
+   },
+   {
+    "n": 4,
+    "h": "Tinjau",
+    "d": "Ubah bila perlu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-akademik-beda__4"
+   }
+  ]
+ },
+ {
+  "id": "ppi-tujuan",
+  "setelah": "contoh",
+  "tata": "tangga",
+  "tema": "kuning",
+  "judul": "Tujuan besar, **dipecah tiga**",
+  "sumber": "Contoh memecah tujuan",
+  "alt": "Ilustrasi \"Tujuan besar, dipecah tiga\": Awal, Dengan bantuan penuh; Tengah, Dengan petunjuk; Akhir, Sendiri.",
+  "caption": "Contoh memecah satu tujuan menjadi langkah kecil. Isinya disesuaikan dengan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Awal",
+    "d": "Dengan bantuan penuh",
+    "gambar": "(adegan yang sama)",
+    "adegan": "ajar-mandiri-bantuan__1"
+   },
+   {
+    "n": 2,
+    "h": "Tengah",
+    "d": "Dengan petunjuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "self-dressing-bantuan__2"
+   },
+   {
+    "n": 3,
+    "h": "Akhir",
+    "d": "Sendiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "stimulasi-halus-usia__5"
+   }
+  ]
+ }
+]

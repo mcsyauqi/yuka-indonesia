@@ -1,0 +1,82 @@
+[
+ {
+  "id": "spina-bifida-tim",
+  "setelah": "tim",
+  "tata": "papan",
+  "tema": "lavender",
+  "judul": "Satu anak, **satu tim**",
+  "sumber": "Penyusun rencana perawatan",
+  "alt": "Ilustrasi \"Satu anak, satu tim\": Dokter, Anak, bedah saraf, urologi, ortopedi; Rehabilitasi, Gerak dan alat bantu; Keluarga, Mengenal anak sehari-hari; Sekolah, Akses dan jadwal.",
+  "caption": "Perawatan spina bifida dapat melibatkan beberapa tenaga sesuai kebutuhan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dokter",
+    "d": "Anak, bedah saraf, urologi, ortopedi",
+    "gambar": "(adegan yang sama)",
+    "adegan": "duchenne-tim__4"
+   },
+   {
+    "n": 2,
+    "h": "Rehabilitasi",
+    "d": "Gerak dan alat bantu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-keamanan__3"
+   },
+   {
+    "n": 3,
+    "h": "Keluarga",
+    "d": "Mengenal anak sehari-hari",
+    "gambar": "(adegan yang sama)",
+    "adegan": "alat-dengar-putuskan__2"
+   },
+   {
+    "n": 4,
+    "h": "Sekolah",
+    "d": "Akses dan jadwal",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-sekolah__1"
+   }
+  ]
+ },
+ {
+  "id": "spina-bifida-sekolah",
+  "setelah": "sekolah",
+  "tata": "kuadran",
+  "tema": "kuning",
+  "judul": "Yang diubah **ruangannya**, bukan anaknya",
+  "sumber": "Dukungan sekolah",
+  "alt": "Ilustrasi \"Yang diubah ruangannya, bukan anaknya\": Jalan masuk, Bisa dilewati roda; Lorong lega, Tanpa rintangan; Meja yang pas, Setinggi kursinya; Ikut bermain, Bersama teman.",
+  "caption": "Dukungan sekolah dimulai dari kebutuhan nyata anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jalan masuk",
+    "d": "Bisa dilewati roda",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-prinsip__2"
+   },
+   {
+    "n": 2,
+    "h": "Lorong lega",
+    "d": "Tanpa rintangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "oi-keamanan__2"
+   },
+   {
+    "n": 3,
+    "h": "Meja yang pas",
+    "d": "Setinggi kursinya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-dukung__3"
+   },
+   {
+    "n": 4,
+    "h": "Ikut bermain",
+    "d": "Bersama teman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "duchenne-perjalanan__4"
+   }
+  ]
+ }
+]
