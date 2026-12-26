@@ -13,19 +13,22 @@
     "n": 1,
     "h": "Anak memilih",
     "d": "Kegiatan yang ia minati",
-    "gambar": "a girl choosing a tray from a low shelf"
+    "gambar": "(adegan yang sama)",
+    "adegan": "ccpt-prinsip__2"
    },
    {
     "n": 2,
     "h": "Ruang yang disiapkan",
     "d": "Rapi dan terjangkau",
-    "gambar": "a low shelf with a few wooden toys in trays"
+    "gambar": "(adegan yang sama)",
+    "adegan": "monte-prinsip__3"
    },
    {
     "n": 3,
     "h": "Belajar sendiri",
     "d": "Guru mengamati",
-    "gambar": "a boy working on a mat while a teacher watches from behind"
+    "gambar": "(adegan yang sama)",
+    "adegan": "monte-asli__2"
    }
   ]
  },
@@ -56,7 +59,8 @@
     "n": 3,
     "h": "Tunggu",
     "d": "Biarkan ia selesai",
-    "gambar": "a mother waiting while a girl puts on her shoes"
+    "gambar": "(adegan yang sama)",
+    "adegan": "pengertian-abk-langkah__2"
    }
   ]
  }

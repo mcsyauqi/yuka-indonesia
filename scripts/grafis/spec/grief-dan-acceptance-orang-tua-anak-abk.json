@@ -13,13 +13,15 @@
     "n": 1,
     "h": "Beri nama",
     "d": "Sedih, marah, takut",
-    "gambar": "a sad mother sitting on sofa with a small rain cloud above"
+    "gambar": "(adegan yang sama)",
+    "adegan": "stres-orang-tua-tanda__1"
    },
    {
     "n": 2,
     "h": "Beri ruang",
     "d": "Pasangan bisa berbeda",
-    "gambar": "a father and a mother sitting on a porch quietly"
+    "gambar": "(adegan yang sama)",
+    "adegan": "uu-8-pihak__2"
    },
    {
     "n": 3,
@@ -44,7 +46,8 @@
     "n": 1,
     "h": "Bukan ini",
     "d": "Menyerah pada keadaan",
-    "gambar": "a father sitting with head down in a dark room"
+    "gambar": "(adegan yang sama)",
+    "adegan": "stres-orang-tua-tanda__2"
    },
    {
     "n": 2,

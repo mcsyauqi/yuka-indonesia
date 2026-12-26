@@ -52,13 +52,15 @@
     "n": 2,
     "h": "Barang",
     "d": "Buku dan alat belajar",
-    "gambar": "a box of books and school supplies"
+    "gambar": "(adegan yang sama)",
+    "adegan": "aksesibilitas-pendidikan-alur__3"
    },
    {
     "n": 3,
     "h": "Keahlian",
     "d": "Waktu dan ilmu",
-    "gambar": "a woman teaching crafts to children at a table"
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-dis-periksa__3"
    }
   ]
  }

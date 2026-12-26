@@ -19,7 +19,8 @@
     "n": 2,
     "h": "Barang",
     "d": "Tanyakan kebutuhannya",
-    "gambar": "a woman carrying a box of books and clothes"
+    "gambar": "(adegan yang sama)",
+    "adegan": "yayasan-sos-kelola__2"
    },
    {
     "n": 3,
@@ -31,7 +32,8 @@
     "n": 4,
     "h": "Mengajak orang lain",
     "d": "Kabar yang benar",
-    "gambar": "a man showing a poster to two friends"
+    "gambar": "(adegan yang sama)",
+    "adegan": "bullying-langkah__1"
    }
   ]
  },
@@ -62,7 +64,8 @@
     "n": 3,
     "h": "Kunjungan",
     "d": "Buat janji dulu",
-    "gambar": "a man and woman visiting a small house greeted by a caretaker"
+    "gambar": "(adegan yang sama)",
+    "adegan": "attachment-disorder-langkah__6"
    }
   ]
  }

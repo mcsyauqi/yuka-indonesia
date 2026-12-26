@@ -60,13 +60,15 @@
     "n": 2,
     "h": "SIP",
     "d": "Izin praktik di tempat tertentu",
-    "gambar": "a therapist standing at the door of a small clinic"
+    "gambar": "(adegan yang sama)",
+    "adegan": "asuransi-disabilitas-alur-jkn__1"
    },
    {
     "n": 3,
     "h": "Sertifikat kompetensi",
     "d": "Bukti keterampilan tertentu",
-    "gambar": "a woman receiving a certificate from a trainer"
+    "gambar": "(adegan yang sama)",
+    "adegan": "review-autis-tanya__2"
    }
   ]
  }
