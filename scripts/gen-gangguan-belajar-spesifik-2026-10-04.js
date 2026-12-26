@@ -13,7 +13,7 @@ const fs = require('fs');
 const path = require('path');
 const { ensureArticleShell, missingShellParts } = require('./lib/article-shell');
 // Topik gangguan perkembangan saraf: blok status tinjauan medis tetap dipastikan eksplisit di bawah.
-const { MEDICAL_DISCLOSURE, hasDisclosure, hasReviewer } = require('./lib/medical-review');
+const { medicalDisclosure, hasDisclosure, hasReviewer } = require('./lib/medical-review');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://www.yukaindonesia.com';
@@ -330,7 +330,7 @@ ${body}
 </html>`;
 
   let finalHtml = ensureArticleShell(html, a.slug);
-  if (!hasReviewer(finalHtml) && !hasDisclosure(finalHtml)) finalHtml = finalHtml.replace(/<div class="article-sources"/, m => MEDICAL_DISCLOSURE + m);
+  if (!hasReviewer(finalHtml) && !hasDisclosure(finalHtml)) finalHtml = finalHtml.replace(/<div class="article-sources"/, m => medicalDisclosure(finalHtml) + m);
   if (!hasDisclosure(finalHtml)) throw new Error(a.slug + ': status tinjauan medis tidak tersisip');
   const missing = missingShellParts(finalHtml);
   if (missing.length) throw new Error(`${a.slug}: shell gate failed: ${missing.join(', ')}`);

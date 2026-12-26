@@ -17,6 +17,8 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
+const { ensureMedicalDisclosure } = require('../lib/medical-review');
+
 const ROOT = path.resolve(__dirname, '..', '..');
 const cssFile = path.join(ROOT, 'assets', 'css', 'style.min.css');
 const lf = (f) => fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n'); // sidik sama di Windows dan Linux
@@ -167,6 +169,8 @@ function pasang(html) {
   });
   html = kepala + badan;
   while (/\u0001\d+\u0002/.test(html)) html = html.replace(/\u0001(\d+)\u0002/g, (_, i) => simpan[i]);
+  // Keterangan jujur "belum ditinjau dokter" ikut otomatis di artikel kesehatan
+  if (artikel) html = ensureMedicalDisclosure(html);
   html = html.replace(/(assets\/js\/main(?:\.min)?\.js)(\?v=[^"]*)?"/g, `assets/js/main.min.js?v=${jsVer}"`);
   return html;
 }

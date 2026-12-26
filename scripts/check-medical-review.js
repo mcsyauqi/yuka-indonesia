@@ -60,7 +60,7 @@ for (const file of targets) {
   if (!why) continue;
   medical++;
   const hasReviewer = /"reviewedBy"\s*:/.test(html);
-  const hasDisclosure = /Status tinjauan medis/i.test(html);
+  const hasDisclosure = lib.hasDisclosure(html);
   if (hasReviewer) reviewed++;
   else if (hasDisclosure) disclosed++;
   const ok = strict ? hasReviewer : hasReviewer || hasDisclosure;
