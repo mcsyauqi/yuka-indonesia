@@ -1,7 +1,7 @@
 [
  {
   "id": "yayasan-dis-hak",
-  "setelah": "apa-tanda-program-berbasis-hak-2",
+  "setelah": "apa-tanda-program-berbasis-hak",
   "tata": "papan",
   "tema": "lavender",
   "judul": "Yayasan yang baik **tidak menjanjikan sembuh**",
@@ -37,7 +37,7 @@
  },
  {
   "id": "yayasan-dis-periksa",
-  "setelah": "apa-yang-perlu-diperiksa-dari-legalitas-2",
+  "setelah": "apa-yang-perlu-diperiksa-dari-legalitas",
   "tata": "jalan",
   "tema": "kuning",
   "judul": "Legal itu **langkah pertama**, bukan terakhir",
@@ -73,7 +73,7 @@
  },
  {
   "id": "yayasan-dis-tanya",
-  "setelah": "apa-yang-perlu-dibandingkan-sebelum-mengambil-keputusan",
+  "setelah": "apa-yang-perlu-ditanyakan-sebelum-mendaftar",
   "tata": "komik",
   "tema": "krem",
   "judul": "Datang, lalu **tanyakan ini**",

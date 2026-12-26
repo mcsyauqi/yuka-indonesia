@@ -1,7 +1,7 @@
 [
  {
   "id": "ccpt-prinsip",
-  "setelah": "apa-prinsip-utama-ccpt-2",
+  "setelah": "apa-prinsip-utama-ccpt",
   "tata": "kuadran",
   "tema": "lavender",
   "judul": "Mainan itu **kata-katanya**",
@@ -37,12 +37,12 @@
  },
  {
   "id": "ccpt-sesi",
-  "setelah": "apa-yang-diketahui-dari-penelitian-2",
+  "setelah": "apa-yang-terjadi-dalam-sesi",
   "tata": "komik",
   "tema": "kuning",
   "judul": "Anak memimpin, **terapis mengikuti**",
   "sumber": "Yang terjadi dalam sesi",
-  "alt": "Ilustrasi \"Anak memimpin, terapis mengikuti\": Memilih mainan (ucapan \"Aku mau boneka\"); Terapis merespons (ucapan \"Bonekanya lagi sedih, ya\"); Batas tetap ada (ucapan \"Balok bukan untuk dilempar\").",
+  "alt": "Ilustrasi \"Anak memimpin, terapis mengikuti\": Memilih mainan (ucapan \"Aku mau boneka\"); Terapis merespons (ucapan \"Boneka sedih, ya\"); Batas tetap ada (ucapan \"Balok bukan untuk dilempar\").",
   "caption": "Gambaran sesi CCPT: anak memilih mainan, terapis merespons, dan batas keselamatan tetap ada.",
   "panel": [
    {
@@ -55,7 +55,7 @@
     "n": 2,
     "h": "Terapis merespons",
     "gambar": "a therapist on the floor listening to a girl playing with a sad puppet",
-    "b": "\"Bonekanya lagi **sedih**, ya\""
+    "b": "\"Boneka **sedih**, ya\""
    },
    {
     "n": 3,
@@ -67,7 +67,7 @@
  },
  {
   "id": "ccpt-ortu",
-  "setelah": "bagaimana-mencatat-proses-dan-mengevaluasi-dukungan",
+  "setelah": "apa-peran-orang-tua",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Orang tua ikut, **rahasia anak** tetap dijaga",

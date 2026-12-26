@@ -1,7 +1,7 @@
 [
  {
   "id": "liburan-abk-tanya",
-  "setelah": "bagaimana-memilih-destinasi-yang-aksesibel-2",
+  "setelah": "bagaimana-memilih-destinasi-yang-aksesibel",
   "tata": "papan",
   "tema": "lavender",
   "judul": "Tanya yang **spesifik**, bukan cuma \"ramah disabilitas\"",
@@ -37,7 +37,7 @@
  },
  {
   "id": "liburan-abk-tas",
-  "setelah": "bagaimana-mengelola-obat-dan-kondisi-kesehatan-2",
+  "setelah": "apa-yang-perlu-disiapkan-untuk-komunikasi",
   "tata": "kuadran",
   "tema": "kuning",
   "judul": "Isi tas yang **menyelamatkan hari**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "liburan-abk-cadangan",
-  "setelah": "bagaimana-mencatat-proses-dan-mengevaluasi-dukungan",
+  "setelah": "apa-isi-rencana-cadangan",
   "tata": "komik",
   "tema": "krem",
   "judul": "Boleh **pulang lebih cepat**",

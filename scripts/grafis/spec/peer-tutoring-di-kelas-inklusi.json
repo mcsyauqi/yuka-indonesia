@@ -1,7 +1,7 @@
 [
  {
   "id": "peer-tutor-model",
-  "setelah": "apa-model-peer-tutoring-yang-dapat-digunakan-2",
+  "setelah": "apa-model-peer-tutoring-yang-dapat-digunakan",
   "tata": "kuadran",
   "tema": "lavender",
   "judul": "Teman sebangku bisa jadi **guru kecil**",
@@ -37,7 +37,7 @@
  },
  {
   "id": "peer-tutor-latih",
-  "setelah": "bagaimana-menjaga-martabat-siswa-2",
+  "setelah": "bagaimana-memilih-dan-melatih-tutor",
   "tata": "jalan",
   "tema": "kuning",
   "judul": "Jadi tutor pun **perlu dilatih**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "peer-tutor-martabat",
-  "setelah": "bagaimana-menerapkan-panduan-peer-tutoring-di-kelas-inklusi-",
+  "setelah": "bagaimana-menjaga-martabat-siswa",
   "tata": "belah",
   "tema": "krem",
   "judul": "Dibantu hari ini, **membantu** besok",

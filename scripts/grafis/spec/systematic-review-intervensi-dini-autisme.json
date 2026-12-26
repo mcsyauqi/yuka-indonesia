@@ -1,7 +1,7 @@
 [
  {
   "id": "review-autis-beda",
-  "setelah": "mengapa-hasil-systematic-review-dapat-berbeda-2",
+  "setelah": "mengapa-hasil-systematic-review-dapat-berbeda",
   "tata": "papan",
   "tema": "lavender",
   "judul": "Penelitiannya banyak, kok **hasilnya beda**?",
@@ -37,7 +37,7 @@
  },
  {
   "id": "review-autis-hasil",
-  "setelah": "bagaimana-keluarga-menggunakan-bukti-2",
+  "setelah": "outcome-apa-yang-sebaiknya-diperhatikan",
   "tata": "kuadran",
   "tema": "kuning",
   "judul": "Jangan cuma lihat **skor gejala**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "review-autis-tanya",
-  "setelah": "bagaimana-mencatat-proses-dan-mengevaluasi-dukungan",
+  "setelah": "bagaimana-keluarga-menggunakan-bukti",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Boleh bertanya, boleh juga **berhenti**",

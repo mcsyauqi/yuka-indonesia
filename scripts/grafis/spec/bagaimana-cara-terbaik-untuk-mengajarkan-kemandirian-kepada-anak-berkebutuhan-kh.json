@@ -1,7 +1,7 @@
 [
  {
   "id": "ajar-mandiri-pecah",
-  "setelah": "bagaimana-memberi-dan-mengurangi-bantuan-2",
+  "setelah": "apa-itu-analisis-tugas",
   "tata": "jalan",
   "tema": "lavender",
   "judul": "Menyiapkan minum itu **banyak langkahnya**",
@@ -37,7 +37,7 @@
  },
  {
   "id": "ajar-mandiri-bantuan",
-  "setelah": "bagaimana-menggeneralisasi-keterampilan-2",
+  "setelah": "bagaimana-memberi-dan-mengurangi-bantuan",
   "tata": "tangga",
   "tema": "kuning",
   "judul": "Bantuannya **dikurangi** pelan-pelan",
@@ -73,7 +73,7 @@
  },
  {
   "id": "ajar-mandiri-tempat",
-  "setelah": "apa-yang-perlu-dibandingkan-sebelum-mengambil-keputusan",
+  "setelah": "bagaimana-supaya-keterampilan-terbawa-ke-tempat-lain",
   "tata": "papan",
   "tema": "krem",
   "judul": "Bisa di rumah, **belum tentu** langsung bisa di luar",

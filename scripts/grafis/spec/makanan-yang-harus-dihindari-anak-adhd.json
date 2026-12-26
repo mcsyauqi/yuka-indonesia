@@ -1,7 +1,7 @@
 [
  {
   "id": "makanan-adhd-gula",
-  "setelah": "apakah-gula-menyebabkan-adhd-2",
+  "setelah": "apakah-gula-menyebabkan-adhd",
   "tata": "belah",
   "tema": "lavender",
   "judul": "Permen **bukan penyebab** ADHD",
@@ -25,7 +25,7 @@
  },
  {
   "id": "makanan-adhd-kafein",
-  "setelah": "bagaimana-dengan-kafein-dan-minuman-energi-2",
+  "setelah": "bagaimana-dengan-kafein-dan-minuman-energi",
   "tata": "kuadran",
   "tema": "kuning",
   "judul": "Minuman energi **bukan untuk anak**",
@@ -61,7 +61,7 @@
  },
  {
   "id": "makanan-adhd-obat",
-  "setelah": "apa-yang-perlu-dibandingkan-sebelum-mengambil-keputusan",
+  "setelah": "bagaimana-menjaga-makan-saat-memakai-obat-adhd",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Kalau **nafsu makannya turun** karena obat",
