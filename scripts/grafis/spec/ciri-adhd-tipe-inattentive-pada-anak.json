@@ -70,5 +70,45 @@
     "gambar": "a worried mother and a teacher looking at a boy's unfinished tasks"
    }
   ]
+ },
+ {
+  "id": "adhd-inattentive-bantu",
+  "setelah": "penanganan",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Bukan ditegur terus, **dibantu caranya**",
+  "sumber": "Dukungan di rumah dan sekolah",
+  "alt": "Ilustrasi \"Bukan ditegur terus, dibantu caranya\": Duduk dekat guru, Lebih mudah diingatkan; Satu langkah dulu, Lalu langkah berikutnya; Pengingat bergambar, Tempel di dekat meja; Puji usahanya, Bukan hanya hasilnya.",
+  "caption": "Empat contoh dukungan di rumah dan sekolah untuk anak yang sulit bertahan fokus.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Duduk dekat guru",
+    "d": "Lebih mudah diingatkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "adhd-adalah-kelas__1"
+   },
+   {
+    "n": 2,
+    "h": "Satu langkah dulu",
+    "d": "Lalu langkah berikutnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "pendengaran-konduktif-dukung__3"
+   },
+   {
+    "n": 3,
+    "h": "Pengingat bergambar",
+    "d": "Tempel di dekat meja",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dukungan__1"
+   },
+   {
+    "n": 4,
+    "h": "Puji usahanya",
+    "d": "Bukan hanya hasilnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengajar-disleksia-lancar__4"
+   }
+  ]
  }
 ]

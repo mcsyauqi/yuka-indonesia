@@ -1,5 +1,59 @@
 [
  {
+  "id": "motorik-halus-sehari",
+  "setelah": "contoh",
+  "tata": "rumah",
+  "tema": "krem",
+  "judul": "Seharian, **tangannya** terus berlatih",
+  "sumber": "Contoh kegiatan sehari-hari",
+  "alt": "Ilustrasi \"Seharian, tangannya terus berlatih\": Bangun tidur, Menarik ritsleting; Makan, Memegang sendok; Berangkat, Memakai sepatu; Belajar, Membalik halaman; Cuci tangan, Memutar keran; Sebelum tidur, Menyimpan mainan.",
+  "caption": "Contoh motorik halus dalam satu hari di rumah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bangun tidur",
+    "d": "Menarik ritsleting",
+    "gambar": "(adegan yang sama)",
+    "adegan": "apa-motorik-halus-momen__2"
+   },
+   {
+    "n": 2,
+    "h": "Makan",
+    "d": "Memegang sendok",
+    "gambar": "(adegan yang sama)",
+    "adegan": "apa-motorik-halus-momen__1"
+   },
+   {
+    "n": 3,
+    "h": "Berangkat",
+    "d": "Memakai sepatu",
+    "gambar": "(adegan yang sama)",
+    "adegan": "empati-abk-bukan-kasihan__2"
+   },
+   {
+    "n": 4,
+    "h": "Belajar",
+    "d": "Membalik halaman",
+    "gambar": "(adegan yang sama)",
+    "adegan": "apa-motorik-halus-momen__5"
+   },
+   {
+    "n": 5,
+    "h": "Cuci tangan",
+    "d": "Memutar keran",
+    "gambar": "(adegan yang sama)",
+    "adegan": "contoh-life-skills-langkah__4"
+   },
+   {
+    "n": 6,
+    "h": "Sebelum tidur",
+    "d": "Menyimpan mainan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "gangguan-tidur-anak-adhd-jadwal__1"
+   }
+  ]
+ },
+ {
   "id": "motorik-halus-komponen",
   "setelah": "komponen",
   "tata": "kuadran",

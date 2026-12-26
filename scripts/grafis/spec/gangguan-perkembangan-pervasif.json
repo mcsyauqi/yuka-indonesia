@@ -1,30 +1,37 @@
 [
  {
-  "id": "pdd-dokumen",
-  "setelah": "langkah",
-  "tata": "jalan",
-  "tema": "lavender",
-  "judul": "Ada tulisan \"PDD\"? **Jangan panik dulu**",
-  "sumber": "Membaca dokumen lama",
-  "alt": "Ilustrasi \"Ada tulisan \"PDD\"? Jangan panik dulu\": Salin istilahnya, Tanggal dan pemeriksanya; Kumpulkan laporan terbaru, Dari rumah dan sekolah; Tanyakan ke dokter, Masih relevan atau tidak.",
+  "id": "pdd-nama",
+  "setelah": "klasifikasi",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Namanya berubah, **anaknya tetap sama**",
+  "sumber": "DSM-IV ke DSM-5, dikutip CDC",
+  "alt": "Ilustrasi \"Namanya berubah, anaknya tetap sama\": Di laporan lama, 3 nama, Autistic disorder, Asperger, PDD-NOS; Dalam DSM-5, 1 nama, Gangguan spektrum autisme; Rett syndrome, Terpisah, Kondisi genetik tersendiri.",
+  "caption": "Tiga nama diagnosis lama yang kini masuk gangguan spektrum autisme. Rett syndrome tetap kondisi genetik tersendiri.",
   "panel": [
    {
     "n": 1,
-    "h": "Salin istilahnya",
-    "d": "Tanggal dan pemeriksanya",
-    "gambar": "a mother copying a line from an old document into a notebook"
+    "h": "Di laporan lama",
+    "d": "Autistic disorder, Asperger, PDD-NOS",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-abk-sebelum-masuk-sekolah-berkas__2",
+    "a": "3 nama"
    },
    {
     "n": 2,
-    "h": "Kumpulkan laporan terbaru",
-    "d": "Dari rumah dan sekolah",
-    "gambar": "a mother putting papers into a folder"
+    "h": "Dalam DSM-5",
+    "d": "Gangguan spektrum autisme",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-istilah__3",
+    "a": "1 nama"
    },
    {
     "n": 3,
-    "h": "Tanyakan ke dokter",
-    "d": "Masih relevan atau tidak",
-    "gambar": "a mother showing a folder to a doctor"
+    "h": "Rett syndrome",
+    "d": "Kondisi genetik tersendiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "cp-athetoid-dukungan__1",
+    "a": "Terpisah"
    }
   ]
  },
@@ -60,6 +67,35 @@
     "h": "Tempat tenang",
     "d": "Untuk jeda",
     "gambar": "a boy with headphones sitting in a quiet classroom corner"
+   }
+  ]
+ },
+ {
+  "id": "pdd-dokumen",
+  "setelah": "langkah",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Ada tulisan \"PDD\"? **Jangan panik dulu**",
+  "sumber": "Membaca dokumen lama",
+  "alt": "Ilustrasi \"Ada tulisan \"PDD\"? Jangan panik dulu\": Salin istilahnya, Tanggal dan pemeriksanya; Kumpulkan laporan terbaru, Dari rumah dan sekolah; Tanyakan ke dokter, Masih relevan atau tidak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Salin istilahnya",
+    "d": "Tanggal dan pemeriksanya",
+    "gambar": "a mother copying a line from an old document into a notebook"
+   },
+   {
+    "n": 2,
+    "h": "Kumpulkan laporan terbaru",
+    "d": "Dari rumah dan sekolah",
+    "gambar": "a mother putting papers into a folder"
+   },
+   {
+    "n": 3,
+    "h": "Tanyakan ke dokter",
+    "d": "Masih relevan atau tidak",
+    "gambar": "a mother showing a folder to a doctor"
    }
   ]
  }

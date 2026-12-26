@@ -1,5 +1,28 @@
 [
  {
+  "id": "kartu-dis-fungsi",
+  "setelah": "apa-fungsi-kartu-disabilitas-2",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Belum punya kartu, **haknya tetap ada**",
+  "sumber": "Fungsi kartu disabilitas",
+  "alt": "Ilustrasi \"Belum punya kartu, haknya tetap ada\": Kartunya, Membantu identifikasi untuk program tertentu; Haknya, Tetap ada walau data masih diproses.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kartunya",
+    "d": "Membantu identifikasi untuk program tertentu",
+    "gambar": "a hand holding a plain card with a simple person icon in front of a counter"
+   },
+   {
+    "n": 2,
+    "h": "Haknya",
+    "d": "Tetap ada walau data masih diproses",
+    "gambar": "an officer kindly serving a man in a wheelchair at a counter"
+   }
+  ]
+ },
+ {
   "id": "kartu-dis-lacak",
   "setelah": "contoh-kartu-penyandang-disabilitas-2",
   "tata": "jalan",
@@ -35,29 +58,6 @@
   ]
  },
  {
-  "id": "kartu-dis-fungsi",
-  "setelah": "apa-fungsi-kartu-disabilitas-2",
-  "tata": "belah",
-  "tema": "kuning",
-  "judul": "Belum punya kartu, **haknya tetap ada**",
-  "sumber": "Fungsi kartu disabilitas",
-  "alt": "Ilustrasi \"Belum punya kartu, haknya tetap ada\": Kartunya, Membantu identifikasi untuk program tertentu; Haknya, Tetap ada walau data masih diproses.",
-  "panel": [
-   {
-    "n": 1,
-    "h": "Kartunya",
-    "d": "Membantu identifikasi untuk program tertentu",
-    "gambar": "a hand holding a plain card with a simple person icon in front of a counter"
-   },
-   {
-    "n": 2,
-    "h": "Haknya",
-    "d": "Tetap ada walau data masih diproses",
-    "gambar": "an officer kindly serving a man in a wheelchair at a counter"
-   }
-  ]
- },
- {
   "id": "kartu-dis-aman",
   "setelah": "bagaimana-memeriksa-proses-pengajuan-2",
   "tata": "kuadran",
@@ -89,6 +89,46 @@
     "h": "Foto",
     "d": "Termasuk foto anak",
     "gambar": "a small portrait photo of a child with a padlock"
+   }
+  ]
+ },
+ {
+  "id": "kartu-dis-minta",
+  "setelah": "cara-meminta-potongan-2",
+  "tata": "komik",
+  "tema": "lavender",
+  "judul": "Potongannya perlu **ditanyakan** dulu",
+  "sumber": "Sebelum sampai di loket",
+  "alt": "Ilustrasi \"Potongannya perlu ditanyakan dulu\": Tanya sebelum datang (ucapan \"Sudah ada potongan KPD?\"); Tanyakan buktinya (ucapan \"Boleh pakai kartu di aplikasi?\"); Tunjukkan kartunya, Jangan dititipkan; Kalau ditolak, Catat alasan dan tanggalnya.",
+  "caption": "Contoh percakapan saat menanyakan potongan. KPD adalah singkatan dari Kartu Penyandang Disabilitas.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tanya sebelum datang",
+    "gambar": "(adegan yang sama)",
+    "adegan": "abk-sekolah-ditolak__2",
+    "b": "\"Sudah ada **potongan KPD**?\""
+   },
+   {
+    "n": 2,
+    "h": "Tanyakan buktinya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-check-20261009__2",
+    "b": "\"Boleh pakai kartu **di aplikasi**?\""
+   },
+   {
+    "n": 3,
+    "h": "Tunjukkan kartunya",
+    "d": "Jangan dititipkan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-check-20261009__1"
+   },
+   {
+    "n": 4,
+    "h": "Kalau ditolak",
+    "d": "Catat alasan dan tanggalnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "programs-check-20261009__4"
    }
   ]
  }

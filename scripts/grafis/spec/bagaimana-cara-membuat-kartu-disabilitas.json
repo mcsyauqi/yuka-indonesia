@@ -38,6 +38,46 @@
   ]
  },
  {
+  "id": "buat-kartu-cerita",
+  "setelah": "surat-keterangan-disabilitas-2",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Ceritakan **contohnya**, bukan \"agak terlambat\"",
+  "sumber": "Saat meminta surat keterangan",
+  "alt": "Ilustrasi \"Ceritakan contohnya, bukan \"agak terlambat\"\": Sebut contohnya (ucapan \"Belum bisa mandi sendiri.\"); Bawa catatannya, Dari terapis dan sekolah; Minta suratnya, Dari hasil pemeriksaan; Cek sebelum pulang, Nama, NIK, tanda tangan.",
+  "caption": "Contoh cerita dan berkas yang membantu pemeriksa memahami hambatan anak sehari-hari.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebut contohnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-dukungan__3",
+    "b": "\"Belum bisa **mandi sendiri**.\""
+   },
+   {
+    "n": 2,
+    "h": "Bawa catatannya",
+    "d": "Dari terapis dan sekolah",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asesmen-abk-sebelum-masuk-sekolah-alur__1"
+   },
+   {
+    "n": 3,
+    "h": "Minta suratnya",
+    "d": "Dari hasil pemeriksaan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "asuransi-disabilitas-alur-jkn__3"
+   },
+   {
+    "n": 4,
+    "h": "Cek sebelum pulang",
+    "d": "Nama, NIK, tanda tangan",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bantuan-disabilitas-berkas-20261008__2"
+   }
+  ]
+ },
+ {
   "id": "buat-kartu-alur",
   "setelah": "ke-mana-mengajukan-kartu-disabilitas-2",
   "tata": "jalan",

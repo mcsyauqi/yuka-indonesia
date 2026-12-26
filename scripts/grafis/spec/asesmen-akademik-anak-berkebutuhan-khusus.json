@@ -109,5 +109,38 @@
     "gambar": "a teacher, a father and a mother agreeing at a table"
    }
   ]
+ },
+ {
+  "id": "asesmen-akademik-tujuan",
+  "setelah": "hasil",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Tujuannya **selangkah** di atas yang sudah bisa",
+  "sumber": "Contoh dari Panduan Pendidikan Inklusif",
+  "alt": "Ilustrasi \"Tujuannya selangkah di atas yang sudah bisa\": Sudah bisa, Mengenal huruf A sampai Z; Tujuan berikutnya, Menyebut benda dari hurufnya; Sesudah itu, Menyusun huruf.",
+  "caption": "Contoh mengubah hasil asesmen membaca menjadi tujuan belajar berikutnya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sudah bisa",
+    "d": "Mengenal huruf A sampai Z",
+    "gambar": "(adegan yang sama)",
+    "adegan": "mengajar-disleksia-urutan__2"
+   },
+   {
+    "n": 2,
+    "h": "Tujuan berikutnya",
+    "d": "Menyebut benda dari hurufnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "autisme-dukungan__2"
+   },
+   {
+    "n": 3,
+    "h": "Sesudah itu",
+    "d": "Menyusun huruf",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bi-abk-tahapan__4"
+   }
+  ]
  }
 ]

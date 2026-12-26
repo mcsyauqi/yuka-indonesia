@@ -40,5 +40,45 @@
     "gambar": "a girl building a complex block machine"
    }
   ]
+ },
+ {
+  "id": "iq-anak-tes",
+  "setelah": "cara-tes",
+  "tata": "jalan",
+  "tema": "krem",
+  "judul": "Tes IQ yang baik **bukan cuma soal**",
+  "sumber": "Tahap pemeriksaan oleh psikolog",
+  "alt": "Ilustrasi \"Tes IQ yang baik bukan cuma soal\": Wawancara, Riwayat anak; Pengamatan, Cara anak bekerja; Tes perorangan, Satu anak, satu psikolog; Laporan dan saran, Bukan hanya angka.",
+  "caption": "Tahap pemeriksaan IQ anak bersama psikolog, dari wawancara sampai saran.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Wawancara",
+    "d": "Riwayat anak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-tanda-bantuan__3"
+   },
+   {
+    "n": 2,
+    "h": "Pengamatan",
+    "d": "Cara anak bekerja",
+    "gambar": "(adegan yang sama)",
+    "adegan": "inklusi-slb-pilih__1"
+   },
+   {
+    "n": 3,
+    "h": "Tes perorangan",
+    "d": "Satu anak, satu psikolog",
+    "gambar": "(adegan yang sama)",
+    "adegan": "diagnosis-adhd-siapa__3"
+   },
+   {
+    "n": 4,
+    "h": "Laporan dan saran",
+    "d": "Bukan hanya angka",
+    "gambar": "(adegan yang sama)",
+    "adegan": "iq-abk-dukungan__1"
+   }
+  ]
  }
 ]

@@ -97,5 +97,31 @@
     "gambar": "a growth chart on a wall with a small boy beside it"
    }
   ]
+ },
+ {
+  "id": "diagnosis-adhd-catatan",
+  "setelah": "persiapan",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Catat **kejadiannya**, bukan julukannya",
+  "sumber": "Sebelum bertemu dokter",
+  "alt": "Ilustrasi \"Catat kejadiannya, bukan julukannya\": Sulit dinilai, \"Anaknya nggak bisa diam.\"; Membantu dokter, \"PR satu jam, ia bangun enam kali.\".",
+  "caption": "Contoh cerita yang sulit dinilai dan catatan yang membantu dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sulit dinilai",
+    "d": "\"Anaknya nggak bisa diam.\"",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-jawaban__3"
+   },
+   {
+    "n": 2,
+    "h": "Membantu dokter",
+    "d": "\"PR satu jam, ia bangun enam kali.\"",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hyperaktif-tanda-bantuan__4"
+   }
+  ]
  }
 ]

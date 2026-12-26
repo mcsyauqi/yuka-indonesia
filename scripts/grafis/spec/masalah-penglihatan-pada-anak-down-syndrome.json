@@ -76,6 +76,46 @@
   ]
  },
  {
+  "id": "mata-down-syndrome-kunjungan",
+  "setelah": "pemeriksaan",
+  "tata": "jalan",
+  "tema": "lavender",
+  "judul": "Kunjungan ke dokter mata bisa **lebih tenang**",
+  "sumber": "Sebelum ke dokter mata",
+  "alt": "Ilustrasi \"Kunjungan ke dokter mata bisa lebih tenang\": Pilih jam segar, Jangan saat mengantuk; Ceritakan dulu, Pakai gambar sederhana; Bawa mainannya, Yang paling ia suka; Beri tahu dokter, Cara anak mudah diajak.",
+  "caption": "Persiapan supaya kunjungan anak ke dokter mata lebih lancar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pilih jam segar",
+    "d": "Jangan saat mengantuk",
+    "gambar": "(adegan yang sama)",
+    "adegan": "apa-motorik-halus-peran__2"
+   },
+   {
+    "n": 2,
+    "h": "Ceritakan dulu",
+    "d": "Pakai gambar sederhana",
+    "gambar": "(adegan yang sama)",
+    "adegan": "kurikulum-fungsional-ranah__1"
+   },
+   {
+    "n": 3,
+    "h": "Bawa mainannya",
+    "d": "Yang paling ia suka",
+    "gambar": "(adegan yang sama)",
+    "adegan": "anak-autis-dokter-gigi-tujuh-langkah__6"
+   },
+   {
+    "n": 4,
+    "h": "Beri tahu dokter",
+    "d": "Cara anak mudah diajak",
+    "gambar": "(adegan yang sama)",
+    "adegan": "hipotiroid-skrining-20261008__4"
+   }
+  ]
+ },
+ {
   "id": "mata-down-syndrome-kelas",
   "setelah": "kelas",
   "tata": "kuadran",

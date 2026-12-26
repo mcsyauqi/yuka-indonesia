@@ -23,6 +23,39 @@
   ]
  },
  {
+  "id": "joint-attention-kata",
+  "setelah": "kenapa-penting",
+  "tata": "lapis",
+  "tema": "kuning",
+  "judul": "Kata dipelajari dari benda yang **dilihat bersama**",
+  "sumber": "Contoh di rumah",
+  "alt": "Ilustrasi \"Kata dipelajari dari benda yang dilihat bersama\": Lihat bersama, Ibu menunjuk kucing di dekatnya; Sebut namanya, \"Bola!\" saat anak melihat bola; Tunggu gilirannya, Beri waktu anak menunjuk sendiri.",
+  "caption": "Contoh berbagi perhatian yang membantu anak menghubungkan kata dengan bendanya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Lihat bersama",
+    "d": "Ibu menunjuk kucing di dekatnya",
+    "gambar": "(adegan yang sama)",
+    "adegan": "echolalia-periksa__1"
+   },
+   {
+    "n": 2,
+    "h": "Sebut namanya",
+    "d": "\"Bola!\" saat anak melihat bola",
+    "gambar": "(adegan yang sama)",
+    "adegan": "speech-delay-latihan-teknik__2"
+   },
+   {
+    "n": 3,
+    "h": "Tunggu gilirannya",
+    "d": "Beri waktu anak menunjuk sendiri",
+    "gambar": "(adegan yang sama)",
+    "adegan": "bilingual-tahapan__2"
+   }
+  ]
+ },
+ {
   "id": "joint-attention-tanda",
   "setelah": "tanda",
   "tata": "tangga",
