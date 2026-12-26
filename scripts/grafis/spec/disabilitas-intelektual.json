@@ -1,7 +1,7 @@
 [
  {
   "id": "intelektual-info",
-  "setelah": "bagaimana-membuat-informasi-mudah-dipahami-2",
+  "setelah": "bagaimana-membuat-informasi-mudah-dipahami",
   "tata": "papan",
   "tema": "lavender",
   "judul": "Satu gagasan **untuk satu langkah**",
@@ -37,7 +37,7 @@
  },
  {
   "id": "intelektual-pilihan",
-  "setelah": "apa-itu-dukungan-pengambilan-keputusan-2",
+  "setelah": "apa-itu-dukungan-pengambilan-keputusan",
   "tata": "komik",
   "tema": "kuning",
   "judul": "Dibantu memilih, **bukan dipilihkan**",
@@ -67,7 +67,7 @@
  },
  {
   "id": "intelektual-target",
-  "setelah": "bagaimana-sekolah-dan-keluarga-menentukan-target-2",
+  "setelah": "bagaimana-sekolah-dan-keluarga-menentukan-target",
   "tata": "kuadran",
   "tema": "krem",
   "judul": "Targetnya hidup yang **lebih luas**",

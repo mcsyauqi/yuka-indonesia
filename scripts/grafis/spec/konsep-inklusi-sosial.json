@@ -1,7 +1,7 @@
 [
  {
   "id": "inklusi-sosial-tiga",
-  "setelah": "apa-beda-inklusi-integrasi-dan-segregasi-2",
+  "setelah": "apa-beda-inklusi-integrasi-dan-segregasi",
   "tata": "lapis",
   "tema": "lavender",
   "judul": "Masuk ruangan yang sama **belum tentu** ikut",
@@ -31,7 +31,7 @@
  },
  {
   "id": "inklusi-sosial-layanan",
-  "setelah": "apa-contoh-konsep-inklusi-dalam-layanan-2",
+  "setelah": "apa-contoh-konsep-inklusi-dalam-layanan",
   "tata": "papan",
   "tema": "kuning",
   "judul": "Layanan yang **terbuka** sejak pintu pertama",
@@ -67,7 +67,7 @@
  },
  {
   "id": "inklusi-sosial-ukur",
-  "setelah": "indikator-apa-yang-dapat-digunakan-2",
+  "setelah": "indikator-apa-yang-dapat-digunakan",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Hadir itu baru **angka pertama**",

@@ -1,7 +1,7 @@
 [
  {
   "id": "terapi-abk-jenis",
-  "setelah": "kapan-terapi-wicara-dan-bahasa-dipertimbangkan-2",
+  "setelah": "apa-saja-jenis-terapi-untuk-anak-berkebutuhan-khusus",
   "tata": "kuadran",
   "tema": "lavender",
   "judul": "Tiap terapi punya **tugasnya** sendiri",
@@ -37,7 +37,7 @@
  },
  {
   "id": "terapi-abk-okupasi",
-  "setelah": "apa-fungsi-terapi-okupasi-2",
+  "setelah": "apa-fungsi-terapi-okupasi",
   "tata": "papan",
   "tema": "kuning",
   "judul": "Terapi yang baik terasa **di kehidupan harian**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "terapi-abk-gerak",
-  "setelah": "kapan-fisioterapi-dibutuhkan-2",
+  "setelah": "kapan-fisioterapi-dibutuhkan",
   "tata": "belah",
   "tema": "krem",
   "judul": "Bukan sekadar olahraga, **tujuannya** jelas",

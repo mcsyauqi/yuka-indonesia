@@ -1,7 +1,7 @@
 [
  {
   "id": "disabilitas-ragam",
-  "setelah": "apa-saja-jenis-disabilitas-2",
+  "setelah": "apa-saja-ragam-disabilitas",
   "tata": "kuadran",
   "tema": "lavender",
   "judul": "Ada yang terlihat, ada yang **tidak**",
@@ -37,7 +37,7 @@
  },
  {
   "id": "disabilitas-hambatan",
-  "setelah": "apa-yang-dimaksud-hambatan-dan-akomodasi-yang-layak-2",
+  "setelah": "apa-yang-dimaksud-hambatan-dan-akomodasi-yang-layak",
   "tata": "belah",
   "tema": "kuning",
   "judul": "Yang menghalangi itu **tangganya**",
@@ -61,7 +61,7 @@
  },
  {
   "id": "disabilitas-hormat",
-  "setelah": "bagaimana-berbicara-tentang-disabilitas-dengan-hormat-2",
+  "setelah": "bagaimana-berbicara-tentang-disabilitas-dengan-hormat",
   "tata": "komik",
   "tema": "krem",
   "judul": "Tanya dulu, **baru bantu**",

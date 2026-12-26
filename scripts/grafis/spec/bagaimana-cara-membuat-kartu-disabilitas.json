@@ -37,7 +37,7 @@
  },
  {
   "id": "buat-kartu-alur",
-  "setelah": "bagaimana-proses-verifikasi-dilakukan-2",
+  "setelah": "ke-mana-mengajukan-kartu-disabilitas-2",
   "tata": "jalan",
   "tema": "kuning",
   "judul": "Mulainya dari **kelurahan atau desa**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "buat-kartu-data",
-  "setelah": "bagaimana-melindungi-data-pribadi-2",
+  "setelah": "bagaimana-proses-verifikasi-dilakukan-2",
   "tata": "belah",
   "tema": "krem",
   "judul": "KTP jangan dikirim ke **sembarang akun**",

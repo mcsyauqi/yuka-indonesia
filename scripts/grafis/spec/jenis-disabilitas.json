@@ -1,7 +1,7 @@
 [
  {
   "id": "jenis-dis-fisik",
-  "setelah": "apa-itu-disabilitas-fisik-2",
+  "setelah": "apa-itu-disabilitas-fisik",
   "tata": "papan",
   "tema": "lavender",
   "judul": "Lima menit bagimu, **buntu** baginya",
@@ -37,7 +37,7 @@
  },
  {
   "id": "jenis-dis-mental",
-  "setelah": "apa-itu-disabilitas-mental-2",
+  "setelah": "apa-itu-disabilitas-mental",
   "tata": "belah4",
   "tema": "kuning",
   "judul": "Tidak kelihatan, **tetap nyata**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "jenis-dis-sensorik",
-  "setelah": "apa-itu-disabilitas-sensorik-2",
+  "setelah": "apa-itu-disabilitas-sensorik",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Informasi yang sama, **pintu** yang berbeda",

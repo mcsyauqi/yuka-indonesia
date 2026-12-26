@@ -1,7 +1,7 @@
 [
  {
   "id": "kartu-dis-lacak",
-  "setelah": "bagaimana-memeriksa-proses-pengajuan-2",
+  "setelah": "contoh-kartu-penyandang-disabilitas-2",
   "tata": "jalan",
   "tema": "lavender",
   "judul": "Pulang jangan **tangan kosong**",
@@ -61,7 +61,7 @@
  },
  {
   "id": "kartu-dis-aman",
-  "setelah": "bagaimana-menjaga-keamanan-data-2",
+  "setelah": "bagaimana-memeriksa-proses-pengajuan-2",
   "tata": "kuadran",
   "tema": "krem",
   "judul": "Empat hal yang **jangan disebar**",

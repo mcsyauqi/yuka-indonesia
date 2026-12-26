@@ -1,7 +1,7 @@
 [
  {
   "id": "aac-rumah-cara",
-  "setelah": "apa-itu-augmentative-communication-dan-aac-2",
+  "setelah": "apa-itu-augmentative-communication-dan-aac",
   "tata": "kuadran",
   "tema": "lavender",
   "judul": "Bicara itu **banyak jalannya**",
@@ -37,7 +37,7 @@
  },
  {
   "id": "aac-rumah-contoh",
-  "setelah": "bagaimana-keluarga-memodelkan-aac-di-rumah-2",
+  "setelah": "bagaimana-keluarga-memodelkan-aac-di-rumah",
   "tata": "komik",
   "tema": "kuning",
   "judul": "Tunjuk simbolnya **sambil bicara**",
@@ -67,7 +67,7 @@
  },
  {
   "id": "aac-rumah-kata",
-  "setelah": "kosakata-apa-yang-perlu-tersedia-2",
+  "setelah": "kosakata-apa-yang-perlu-tersedia",
   "tata": "papan",
   "tema": "krem",
   "judul": "Sediakan juga kata untuk **menolak**",
