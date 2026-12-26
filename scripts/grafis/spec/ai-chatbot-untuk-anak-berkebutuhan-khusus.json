@@ -7,7 +7,6 @@
   "judul": "AI bikin draf, **manusia yang memeriksa**",
   "sumber": "Pola buat, periksa, praktikkan, refleksikan",
   "alt": "Ilustrasi \"AI bikin draf, manusia yang memeriksa\": Buat, Draf tanpa data identitas; Periksa, AI bisa salah; Praktikkan, Bersama orang sungguhan; Refleksikan, Terbantu atau bingung?.",
-  "caption": "Pola memakai chatbot bersama anak: buat, periksa, praktikkan, lalu refleksikan.",
   "panel": [
    {
     "n": 1,
@@ -43,7 +42,6 @@
   "judul": "Yang **jangan pernah** diketik",
   "sumber": "Menjaga data anak",
   "alt": "Ilustrasi \"Yang jangan pernah diketik\": Jangan, Nama lengkap, foto, sekolah, diagnosis rinci; Boleh, \"Buat tiga contoh dialog meminta bantuan\".",
-  "caption": "Contoh permintaan yang aman dan yang membuka data sensitif anak ke chatbot.",
   "panel": [
    {
     "n": 1,

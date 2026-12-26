@@ -6,7 +6,7 @@
   "tema": "lavender",
   "judul": "Ramah anak **belum tentu** ramah ABK",
   "sumber": "Yang dicari di taman",
-  "alt": "Ilustrasi \"Ramah anak belum tentu ramah ABK\": Jalur menyambung, Dari pintu sampai alat main; Permukaan rata, Roda bisa lewat; Main di tanah, Meja pasir setinggi kursi roda; Zona tenang, Teduh dan tidak bising.",
+  "alt": "Ilustrasi \"Ramah anak belum tentu ramah ABK\": Jalur menyambung, Dari pintu sampai alat main; Permukaan rata, Roda bisa lewat; Tanpa memanjat, Meja pasir setinggi kursi roda; Zona tenang, Teduh dan tidak bising.",
   "caption": "Beberapa kriteria playground ramah ABK. Ilustrasi, bukan gambar tempat tertentu.",
   "panel": [
    {
@@ -23,7 +23,7 @@
    },
    {
     "n": 3,
-    "h": "Main di tanah",
+    "h": "Tanpa memanjat",
     "d": "Meja pasir setinggi kursi roda",
     "gambar": "a boy in a wheelchair playing at a raised sand table"
    },
