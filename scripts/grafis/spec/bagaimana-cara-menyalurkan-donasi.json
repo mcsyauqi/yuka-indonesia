@@ -7,7 +7,6 @@
   "judul": "Cek dulu, **baru tekan bayar**",
   "sumber": "Sebelum mengirim donasi",
   "alt": "Ilustrasi \"Cek dulu, baru tekan bayar\": Buka kanal resmi, Bukan dari tautan kiriman; Cocokkan nama, Penerima dan tujuannya; Simpan buktinya, Lalu minta konfirmasi.",
-  "caption": "Pemeriksaan sebelum menekan tombol bayar.",
   "panel": [
    {
     "n": 1,
@@ -40,7 +39,6 @@
   "judul": "Uang, barang, **atau waktu**?",
   "sumber": "Memilih bentuk bantuan",
   "alt": "Ilustrasi \"Uang, barang, atau waktu?\": Uang, Pengadaan terkoordinasi; Barang, Sesuai yang diminta; Keterampilan, Mengajar dan menemani.",
-  "caption": "Pilih bentuk bantuan setelah mengetahui kebutuhan penerima.",
   "panel": [
    {
     "n": 1,
