@@ -37,7 +37,7 @@
  },
  {
   "id": "ccpt-sesi",
-  "setelah": "apa-yang-terjadi-dalam-sesi-2",
+  "setelah": "apa-yang-diketahui-dari-penelitian-2",
   "tata": "komik",
   "tema": "kuning",
   "judul": "Anak memimpin, **terapis mengikuti**",
@@ -67,7 +67,7 @@
  },
  {
   "id": "ccpt-ortu",
-  "setelah": "apa-peran-orang-tua-2",
+  "setelah": "bagaimana-mencatat-proses-dan-mengevaluasi-dukungan",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Orang tua ikut, **rahasia anak** tetap dijaga",

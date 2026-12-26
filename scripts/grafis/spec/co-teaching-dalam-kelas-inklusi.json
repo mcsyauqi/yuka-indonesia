@@ -1,7 +1,7 @@
 [
  {
   "id": "co-teaching-enam",
-  "setelah": "apa-saja-enam-model-co-teaching",
+  "setelah": "bagaimana-membagi-peran-dua-guru-2",
   "tata": "papan",
   "tema": "lavender",
   "judul": "Dua guru, **enam cara** mengajar",
@@ -49,7 +49,7 @@
  },
  {
   "id": "co-teaching-peran",
-  "setelah": "bagaimana-membagi-peran-dua-guru",
+  "setelah": "apa-syarat-perencanaan-bersama-2",
   "tata": "belah",
   "tema": "kuning",
   "judul": "Bukan **guru utama** dan pembantunya",
@@ -73,7 +73,7 @@
  },
  {
   "id": "co-teaching-rencana",
-  "setelah": "apa-syarat-perencanaan-bersama",
+  "setelah": "bagaimana-menilai-dampaknya-2",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Tanpa **rencana bersama**, jadinya bantuan dadakan",

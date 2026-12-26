@@ -37,7 +37,7 @@
  },
  {
   "id": "liburan-abk-tas",
-  "setelah": "apa-yang-perlu-disiapkan-untuk-komunikasi-2",
+  "setelah": "bagaimana-mengelola-obat-dan-kondisi-kesehatan-2",
   "tata": "kuadran",
   "tema": "kuning",
   "judul": "Isi tas yang **menyelamatkan hari**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "liburan-abk-cadangan",
-  "setelah": "apa-isi-rencana-cadangan-2",
+  "setelah": "bagaimana-mencatat-proses-dan-mengevaluasi-dukungan",
   "tata": "komik",
   "tema": "krem",
   "judul": "Boleh **pulang lebih cepat**",

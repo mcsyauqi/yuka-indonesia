@@ -37,7 +37,7 @@
  },
  {
   "id": "review-autis-hasil",
-  "setelah": "outcome-apa-yang-sebaiknya-diperhatikan-2",
+  "setelah": "bagaimana-keluarga-menggunakan-bukti-2",
   "tata": "kuadran",
   "tema": "kuning",
   "judul": "Jangan cuma lihat **skor gejala**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "review-autis-tanya",
-  "setelah": "bagaimana-keluarga-menggunakan-bukti-2",
+  "setelah": "bagaimana-mencatat-proses-dan-mengevaluasi-dukungan",
   "tata": "jalan",
   "tema": "krem",
   "judul": "Boleh bertanya, boleh juga **berhenti**",

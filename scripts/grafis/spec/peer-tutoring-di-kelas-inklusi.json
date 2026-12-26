@@ -37,7 +37,7 @@
  },
  {
   "id": "peer-tutor-latih",
-  "setelah": "bagaimana-memilih-dan-melatih-tutor-2",
+  "setelah": "bagaimana-menjaga-martabat-siswa-2",
   "tata": "jalan",
   "tema": "kuning",
   "judul": "Jadi tutor pun **perlu dilatih**",
@@ -73,7 +73,7 @@
  },
  {
   "id": "peer-tutor-martabat",
-  "setelah": "bagaimana-menjaga-martabat-siswa-2",
+  "setelah": "bagaimana-menerapkan-panduan-peer-tutoring-di-kelas-inklusi-",
   "tata": "belah",
   "tema": "krem",
   "judul": "Dibantu hari ini, **membantu** besok",
