@@ -58,5 +58,35 @@
     "category": "Autisme",
     "readTime": "16 menit baca",
     "date": "2027-01-05"
+  },
+  {
+    "slug": "cara-mengajar-anak-abk-makan-sendiri",
+    "file": "artikel/cara-mengajar-anak-abk-makan-sendiri.html",
+    "title": "Cara Mengajar Anak ABK Makan Sendiri: Dari Memegang Sendok sampai Mandiri",
+    "description": "Cara mengajar anak ABK makan sendiri: posisi duduk, lima tahap memakai sendok, alat makan yang membantu, dan tanda bahaya yang perlu diperiksa dokter.",
+    "image": "assets/images/artikel/cara-mengajar-anak-abk-makan-sendiri-hero-ilustrasi.webp",
+    "category": "Parenting",
+    "readTime": "14 menit baca",
+    "date": "2027-01-06"
+  },
+  {
+    "slug": "epilepsi-pada-anak-autis",
+    "file": "artikel/epilepsi-pada-anak-autis.html",
+    "title": "Epilepsi pada Anak Autis: Tanda, Pertolongan Pertama, dan Penanganan",
+    "description": "Epilepsi pada anak autis: seberapa sering, beda kejang dan melamun, pertolongan pertama, pemeriksaan EEG, pengobatan, serta rencana aman di sekolah.",
+    "image": "assets/images/artikel/epilepsi-pada-anak-autis-hero-ilustrasi.webp",
+    "category": "Kesehatan",
+    "readTime": "15 menit baca",
+    "date": "2027-01-07"
+  },
+  {
+    "slug": "olahraga-untuk-anak-berkebutuhan-khusus",
+    "file": "artikel/olahraga-untuk-anak-berkebutuhan-khusus.html",
+    "title": "Olahraga untuk Anak Berkebutuhan Khusus: Pilihan, Takaran, dan Cara Aman Memulai",
+    "description": "Pilihan olahraga untuk anak berkebutuhan khusus menurut kondisi, takaran dari WHO, cara menyesuaikan permainan, dan tanda kapan anak harus berhenti.",
+    "image": "assets/images/artikel/olahraga-untuk-anak-berkebutuhan-khusus-hero-ilustrasi.webp",
+    "category": "Kesehatan",
+    "readTime": "14 menit baca",
+    "date": "2027-01-08"
   }
 ]

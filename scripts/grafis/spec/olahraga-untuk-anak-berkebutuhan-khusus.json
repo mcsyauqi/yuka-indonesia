@@ -1,0 +1,144 @@
+[
+ {
+  "id": "olahraga-abk-takaran",
+  "tata": "lapis",
+  "tema": "lavender",
+  "judul": "Boleh **dicicil**, yang penting rutin",
+  "sumber": "Panduan pemerintah Inggris Raya, 2022",
+  "alt": "Ilustrasi \"Boleh dicicil, yang penting rutin\": 20 menit tiap hari, Jalan kaki atau bersepeda; Atau 40 menit, 3 kali seminggu, Total 120 sampai 180 menit; Kekuatan dan keseimbangan, 3 kali seminggu.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "20 menit tiap hari",
+    "d": "Jalan kaki atau bersepeda",
+    "gambar": "a father and a boy walking briskly together in a park with trees"
+   },
+   {
+    "n": 2,
+    "h": "Atau 40 menit, 3 kali seminggu",
+    "d": "Total 120 sampai 180 menit",
+    "gambar": "a girl riding a three wheeled bicycle on a park path with her mother walking beside"
+   },
+   {
+    "n": 3,
+    "h": "Kekuatan dan keseimbangan",
+    "d": "3 kali seminggu",
+    "gambar": "a boy balancing on one leg on a yoga mat holding his mother hand"
+   }
+  ]
+ },
+ {
+  "id": "olahraga-abk-pilihan",
+  "tata": "papan",
+  "tema": "krem",
+  "judul": "Mulai dari gerak yang ia **sukai**",
+  "sumber": "Contoh kegiatan, sesuaikan dengan saran dokter dan terapis",
+  "alt": "Ilustrasi \"Mulai dari gerak yang ia sukai\": Berenang, Selalu didampingi; Bersepeda, Boleh roda tiga; Boccia, Bisa sambil duduk; Menari, Ikuti irama; Bola basket, Kursi roda pun bisa; Yoga, Tenang dan pelan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Berenang",
+    "d": "Selalu didampingi",
+    "gambar": "a boy in a long sleeved swimsuit and swim ring in a shallow pool with an instructor holding him"
+   },
+   {
+    "n": 2,
+    "h": "Bersepeda",
+    "d": "Boleh roda tiga",
+    "gambar": "a girl with a helmet riding a tricycle"
+   },
+   {
+    "n": 3,
+    "h": "Boccia",
+    "d": "Bisa sambil duduk",
+    "gambar": "a boy in a wheelchair throwing a small red ball toward other balls on a gym floor"
+   },
+   {
+    "n": 4,
+    "h": "Menari",
+    "d": "Ikuti irama",
+    "gambar": "three children dancing happily in a room, one with leg braces"
+   },
+   {
+    "n": 5,
+    "h": "Bola basket",
+    "d": "Kursi roda pun bisa",
+    "gambar": "a girl in a sports wheelchair holding a basketball near a hoop"
+   },
+   {
+    "n": 6,
+    "h": "Yoga",
+    "d": "Tenang dan pelan",
+    "gambar": "a boy and a teacher doing a simple seated yoga pose on mats"
+   }
+  ]
+ },
+ {
+  "id": "olahraga-abk-ubah-aturan",
+  "tata": "belah4",
+  "tema": "navy",
+  "judul": "Yang diubah **permainannya**, bukan anaknya",
+  "sumber": "Contoh penyesuaian di sekolah dan lapangan",
+  "alt": "Ilustrasi \"Yang diubah permainannya, bukan anaknya\": Bola lebih besar, Lebih mudah ditangkap; Lapangan lebih kecil, Jarak lari lebih pendek; Aba-aba bergambar, Bukan hanya teriakan; Papan luncur bola, Untuk tangan yang lemah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Bola lebih besar",
+    "d": "Lebih mudah ditangkap",
+    "gambar": "a girl catching a very big soft yellow ball with both arms"
+   },
+   {
+    "n": 2,
+    "h": "Lapangan lebih kecil",
+    "d": "Jarak lari lebih pendek",
+    "gambar": "two children playing football in a small area marked with cones"
+   },
+   {
+    "n": 3,
+    "h": "Aba-aba bergambar",
+    "d": "Bukan hanya teriakan",
+    "gambar": "a coach showing a blank card with a drawing of a jumping child to two children"
+   },
+   {
+    "n": 4,
+    "h": "Papan luncur bola",
+    "d": "Untuk tangan yang lemah",
+    "gambar": "a boy in a wheelchair rolling a ball down a small ramp with an assistant beside him"
+   }
+  ]
+ },
+ {
+  "id": "olahraga-abk-berhenti",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Tubuh memberi tanda kapan harus **berhenti**",
+  "sumber": "Ringkasan untuk pendamping, bukan daftar lengkap",
+  "alt": "Ilustrasi \"Tubuh memberi tanda kapan harus berhenti\": Pusing atau sesak, Hentikan dan dudukkan; Leher sakit atau kaku, Segera hubungi dokter; Kejang, Miringkan, catat waktunya; Kewalahan, Ajak ke tempat tenang.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pusing atau sesak",
+    "d": "Hentikan dan dudukkan",
+    "gambar": "a boy sitting on a bench holding his head, a coach kneeling beside with a water bottle"
+   },
+   {
+    "n": 2,
+    "h": "Leher sakit atau kaku",
+    "d": "Segera hubungi dokter",
+    "gambar": "a girl with Down syndrome touching her neck with a pained face, mother beside her"
+   },
+   {
+    "n": 3,
+    "h": "Kejang",
+    "d": "Miringkan, catat waktunya",
+    "gambar": "a boy lying on his side on a gym mat, a coach kneeling beside looking at a watch"
+   },
+   {
+    "n": 4,
+    "h": "Kewalahan",
+    "d": "Ajak ke tempat tenang",
+    "gambar": "a boy with headphones sitting in a quiet corner of a gym with his mother"
+   }
+  ]
+ }
+]

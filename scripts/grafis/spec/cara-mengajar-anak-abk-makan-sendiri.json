@@ -1,0 +1,156 @@
+[
+ {
+  "id": "makan-sendiri-posisi",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Badan **stabil** dulu, sendok kemudian",
+  "sumber": "Diringkas dari panduan NHS Borders dan Wye Valley NHS",
+  "alt": "Ilustrasi \"Badan stabil dulu, sendok kemudian\": Kaki menapak, Di lantai atau pijakan; Siku di meja, Tinggi meja pas; Punggung tersangga, Boleh diganjal handuk; Meja lapang, Televisi mati.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kaki menapak",
+    "d": "Di lantai atau pijakan",
+    "gambar": "a child sitting on a wooden chair at a dining table seen from the side, both feet resting flat on a small footstool"
+   },
+   {
+    "n": 2,
+    "h": "Siku di meja",
+    "d": "Tinggi meja pas",
+    "gambar": "a child at a dining table with both elbows resting comfortably on the table top, a bowl in front"
+   },
+   {
+    "n": 3,
+    "h": "Punggung tersangga",
+    "d": "Boleh diganjal handuk",
+    "gambar": "a child sitting upright on a chair with a rolled towel cushion behind the back, both feet resting flat on a small footstool, seen from the side"
+   },
+   {
+    "n": 4,
+    "h": "Meja lapang",
+    "d": "Televisi mati",
+    "gambar": "a clean dining table with only one bowl and one spoon, a switched off television in the background"
+   }
+  ]
+ },
+ {
+  "id": "makan-sendiri-lima-langkah",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Bantuan **dikurangi** satu per satu",
+  "sumber": "Urutan dari panduan terapi okupasi Wye Valley NHS Trust",
+  "alt": "Ilustrasi \"Bantuan dikurangi satu per satu\": Pegang sendok, Selagi masih disuapi; Ambil dari sendok, Orang tua antar ke mulut; Masukkan ke mulut, Dibantu sampai dekat bibir; Angkat sendiri, Dibantu menyendok saja; Makan sendiri, Berantakan itu wajar.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pegang sendok",
+    "d": "Selagi masih disuapi",
+    "gambar": "a mother feeding a small boy with a spoon while the boy holds another empty spoon in his hand"
+   },
+   {
+    "n": 2,
+    "h": "Ambil dari sendok",
+    "d": "Orang tua antar ke mulut",
+    "gambar": "a small boy closing his lips around a spoon held near his mouth by his mother"
+   },
+   {
+    "n": 3,
+    "h": "Masukkan ke mulut",
+    "d": "Dibantu sampai dekat bibir",
+    "gambar": "a small boy holding a spoon close to his own mouth, mother hand lightly under his wrist"
+   },
+   {
+    "n": 4,
+    "h": "Angkat sendiri",
+    "d": "Dibantu menyendok saja",
+    "gambar": "a small boy lifting a spoon of porridge from a bowl, mother hand just leaving the bowl"
+   },
+   {
+    "n": 5,
+    "h": "Makan sendiri",
+    "d": "Berantakan itu wajar",
+    "gambar": "a happy small boy eating porridge alone with a spoon, some porridge spilled on the table, mother smiling behind"
+   }
+  ]
+ },
+ {
+  "id": "makan-sendiri-peralatan",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "**Peralatan sederhana** menolong tangan kecil",
+  "sumber": "Diringkas dari Wye Valley, West Suffolk, dan NHS Borders",
+  "alt": "Ilustrasi \"Peralatan sederhana menolong tangan kecil\": Gagang tebal, Lebih mudah digenggam; Gagang pendek, Lebih mudah dikendalikan; Mangkuk bertepi, Tempat menahan sendok; Alas antiselip, Mangkuk tidak bergeser; Gelas kecil, Pas di tangan anak.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Gagang tebal",
+    "d": "Lebih mudah digenggam",
+    "gambar": "a child hand gripping a spoon that has a very thick soft round handle"
+   },
+   {
+    "n": 2,
+    "h": "Gagang pendek",
+    "d": "Lebih mudah dikendalikan",
+    "gambar": "a short stubby child spoon lying next to a long adult spoon on a table"
+   },
+   {
+    "n": 3,
+    "h": "Mangkuk bertepi",
+    "d": "Tempat menahan sendok",
+    "gambar": "a deep bowl with a high curved rim, a spoon scooping rice porridge against the rim"
+   },
+   {
+    "n": 4,
+    "h": "Alas antiselip",
+    "d": "Mangkuk tidak bergeser",
+    "gambar": "a bowl sitting on a blue rubber placemat on a wooden table"
+   },
+   {
+    "n": 5,
+    "h": "Gelas kecil",
+    "d": "Pas di tangan anak",
+    "gambar": "a small child holding a tiny cup with two hands"
+   }
+  ]
+ },
+ {
+  "id": "makan-sendiri-tanda",
+  "tata": "komik",
+  "tema": "navy",
+  "judul": "Batuk dan tersedak perlu **diperiksa**, bukan dilatih",
+  "sumber": "Diringkas dari ASHA tentang gangguan makan dan menelan",
+  "alt": "Ilustrasi \"Batuk dan tersedak perlu diperiksa, bukan dilatih\": Sering batuk, Atau tersedak saat makan; Suara basah, Sesudah makan atau minum; Makanan disimpan, Di dalam pipi; Berat tidak naik, Pertumbuhan terhambat; Temui dokter, Minta dirujuk ke ahli menelan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sering batuk",
+    "d": "Atau tersedak saat makan",
+    "gambar": "a girl coughing at a dining table with a hand on her chest, a bowl in front"
+   },
+   {
+    "n": 2,
+    "h": "Suara basah",
+    "d": "Sesudah makan atau minum",
+    "gambar": "a girl holding a glass of water touching her throat with a worried face"
+   },
+   {
+    "n": 3,
+    "h": "Makanan disimpan",
+    "d": "Di dalam pipi",
+    "gambar": "a boy with one puffed cheek holding food in his mouth, plate in front"
+   },
+   {
+    "n": 4,
+    "h": "Berat tidak naik",
+    "d": "Pertumbuhan terhambat",
+    "gambar": "a boy standing on a weighing scale beside a nurse in a clinic"
+   },
+   {
+    "n": 5,
+    "h": "Temui dokter",
+    "d": "Minta dirujuk ke ahli menelan",
+    "gambar": "a mother and a boy sitting and talking with a friendly doctor in a clinic"
+   }
+  ]
+ }
+]

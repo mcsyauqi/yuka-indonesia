@@ -49,7 +49,7 @@ async function sel(f) {
     while (l.length < N) l.push(isian[l.length - 1]);
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'yuka-adegan-'));
     const a = akun[k++ % akun.length];
-    spawnSync('gemini-web-pp-cli', ['image', 'generate', prompt(l), '--model', 'gemini-3-pro-plus', '--account', a, '--no-fallback', '--out', tmp], { timeout: 180000, stdio: 'ignore' });
+    spawnSync('gemini-web-pp-cli', ['image', 'generate', prompt(l), '--model', 'gemini-3-pro-plus', '--account', a, '--no-fallback', '--out', tmp], { timeout: 420000, stdio: ['ignore', 'ignore', 'inherit'] });
     const f = fs.readdirSync(tmp)[0];
     const c = f ? await sel(path.join(tmp, f)) : [];
     if (c.length === N) {

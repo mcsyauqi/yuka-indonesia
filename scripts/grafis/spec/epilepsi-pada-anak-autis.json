@@ -1,0 +1,134 @@
+[
+ {
+  "id": "epilepsi-autis-seberapa-sering",
+  "tata": "angka",
+  "tema": "krem",
+  "judul": "Risikonya **naik** saat anak masuk usia remaja",
+  "sumber": "Viscidi dkk., 2013, 5.815 anak dan remaja autis",
+  "alt": "Ilustrasi \"Risikonya naik saat anak masuk usia remaja\": usia 2 sampai 17 tahun, 12,5%, Rata-rata yang juga punya epilepsi; usia 13 tahun ke atas, 26%, Yang juga punya epilepsi.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "usia 2 sampai 17 tahun",
+    "d": "Rata-rata yang juga punya epilepsi",
+    "a": "12,5%",
+    "u": 0.125
+   },
+   {
+    "n": 2,
+    "h": "usia 13 tahun ke atas",
+    "d": "Yang juga punya epilepsi",
+    "a": "26%",
+    "u": 0.26
+   }
+  ]
+ },
+ {
+  "id": "epilepsi-autis-melamun",
+  "tata": "belah",
+  "tema": "lavender",
+  "judul": "Panggil namanya, lalu **lihat jawabannya**",
+  "sumber": "Goenka dkk., 2022. Petunjuk awal, bukan pengganti pemeriksaan",
+  "alt": "Ilustrasi \"Panggil namanya, lalu lihat jawabannya\": Menoleh, Lebih mirip melamun; Tidak menjawab, Catat, rekam, laporkan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Menoleh",
+    "d": "Lebih mirip melamun",
+    "gambar": "a boy sitting by a window turning his head and smiling at his mother who is calling him with a hand near her mouth"
+   },
+   {
+    "n": 2,
+    "h": "Tidak menjawab",
+    "d": "Catat, rekam, laporkan",
+    "gambar": "a boy sitting still with a blank distant stare holding a toy, his mother waving a hand in front of him looking concerned"
+   }
+  ]
+ },
+ {
+  "id": "epilepsi-autis-pertolongan",
+  "tata": "jalan",
+  "tema": "navy",
+  "judul": "Saat kejang: **temani**, miringkan, catat waktunya",
+  "sumber": "Diringkas dari IDAI, CDC, dan NHS",
+  "alt": "Ilustrasi \"Saat kejang: temani, miringkan, catat waktunya\": Amankan sekitar, Jauhkan benda berbahaya; Alasi kepala, Pakai kain yang lembut; Miringkan badan, Supaya tidak tersedak; Lihat jam, Lewat 5 menit, cari bantuan; Mulut jangan diisi, Termasuk sendok dan air; Temani sampai sadar, Bicara pelan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Amankan sekitar",
+    "d": "Jauhkan benda berbahaya",
+    "gambar": "a father moving a chair and a glass away from a boy lying on the floor"
+   },
+   {
+    "n": 2,
+    "h": "Alasi kepala",
+    "d": "Pakai kain yang lembut",
+    "gambar": "a hand sliding a folded jacket under the head of a boy lying on the floor"
+   },
+   {
+    "n": 3,
+    "h": "Miringkan badan",
+    "d": "Supaya tidak tersedak",
+    "gambar": "a boy lying on his side in recovery position on a carpet, eyes closed, father kneeling beside"
+   },
+   {
+    "n": 4,
+    "h": "Lihat jam",
+    "d": "Lewat 5 menit, cari bantuan",
+    "gambar": "a father hand holding a round stopwatch without numbers, a boy lying on his side in the background"
+   },
+   {
+    "n": 5,
+    "h": "Mulut jangan diisi",
+    "d": "Termasuk sendok dan air",
+    "gambar": "a hand putting a spoon and a glass of water aside far away on a table"
+   },
+   {
+    "n": 6,
+    "h": "Temani sampai sadar",
+    "d": "Bicara pelan",
+    "gambar": "a mother gently talking to a boy who is sitting up on the carpet wrapped in a blanket"
+   }
+  ]
+ },
+ {
+  "id": "epilepsi-autis-catatan",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Cerita Anda membantu **dokter** membaca kejang",
+  "sumber": "Diringkas dari daftar pengamatan NHS",
+  "alt": "Ilustrasi \"Cerita Anda membantu dokter membaca kejang\": Sebelum, Sedang apa? Ada suara aneh?; Saat terjadi, Bagian tubuh mana bergerak?; Sesudahnya, Bingung? Tertidur? Berapa lama?; Dicatat, Tanggal, jam, dan lamanya; Dibawa ke dokter, Beserta rekamannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sebelum",
+    "d": "Sedang apa? Ada suara aneh?",
+    "gambar": "a boy building blocks on the floor then pausing, mother watching from a sofa"
+   },
+   {
+    "n": 2,
+    "h": "Saat terjadi",
+    "d": "Bagian tubuh mana bergerak?",
+    "gambar": "a worried serious mother kneeling and holding a phone sideways to record a boy who sits stiffly on the floor with a blank stare and one arm raised"
+   },
+   {
+    "n": 3,
+    "h": "Sesudahnya",
+    "d": "Bingung? Tertidur? Berapa lama?",
+    "gambar": "a tired boy sleeping on a sofa under a blanket, mother beside him"
+   },
+   {
+    "n": 4,
+    "h": "Dicatat",
+    "d": "Tanggal, jam, dan lamanya",
+    "gambar": "a mother writing in a notebook at a table next to a wall calendar without numbers"
+   },
+   {
+    "n": 5,
+    "h": "Dibawa ke dokter",
+    "d": "Beserta rekamannya",
+    "gambar": "a mother showing a phone to a doctor in a clinic, boy sitting beside with a toy"
+   }
+  ]
+ }
+]
