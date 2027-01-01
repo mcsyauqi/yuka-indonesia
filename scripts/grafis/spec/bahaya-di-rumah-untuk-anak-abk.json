@@ -1,0 +1,150 @@
+[
+ {
+  "id": "bahaya-rumah-ruang",
+  "tata": "rumah",
+  "tema": "lavender",
+  "judul": "Tiap ruangan punya **jebakannya** sendiri",
+  "sumber": "Diringkas dari MedlinePlus dan Rady Children's Hospital",
+  "alt": "Ilustrasi \"Tiap ruangan punya jebakannya sendiri\": Dapur, Gagang panci jauh dari tepi; Kamar mandi, Anak selalu ditemani; Kamar tidur, Jendela berpengaman; Ruang keluarga, Teh panas di tengah meja; Tempat cuci, Cairan pembersih dikunci; Tangga, Pagar atas dan bawah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Dapur",
+    "d": "Gagang panci jauh dari tepi",
+    "gambar": "a kitchen stove with a saucepan whose handle is turned inward toward the wall, a boy standing at a safe distance"
+   },
+   {
+    "n": 2,
+    "h": "Kamar mandi",
+    "d": "Anak selalu ditemani",
+    "gambar": "a father kneeling beside a small bathroom tub of water checking the water with his hand, a fully clothed girl standing next to him, a grab bar on the wall"
+   },
+   {
+    "n": 3,
+    "h": "Kamar tidur",
+    "d": "Jendela berpengaman",
+    "gambar": "a child bedroom with a window protected by vertical safety bars, the bed placed far from the window"
+   },
+   {
+    "n": 4,
+    "h": "Ruang keluarga",
+    "d": "Teh panas di tengah meja",
+    "gambar": "a living room low table without tablecloth, a steaming cup of tea placed in the very center, a small boy playing on the floor"
+   },
+   {
+    "n": 5,
+    "h": "Tempat cuci",
+    "d": "Cairan pembersih dikunci",
+    "gambar": "a laundry corner with a washing machine and a wall cabinet closed with a big padlock"
+   },
+   {
+    "n": 6,
+    "h": "Tangga",
+    "d": "Pagar atas dan bawah",
+    "gambar": "a home staircase with a closed wooden safety gate at the bottom and a small girl standing in front of it"
+   }
+  ]
+ },
+ {
+  "id": "bahaya-rumah-latihan",
+  "tata": "jalan",
+  "tema": "navy",
+  "judul": "Rasa aman tumbuh dari **latihan**, bukan larangan",
+  "sumber": "Diringkas dari saran CDC untuk anak dengan disabilitas",
+  "alt": "Ilustrasi \"Rasa aman tumbuh dari latihan, bukan larangan\": Tunjukkan, Anak melihat Anda; Coba bersama, Di tempat aslinya; Bermain peran, Pura-pura menemukan obat; Ulangi rutin, Sebentar, tetapi sering; Beri cara memanggil, Peluit atau bel.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Tunjukkan",
+    "d": "Anak melihat Anda",
+    "gambar": "a mother showing a boy how to keep hands away from a stove, both standing at a distance"
+   },
+   {
+    "n": 2,
+    "h": "Coba bersama",
+    "d": "Di tempat aslinya",
+    "gambar": "a mother and a boy standing together in a kitchen each raising one open palm as a stop gesture"
+   },
+   {
+    "n": 3,
+    "h": "Bermain peran",
+    "d": "Pura-pura menemukan obat",
+    "gambar": "a girl playing with her father on a carpet, a toy medicine bottle on the floor, the girl pointing at it"
+   },
+   {
+    "n": 4,
+    "h": "Ulangi rutin",
+    "d": "Sebentar, tetapi sering",
+    "gambar": "a boy putting a star sticker on a wall chart while his mother smiles"
+   },
+   {
+    "n": 5,
+    "h": "Beri cara memanggil",
+    "d": "Peluit atau bel",
+    "gambar": "a boy blowing a whistle while his parents look toward him"
+   }
+  ]
+ },
+ {
+  "id": "bahaya-rumah-botol",
+  "tata": "belah",
+  "tema": "krem",
+  "judul": "Di botol bekas minum, pembersih **tampak seperti jus**",
+  "sumber": "Saran MedlinePlus: jangan pindahkan bahan kimia ke wadah makanan",
+  "alt": "Ilustrasi \"Di botol bekas minum, pembersih tampak seperti jus\": Kemasan asli, Disimpan terkunci; Botol bekas minum, Mudah disangka minuman.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kemasan asli",
+    "d": "Disimpan terkunci",
+    "gambar": "a cleaning product jug with a child proof cap inside an open cabinet with a lock, a mother closing the cabinet door"
+   },
+   {
+    "n": 2,
+    "h": "Botol bekas minum",
+    "d": "Mudah disangka minuman",
+    "gambar": "a clear drinking water bottle filled with yellow liquid standing on a low table, a curious small boy reaching toward it"
+   }
+  ]
+ },
+ {
+  "id": "bahaya-rumah-luka-bakar",
+  "tata": "komik",
+  "tema": "kuning",
+  "judul": "Kena panas? **Air mengalir** dulu, bukan odol",
+  "sumber": "Diringkas dari lembar fakta WHO tentang luka bakar",
+  "alt": "Ilustrasi \"Kena panas? Air mengalir dulu, bukan odol\": Jauhkan dari panas, Pastikan Anda juga aman; Aliri air sejuk, Sekitar 20 menit; Lepas cincin dan jam, Sebelum bengkak; Tutup kain bersih, Jangan pecahkan lepuh; Bawa ke dokter, Bila dalam, luas, atau di wajah.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Jauhkan dari panas",
+    "d": "Pastikan Anda juga aman",
+    "gambar": "a father gently leading a boy away from a stove in a kitchen"
+   },
+   {
+    "n": 2,
+    "h": "Aliri air sejuk",
+    "d": "Sekitar 20 menit",
+    "gambar": "a father holding a boy forearm under running water from a kitchen tap"
+   },
+   {
+    "n": 3,
+    "h": "Lepas cincin dan jam",
+    "d": "Sebelum bengkak",
+    "gambar": "a hand taking a wristwatch off a child wrist"
+   },
+   {
+    "n": 4,
+    "h": "Tutup kain bersih",
+    "d": "Jangan pecahkan lepuh",
+    "gambar": "a child forearm being wrapped with a clean white cloth by a mother"
+   },
+   {
+    "n": 5,
+    "h": "Bawa ke dokter",
+    "d": "Bila dalam, luas, atau di wajah",
+    "gambar": "a mother and a boy with a bandaged forearm talking with a doctor in a clinic"
+   }
+  ]
+ }
+]
