@@ -1,0 +1,144 @@
+[
+ {
+  "id": "vaksin-abk-bukan-alasan",
+  "tata": "belah4",
+  "tema": "navy",
+  "judul": "Diagnosis saja **bukan alasan** menunda vaksin",
+  "sumber": "Contoh dari daftar CDC untuk vaksin DTaP. Keputusan tetap pada dokter",
+  "alt": "Ilustrasi \"Diagnosis saja bukan alasan menunda vaksin\": Cerebral palsy stabil, Boleh divaksin; Kejang terkendali, Boleh divaksin; Terlambat berkembang, Boleh divaksin; Kejang belum terkendali, Tenangkan dulu, tanya dokter.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Cerebral palsy stabil",
+    "d": "Boleh divaksin",
+    "gambar": "a smiling boy in a wheelchair with a small round bandage on his upper arm"
+   },
+   {
+    "n": 2,
+    "h": "Kejang terkendali",
+    "d": "Boleh divaksin",
+    "gambar": "a girl holding a teddy bear and a small round bandage on her upper arm, sitting calmly with her mother"
+   },
+   {
+    "n": 3,
+    "h": "Terlambat berkembang",
+    "d": "Boleh divaksin",
+    "gambar": "a toddler with leg braces standing and holding his father hand, small round bandage on upper arm"
+   },
+   {
+    "n": 4,
+    "h": "Kejang belum terkendali",
+    "d": "Tenangkan dulu, tanya dokter",
+    "gambar": "a mother and a boy talking with a doctor at a desk, the doctor writing notes"
+   }
+  ]
+ },
+ {
+  "id": "vaksin-abk-usia",
+  "tata": "tangga",
+  "tema": "lavender",
+  "judul": "Jadwal vaksin **berlanjut** sampai remaja",
+  "sumber": "Ringkasan jadwal IDAI 2027, tidak memuat semua vaksin",
+  "alt": "Ilustrasi \"Jadwal vaksin berlanjut sampai remaja\": Saat lahir, Hepatitis B, BCG, polio; 2, 3, 4 bulan, DTP, Hib, polio, hepatitis B; 9 bulan, MR pertama; 18 bulan, Booster DTP, Hib, polio; 5 sampai 7 tahun, Booster DTP dan MR; 9 sampai 14 tahun, HPV, laki-laki juga.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Saat lahir",
+    "d": "Hepatitis B, BCG, polio",
+    "gambar": "a newborn baby wrapped in a blanket held by a nurse"
+   },
+   {
+    "n": 2,
+    "h": "2, 3, 4 bulan",
+    "d": "DTP, Hib, polio, hepatitis B",
+    "gambar": "a baby lying on his mother lap in a clinic"
+   },
+   {
+    "n": 3,
+    "h": "9 bulan",
+    "d": "MR pertama",
+    "gambar": "a baby sitting up and holding a rattle beside a doctor"
+   },
+   {
+    "n": 4,
+    "h": "18 bulan",
+    "d": "Booster DTP, Hib, polio",
+    "gambar": "a toddler standing and holding a toy car with a small bandage on the arm"
+   },
+   {
+    "n": 5,
+    "h": "5 sampai 7 tahun",
+    "d": "Booster DTP dan MR",
+    "gambar": "a schoolboy in Indonesian red and white elementary uniform with a small bandage on the arm"
+   },
+   {
+    "n": 6,
+    "h": "9 sampai 14 tahun",
+    "d": "HPV, laki-laki juga",
+    "gambar": "a teenage girl and a teenage boy standing side by side each with a small bandage on the arm"
+   }
+  ]
+ },
+ {
+  "id": "vaksin-abk-hari-suntik",
+  "tata": "komik",
+  "tema": "krem",
+  "judul": "Hari suntik lebih tenang kalau anak **sudah tahu**",
+  "sumber": "Diringkas dari saran CDC, disesuaikan untuk anak berkebutuhan khusus",
+  "alt": "Ilustrasi \"Hari suntik lebih tenang kalau anak sudah tahu\": Ceritakan jujur, Sakit sebentar, lalu selesai; Bawa boneka, Buku atau selimut juga boleh; Dekap di pangkuan, Ajak bicara atau bernyanyi; Tarik napas, Lalu hembuskan pelan; Puji usahanya, Menangis pun tidak apa-apa.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Ceritakan jujur",
+    "d": "Sakit sebentar, lalu selesai",
+    "gambar": "a mother showing picture cards to a boy on a sofa"
+   },
+   {
+    "n": 2,
+    "h": "Bawa boneka",
+    "d": "Buku atau selimut juga boleh",
+    "gambar": "a girl packing a teddy bear and a blanket into a small backpack"
+   },
+   {
+    "n": 3,
+    "h": "Dekap di pangkuan",
+    "d": "Ajak bicara atau bernyanyi",
+    "gambar": "a girl sitting on her mother lap being hugged while a nurse prepares beside them"
+   },
+   {
+    "n": 4,
+    "h": "Tarik napas",
+    "d": "Lalu hembuskan pelan",
+    "gambar": "a boy blowing soap bubbles in a clinic room with his father"
+   },
+   {
+    "n": 5,
+    "h": "Puji usahanya",
+    "d": "Menangis pun tidak apa-apa",
+    "gambar": "a father hugging a boy with a small bandage on his arm, both smiling"
+   }
+  ]
+ },
+ {
+  "id": "vaksin-abk-flu",
+  "tata": "belah",
+  "tema": "kuning",
+  "judul": "Flu bisa **lebih berat** bila otot napasnya lemah",
+  "sumber": "Diringkas dari CDC tentang flu dan anak dengan gangguan saraf",
+  "alt": "Ilustrasi \"Flu bisa lebih berat bila otot napasnya lemah\": Sulit membatukkan lendir, Flu lebih mudah memburuk; Vaksin flu tiap tahun, Mulai usia 6 bulan.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Sulit membatukkan lendir",
+    "d": "Flu lebih mudah memburuk",
+    "gambar": "a tired boy lying in bed coughing with a tissue, his mother sitting beside him with a thermometer"
+   },
+   {
+    "n": 2,
+    "h": "Vaksin flu tiap tahun",
+    "d": "Mulai usia 6 bulan",
+    "gambar": "a boy in a wheelchair, his mother, and his sister all smiling with small round bandages on their upper arms"
+   }
+  ]
+ }
+]
