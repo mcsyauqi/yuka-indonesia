@@ -1,0 +1,148 @@
+[
+ {
+  "id": "sembelit-autis-seberapa-sering",
+  "tata": "angka",
+  "tema": "lavender",
+  "judul": "Lebih dari **sepertiga** anak autis mengalami sembelit",
+  "sumber": "Tinjauan atas 25 artikel penelitian, Frontiers in Pediatrics, 2023",
+  "alt": "Ilustrasi \"Lebih dari sepertiga anak autis mengalami sembelit\": sembelit, 37%, Keluhan perut yang paling sering; sakit perut, 21%, Dari anak autis yang diteliti.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "sembelit",
+    "d": "Keluhan perut yang paling sering",
+    "gambar": "(100 orang)",
+    "a": "37%",
+    "u": 0.37
+   },
+   {
+    "n": 2,
+    "h": "sakit perut",
+    "d": "Dari anak autis yang diteliti",
+    "gambar": "(100 orang)",
+    "a": "21%",
+    "u": 0.21
+   }
+  ]
+ },
+ {
+  "id": "sembelit-autis-lingkaran",
+  "tata": "komik",
+  "tema": "navy",
+  "judul": "Sekali terasa sakit, anak **memilih menahan**",
+  "sumber": "Diringkas dari Kemenkes dan NHS",
+  "alt": "Ilustrasi \"Sekali terasa sakit, anak memilih menahan\": Kurang minum dan serat, Tinja menjadi keras; BAB terasa sakit, Anak menjadi takut; Anak menahan, Berjinjit, merapatkan kaki; Tinja makin keras, Airnya terus terserap; Putuskan lingkarannya, Lunakkan dulu, latih kemudian.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kurang minum dan serat",
+    "d": "Tinja menjadi keras",
+    "gambar": "a boy pushing away a plate of vegetables and a glass of water at a dining table"
+   },
+   {
+    "n": 2,
+    "h": "BAB terasa sakit",
+    "d": "Anak menjadi takut",
+    "gambar": "a fully clothed girl holding her stomach with a pained face standing beside a bathroom door"
+   },
+   {
+    "n": 3,
+    "h": "Anak menahan",
+    "d": "Berjinjit, merapatkan kaki",
+    "gambar": "a fully clothed boy standing on tiptoes with legs crossed tightly and clenched fists in a living room"
+   },
+   {
+    "n": 4,
+    "h": "Tinja makin keras",
+    "d": "Airnya terus terserap",
+    "gambar": "a fully clothed boy curled up on a sofa with a hot face and both hands on his swollen belly"
+   },
+   {
+    "n": 5,
+    "h": "Putuskan lingkarannya",
+    "d": "Lunakkan dulu, latih kemudian",
+    "gambar": "a mother and a boy talking with a friendly doctor in a clinic, a glass of water on the desk"
+   }
+  ]
+ },
+ {
+  "id": "sembelit-autis-duduk",
+  "tata": "kuadran",
+  "tema": "krem",
+  "judul": "Kamar mandi yang **nyaman** memudahkan BAB",
+  "sumber": "Diringkas dari NHS dan NIDDK",
+  "alt": "Ilustrasi \"Kamar mandi yang nyaman memudahkan BAB\": Kaki menapak, Pakai pijakan; Sesudah makan, Jadwal yang sama; Tidak bising, Lampu lembut, kipas mati; Dipuji mencoba, Walau belum berhasil.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Kaki menapak",
+    "d": "Pakai pijakan",
+    "gambar": "a small wooden footstool placed in front of a clean white toilet in a bright bathroom, no people"
+   },
+   {
+    "n": 2,
+    "h": "Sesudah makan",
+    "d": "Jadwal yang sama",
+    "gambar": "a fully clothed boy walking from a dining table toward a bathroom door with his mother"
+   },
+   {
+    "n": 3,
+    "h": "Tidak bising",
+    "d": "Lampu lembut, kipas mati",
+    "gambar": "a calm bathroom with a soft lamp, a plant and a basket with a book and a toy, no people"
+   },
+   {
+    "n": 4,
+    "h": "Dipuji mencoba",
+    "d": "Walau belum berhasil",
+    "gambar": "a fully clothed girl putting a star sticker on a chart beside a bathroom door, her father giving a thumbs up"
+   }
+  ]
+ },
+ {
+  "id": "sembelit-autis-serat",
+  "tata": "papan",
+  "tema": "kuning",
+  "judul": "Tambah serat **sedikit demi sedikit**, bersama air",
+  "sumber": "Contoh bahan dari Kemenkes dan NIDDK",
+  "alt": "Ilustrasi \"Tambah serat sedikit demi sedikit, bersama air\": Pepaya, Potong memanjang; Apel, Biarkan kulitnya; Wortel, Kukus sampai empuk; Brokoli, Mulai satu kuntum; Jeruk, Kupas bersama anak; Air putih, Gelas kesukaannya.",
+  "panel": [
+   {
+    "n": 1,
+    "h": "Pepaya",
+    "d": "Potong memanjang",
+    "gambar": "a halved papaya with orange flesh and slices on a plate"
+   },
+   {
+    "n": 2,
+    "h": "Apel",
+    "d": "Biarkan kulitnya",
+    "gambar": "sliced red apple with skin on a small plate"
+   },
+   {
+    "n": 3,
+    "h": "Wortel",
+    "d": "Kukus sampai empuk",
+    "gambar": "steamed carrot sticks in a bowl"
+   },
+   {
+    "n": 4,
+    "h": "Brokoli",
+    "d": "Mulai satu kuntum",
+    "gambar": "one small broccoli floret on a divided kids plate with rice"
+   },
+   {
+    "n": 5,
+    "h": "Jeruk",
+    "d": "Kupas bersama anak",
+    "gambar": "a child peeling an orange at a table"
+   },
+   {
+    "n": 6,
+    "h": "Air putih",
+    "d": "Gelas kesukaannya",
+    "gambar": "a smiling child drinking water from a blue cup"
+   }
+  ]
+ }
+]
